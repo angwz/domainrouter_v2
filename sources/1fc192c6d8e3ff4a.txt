@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1067, "fetched_at": "2026-11-28T04:38:22+00:00", "format": "auto", "invalid": 0, "raw_sha256": "5a1c635ad7253906ab12bf172ef53fd65447590e4f6ba87f9d2a643b4b2cba89", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1068, "fetched_at": "2026-11-29T06:50:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b57acf2950fc91bd4581e1338f64c73c7bc1e9bdf22d1e41c10495d966ff51d1", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml", "version": 1}
 d +.100classicbooks.com
 d +.17173.com
 d +.17173cdn.com
@@ -727,6 +727,7 @@ d +.sl916.com
 d +.sledgehammergames.com
 d +.snk-corp.co.jp
 d +.snk-corp.info
+d +.snkesports.com
 d +.snkplaymore.info
 d +.solidstate.com
 d +.sonyentertainmentnetwork.com
