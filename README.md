@@ -12,13 +12,13 @@
 | 规则集 | behavior | 条目 | 维护者的用法 | 下载 |
 | --- | --- | ---: | --- | --- |
 | Direct | `domain` | 1,980 | DIRECT | [YAML](clash-domain/Direct.yaml) · [MRS](clash-domain/Direct.mrs) |
-| Direct | `ipcidr` | 533 | DIRECT | [YAML](clash-ipcidr/Direct-ipcidr.yaml) · [MRS](clash-ipcidr/Direct-ipcidr.mrs) |
+| Direct | `ipcidr` | 536 | DIRECT | [YAML](clash-ipcidr/Direct-ipcidr.yaml) · [MRS](clash-ipcidr/Direct-ipcidr.mrs) |
 | Direct | `classical` | 53 | DIRECT | [YAML](clash-classic/Direct-classic.yaml) |
 | NS | `domain` | 7 | 🏖️ Community | [YAML](clash-domain/NS.yaml) · [MRS](clash-domain/NS.mrs) |
 | NS | `classical` | 1 | 🏖️ Community | [YAML](clash-classic/NS-classic.yaml) |
-| AI | `domain` | 308 | 🗨️ ChatGPT | [YAML](clash-domain/AI.yaml) · [MRS](clash-domain/AI.mrs) |
-| AI | `ipcidr` | 23 | 🗨️ ChatGPT | [YAML](clash-ipcidr/AI-ipcidr.yaml) · [MRS](clash-ipcidr/AI-ipcidr.mrs) |
-| AI | `classical` | 8 | 🗨️ ChatGPT | [YAML](clash-classic/AI-classic.yaml) |
+| AI | `domain` | 1,108 | 🗨️ ChatGPT | [YAML](clash-domain/AI.yaml) · [MRS](clash-domain/AI.mrs) |
+| AI | `ipcidr` | 164 | 🗨️ ChatGPT | [YAML](clash-ipcidr/AI-ipcidr.yaml) · [MRS](clash-ipcidr/AI-ipcidr.mrs) |
+| AI | `classical` | 12 | 🗨️ ChatGPT | [YAML](clash-classic/AI-classic.yaml) |
 | TikTok | `domain` | 58 | 📱 TikTok | [YAML](clash-domain/TikTok.yaml) · [MRS](clash-domain/TikTok.mrs) |
 | TikTok | `classical` | 3 | 📱 TikTok | [YAML](clash-classic/TikTok-classic.yaml) |
 | Bilibili | `domain` | 1,161 | 📺 哔哩哔哩 | [YAML](clash-domain/Bilibili.yaml) · [MRS](clash-domain/Bilibili.mrs) |
@@ -43,20 +43,19 @@
 | Japan | `ipcidr` | 19 | 🌺 日本专线 | [YAML](clash-ipcidr/Japan-ipcidr.yaml) · [MRS](clash-ipcidr/Japan-ipcidr.mrs) |
 | Japan | `classical` | 4 | 🌺 日本专线 | [YAML](clash-classic/Japan-classic.yaml) |
 | HK | `domain` | 1,063 | 🛫 香港专线 | [YAML](clash-domain/HK.yaml) · [MRS](clash-domain/HK.mrs) |
-| HK | `ipcidr` | 2,716 | 🛫 香港专线 | [YAML](clash-ipcidr/HK-ipcidr.yaml) · [MRS](clash-ipcidr/HK-ipcidr.mrs) |
+| HK | `ipcidr` | 2,710 | 🛫 香港专线 | [YAML](clash-ipcidr/HK-ipcidr.yaml) · [MRS](clash-ipcidr/HK-ipcidr.mrs) |
 | HK | `classical` | 5 | 🛫 香港专线 | [YAML](clash-classic/HK-classic.yaml) |
 | Apple | `domain` | 1,561 | 🍎 Apple | [YAML](clash-domain/Apple.yaml) · [MRS](clash-domain/Apple.mrs) |
 | Apple | `ipcidr` | 13 | 🍎 Apple | [YAML](clash-ipcidr/Apple-ipcidr.yaml) · [MRS](clash-ipcidr/Apple-ipcidr.mrs) |
 | Apple | `classical` | 20 | 🍎 Apple | [YAML](clash-classic/Apple-classic.yaml) |
-| Singapore | `domain` | 944 | 🧊 新加坡专线 | [YAML](clash-domain/Singapore.yaml) · [MRS](clash-domain/Singapore.mrs) |
-| Singapore | `ipcidr` | 141 | 🧊 新加坡专线 | [YAML](clash-ipcidr/Singapore-ipcidr.yaml) · [MRS](clash-ipcidr/Singapore-ipcidr.mrs) |
-| Singapore | `classical` | 7 | 🧊 新加坡专线 | [YAML](clash-classic/Singapore-classic.yaml) |
-| America | `domain` | 1,934 | ⛳ 美国专线 | [YAML](clash-domain/America.yaml) · [MRS](clash-domain/America.mrs) |
-| America | `classical` | 5 | ⛳ 美国专线 | [YAML](clash-classic/America-classic.yaml) |
-| ChinaMedia | `domain` | 5,512 | DIRECT | [YAML](clash-domain/ChinaMedia.yaml) · [MRS](clash-domain/ChinaMedia.mrs) |
+| Singapore | `domain` | 388 | 🧊 新加坡专线 | [YAML](clash-domain/Singapore.yaml) · [MRS](clash-domain/Singapore.mrs) |
+| Singapore | `classical` | 4 | 🧊 新加坡专线 | [YAML](clash-classic/Singapore-classic.yaml) |
+| America | `domain` | 1,694 | ⛳ 美国专线 | [YAML](clash-domain/America.yaml) · [MRS](clash-domain/America.mrs) |
+| America | `classical` | 4 | ⛳ 美国专线 | [YAML](clash-classic/America-classic.yaml) |
+| ChinaMedia | `domain` | 5,513 | DIRECT | [YAML](clash-domain/ChinaMedia.yaml) · [MRS](clash-domain/ChinaMedia.mrs) |
 | ChinaMedia | `ipcidr` | 1,730 | DIRECT | [YAML](clash-ipcidr/ChinaMedia-ipcidr.yaml) · [MRS](clash-ipcidr/ChinaMedia-ipcidr.mrs) |
 | ChinaMedia | `classical` | 15 | DIRECT | [YAML](clash-classic/ChinaMedia-classic.yaml) |
-| OneDrive | `domain` | 672 | ⛅ OneDrive | [YAML](clash-domain/OneDrive.yaml) · [MRS](clash-domain/OneDrive.mrs) |
+| OneDrive | `domain` | 502 | ⛅ OneDrive | [YAML](clash-domain/OneDrive.yaml) · [MRS](clash-domain/OneDrive.mrs) |
 | OneDrive | `ipcidr` | 3 | ⛅ OneDrive | [YAML](clash-ipcidr/OneDrive-ipcidr.yaml) · [MRS](clash-ipcidr/OneDrive-ipcidr.mrs) |
 | OneDrive | `classical` | 9 | ⛅ OneDrive | [YAML](clash-classic/OneDrive-classic.yaml) |
 | Microsoft | `domain` | 764 | 🪟 Microsoft | [YAML](clash-domain/Microsoft.yaml) · [MRS](clash-domain/Microsoft.mrs) |

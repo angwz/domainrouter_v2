@@ -15,11 +15,11 @@
 
 `clash-classic/AI-classic.yaml` → 🗨️ ChatGPT
 
-- 子串匹配：`alkalimakersuite-pa.clients6.google.com` `colab` `developerprofiles` `generativelanguage` `openai` `twitter`
+- 子串匹配：`alkalimakersuite-pa.clients6.google.com` `colab` `developerprofiles` `facebook` `fbcdn` `generativelanguage` `openai` `paypal` `twitter`
 
 `clash-classic/America-classic.yaml` → ⛳ 美国专线
 
-- 子串匹配：`adobe` `paypal`
+- 子串匹配：`adobe`
 
 `clash-classic/Apple-classic.yaml` → 🍎 Apple
 
@@ -82,7 +82,7 @@
 
 `clash-classic/Singapore-classic.yaml` → 🧊 新加坡专线
 
-- 子串匹配：`binance` `facebook` `fbcdn` `huobi` `metamask`
+- 子串匹配：`binance` `huobi` `metamask`
 - 短关键词（3 个字符）：`okx`
 
 `clash-classic/Telegram-classic.yaml` → 🛸 Telegram
@@ -365,15 +365,11 @@
 
 `clash-classic/AI-classic.yaml` → 🗨️ ChatGPT
 
-- 整个自治系统的地址：`14061,no-resolve` `20473,no-resolve`
+- 整个自治系统的地址：`14061,no-resolve` `20473,no-resolve` `32934,no-resolve`
 
 `clash-classic/China-classic.yaml` → DIRECT
 
 - 整个自治系统的地址：`132203,no-resolve`
-
-`clash-classic/Singapore-classic.yaml` → 🧊 新加坡专线
-
-- 整个自治系统的地址：`32934,no-resolve`
 
 `clash-classic/Telegram-classic.yaml` → 🛸 Telegram
 

@@ -1,23 +1,29 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-09 07:59:16 (UTC+8)
+# UPDATED: 2026-11-29 14:51:07 (UTC+8)
 # TYPE: classical
-# TOTAL: 8
-# DOMAIN-KEYWORD: 6
-# IP-ASN: 2
-# SOURCE A: blackmatrix7 · Twitter/Twitter.list
-# SOURCE B: blackmatrix7 · Copilot/Copilot.list
-# SOURCE C: ruleset.skk.moe · non_ip/ai.txt
-# SOURCE D: blackmatrix7 · Gemini/Gemini.list
-# SOURCE E: blackmatrix7 · OpenAI/OpenAI.list
+# TOTAL: 12
+# DOMAIN-KEYWORD: 9
+# IP-ASN: 3
+# SOURCE A: blackmatrix7 · PayPal/PayPal.list
+# SOURCE B: blackmatrix7 · Facebook/Facebook.list
+# SOURCE C: blackmatrix7 · Twitter/Twitter.list
+# SOURCE D: blackmatrix7 · Copilot/Copilot.list
+# SOURCE E: ruleset.skk.moe · non_ip/ai.txt
+# SOURCE F: blackmatrix7 · Gemini/Gemini.list
+# SOURCE G: blackmatrix7 · OpenAI/OpenAI.list
 payload:
-  - 'DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com'  # C
-  - 'DOMAIN-KEYWORD,colab'                                # D
-  - 'DOMAIN-KEYWORD,developerprofiles'                    # D
-  - 'DOMAIN-KEYWORD,generativelanguage'                   # D
-  - 'DOMAIN-KEYWORD,openai'                               # C E  覆盖 openaicom-api B
-  - 'DOMAIN-KEYWORD,twitter'                              # A
+  - 'DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com'  # E
+  - 'DOMAIN-KEYWORD,colab'               # F
+  - 'DOMAIN-KEYWORD,developerprofiles'   # F
+  - 'DOMAIN-KEYWORD,facebook'            # B
+  - 'DOMAIN-KEYWORD,fbcdn'               # B
+  - 'DOMAIN-KEYWORD,generativelanguage'  # F
+  - 'DOMAIN-KEYWORD,openai'              # E G  覆盖 openaicom-api D
+  - 'DOMAIN-KEYWORD,paypal'              # A
+  - 'DOMAIN-KEYWORD,twitter'             # C
 
-  - 'IP-ASN,14061,no-resolve'                             # B
-  - 'IP-ASN,20473,no-resolve'                             # B E
+  - 'IP-ASN,14061,no-resolve'            # D
+  - 'IP-ASN,20473,no-resolve'            # D G
+  - 'IP-ASN,32934,no-resolve'            # B

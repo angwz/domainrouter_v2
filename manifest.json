@@ -5,20 +5,20 @@
       "collections": [
         "AI"
       ],
-      "entries": 8,
+      "entries": 12,
       "format": "yaml",
       "path": "clash-classic/AI-classic.yaml",
-      "sha256": "9c8b3f5d71abe3e2fc5e602cee6c1a6b7459ffe4fa5a18739897bbd53939866a"
+      "sha256": "3854487ce8d02faaaddb50baec1cb4f885304c78e2b58bf5bff760113a35b706"
     },
     {
       "behavior": "classical",
       "collections": [
         "America"
       ],
-      "entries": 5,
+      "entries": 4,
       "format": "yaml",
       "path": "clash-classic/America-classic.yaml",
-      "sha256": "e41ff2314d6d5872cdec1fcb3efaa5bff0be5ec5ea5563e01c08397b3bc040ef"
+      "sha256": "0ed91cfc0aec08cdbc19e53489efa9bbcfc49409df5abd69383e0acfbefbe7d1"
     },
     {
       "behavior": "classical",
@@ -165,10 +165,10 @@
       "collections": [
         "Singapore"
       ],
-      "entries": 7,
+      "entries": 4,
       "format": "yaml",
       "path": "clash-classic/Singapore-classic.yaml",
-      "sha256": "098f03dbdc3e2b5df7e3bca66a7725e14c0090c794c82a344c024f17c03a06f0"
+      "sha256": "0a35e7e963d328134ebdc92e7274691b531a4e0cf420a778c65b0b8509a9bb43"
     },
     {
       "behavior": "classical",
@@ -215,40 +215,40 @@
       "collections": [
         "AI"
       ],
-      "entries": 308,
+      "entries": 1108,
       "format": "mrs",
       "path": "clash-domain/AI.mrs",
-      "sha256": "4ba1495a0c547920eed8cf927db04199255ac9d96a83edae75d03c50a814e1e5"
+      "sha256": "7b7111a110c0230e183da6b675613248e27187872e784c4c2f80022c0fd6e0f9"
     },
     {
       "behavior": "domain",
       "collections": [
         "AI"
       ],
-      "entries": 308,
+      "entries": 1108,
       "format": "yaml",
       "path": "clash-domain/AI.yaml",
-      "sha256": "90ddf754185bfa50268d4c490a0ce75da093457d9f43d224e37f60e22a8ce64c"
+      "sha256": "67bbcd16cf08c07aeb04ba5d07e0bb4c321f054c8fbef77df62aa10a1317dc0d"
     },
     {
       "behavior": "domain",
       "collections": [
         "America"
       ],
-      "entries": 1934,
+      "entries": 1694,
       "format": "mrs",
       "path": "clash-domain/America.mrs",
-      "sha256": "515e1c974903f3e7d99e6267548b64bdb9a6e08877c1ddaa70d5b5e66b67008d"
+      "sha256": "07b64f406afdfb2179071de1d57c7acf43847ea8967dca6f9843596b4e78bb6d"
     },
     {
       "behavior": "domain",
       "collections": [
         "America"
       ],
-      "entries": 1934,
+      "entries": 1694,
       "format": "yaml",
       "path": "clash-domain/America.yaml",
-      "sha256": "50e1d2b995375700ead22be58bf4f7ceda80904abdb72d719eb00d750cd67b2b"
+      "sha256": "8d05a05c8fa1f692764dbf1b359e20771a93dfbdb31dd8aa9e81f677f9d6a968"
     },
     {
       "behavior": "domain",
@@ -315,20 +315,20 @@
       "collections": [
         "ChinaMedia"
       ],
-      "entries": 5512,
+      "entries": 5513,
       "format": "mrs",
       "path": "clash-domain/ChinaMedia.mrs",
-      "sha256": "ab6ea6b752dc998a6375bcd427c22a2c997639e3093b88499adac32a9c516e29"
+      "sha256": "3bcc6db021b5f40aa2b535c43066b683476ebaa24c0e6956a3aa901fa08f3854"
     },
     {
       "behavior": "domain",
       "collections": [
         "ChinaMedia"
       ],
-      "entries": 5512,
+      "entries": 5513,
       "format": "yaml",
       "path": "clash-domain/ChinaMedia.yaml",
-      "sha256": "1507981175273dd54a214550baaa872c9aa5d4adf5aaf00f5f21b31e8133bf09"
+      "sha256": "1ed74d154ed0d1652242d9e32ec7065c5bd2fc2f01d08a124613d791017de901"
     },
     {
       "behavior": "domain",
@@ -495,20 +495,20 @@
       "collections": [
         "OneDrive"
       ],
-      "entries": 672,
+      "entries": 502,
       "format": "mrs",
       "path": "clash-domain/OneDrive.mrs",
-      "sha256": "9de8222e3794283dbdfd827140c39b4c7f27ce48d9b8f496fb0b16657bd08198"
+      "sha256": "77caf0ace46c4541e2c697b776d66114dc564aadc765c70e0c99b05d39ab4071"
     },
     {
       "behavior": "domain",
       "collections": [
         "OneDrive"
       ],
-      "entries": 672,
+      "entries": 502,
       "format": "yaml",
       "path": "clash-domain/OneDrive.yaml",
-      "sha256": "78ad771d5d6c99bf8a32b83c8c0fd3fb3489d6bce32e46860233fb16babe0f2d"
+      "sha256": "b656af2a5a4595d8c40c7c896e5f4924bfc34fc3294360152ee0fce533d760fa"
     },
     {
       "behavior": "domain",
@@ -535,20 +535,20 @@
       "collections": [
         "Singapore"
       ],
-      "entries": 944,
+      "entries": 388,
       "format": "mrs",
       "path": "clash-domain/Singapore.mrs",
-      "sha256": "29322d7e20ef83466cdc46874a03bb14ad65a556e6bbd4a7c23200cb28faac78"
+      "sha256": "098b9f9fd4eb2e4dafdabebd99963cc0d5839b4295c904ea66f634f74a41c7d3"
     },
     {
       "behavior": "domain",
       "collections": [
         "Singapore"
       ],
-      "entries": 944,
+      "entries": 388,
       "format": "yaml",
       "path": "clash-domain/Singapore.yaml",
-      "sha256": "ef66d81cfe1bb3cc840510e05fe488a1f8bccc57e91ea3eeeb0599c3d23fcd24"
+      "sha256": "f85ff66f3aaf8f24a4e292860822fa38a43be20c7f12b235f73978aa59a9da1c"
     },
     {
       "behavior": "domain",
@@ -635,20 +635,20 @@
       "collections": [
         "AI"
       ],
-      "entries": 23,
+      "entries": 164,
       "format": "mrs",
       "path": "clash-ipcidr/AI-ipcidr.mrs",
-      "sha256": "ece2cc74f298b5752263b1f81b3f22799b8cce71e386c6943a5289b50c65f776"
+      "sha256": "411fcb0b6c954fef801aa47a664b7a64994ea3c06f677cf349569459a6c365d8"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "AI"
       ],
-      "entries": 23,
+      "entries": 164,
       "format": "yaml",
       "path": "clash-ipcidr/AI-ipcidr.yaml",
-      "sha256": "b74eea78bbf157770145f9ef7c34c6d60906f9cb9140e398f1dd87b5d3b8ee37"
+      "sha256": "74e1822938e1a33b11b121fa9f800bb469a2a2f05789a993aa568523c09e3be2"
     },
     {
       "behavior": "ipcidr",
@@ -735,20 +735,20 @@
       "collections": [
         "Direct"
       ],
-      "entries": 533,
+      "entries": 536,
       "format": "mrs",
       "path": "clash-ipcidr/Direct-ipcidr.mrs",
-      "sha256": "ea6995f895e441152569f74b25ec4a5bb57235443787d93244748f9c61d1f0b6"
+      "sha256": "f3a0c3ca1c740e1e0f87fffd0a6015d0ee017abb422ed5ee742eb3a641e3a400"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "Direct"
       ],
-      "entries": 533,
+      "entries": 536,
       "format": "yaml",
       "path": "clash-ipcidr/Direct-ipcidr.yaml",
-      "sha256": "4ea6860ea637ab3258dabc847402fbf489dc07f66c1edc8c2d3a64d0ff3edcb4"
+      "sha256": "0612bec83740351ebe22f0031d5c2aa21465108ac15dec8ef306de3c8cf93b69"
     },
     {
       "behavior": "ipcidr",
@@ -775,20 +775,20 @@
       "collections": [
         "HK"
       ],
-      "entries": 2716,
+      "entries": 2710,
       "format": "mrs",
       "path": "clash-ipcidr/HK-ipcidr.mrs",
-      "sha256": "8fd83c5c586d8aeeeb6439a1f26e4ad80c68e96fba2290e48a61005c29d2ee5e"
+      "sha256": "76983583ad44e52cf89b10a76822dc7b804b9982a83252d2ee9e4bcebd4c2b4d"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "HK"
       ],
-      "entries": 2716,
+      "entries": 2710,
       "format": "yaml",
       "path": "clash-ipcidr/HK-ipcidr.yaml",
-      "sha256": "bd19799a9b129f31f79d3e97063132abae33bc88e2754742dad1957203124778"
+      "sha256": "c40e82463905b9e663a53fbde77dcea145a89f9b9638e8c03574094863b894f4"
     },
     {
       "behavior": "ipcidr",
@@ -893,26 +893,6 @@
     {
       "behavior": "ipcidr",
       "collections": [
-        "Singapore"
-      ],
-      "entries": 141,
-      "format": "mrs",
-      "path": "clash-ipcidr/Singapore-ipcidr.mrs",
-      "sha256": "7168f8c1e6ce58346f25977478ea334e0b59af14b3c1edddc797ebcac6c17102"
-    },
-    {
-      "behavior": "ipcidr",
-      "collections": [
-        "Singapore"
-      ],
-      "entries": 141,
-      "format": "yaml",
-      "path": "clash-ipcidr/Singapore-ipcidr.yaml",
-      "sha256": "d5857ad54e49d630514b9af16c0533cc8a364894aee8c55f13b7da219c06645a"
-    },
-    {
-      "behavior": "ipcidr",
-      "collections": [
         "Telegram"
       ],
       "entries": 19,
@@ -972,24 +952,24 @@
     }
   ],
   "documents": {
-    "README.md": "667ee81daf353b91720040e0a3b2c73d9ab6e12df7e803881d5b90b49ecc94f1",
-    "reports/broad-rules.md": "d3a66c030e72618d6345bc27f468fee61ebf6f2837bcef886f521ff8211855e3"
+    "README.md": "027953164fc815b7b94659e546020a0970ab31c3a137d7728e707884db7699fc",
+    "reports/broad-rules.md": "355d79c5855703ff0b31bb608b12e0dbdd5c37d7267c080aff414dc1636d9e10"
   },
   "engine": "9feac1bb2da74cc90b5d702b80962993e21b86b3f565ceb8ac4d95579cc5f30e",
-  "generation": "3c3d1032031822674d383d26506d2004c3d1110822ca54c2020c39a487906a74",
+  "generation": "b8c3164f5ec605c2438e102acece398537cb33052bcb6277873745d4c09228fd",
   "generator": "domainrouter_v2 2.0.0",
   "groups": {
     "sha256": "f725c2c404a91da397bf22a0cd6ba933d970f010c5245f79804b9e569e1ab1a7"
   },
   "inputs": {
     "groups": "f725c2c404a91da397bf22a0cd6ba933d970f010c5245f79804b9e569e1ab1a7",
-    "rules": "3eea46e5461f1b4afe3c851d4a2ad90a34f8fdcf8e16976ee8438a5cf00b90de",
+    "rules": "e38a9b95b29150d84a6150a56346336ced196fabadae4d03ab8a8a8d42937f69",
     "sources": {
       "002e649058dcadcf": "47cbef120375369cc598bde820ca051fa22aadd0c3f6ba0a5ecdcac7012b8895",
       "008b3ec0423aef73": "aeab215b54dbef79fde0cc21a554e10bed27c5e1303b856c5f15e3f893e016f8",
       "01345f694c37249f": "6abdbe3af3f0edbe03288f9b7cd4963361824a2fbf1cd40307d58a395f43da18",
       "015b9589de9e75ab": "5e12e3faf1fefe6970fb7e3101ace27917a30fc379a1c4ec0cd2927cce30a8dc",
-      "0200aa5ea0bde8f7": "b9784a4af853f3ed571d28cae1557fdf052e74d1e8f90bde0ec14753ac9797cf",
+      "0200aa5ea0bde8f7": "5eaa1c80011359be7b205ee1aae5d62bc66fc056ce68ab4cf513aa086bd26de9",
       "0293607df14456b1": "559ea68db96af2c0e09cb7f2697f642f092f4ef47c11db7b31448db01faedf7b",
       "02aa40e9b4d19aec": "42f2909450021fcbad762faf3a9ff6d1b6ba732c361d0fab2eaf7a26a3491f9e",
       "02dbb3de20375dd0": "42f2909450021fcbad762faf3a9ff6d1b6ba732c361d0fab2eaf7a26a3491f9e",
@@ -1018,7 +998,7 @@
       "1ce0cb25605b070e": "661ae23a78ffa34c0211ce16d30963d4eee2b9bcc27eaeae41224633db95bf5e",
       "1df48e2113a591dd": "0356f6d775ec135120853c4584b9b3cc8390bab683ab63d2b5ec2d0cfc436e1a",
       "1ec8aaf3bb05ff93": "834e82c8a32936c563e44193fdaac05aa6deb1dbb5185d5838b34496110b6ede",
-      "1fc192c6d8e3ff4a": "3592d0aaa56a7522c3bec3791fab6db545fc8354730bf5866d1284ca0393a963",
+      "1fc192c6d8e3ff4a": "9d13a8f127201de9225ec3282ed05340eec23160d0ce32c998aef3a4406508c9",
       "1ffc472249847e58": "dd69a6ce903949f2602638c0e61aa4268670d0a9ff8f781578aeb83a238c383d",
       "20015dad0aebf6ce": "36666d05953ac95577a92bfe5f238550c16281cadcbba81df2ff59952aa8f8dd",
       "225cdd1a5c882c0f": "0f9653a442a29c482e8cbea431e8c9b33118f6a100edcbd1b5e304fbd7c7d5a3",
@@ -1043,7 +1023,7 @@
       "33d53accdb3d1120": "614a34d69ee5d4a2e5936db0234d0eff5e61db0394aa99872e624182b03a85ce",
       "375e7d3bee48a749": "b85585e3a67e92aa2a04a91c833f5889a9c67a2dd149e91b2c46190e72baa05e",
       "3813db0e0261e6ea": "9059d66b5d01cf8198bb2438ce6b42c48440ed5309bedbe9dfb74742367b65b1",
-      "3815a4bda1a884da": "75da7a1c5d782649b802cb167ebf851ed94f5fd0928b94f45b046792d28ace1a",
+      "3815a4bda1a884da": "de929303f6288fe808b13bc23fd54ff0d76aa255ba12e89d154c0e534cdf89c5",
       "38be8a9332754ddc": "4c4a8c979519e43dffee50b8bd8471f90c4505782d615c70f114f4c93a50709c",
       "38ceb95814eaf88b": "f4f030d3fbb9275f0f0495a9f07631f70f62b70ef9105500e0e6f3561371faf5",
       "397fee53157b871c": "0d26a0deda6deac028354208cc86c41c8d88ef33f052ead8933ab32d516f1c2d",
@@ -1199,12 +1179,12 @@
   },
   "rulesets": {
     "rulesets-mrs.toml": {
-      "entries": 66,
-      "sha256": "23a4456d6abdf0017dbb9b3ab4cb9d7094120344432999cbb4871b1e13f6d07c"
+      "entries": 65,
+      "sha256": "cb56aa4bdb2a8ad032d48f2a39be6e996e8697b53b5ad2ca6aafe408456ba76b"
     },
     "rulesets.toml": {
-      "entries": 66,
-      "sha256": "e77e35f024aa010e537aa49d79ea1aa23d0acd1dcf78326cc0292307094d1f24"
+      "entries": 65,
+      "sha256": "734b7c6ef72cb32d8c7dcc4f8fb8d958c043c4a13b5f932e9637b93aadbc7497"
     }
   },
   "schema_version": 1,

@@ -1,331 +1,1136 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-28 11:41:42 (UTC+8)
+# UPDATED: 2026-11-29 14:51:07 (UTC+8)
 # TYPE: domain
-# TOTAL: 308
-# SOURCE A: MetaCubeX · geosite/x.yaml
-# SOURCE B: blackmatrix7 · Twitter/Twitter.list
-# SOURCE C: MetaCubeX · geosite/bing.yaml
-# SOURCE D: blackmatrix7 · Bing/Bing.list
-# SOURCE E: blackmatrix7 · Copilot/Copilot.list
-# SOURCE F: MetaCubeX · geosite/category-ai-!cn.yaml
-# SOURCE G: MetaCubeX · geosite/category-ai-chat-!cn.yaml
-# SOURCE H: ruleset.skk.moe · non_ip/ai.txt
-# SOURCE I: MetaCubeX · geosite/anthropic.yaml
-# SOURCE J: blackmatrix7 · Anthropic/Anthropic.list
-# SOURCE K: blackmatrix7 · Claude/Claude.list
-# SOURCE L: MetaCubeX · geosite/google-gemini.yaml
-# SOURCE M: blackmatrix7 · Gemini/Gemini.list
-# SOURCE N: my.wei
-# SOURCE O: MetaCubeX · geosite/openai.yaml
-# SOURCE P: blackmatrix7 · OpenAI/OpenAI.list
+# TOTAL: 1108
+# SOURCE A: my.wei
+# SOURCE B: MetaCubeX · geosite/paypal.yaml
+# SOURCE C: blackmatrix7 · PayPal/PayPal.list
+# SOURCE D: MetaCubeX · geosite/facebook.yaml
+# SOURCE E: blackmatrix7 · Facebook/Facebook.list
+# SOURCE F: MetaCubeX · geosite/meta.yaml
+# SOURCE G: MetaCubeX · geosite/x.yaml
+# SOURCE H: blackmatrix7 · Twitter/Twitter.list
+# SOURCE I: MetaCubeX · geosite/bing.yaml
+# SOURCE J: blackmatrix7 · Bing/Bing.list
+# SOURCE K: blackmatrix7 · Copilot/Copilot.list
+# SOURCE L: MetaCubeX · geosite/category-ai-!cn.yaml
+# SOURCE M: MetaCubeX · geosite/category-ai-chat-!cn.yaml
+# SOURCE N: ruleset.skk.moe · non_ip/ai.txt
+# SOURCE O: MetaCubeX · geosite/anthropic.yaml
+# SOURCE P: blackmatrix7 · Anthropic/Anthropic.list
+# SOURCE Q: blackmatrix7 · Claude/Claude.list
+# SOURCE R: MetaCubeX · geosite/google-gemini.yaml
+# SOURCE S: blackmatrix7 · Gemini/Gemini.list
+# SOURCE T: MetaCubeX · geosite/openai.yaml
+# SOURCE U: blackmatrix7 · OpenAI/OpenAI.list
 payload:
-  - '+.bing'                           # C
-  - '+.ads-twitter.com'                # A B
-  - '+.agentclientprotocol.com'        # F G
-  - '+.ai.com'                         # H P
-  - '+.ai.studio'                      # F G L
-  - '+.algolia.net'                    # E P
-  - '+.ant.dev'                        # F G I
-  - '+.anthropic.com'                  # F G H I J K
-  - '+.anthropic.team'                 # F G I
-  - '+.antigravity-unleash.goog'       # F G L  合并 antigravity-unleash.goog H
-  - '+.antigravity.google'             # F G L  合并 antigravity.google H
-  - '+.antspace.dev'                   # F G I
-  - '+.anythingllm.com'                # F G
-  - '+.arena.ai'                       # F G
-  - '+.artificialanalysis.ai'          # F G
-  - '+.auth0.com'                      # E N P
-  - '+.bing.com'                       # C D  覆盖 +.cn.bing.com C, +.edgeservices.bing.com E 等 8 条
-  - '+.bing.net'                       # C D  覆盖 +.cn.bing.net C, +.cn.mm.bing.net C
-  - '+.bing123.com'                    # C
-  - '+.bingads.com'                    # C D
-  - '+.bingagencyawards.com'           # C D
-  - '+.bingapis.com'                   # C  覆盖 services.bingapis.com E
-  - '+.bingapistatistics.com'          # C D
-  - '+.bingparachute.com'              # C
-  - '+.bingsandbox.com'                # C D
-  - '+.bingstatic.com'                 # C
-  - '+.bingvisualsearch.com'           # C D
-  - '+.bingworld.com'                  # C D
-  - '+.bluehatnights.com'              # C
-  - '+.cerebras.ai'                    # F G
-  - '+.chat.com'                       # F G H O
-  - '+.chatbotclaude.com'              # F G I
-  - '+.chatgpt.com'                    # E F G H O P
-  - '+.chatgpt.site'                   # F G H O
-  - '+.chutes.ai'                      # F G
-  - '+.cici.com'                       # F G
-  - '+.ciciai.com'                     # F G
-  - '+.ciciaicdn.com'                  # F G
-  - '+.clau.de'                        # F G H I
-  - '+.claude.ai'                      # F G H I J K
-  - '+.claude.app'                     # F G I
-  - '+.claude.com'                     # F G H I
-  - '+.claude.dev'                     # F G I
-  - '+.claude.new'                     # F G I
-  - '+.claude.site'                    # F G I  合并 claude.site H
-  - '+.claudeacademy.com'              # F G I
-  - '+.claudemcpclient.com'            # F G I
-  - '+.claudemcpcontent.com'           # F G I
-  - '+.claudepages.dev'                # F G I
-  - '+.claudestudio.com'               # F G I
-  - '+.claudeusercontent.com'          # F G I  覆盖 bridge.claudeusercontent.com H
-  - '+.clawhub.ai'                     # F G
-  - '+.cline.bot'                      # F G
-  - '+.clipdrop.co'                    # F G H
-  - '+.cloudflareinsights.com'         # N  覆盖 static.cloudflareinsights.com E P
-  - '+.cms-twdigitalassets.com'        # A B
-  - '+.codeium.com'                    # F G  覆盖 server.codeium.com H
-  - '+.codeiumdata.com'                # F G
-  - '+.coderabbit.ai'                  # F G
-  - '+.cohere.ai'                      # F G
-  - '+.cohere.com'                     # F G
-  - '+.comfy.org'                      # F G
-  - '+.comfyci.org'                    # F G
-  - '+.comfyregistry.org'              # F G
-  - '+.commandcode.ai'                 # F G
-  - '+.context7.com'                   # F G
-  - '+.copilot-stg.com'                # C F G
-  - '+.copilot.com'                    # C F G
-  - '+.coze.com'                       # F G
-  - '+.crewai.com'                     # F G
-  - '+.crixet.com'                     # F G O
-  - '+.cursor-cdn.com'                 # F G
-  - '+.cursor.com'                     # F G
-  - '+.cursor.sh'                      # F G H
-  - '+.cursorapi.com'                  # F G
-  - '+.cursorvm.com'                   # F G
-  - '+.deepmind.com'                   # F G H L M
-  - '+.deepmind.google'                # F G H L M
-  - '+.deepwiki.com'                   # F G
-  - '+.deepwiki.org'                   # F G
-  - '+.devin.ai'                       # F G
-  - '+.diabrowser.com'                 # F G
-  - '+.diabrowser.engineering'         # F G
-  - '+.dictate.ms'                     # C
-  - '+.dify.ai'                        # F G H
-  - '+.dola.com'                       # F G
-  - '+.dreamgen.com'                   # F G
-  - '+.duck.ai'                        # F G
-  - '+.elevenlabs.com'                 # F G
-  - '+.elevenlabs.io'                  # F G
-  - '+.elevenlabsusercontent.com'      # F G
-  - '+.envato-static.com'              # F G
-  - '+.envato.com'                     # F G
-  - '+.envatousercontent.com'          # F G
-  - '+.featuregates.org'               # E N P
-  - '+.flipwithsurface.com'            # C
-  - '+.flow.google'                    # F G L
-  - '+.g.ai'                           # H
-  - '+.gemini.google'                  # F G H L
-  - '+.gemma.ai'                       # F G L
-  - '+.generativeai.google'            # F G H L M
-  - '+.githubcopilot.com'              # F G
-  - '+.grazie.ai'                      # F G
-  - '+.grok.com'                       # A B F G H
-  - '+.grokbot.com'                    # A F G
-  - '+.grokipedia.com'                 # A F G
-  - '+.groq.com'                       # F G H
-  - '+.h2o.ai'                         # F G
-  - '+.hf.co'                          # F G
-  - '+.hf.space'                       # F G
-  - '+.huggingface.co'                 # F G
-  - '+.identrust.com'                  # E N P
-  - '+.intercom.io'                    # E N P
-  - '+.intercomcdn.com'                # E N P
-  - '+.jasper.ai'                      # F G H
-  - '+.jetbrains.ai'                   # F G  覆盖 api.jetbrains.ai H
-  - '+.jules.google'                   # F G L
-  - '+.kimi.ai'                        # F G
-  - '+.kiro.dev'                       # F G
-  - '+.labs.google'                    # F G L
-  - '+.langchain.com'                  # F G
-  - '+.launchdarkly.com'               # E P
-  - '+.liveperson.net'                 # F G
-  - '+.lmstudio.ai'                    # F G
-  - '+.lovart.ai'                      # F G
-  - '+.lpsnmedia.net'                  # F G
-  - '+.magnific.com'                   # F G
-  - '+.manus.im'                       # F G
-  - '+.manuscdn.com'                   # F G
-  - '+.marscode.com'                   # F G
-  - '+.masalladeloslimites.com'        # C
-  - '+.meta.ai'                        # F G H
-  - '+.metaaiusercontent.com'          # F G
-  - '+.metaaivm.com'                   # F G
-  - '+.microsoft-give.com'             # C
-  - '+.microsoftcloudsummit.com'       # C
-  - '+.microsoftdiplomados.com'        # C
-  - '+.microsoftlatamholiday.com'      # C
-  - '+.microsoftmxfilantropia.com'     # C
-  - '+.microsoftpartnersolutions.com'  # C
-  - '+.midjourney.com'                 # F G
-  - '+.minimax.io'                     # F G
-  - '+.mistral.ai'                     # F G
-  - '+.moonshot.ai'                    # F G
-  - '+.mozilla.ai'                     # F G
-  - '+.msunlimitedcloudsummit.com'     # C
-  - '+.muse.ai'                        # F G
-  - '+.notebook.google'                # F G L
-  - '+.notebooklm.google'              # F G H L
-  - '+.notegpt.io'                     # F G
-  - '+.nousresearch.com'               # F G
-  - '+.novelai.net'                    # F G
-  - '+.oaistatic.com'                  # E F G H N O P
-  - '+.oaistatsig.com'                 # F G O
-  - '+.oaiusercontent.com'             # E F G O P
-  - '+.observeit.net'                  # E P
-  - '+.office365love.com'              # C
-  - '+.office365tw.com'                # C
-  - '+.ollama.com'                     # F G
-  - '+.opal.google'                    # F G L
-  - '+.openai.com'                     # E F G N O P
-  - '+.openai.org'                     # F G O
-  - '+.openart.ai'                     # F G H
-  - '+.openclaw.ai'                    # F G
-  - '+.opencode.ai'                    # F G
-  - '+.openrouter.ai'                  # F G  合并 openrouter.ai H
-  - '+.openspec.dev'                   # F G
-  - '+.oystermercury.top'              # F G
-  - '+.periscope.tv'                   # A B
-  - '+.perplexity.ai'                  # F G H
-  - '+.perplexity.com'                 # F G
-  - '+.plannotator.ai'                 # F G
-  - '+.poe.com'                        # F G H
-  - '+.poecdn.net'                     # F G
-  - '+.pplx.ai'                        # F G
-  - '+.pscp.tv'                        # A B
-  - '+.qoder.com'                      # F G
-  - '+.renovacionoffice.com'           # C
-  - '+.segment.io'                     # E P
-  - '+.sentry.io'                      # E N P  覆盖 o33249.ingest.sentry.io F G N O, o1158394.ingest.us.sentry.io F G I 等 3 条
-  - '+.sider.ai'                       # F G
-  - '+.sora.com'                       # F G H O
-  - '+.spicywriter.com'                # F G
-  - '+.sprinklesapp.com'               # C
-  - '+.stripe.com'                     # E N P
-  - '+.syntx.ai'                       # F G
-  - '+.t.co'                           # A B
-  - '+.talkai.info'                    # F G
-  - '+.tapnow.ai'                      # F G
-  - '+.tellapart.com'                  # A B
-  - '+.themeforest.net'                # F G
-  - '+.trae.ai'                        # F G
-  - '+.tripo3d.ai'                     # F G
-  - '+.tweetdeck.com'                  # A B
-  - '+.twimg.co'                       # B
-  - '+.twimg.com'                      # A B
-  - '+.twimg.org'                      # B
-  - '+.twitpic.com'                    # A B
-  - '+.twitter.biz'                    # A B
-  - '+.twitter.com'                    # A B
-  - '+.twitter.jp'                     # A B
-  - '+.twittercommunity.com'           # A B
-  - '+.twitterflightschool.com'        # A B
-  - '+.twitterinc.com'                 # A B
-  - '+.twitteroauth.com'               # A B
-  - '+.twitterstat.us'                 # A B
-  - '+.twtrdns.net'                    # A B
-  - '+.twttr.com'                      # A B
-  - '+.twttr.net'                      # A B
-  - '+.twvid.com'                      # A B
-  - '+.typesafe.ai'                    # F G
-  - '+.vine.co'                        # A B
-  - '+.windsurf.build'                 # F G
-  - '+.windsurf.com'                   # F G  覆盖 server.self-serve.windsurf.com H
-  - '+.x.ai'                           # A F G H
-  - '+.x.com'                          # A B  覆盖 +.grok.x.com F G
-  - '+.youmind.ai'                     # F G
-  - '+.youmind.com'                    # F G
-  - '+.youmind.site'                   # F G
-  - '+.aicode.googleapis.com'          # F G L  合并 aicode.googleapis.com H
-  - '+.aida.googleapis.com'            # F G L  合并 aida.googleapis.com H
-  - '+.aisandbox-pa.googleapis.com'    # F G L  合并 aisandbox-pa.googleapis.com H
-  - '+.aistudio.google.com'            # F G H L
-  - '+.api.microsoftapp.net'           # E
-  - '+.api.statsig.com'                # P  合并 api.statsig.com E N
-  - '+.apis.google.com'                # M
-  - '+.bard.google.com'                # F G H L M
-  - '+.bing-shopping.microsoft-falcon.io'  # E
-  - '+.bing.com.cn'                    # C D
-  - '+.challenges.cloudflare.com'      # E N
-  - '+.chatgpt.livekit.cloud'          # E F G O P
-  - '+.client-api.arkoselabs.com'      # E N P
-  - '+.cloudcode-pa.googleapis.com'    # H  合并 cloudcode-pa.googleapis.com F G L
-  - '+.copilot.cloud.microsoft'        # C F G
-  - '+.copilot.microsoft.com'          # C F G  合并 copilot.microsoft.com E
-  - '+.ditu.live.com'                  # C
-  - '+.events.statsigapi.net'          # E N P
-  - '+.flow.google.com'                # F G L
-  - '+.geller-pa.googleapis.com'       # F G H L
-  - '+.gemini.google.com'              # F G H L M
-  - '+.gemini.gstatic.com'             # F G L
-  - '+.generativelanguage.googleapis.com'  # F G H L
-  - '+.host.livekit.cloud'             # E F G O P
-  - '+.jules.google.com'               # F G L  合并 jules.google.com H
-  - '+.labs.google.com'                # F G L
-  - '+.makersuite.google.com'          # F G H L  合并 makersuite.google.com M
-  - '+.notebook.google.com'            # F G L
-  - '+.notebooklm.google.com'          # F G H L
-  - '+.opal.google.com'                # F G L
-  - '+.openaiapi-site.azureedge.net'   # E P  合并 openaiapi-site.azureedge.net F G N O
-  - '+.openaicom.imgix.net'            # E P  合并 openaicom.imgix.net F G N O
-  - '+.proactivebackend-pa.googleapis.com'  # F G H L M
-  - '+.robinfrontend-pa.googleapis.com'  # F G L  合并 robinfrontend-pa.googleapis.com H
-  - '+.stitch.withgoogle.com'          # F G L
-  - '+.turn.livekit.cloud'             # E F G O P
-  - '+.coderabbit.gallery.vsassets.io'  # F G
-  - '+.gateway.ai.cloudflare.com'      # F G  合并 gateway.ai.cloudflare.com H
-  - '+.grazie.aws.intellij.net'        # F G
-  - '+.labstailwind.pa.googleapis.com'  # F G L
-  - '+.twitter.map.fastly.net'         # A
-  - '+.openai.com.cdn.cloudflare.net'  # F G O  覆盖 chat.openai.com.cdn.cloudflare.net E N P
-  - 'browser-intake-datadoghq.com'     # E F G N O P
-  - 'ai.google.dev'                    # F G H L M
-  - 'antigravity-pa.googleapis.com'    # F G L
-  - 'antigravity.googleapis.com'       # F G L
-  - 'api.github.com'                   # H
-  - 'api.msn.com'                      # E
-  - 'api.revenuecat.com'               # N
-  - 'appsgenaiserver-pa.googleapis.com'  # F G L
-  - 'assets.msn.com'                   # E
-  - 'cdn.usefathom.com'                # K
-  - 'cloud.zed.dev'                    # H
-  - 'cloudaicompanion.googleapis.com'  # F G L
-  - 'copilot-proxy.githubusercontent.com'  # F G
-  - 'copilot-telemetry-service.githubusercontent.com'  # F G
-  - 'copilot-telemetry.githubusercontent.com'  # F G
-  - 'copilot-workspace.githubnext.com'  # F G
-  - 'daily-cloudcode-pa.googleapis.com'  # F G H L
-  - 'in.appcenter.ms'                  # E
-  - 'location.microsoft.com'           # C E
-  - 'notebooklm-pa.googleapis.com'     # F G L
-  - 'notebooklm.googleapis.com'        # F G L
-  - 'oaic.report-uri.com'              # N
-  - 'openai-api.arkoselabs.com'        # E P
-  - 'openai.qualtrics.com'             # F G O
-  - 'pplx-res.cloudinary.com'          # F G
-  - 'production-openaicom-storage.azureedge.net'  # E F G N O P
-  - 'servd-anthropic-website.b-cdn.net'  # F G I J
-  - 'alkalicore-pa.clients6.google.com'  # F G H L
-  - 'alkalimakersuite-pa.clients6.google.com'  # F G L M
-  - 'appsgenaiserver-pa.clients.google.com'  # F G L
-  - 'appsgenaiserver-pa.clients6.google.com'  # F G L
-  - 'daily-cloudcode-pa.sandbox.googleapis.com'  # H
-  - 'gateway.bingviz.microsoft.net'    # E
-  - 'gateway.bingviz.microsoftapp.net'  # E
-  - 'geminiweb-pa.clients.google.com'  # F G L
-  - 'geminiweb-pa.clients6.google.com'  # F G L
-  - 'odc.officeapps.live.com'          # E
-  - 'openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net'  # F G N O P
-  - 'ppl-ai-file-upload.s3.amazonaws.com'  # F G
-  - 'production-copilot-host-westus.webpubsub.azure.com'  # F G
-  - 'webchannel-alkalimakersuite-pa.clients6.google.com'  # F G L
-  - 'copilotprodattachments.blob.core.windows.net'  # F G
-  - 'http-intake.logs.us5.datadoghq.com'  # F G I
-  - 'openaiassets.blob.core.windows.net'  # F G O
-  - 'openaicomproductionae4b.blob.core.windows.net'  # E F G N O P
-  - 'self.events.data.microsoft.com'   # E
-  - '7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe'  # H
+  - '+.bing'                    # I
+  - '+.aboutfacebook.com'       # D E F
+  - '+.accessfacebookfromschool.com'  # D E F
+  - '+.account-paypal.info'     # B C
+  - '+.account-paypal.net'      # B C
+  - '+.account-paypal.org'      # B C
+  - '+.accountkit.com'          # E F
+  - '+.accountpaypal.com'       # B C
+  - '+.accountpaypal.net'       # B C
+  - '+.accountpaypal.org'       # B C
+  - '+.acebooik.com'            # D E F
+  - '+.acebook.com'             # D E F
+  - '+.achat-followers-instagram.com'  # E F
+  - '+.acheter-followers-instagram.com'  # E F
+  - '+.acheterdesfollowersinstagram.com'  # E F
+  - '+.acheterfollowersinstagram.com'  # E F
+  - '+.ads-twitter.com'         # G H
+  - '+.advancediddetection.com'  # D E F
+  - '+.agentclientprotocol.com'  # L M
+  - '+.ai.com'                  # N U
+  - '+.ai.studio'               # L M R
+  - '+.algolia.net'             # K U
+  - '+.anfutong.cn'             # B C
+  - '+.anfutong.com'            # B C
+  - '+.ant.dev'                 # L M O
+  - '+.anthropic.com'           # L M N O P Q
+  - '+.anthropic.team'          # L M O
+  - '+.antigravity-unleash.goog'  # L M R  合并 antigravity-unleash.goog N
+  - '+.antigravity.google'      # L M R  合并 antigravity.google N
+  - '+.antspace.dev'            # L M O
+  - '+.anythingllm.com'         # L M
+  - '+.arena.ai'                # L M
+  - '+.artificialanalysis.ai'   # L M
+  - '+.askfacebook.net'         # D E F
+  - '+.askfacebook.org'         # D E F
+  - '+.atdmt2.com'              # D E F
+  - '+.atlasdmt.com'            # D E F
+  - '+.atlasonepoint.com'       # D E F
+  - '+.atmeta.com'              # F
+  - '+.atscaleconference.com'   # E F
+  - '+.auth0.com'               # A K U
+  - '+.beibao.cn'               # B C
+  - '+.beibao.com'              # B C
+  - '+.bill-safe.com'           # B C
+  - '+.billmelater.com'         # B C
+  - '+.billmelater.info'        # B C
+  - '+.billmelater.net'         # B C
+  - '+.bing.com'                # I J  覆盖 +.cn.bing.com I, +.edgeservices.bing.com K 等 8 条
+  - '+.bing.net'                # I J  覆盖 +.cn.bing.net I, +.cn.mm.bing.net I
+  - '+.bing123.com'             # I
+  - '+.bingads.com'             # I J
+  - '+.bingagencyawards.com'    # I J
+  - '+.bingapis.com'            # I  覆盖 services.bingapis.com K
+  - '+.bingapistatistics.com'   # I J
+  - '+.bingparachute.com'       # I
+  - '+.bingsandbox.com'         # I J
+  - '+.bingstatic.com'          # I
+  - '+.bingvisualsearch.com'    # I J
+  - '+.bingworld.com'           # I J
+  - '+.binoculus.com'           # E F
+  - '+.bluehatnights.com'       # I
+  - '+.bml.info'                # B C
+  - '+.bookstagram.com'         # E F
+  - '+.botorch.org'             # E F
+  - '+.braintreegateway.com'    # B C
+  - '+.braintreegateway.tv'     # B C
+  - '+.braintreepayments.com'   # B C
+  - '+.braintreepayments.info'  # B C
+  - '+.braintreepayments.org'   # B C
+  - '+.braintreepayments.tv'    # B C
+  - '+.braintreepaymentsolutions.com'  # B C
+  - '+.braintreeps.com'         # B C
+  - '+.briantreepayments.net'   # B C
+  - '+.briantreepayments.tv'    # B C
+  - '+.buck.build'              # E F
+  - '+.buckbuild.com'           # E F
+  - '+.buyfast-paysmart.net'    # B C
+  - '+.buyingfacebooklikes.com'  # D E F
+  - '+.buyoculus.com'           # E F
+  - '+.card.io'                 # B C
+  - '+.careersatfb.com'         # D E F
+  - '+.carstagram.com'          # E F
+  - '+.cash2.com'               # B C
+  - '+.cashify.com'             # B C
+  - '+.cashify.net'             # B C
+  - '+.cdninstagram.com'        # E F
+  - '+.celebgramme.com'         # D E F
+  - '+.cerebras.ai'             # L M
+  - '+.chat.com'                # L M N T
+  - '+.chatbotclaude.com'       # L M O
+  - '+.chatgpt.com'             # K L M N T U
+  - '+.chatgpt.site'            # L M N T
+  - '+.chickstagram.com'        # E F
+  - '+.china-facebook.com'      # D E F
+  - '+.chutes.ai'               # L M
+  - '+.cici.com'                # L M
+  - '+.ciciai.com'              # L M
+  - '+.ciciaicdn.com'           # L M
+  - '+.clau.de'                 # L M N O
+  - '+.claude.ai'               # L M N O P Q
+  - '+.claude.app'              # L M O
+  - '+.claude.com'              # L M N O
+  - '+.claude.dev'              # L M O
+  - '+.claude.new'              # L M O
+  - '+.claude.site'             # L M O  合并 claude.site N
+  - '+.claudeacademy.com'       # L M O
+  - '+.claudemcpclient.com'     # L M O
+  - '+.claudemcpcontent.com'    # L M O
+  - '+.claudepages.dev'         # L M O
+  - '+.claudestudio.com'        # L M O
+  - '+.claudeusercontent.com'   # L M O  覆盖 bridge.claudeusercontent.com N
+  - '+.clawhub.ai'              # L M
+  - '+.click-url.com'           # D E F
+  - '+.cline.bot'               # L M
+  - '+.clipdrop.co'             # L M N
+  - '+.cloudflareinsights.com'  # A  覆盖 static.cloudflareinsights.com K U
+  - '+.cms-twdigitalassets.com'  # G H
+  - '+.codeium.com'             # L M  覆盖 server.codeium.com N
+  - '+.codeiumdata.com'         # L M
+  - '+.coderabbit.ai'           # L M
+  - '+.cohere.ai'               # L M
+  - '+.cohere.com'              # L M
+  - '+.comfy.org'               # L M
+  - '+.comfyci.org'             # L M
+  - '+.comfyregistry.org'       # L M
+  - '+.commandcode.ai'          # L M
+  - '+.como-hackearfacebook.com'  # D E F
+  - '+.componentkit.org'        # E F
+  - '+.context7.com'            # L M
+  - '+.copilot-stg.com'         # I L M
+  - '+.copilot.com'             # I L M
+  - '+.coze.com'                # L M
+  - '+.crewai.com'              # L M
+  - '+.crixet.com'              # L M T
+  - '+.crowdtangle.com'         # D E F
+  - '+.cursor-cdn.com'          # L M
+  - '+.cursor.com'              # L M
+  - '+.cursor.sh'               # L M N
+  - '+.cursorapi.com'           # L M
+  - '+.cursorvm.com'            # L M
+  - '+.dacebook.com'            # D E F
+  - '+.deepmind.com'            # L M N R S
+  - '+.deepmind.google'         # L M N R S
+  - '+.deepwiki.com'            # L M
+  - '+.deepwiki.org'            # L M
+  - '+.devin.ai'                # L M
+  - '+.devtools-paypal.com'     # B C
+  - '+.diabrowser.com'          # L M
+  - '+.diabrowser.engineering'  # L M
+  - '+.dictate.ms'              # I
+  - '+.dify.ai'                 # L M N
+  - '+.dlfacebook.com'          # D E F
+  - '+.dola.com'                # L M
+  - '+.dotfacebook.com'         # D E F
+  - '+.dotfacebook.net'         # D E F
+  - '+.draftjs.org'             # E F
+  - '+.dreamgen.com'            # L M
+  - '+.duck.ai'                 # L M
+  - '+.elevenlabs.com'          # L M
+  - '+.elevenlabs.io'           # L M
+  - '+.elevenlabsusercontent.com'  # L M
+  - '+.envato-static.com'       # L M
+  - '+.envato.com'              # L M
+  - '+.envatousercontent.com'   # L M
+  - '+.experiencebillmelater.com'  # B C
+  - '+.expresswifi.com'         # D E F
+  - '+.f8.com'                  # E F
+  - '+.faacebok.com'            # D E F
+  - '+.faacebook.com'           # D E F
+  - '+.faasbook.com'            # D E F
+  - '+.facbebook.com'           # D E F
+  - '+.facbeok.com'             # D E F
+  - '+.facboo.com'              # D E F
+  - '+.facbook.com'             # D E F
+  - '+.facbool.com'             # D E F
+  - '+.facboox.com'             # D E F
+  - '+.faccebook.com'           # D E F
+  - '+.faccebookk.com'          # D E F
+  - '+.facdbook.com'            # D E F
+  - '+.facdebook.com'           # D E F
+  - '+.face-book.com'           # D E F
+  - '+.faceabook.com'           # D E F
+  - '+.facebboc.com'            # D E F
+  - '+.facebbook.com'           # D E F
+  - '+.facebboook.com'          # D E F
+  - '+.facebcook.com'           # D E F
+  - '+.facebdok.com'            # D E F
+  - '+.facebgook.com'           # D E F
+  - '+.facebhook.com'           # D E F
+  - '+.facebkkk.com'            # D E F
+  - '+.facebo-ok.com'           # D E F
+  - '+.faceboak.com'            # D E F
+  - '+.facebock.com'            # D E F
+  - '+.facebocke.com'           # D E F
+  - '+.facebof.com'             # D E F
+  - '+.faceboik.com'            # D E F
+  - '+.facebok.com'             # D E F
+  - '+.facebokbook.com'         # D E F
+  - '+.facebokc.com'            # D E F
+  - '+.facebokk.com'            # D E F
+  - '+.facebokok.com'           # D E F
+  - '+.faceboks.com'            # D E F
+  - '+.facebol.com'             # D E F
+  - '+.facebolk.com'            # D E F
+  - '+.facebomok.com'           # D E F
+  - '+.faceboo.com'             # D E F
+  - '+.facebooa.com'            # D E F
+  - '+.faceboob.com'            # D E F
+  - '+.faceboobok.com'          # D E F
+  - '+.facebooc.com'            # D E F
+  - '+.faceboock.com'           # D E F
+  - '+.facebood.com'            # D E F
+  - '+.facebooe.com'            # D E F
+  - '+.faceboof.com'            # D E F
+  - '+.facebooi.com'            # D E F
+  - '+.facebooik.com'           # D E F
+  - '+.facebooik.org'           # D E F
+  - '+.facebooj.com'            # D E F
+  - '+.facebook-corp.com'       # D E F
+  - '+.facebook-covid-19.com'   # D E F
+  - '+.facebook-ebook.com'      # D E F
+  - '+.facebook-forum.com'      # D E F
+  - '+.facebook-hardware.com'   # D E F
+  - '+.facebook-inc.com'        # D E F
+  - '+.facebook-login.com'      # D E F
+  - '+.facebook-newsroom.com'   # D E F
+  - '+.facebook-newsroom.org'   # D E F
+  - '+.facebook-pmdcenter.com'  # D E F
+  - '+.facebook-pmdcenter.net'  # D E F
+  - '+.facebook-pmdcenter.org'  # D E F
+  - '+.facebook-privacy.com'    # D E F
+  - '+.facebook-program.com'    # D E F
+  - '+.facebook-studio.com'     # D E F
+  - '+.facebook-support.org'    # D E F
+  - '+.facebook-texas-holdem.com'  # D E F
+  - '+.facebook-texas-holdem.net'  # D E F
+  - '+.facebook.br'             # D E F
+  - '+.facebook.ca'             # D E F
+  - '+.facebook.cc'             # D E F
+  - '+.facebook.com'            # D E F  覆盖 +.analytics.facebook.com D F, +.pixel.facebook.com D F 等 3 条
+  - '+.facebook.design'         # D E F
+  - '+.facebook.hu'             # D E F
+  - '+.facebook.in'             # D E F
+  - '+.facebook.net'            # D E F
+  - '+.facebook.nl'             # D E F
+  - '+.facebook.org'            # D E F
+  - '+.facebook.se'             # D E F
+  - '+.facebook.shop'           # D E F
+  - '+.facebook.tv'             # D E F
+  - '+.facebook.us'             # D E F
+  - '+.facebook.wang'           # D E F
+  - '+.facebook123.org'         # D E F
+  - '+.facebook30.com'          # D E F
+  - '+.facebook30.net'          # D E F
+  - '+.facebook30.org'          # D E F
+  - '+.facebook4business.com'   # D E F
+  - '+.facebookads.com'         # D E F
+  - '+.facebookadvertisingsecrets.com'  # D E F
+  - '+.facebookappcenter.info'  # E F
+  - '+.facebookappcenter.net'   # E F
+  - '+.facebookappcenter.org'   # E F
+  - '+.facebookatschool.com'    # D E F
+  - '+.facebookawards.com'      # D E F
+  - '+.facebookblueprint.net'   # D E F
+  - '+.facebookbrand.com'       # D E F
+  - '+.facebookbrand.net'       # D E F
+  - '+.facebookcanadianelectionintegrityinitiative.com'  # D E F
+  - '+.facebookcareer.com'      # D E F
+  - '+.facebookcheats.com'      # D E F
+  - '+.facebookck.com'          # D E F
+  - '+.facebookclub.com'        # D E F
+  - '+.facebookcom.com'         # D E F
+  - '+.facebookconnect.com'     # E F
+  - '+.facebookconsultant.org'  # D E F
+  - '+.facebookcoronavirus.com'  # D E F
+  - '+.facebookcovers.org'      # D E F
+  - '+.facebookcredits.info'    # D E F
+  - '+.facebookdating.net'      # D E F
+  - '+.facebookdevelopergarage.com'  # E F
+  - '+.facebookdusexe.org'      # D E F
+  - '+.facebookemail.com'       # D E F
+  - '+.facebookenespanol.com'   # D E F
+  - '+.facebookexchange.com'    # D E F
+  - '+.facebookexchange.net'    # D E F
+  - '+.facebookfacebook.com'    # D E F
+  - '+.facebookflow.com'        # D E F
+  - '+.facebookgames.com'       # D E F
+  - '+.facebookgraphsearch.com'  # D E F
+  - '+.facebookgraphsearch.info'  # D E F
+  - '+.facebookgroups.com'      # D E F
+  - '+.facebookhome.cc'         # D E F
+  - '+.facebookhome.com'        # D E F
+  - '+.facebookhome.info'       # D E F
+  - '+.facebookhub.com'         # D E F
+  - '+.facebooki.com'           # D E F
+  - '+.facebookinc.com'         # D E F
+  - '+.facebookland.com'        # D E F
+  - '+.facebooklikeexchange.com'  # D E F
+  - '+.facebooklive.com'        # D E F
+  - '+.facebooklivestaging.net'  # D E F
+  - '+.facebooklivestaging.org'  # D E F
+  - '+.facebooklogin.com'       # D E F
+  - '+.facebooklogin.info'      # D E F
+  - '+.facebookloginhelp.net'   # D E F
+  - '+.facebooklogs.com'        # D E F
+  - '+.facebookmail.com'        # D E F
+  - '+.facebookmail.tv'         # D E F
+  - '+.facebookmanager.info'    # D E F
+  - '+.facebookmarketing.info'  # D E F
+  - '+.facebookmarketingpartner.com'  # D E F
+  - '+.facebookmarketingpartners.com'  # D E F
+  - '+.facebookmobile.com'      # D E F
+  - '+.facebookmsn.com'         # D E F
+  - '+.facebooknews.com'        # D E F
+  - '+.facebooknfl.com'         # D E F
+  - '+.facebooknude.com'        # D E F
+  - '+.facebookofsex.com'       # D E F
+  - '+.facebookook.com'         # D E F
+  - '+.facebookpaper.com'       # D E F
+  - '+.facebookpay.com'         # D E F
+  - '+.facebookphonenumber.net'  # D E F
+  - '+.facebookphoto.com'       # D E F
+  - '+.facebookphotos.com'      # D E F
+  - '+.facebookpmdcenter.com'   # D E F
+  - '+.facebookpoke.net'        # D E F
+  - '+.facebookpoke.org'        # D E F
+  - '+.facebookpoker.info'      # D E F
+  - '+.facebookpokerchips.info'  # D E F
+  - '+.facebookporn.net'        # D E F
+  - '+.facebookporn.org'        # D E F
+  - '+.facebookporno.net'       # D E F
+  - '+.facebookportal.com'      # D E F
+  - '+.facebookquotes4u.com'    # E
+  - '+.facebooks.com'           # D E F
+  - '+.facebooksafety.com'      # D E F
+  - '+.facebooksecurity.net'    # D E F
+  - '+.facebookshop.com'        # D E F
+  - '+.facebooksignup.net'      # D E F
+  - '+.facebooksite.net'        # D E F
+  - '+.facebookstories.com'     # D E F
+  - '+.facebookstudios.net'     # D E F
+  - '+.facebookstudios.org'     # D E F
+  - '+.facebooksupplier.com'    # D E F
+  - '+.facebooksuppliers.com'   # D E F
+  - '+.facebookswagemea.com'    # D E F
+  - '+.facebookswagstore.com'   # D E F
+  - '+.facebooksz.com'          # D E F
+  - '+.facebookthreads.net'     # D E F
+  - '+.facebooktv.net'          # D E F
+  - '+.facebooktv.org'          # D E F
+  - '+.facebookvacation.com'    # D E F
+  - '+.facebookw.com'           # D E F
+  - '+.facebookwork.com'        # D E F
+  - '+.facebookworld.com'       # D E F
+  - '+.facebool.com'            # D E F
+  - '+.facebool.info'           # D E F
+  - '+.facebooll.com'           # D E F
+  - '+.faceboom.com'            # D E F
+  - '+.faceboon.com'            # D E F
+  - '+.faceboonk.com'           # D E F
+  - '+.faceboooik.com'          # D E F
+  - '+.faceboook.com'           # D E F
+  - '+.faceboop.com'            # D E F
+  - '+.faceboot.com'            # D E F
+  - '+.faceboox.com'            # D E F
+  - '+.facebopk.com'            # D E F
+  - '+.facebpook.com'           # D E F
+  - '+.facebuk.com'             # D E F
+  - '+.facebuok.com'            # D E F
+  - '+.facebvook.com'           # D E F
+  - '+.facebyook.com'           # D E F
+  - '+.facebzook.com'           # D E F
+  - '+.facecbgook.com'          # D E F
+  - '+.facecbook.com'           # D E F
+  - '+.facecbook.org'           # D E F
+  - '+.facecook.com'            # D E F
+  - '+.facecook.org'            # D E F
+  - '+.facedbook.com'           # D E F
+  - '+.faceebok.com'            # D E F
+  - '+.faceebook.com'           # D E F
+  - '+.faceebot.com'            # D E F
+  - '+.facegbok.com'            # D E F
+  - '+.facegbook.com'           # D E F
+  - '+.faceobk.com'             # D E F
+  - '+.faceobok.com'            # D E F
+  - '+.faceobook.com'           # D E F
+  - '+.faceook.com'             # D E F
+  - '+.facerbooik.com'          # D E F
+  - '+.facerbook.com'           # D E F
+  - '+.facesbooc.com'           # D E F
+  - '+.facesounds.com'          # D E F
+  - '+.facetook.com'            # D E F
+  - '+.facevbook.com'           # D E F
+  - '+.facewbook.co'            # D E F
+  - '+.facewook.com'            # D E F
+  - '+.facfacebook.com'         # D E F
+  - '+.facfebook.com'           # D E F
+  - '+.faciometrics.com'        # E F
+  - '+.fackebook.com'           # D E F
+  - '+.facnbook.com'            # D E F
+  - '+.facrbook.com'            # D E F
+  - '+.facvebook.com'           # D E F
+  - '+.facwebook.com'           # D E F
+  - '+.facxebook.com'           # D E F
+  - '+.fadebook.com'            # D E F
+  - '+.faebok.com'              # D E F
+  - '+.faebook.com'             # D E F
+  - '+.faebookc.com'            # D E F
+  - '+.faeboook.com'            # D E F
+  - '+.faecebok.com'            # D E F
+  - '+.faesebook.com'           # D E F
+  - '+.fafacebook.com'          # D E F
+  - '+.faicbooc.com'            # D E F
+  - '+.fasebokk.com'            # D E F
+  - '+.fasebook.com'            # D E F
+  - '+.faseboox.com'            # D E F
+  - '+.fasttext.cc'             # E F
+  - '+.favebook.com'            # D E F
+  - '+.faycbok.com'             # D E F
+  - '+.fb.careers'              # D E F
+  - '+.fb.com'                  # D E F
+  - '+.fb.gg'                   # D F
+  - '+.fb.me'                   # D E F
+  - '+.fb.watch'                # D F
+  - '+.fbacebook.com'           # D E F
+  - '+.fbaddins.com'            # E
+  - '+.fbbmarket.com'           # D E F
+  - '+.fbboostyourbusiness.com'  # D E F
+  - '+.fbcdn.com'               # D E F
+  - '+.fbcdn.net'               # D E F
+  - '+.fbf8.com'                # E F
+  - '+.fbfeedback.com'          # D E F
+  - '+.fbhome.com'              # D E F
+  - '+.fbidb.io'                # D E F
+  - '+.fbinc.com'               # D E F
+  - '+.fbinfer.com'             # E F
+  - '+.fbinnovation.com'        # D E F
+  - '+.fblitho.com'             # E F
+  - '+.fbmarketing.com'         # D E F
+  - '+.fbmessenger.com'         # E F
+  - '+.fbredex.com'             # E F
+  - '+.fbreg.com'               # D E F
+  - '+.fbrell.com'              # E F
+  - '+.fbrpms.com'              # D E F
+  - '+.fbsbx.com'               # D E F
+  - '+.fbsbx.net'               # D E F
+  - '+.fbsupport-covid.net'     # D E F
+  - '+.fbthirdpartypixel.com'   # D E F
+  - '+.fbthirdpartypixel.net'   # D E F
+  - '+.fbthirdpartypixel.org'   # D E F
+  - '+.fburl.com'               # D E F
+  - '+.fbwat.ch'                # D F
+  - '+.fbworkmail.com'          # D E F
+  - '+.fcacebook.com'           # D E F
+  - '+.fcaebook.com'            # D E F
+  - '+.fcebook.com'             # D E F
+  - '+.fcebookk.com'            # D E F
+  - '+.fcfacebook.com'          # D E F
+  - '+.fdacebook.info'          # D E F
+  - '+.feacboo.com'             # D E F
+  - '+.feacbook.com'            # D E F
+  - '+.feacbooke.com'           # D E F
+  - '+.feacebook.com'           # D E F
+  - '+.featuregates.org'        # A K U
+  - '+.fecbbok.com'             # D E F
+  - '+.fecbooc.com'             # D E F
+  - '+.fecbook.com'             # D E F
+  - '+.feceboock.com'           # D E F
+  - '+.fecebook.net'            # D E F
+  - '+.feceboox.com'            # D E F
+  - '+.fececbook.com'           # D E F
+  - '+.feook.com'               # D E F
+  - '+.ferabook.com'            # D E F
+  - '+.fescebook.com'           # D E F
+  - '+.fesebook.com'            # D E F
+  - '+.ffacebook.com'           # D E F
+  - '+.fgacebook.com'           # D E F
+  - '+.ficeboock.com'           # D E F
+  - '+.filipino-music.net'      # B C
+  - '+.flipwithsurface.com'     # I
+  - '+.flow.dev'                # E F
+  - '+.flow.google'             # L M R
+  - '+.flow.org'                # E F
+  - '+.flowtype.org'            # E F
+  - '+.fmcebook.com'            # D E F
+  - '+.fnacebook.com'           # D E F
+  - '+.fosebook.com'            # D E F
+  - '+.fpacebook.com'           # D E F
+  - '+.fqcebook.com'            # D E F
+  - '+.fracebook.com'           # D E F
+  - '+.freeb.com'               # D E F
+  - '+.freebasics.com'          # D E F
+  - '+.freebasics.net'          # D E F
+  - '+.freebs.com'              # D E F
+  - '+.freefacebook.com'        # D E F
+  - '+.freefacebook.net'        # D E F
+  - '+.freefacebookads.net'     # D E F
+  - '+.freefblikes.com'         # D E F
+  - '+.freindfeed.com'          # D E F
+  - '+.frescolib.org'           # E F
+  - '+.friendbook.info'         # D E F
+  - '+.friendfed.com'           # D E F
+  - '+.friendfeed-api.com'      # D E F
+  - '+.friendfeed-media.com'    # D E F
+  - '+.friendfeed.com'          # D E F
+  - '+.friendfeedmedia.com'     # D E F
+  - '+.fsacebok.com'            # D E F
+  - '+.fscebook.com'            # D E F
+  - '+.fundpaypal.com'          # B C
+  - '+.fundraisingwithfacebook.com'  # D E F
+  - '+.funnyfacebook.org'       # D E F
+  - '+.futureofbusinesssurvey.org'  # D E F
+  - '+.g.ai'                    # N
+  - '+.gacebook.com'            # D E F
+  - '+.gameroom.com'            # D E F
+  - '+.gemini.google'           # L M N R
+  - '+.gemma.ai'                # L M R
+  - '+.generativeai.google'     # L M N R S
+  - '+.getbraintree.com'        # B C
+  - '+.gfacecbook.com'          # D E F
+  - '+.githubcopilot.com'       # L M
+  - '+.gmoney.org'              # B C
+  - '+.grazie.ai'               # L M
+  - '+.grok.com'                # G H L M N
+  - '+.grokbot.com'             # G L M
+  - '+.grokipedia.com'          # G L M
+  - '+.groq.com'                # L M N
+  - '+.groups.com'              # D E F
+  - '+.h2o.ai'                  # L M
+  - '+.hackerfacebook.com'      # D E F
+  - '+.hackfacebook.com'        # D E F
+  - '+.hackfacebookid.com'      # D E F
+  - '+.hacklang.org'            # E F
+  - '+.hf.co'                   # L M
+  - '+.hf.space'                # L M
+  - '+.hhvm.com'                # E F
+  - '+.hifacebook.info'         # D E F
+  - '+.howtohackfacebook-account.com'  # D E F
+  - '+.hsfacebook.com'          # D E F
+  - '+.httpfacebook.com'        # D E F
+  - '+.httpsfacebook.com'       # D E F
+  - '+.httpwwwfacebook.com'     # D E F
+  - '+.huggingface.co'          # L M
+  - '+.i-o-u.info'              # B C
+  - '+.i.org'                   # D E F
+  - '+.identrust.com'           # A K U
+  - '+.ig.me'                   # E F
+  - '+.igcdn.com'               # E F
+  - '+.igsonar.com'             # E F
+  - '+.igtv.com'                # E F
+  - '+.imstagram.com'           # E F
+  - '+.imtagram.com'            # E F
+  - '+.instaadder.com'          # E F
+  - '+.instachecker.com'        # E F
+  - '+.instafallow.com'         # E F
+  - '+.instafollower.com'       # E F
+  - '+.instagainer.com'         # E F
+  - '+.instagda.com'            # E F
+  - '+.instagify.com'           # E F
+  - '+.instagmania.com'         # E F
+  - '+.instagor.com'            # E F
+  - '+.instagr.am'              # E
+  - '+.instagram-brand.com'     # E F
+  - '+.instagram-engineering.com'  # E F
+  - '+.instagram-help.com'      # E F
+  - '+.instagram-press.com'     # E F
+  - '+.instagram-press.net'     # E F
+  - '+.instagram.com'           # E F  覆盖 +.graph-fallback.instagram.com F, +.graph.instagram.com F
+  - '+.instagramci.com'         # E F
+  - '+.instagramcn.com'         # E F
+  - '+.instagramdi.com'         # E F
+  - '+.instagramhashtags.net'   # E F
+  - '+.instagramhilecim.com'    # E F
+  - '+.instagramhilesi.org'     # E F
+  - '+.instagramium.com'        # E F
+  - '+.instagramizlenme.com'    # E F
+  - '+.instagramkusu.com'       # E F
+  - '+.instagramlogin.com'      # E F
+  - '+.instagramm.com'          # E F
+  - '+.instagramn.com'          # E F
+  - '+.instagrampartners.com'   # E F
+  - '+.instagramphoto.com'      # E F
+  - '+.instagramq.com'          # E F
+  - '+.instagramsepeti.com'     # E F
+  - '+.instagramtakipcisatinal.net'  # E F
+  - '+.instagramtakiphilesi.com'  # E F
+  - '+.instagramtips.com'       # E F
+  - '+.instagramtr.com'         # E F
+  - '+.instagran.com'           # E F
+  - '+.instagranm.com'          # E F
+  - '+.instagrem.com'           # E F
+  - '+.instagrm.com'            # E F
+  - '+.instagtram.com'          # E F
+  - '+.instagy.com'             # E F
+  - '+.instamgram.com'          # E F
+  - '+.instangram.com'          # E F
+  - '+.instanttelegram.com'     # E F
+  - '+.instaplayer.net'         # E F
+  - '+.instastyle.tv'           # E F
+  - '+.instgram.com'            # E F
+  - '+.intagram.com'            # E F
+  - '+.intagrm.com'             # E F
+  - '+.intercom.io'             # A K U
+  - '+.intercomcdn.com'         # A K U
+  - '+.internet.org'            # D E F
+  - '+.intgram.com'             # E F
+  - '+.jasper.ai'               # L M N
+  - '+.jetbrains.ai'            # L M  覆盖 api.jetbrains.ai N
+  - '+.jules.google'            # L M R
+  - '+.kimi.ai'                 # L M
+  - '+.kingstagram.com'         # E F
+  - '+.kiro.dev'                # L M
+  - '+.klik.me'                 # D E F
+  - '+.krakenjs.com'            # B C
+  - '+.labs.google'             # L M R
+  - '+.langchain.com'           # L M
+  - '+.launchdarkly.com'        # K U
+  - '+.liveperson.net'          # L M
+  - '+.liverail.com'            # D E F
+  - '+.liverail.tv'             # D E F
+  - '+.llama.com'               # F
+  - '+.lmstudio.ai'             # L M
+  - '+.lnstagram-help.com'      # E F
+  - '+.loanbuilder.com'         # B C
+  - '+.login-account.net'       # D E F
+  - '+.login-paypal.com'        # B C
+  - '+.login-paypal.info'       # B C
+  - '+.lovart.ai'               # L M
+  - '+.lpsnmedia.net'           # L M
+  - '+.m.me'                    # E F
+  - '+.magnific.com'            # L M
+  - '+.makeitopen.com'          # E F
+  - '+.manus.im'                # L M
+  - '+.manuscdn.com'            # L M
+  - '+.markzuckerberg.com'      # D E F
+  - '+.marscode.com'            # L M
+  - '+.masalladeloslimites.com'  # I
+  - '+.mcrouter.net'            # E F
+  - '+.mcrouter.org'            # E F
+  - '+.messenger.com'           # E F
+  - '+.messengerdevelopers.com'  # E F
+  - '+.meta.ai'                 # F L M N
+  - '+.meta.com'                # E F
+  - '+.metaaiusercontent.com'   # F L M
+  - '+.metaaivm.com'            # F L M
+  - '+.microsoft-give.com'      # I
+  - '+.microsoftcloudsummit.com'  # I
+  - '+.microsoftdiplomados.com'  # I
+  - '+.microsoftlatamholiday.com'  # I
+  - '+.microsoftmxfilantropia.com'  # I
+  - '+.microsoftpartnersolutions.com'  # I
+  - '+.midentsolutions.com'     # D E F
+  - '+.midjourney.com'          # L M
+  - '+.minimax.io'              # L M
+  - '+.mistral.ai'              # L M
+  - '+.mobilefacebook.com'      # D E F
+  - '+.moneywithfacebook.com'   # D E F
+  - '+.moonshot.ai'             # L M
+  - '+.mozilla.ai'              # L M
+  - '+.msunlimitedcloudsummit.com'  # I
+  - '+.muse.ai'                 # F L M
+  - '+.myfbfans.com'            # D E F
+  - '+.mywaytopay.info'         # B C
+  - '+.mywaytopay.net'          # B C
+  - '+.nbabot.net'              # E F
+  - '+.newsfeed.com'            # D E F
+  - '+.nextstop.com'            # D E F
+  - '+.notebook.google'         # L M R
+  - '+.notebooklm.google'       # L M N R
+  - '+.notegpt.io'              # L M
+  - '+.nousresearch.com'        # L M
+  - '+.novelai.net'             # L M
+  - '+.oaistatic.com'           # A K L M N T U
+  - '+.oaistatsig.com'          # L M T
+  - '+.oaiusercontent.com'      # K L M T U
+  - '+.observeit.net'           # K U
+  - '+.ocul.us'                 # E F
+  - '+.oculus-china.com'        # E F
+  - '+.oculus.com'              # E F
+  - '+.oculus2014.com'          # E F
+  - '+.oculus3d.com'            # E F
+  - '+.oculusblog.com'          # E F
+  - '+.oculusbrand.com'         # E F
+  - '+.oculuscasino.net'        # E F
+  - '+.oculuscdn.com'           # E F
+  - '+.oculusconnect.com'       # E F
+  - '+.oculusdiving.com'        # E F
+  - '+.oculusforbusiness.com'   # E F
+  - '+.oculusrift.com'          # E F
+  - '+.oculusvr.com'            # E F
+  - '+.office365love.com'       # I
+  - '+.office365tw.com'         # I
+  - '+.ogp.me'                  # E F
+  - '+.ollama.com'              # L M
+  - '+.oninstagram.com'         # E F
+  - '+.online-deals.net'        # D E F
+  - '+.online-instagram.com'    # E F
+  - '+.onlineinstagram.com'     # E F
+  - '+.opal.google'             # L M R
+  - '+.openai.com'              # A K L M T U
+  - '+.openai.org'              # L M T
+  - '+.openart.ai'              # L M N
+  - '+.openclaw.ai'             # L M
+  - '+.opencode.ai'             # L M
+  - '+.opencreate.org'          # D E F
+  - '+.opengraphprotocol.com'   # E F
+  - '+.opengraphprotocol.org'   # E F
+  - '+.openrouter.ai'           # L M  合并 openrouter.ai N
+  - '+.openspec.dev'            # L M
+  - '+.ovh.us'                  # A
+  - '+.oystermercury.top'       # L M
+  - '+.pa9pal.com'              # B C
+  - '+.paaypal.com'             # B C
+  - '+.paily.net'               # B C
+  - '+.paily.org'               # B C
+  - '+.paipal.com'              # B C
+  - '+.parse.com'               # E F
+  - '+.pavpal.com'              # B C
+  - '+.paydiant.com'            # B C
+  - '+.paylike.com'             # B C
+  - '+.paypa1.com'              # B C
+  - '+.paypa1.org'              # B C
+  - '+.paypaal.com'             # B C
+  - '+.paypal-activate.com'     # B C
+  - '+.paypal-activate.info'    # B C
+  - '+.paypal-activate.org'     # B C
+  - '+.paypal-apac.com'         # B C
+  - '+.paypal-apps.com'         # B C
+  - '+.paypal-biz.com'          # B C
+  - '+.paypal-brandcentral.com'  # B C
+  - '+.paypal-business.com'     # B C
+  - '+.paypal-business.net'     # B C
+  - '+.paypal-business.org'     # B C
+  - '+.paypal-cardcash.com'     # B C
+  - '+.paypal-cash.com'         # B C
+  - '+.paypal-center.com'       # B C
+  - '+.paypal-center.info'      # B C
+  - '+.paypal-center.net'       # B C
+  - '+.paypal-center.org'       # B C
+  - '+.paypal-communication.com'  # B C
+  - '+.paypal-communications.com'  # B C
+  - '+.paypal-communications.net'  # B C
+  - '+.paypal-community.com'    # B C
+  - '+.paypal-community.net'    # B C
+  - '+.paypal-comunidad.com'    # B C
+  - '+.paypal-corp.com'         # B C
+  - '+.paypal-database.com'     # B C
+  - '+.paypal-database.us'      # B C
+  - '+.paypal-donations.com'    # B C
+  - '+.paypal-dynamic.com'      # B C
+  - '+.paypal-engineering.com'  # B C
+  - '+.paypal-europe.com'       # B C
+  - '+.paypal-excelinvoicing.com'  # B C
+  - '+.paypal-exchanges.com'    # B C
+  - '+.paypal-forward.com'      # B C
+  - '+.paypal-galactic.com'     # B C
+  - '+.paypal-gift.com'         # B C
+  - '+.paypal-gifts.com'        # B C
+  - '+.paypal-gpplus.com'       # B C
+  - '+.paypal-here.com'         # B C
+  - '+.paypal-hrsystem.com'     # B C
+  - '+.paypal-innovationlab.com'  # B C
+  - '+.paypal-integration.com'  # B C
+  - '+.paypal-japan.com'        # B C
+  - '+.paypal-knowledge.com'    # B C
+  - '+.paypal-labs.com'         # B C
+  - '+.paypal-latam.com'        # B C
+  - '+.paypal-learning.com'     # B C
+  - '+.paypal-login.com'        # B C
+  - '+.paypal-login.info'       # B C
+  - '+.paypal-login.org'        # B C
+  - '+.paypal-login.us'         # B C
+  - '+.paypal-luxury.com'       # B C
+  - '+.paypal-mainstreet.net'   # B C
+  - '+.paypal-marketing.com'    # B C
+  - '+.paypal-media.com'        # B C
+  - '+.paypal-merchantloyalty.com'  # B C
+  - '+.paypal-mktg.com'         # C
+  - '+.paypal-mobilemoney.com'  # B C
+  - '+.paypal-network.org'      # B C
+  - '+.paypal-notice.com'       # B C
+  - '+.paypal-notify.com'       # B C
+  - '+.paypal-online.info'      # B C
+  - '+.paypal-online.net'       # B C
+  - '+.paypal-online.org'       # B C
+  - '+.paypal-optimizer.com'    # B C
+  - '+.paypal-pages.com'        # B C
+  - '+.paypal-photocard.com'    # B C
+  - '+.paypal-plaza.com'        # B C
+  - '+.paypal-portal.com'       # B C
+  - '+.paypal-prepagata.com'    # B C
+  - '+.paypal-prepagata.net'    # B C
+  - '+.paypal-prepaid.com'      # B C
+  - '+.paypal-profile.com'      # B C
+  - '+.paypal-proserv.com'      # B C
+  - '+.paypal-qrshopping.org'   # B C
+  - '+.paypal-recargacelular.com'  # B C
+  - '+.paypal-redeem.com'       # B C
+  - '+.paypal-referral.com'     # B C
+  - '+.paypal-retail.com'       # B C
+  - '+.paypal-scoop.com'        # B C
+  - '+.paypal-search.com'       # B C
+  - '+.paypal-secure.net'       # B C
+  - '+.paypal-secure.org'       # B C
+  - '+.paypal-security.net'     # B C
+  - '+.paypal-security.org'     # B C
+  - '+.paypal-service.org'      # B C
+  - '+.paypal-signin.com'       # B C
+  - '+.paypal-signin.us'        # B C
+  - '+.paypal-special.com'      # B C
+  - '+.paypal-specialoffers.com'  # B C
+  - '+.paypal-sptam.com'        # B C
+  - '+.paypal-status.com'       # B C
+  - '+.paypal-support.com'      # B C
+  - '+.paypal-survey.com'       # B C
+  - '+.paypal-survey.org'       # B C
+  - '+.paypal-team.com'         # B C
+  - '+.paypal-viewpoints.net'   # B C
+  - '+.paypal.ca'               # B C
+  - '+.paypal.com'              # A B C
+  - '+.paypal.hk'               # B C
+  - '+.paypal.info'             # B C
+  - '+.paypal.jp'               # B C
+  - '+.paypal.me'               # B C
+  - '+.paypal.so'               # B C
+  - '+.paypal.us'               # B C
+  - '+.paypalbeacon.com'        # B C
+  - '+.paypalbenefits.com'      # B C
+  - '+.paypalbrasil.com'        # B C
+  - '+.paypalcommunity.cn'      # B C
+  - '+.paypalcommunity.com'     # B C
+  - '+.paypalcommunity.net'     # B C
+  - '+.paypalcommunity.org'     # B C
+  - '+.paypalcorp.com'          # B C
+  - '+.paypalcredit.com'        # B C
+  - '+.paypalcreditcard.com'    # B C
+  - '+.paypalgivingfund.org'    # B C
+  - '+.paypalhere.cn'           # B C
+  - '+.paypalhere.com'          # B C
+  - '+.paypalhere.info'         # B C
+  - '+.paypalhere.net'          # B C
+  - '+.paypalhere.org'          # B C
+  - '+.paypalhere.tv'           # B C
+  - '+.paypali.net'             # B C
+  - '+.paypalinc.com'           # B C
+  - '+.paypalindia.com'         # B C
+  - '+.paypalinsuranceservices.org'  # B C
+  - '+.paypall.com'             # B C
+  - '+.paypallabs.com'          # B C
+  - '+.paypalme.com'            # B C
+  - '+.paypalnet.net'           # B C
+  - '+.paypalnet.org'           # B C
+  - '+.paypalnetwork.info'      # B C
+  - '+.paypalnetwork.net'       # B C
+  - '+.paypalnetwork.org'       # B C
+  - '+.paypalobjects.com'       # A B C
+  - '+.paypalonline.net'        # B C
+  - '+.paypalonline.org'        # B C
+  - '+.paypalprepagata.com'     # B C
+  - '+.paypalprepagata.net'     # B C
+  - '+.paypalservice.com'       # B C
+  - '+.paypalshopping.com'      # B C
+  - '+.paypalshopping.net'      # B C
+  - '+.paypalsurvey.com'        # B C
+  - '+.paypalx.com'             # B C
+  - '+.paypaly.com'             # B C
+  - '+.payppal.com'             # B C
+  - '+.payypal.com'             # B C
+  - '+.pdncommunity.com'        # B C
+  - '+.periscope.tv'            # G H
+  - '+.perplexity.ai'           # L M N
+  - '+.perplexity.com'          # L M
+  - '+.plannotator.ai'          # L M
+  - '+.poe.com'                 # L M N
+  - '+.poecdn.net'              # L M
+  - '+.powersunitedvr.com'      # E F
+  - '+.pp-soc.com'              # B C
+  - '+.ppaypal.com'             # B C
+  - '+.pplx.ai'                 # L M
+  - '+.pppds.com'               # B C
+  - '+.pscp.tv'                 # G H
+  - '+.pypl.com'                # B C
+  - '+.pypl.info'               # B C
+  - '+.pypl.net'                # B C
+  - '+.pypl.tv'                 # B C
+  - '+.pyrobot.org'             # E F
+  - '+.qoder.com'               # L M
+  - '+.reachtheworldonfacebook.com'  # D E F
+  - '+.react.com'               # E F
+  - '+.reactjs.com'             # E F
+  - '+.reactjs.org'             # E F
+  - '+.recoiljs.org'            # E F
+  - '+.redkix.com'              # D E F
+  - '+.renovacionoffice.com'    # I
+  - '+.rocksdb.com'             # E F
+  - '+.rocksdb.net'             # E F
+  - '+.rocksdb.org'             # E F
+  - '+.s-xoom.com'              # B C
+  - '+.secure-paypal.info'      # B C
+  - '+.securepaypal.info'       # B C
+  - '+.segment.io'              # K U
+  - '+.sentry.io'               # A K U  覆盖 o33249.ingest.sentry.io A L M T, o1158394.ingest.us.sentry.io L M O 等 3 条
+  - '+.shopfacebook.com'        # D E F
+  - '+.sider.ai'                # L M
+  - '+.simility.com'            # B C
+  - '+.sora.com'                # L M N T
+  - '+.spicywriter.com'         # L M
+  - '+.sportsfacebook.com'      # D E F
+  - '+.sportstream.com'         # D E F
+  - '+.sprinklesapp.com'        # I
+  - '+.sslpaypal.org'           # B C
+  - '+.stripe.com'              # A K U
+  - '+.supportfacebook.com'     # D E F
+  - '+.swiftbank.info'          # B C
+  - '+.swiftbank.us'            # B C
+  - '+.swiftcapital.com'        # B C
+  - '+.swiftfinancial.com'      # B C
+  - '+.swiftfinancial.info'     # B C
+  - '+.swiftfinancial.net'      # B C
+  - '+.syntx.ai'                # L M
+  - '+.t.co'                    # G H
+  - '+.talkai.info'             # L M
+  - '+.tapnow.ai'               # L M
+  - '+.tellapart.com'           # G H
+  - '+.terragraph.com'          # D E F
+  - '+.tfbnw.net'               # D F
+  - '+.thefacebook.com'         # D E F
+  - '+.thefacebook.net'         # D E F
+  - '+.thefind.com'             # D E F
+  - '+.theinstagramhack.com'    # E F
+  - '+.themeforest.net'         # L M
+  - '+.thepaypalshop.com'       # B C
+  - '+.theshoppingexpresslane.net'  # B C
+  - '+.threads.com'             # F
+  - '+.threads.net'             # F
+  - '+.toplayerserver.com'      # D E F
+  - '+.trae.ai'                 # L M
+  - '+.tripo3d.ai'              # L M
+  - '+.tweetdeck.com'           # G H
+  - '+.twimg.co'                # H
+  - '+.twimg.com'               # G H
+  - '+.twimg.org'               # H
+  - '+.twitpic.com'             # G H
+  - '+.twitter.biz'             # G H
+  - '+.twitter.com'             # G H
+  - '+.twitter.jp'              # G H
+  - '+.twittercommunity.com'    # G H
+  - '+.twitterflightschool.com'  # G H
+  - '+.twitterinc.com'          # G H
+  - '+.twitteroauth.com'        # G H
+  - '+.twitterstat.us'          # G H
+  - '+.twtrdns.net'             # G H
+  - '+.twttr.com'               # G H
+  - '+.twttr.net'               # G H
+  - '+.twvid.com'               # G H
+  - '+.typesafe.ai'             # L M
+  - '+.venmo-touch.com'         # B C
+  - '+.venmo.com'               # B C
+  - '+.venmo.info'              # B C
+  - '+.venmo.net'               # B C
+  - '+.venmo.org'               # B C
+  - '+.viewpointsfromfacebook.com'  # D E F
+  - '+.vine.co'                 # G H
+  - '+.wa.me'                   # E F
+  - '+.web-instagram.net'       # E F
+  - '+.webmoneyinfo.com'        # B C
+  - '+.whatsapp-plus.info'      # E F
+  - '+.whatsapp-plus.me'        # E F
+  - '+.whatsapp-plus.net'       # E F
+  - '+.whatsapp.biz'            # E
+  - '+.whatsapp.cc'             # E F
+  - '+.whatsapp.com'            # E F
+  - '+.whatsapp.info'           # E F
+  - '+.whatsapp.net'            # E F
+  - '+.whatsapp.org'            # E F
+  - '+.whatsapp.tv'             # E F
+  - '+.whatsappbrand.com'       # E F
+  - '+.whyfacebook.com'         # D E F
+  - '+.windsurf.build'          # L M
+  - '+.windsurf.com'            # L M  覆盖 server.self-serve.windsurf.com N
+  - '+.wiremoneytoirelandwithxoomeasierandcheaper.com'  # B C
+  - '+.workplace.com'           # D E F
+  - '+.workplaceusecases.com'   # D E F
+  - '+.worldhack.com'           # D E F
+  - '+.www-facebook.com'        # D E F
+  - '+.www-paypal.info'         # B C
+  - '+.www-paypal.us'           # B C
+  - '+.wwwfacebok.com'          # D E F
+  - '+.wwwfacebook.com'         # D E F
+  - '+.wwwinstagram.com'        # E F
+  - '+.wwwmfacebook.com'        # D E F
+  - '+.wwwxoom.com'             # B C
+  - '+.x.ai'                    # G L M N
+  - '+.x.com'                   # G H  覆盖 +.grok.x.com L M
+  - '+.xn--bnq297cix3a.cn'      # B C
+  - '+.xoom-experience.com'     # B C
+  - '+.xoom.com'                # B C
+  - '+.xoom.io'                 # B C
+  - '+.xoom.us'                 # B C
+  - '+.xoomcom.com'             # B C
+  - '+.yogalayout.com'          # E F
+  - '+.youmind.ai'              # L M
+  - '+.youmind.com'             # L M
+  - '+.youmind.site'            # L M
+  - '+.zuckerberg.com'          # D E F
+  - '+.zuckerberg.net'          # D E F
+  - '+.aicode.googleapis.com'   # L M R  合并 aicode.googleapis.com N
+  - '+.aida.googleapis.com'     # L M R  合并 aida.googleapis.com N
+  - '+.aisandbox-pa.googleapis.com'  # L M R  合并 aisandbox-pa.googleapis.com N
+  - '+.aistudio.google.com'     # L M N R
+  - '+.anfutong.com.cn'         # B C
+  - '+.api.microsoftapp.net'    # K
+  - '+.api.statsig.com'         # U  合并 api.statsig.com A K
+  - '+.apis.google.com'         # S
+  - '+.bard.google.com'         # L M N R S
+  - '+.beibao.com.cn'           # B C
+  - '+.bing-shopping.microsoft-falcon.io'  # K
+  - '+.bing.com.cn'             # I J
+  - '+.challenges.cloudflare.com'  # A K
+  - '+.chatgpt.livekit.cloud'   # K L M T U
+  - '+.client-api.arkoselabs.com'  # A K U
+  - '+.cloudcode-pa.googleapis.com'  # N  合并 cloudcode-pa.googleapis.com L M R
+  - '+.copilot.cloud.microsoft'  # I L M
+  - '+.copilot.microsoft.com'   # I L M  合并 copilot.microsoft.com K
+  - '+.ditu.live.com'           # I
+  - '+.events.statsigapi.net'   # A K U
+  - '+.fbcdn-a.akamaihd.net'    # E  合并 fbcdn-a.akamaihd.net D F
+  - '+.flow.google.com'         # L M R
+  - '+.geller-pa.googleapis.com'  # L M N R
+  - '+.gemini.google.com'       # L M N R S
+  - '+.gemini.gstatic.com'      # L M R
+  - '+.generativelanguage.googleapis.com'  # L M N R
+  - '+.host.livekit.cloud'      # K L M T U
+  - '+.jules.google.com'        # L M R  合并 jules.google.com N
+  - '+.labs.google.com'         # L M R
+  - '+.makersuite.google.com'   # L M N R  合并 makersuite.google.com S
+  - '+.notebook.google.com'     # L M R
+  - '+.notebooklm.google.com'   # L M N R
+  - '+.opal.google.com'         # L M R
+  - '+.openaiapi-site.azureedge.net'  # K U  合并 openaiapi-site.azureedge.net A L M T
+  - '+.openaicom.imgix.net'     # K U  合并 openaicom.imgix.net A L M T
+  - '+.paypal.com.cn'           # B C
+  - '+.paypal.com.hk'           # B C
+  - '+.paypal.com.sg'           # B C
+  - '+.paypal.net.cn'           # B C
+  - '+.paypal.org.cn'           # B C
+  - '+.paypalhere.com.cn'       # B C
+  - '+.proactivebackend-pa.googleapis.com'  # L M N R S
+  - '+.robinfrontend-pa.googleapis.com'  # L M R  合并 robinfrontend-pa.googleapis.com N
+  - '+.stitch.withgoogle.com'   # L M R
+  - '+.turn.livekit.cloud'      # K L M T U
+  - '+.us.ovhcloud.com'         # A
+  - '+.xoom.net.cn'             # B C
+  - '+.coderabbit.gallery.vsassets.io'  # L M
+  - '+.gateway.ai.cloudflare.com'  # L M  合并 gateway.ai.cloudflare.com N
+  - '+.grazie.aws.intellij.net'  # L M
+  - '+.ip6.static.sl-reverse.com'  # E
+  - '+.labstailwind.pa.googleapis.com'  # L M R
+  - '+.twitter.map.fastly.net'  # G
+  - '+.venmo.s3.amazonaws.com'  # C  合并 venmo.s3.amazonaws.com B
+  - '+.openai.com.cdn.cloudflare.net'  # L M T  覆盖 chat.openai.com.cdn.cloudflare.net A K U
+  - 'browser-intake-datadoghq.com'  # A K L M T U
+  - 'ai.google.dev'             # L M N R S
+  - 'antigravity-pa.googleapis.com'  # L M R
+  - 'antigravity.googleapis.com'  # L M R
+  - 'api.github.com'            # N
+  - 'api.msn.com'               # K
+  - 'api.revenuecat.com'        # A
+  - 'appsgenaiserver-pa.googleapis.com'  # L M R
+  - 'assets.msn.com'            # K
+  - 'cdn.usefathom.com'         # Q
+  - 'cloud.zed.dev'             # N
+  - 'cloudaicompanion.googleapis.com'  # L M R
+  - 'copilot-proxy.githubusercontent.com'  # L M
+  - 'copilot-telemetry-service.githubusercontent.com'  # L M
+  - 'copilot-telemetry.githubusercontent.com'  # L M
+  - 'copilot-workspace.githubnext.com'  # L M
+  - 'daily-cloudcode-pa.googleapis.com'  # L M N R
+  - 'in.appcenter.ms'           # K
+  - 'location.microsoft.com'    # I K
+  - 'notebooklm-pa.googleapis.com'  # L M R
+  - 'notebooklm.googleapis.com'  # L M R
+  - 'oaic.report-uri.com'       # A
+  - 'openai-api.arkoselabs.com'  # K U
+  - 'openai.qualtrics.com'      # L M T
+  - 'pplx-res.cloudinary.com'   # L M
+  - 'production-openaicom-storage.azureedge.net'  # A K L M T U
+  - 'servd-anthropic-website.b-cdn.net'  # L M O P
+  - 'alkalicore-pa.clients6.google.com'  # L M N R
+  - 'alkalimakersuite-pa.clients6.google.com'  # L M R S
+  - 'appsgenaiserver-pa.clients.google.com'  # L M R
+  - 'appsgenaiserver-pa.clients6.google.com'  # L M R
+  - 'daily-cloudcode-pa.sandbox.googleapis.com'  # N
+  - 'gateway.bingviz.microsoft.net'  # K
+  - 'gateway.bingviz.microsoftapp.net'  # K
+  - 'geminiweb-pa.clients.google.com'  # L M R
+  - 'geminiweb-pa.clients6.google.com'  # L M R
+  - 'odc.officeapps.live.com'   # K
+  - 'openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net'  # A L M T U
+  - 'ppl-ai-file-upload.s3.amazonaws.com'  # L M
+  - 'production-copilot-host-westus.webpubsub.azure.com'  # L M
+  - 'webchannel-alkalimakersuite-pa.clients6.google.com'  # L M R
+  - 'copilotprodattachments.blob.core.windows.net'  # L M
+  - 'http-intake.logs.us5.datadoghq.com'  # L M O
+  - 'openaiassets.blob.core.windows.net'  # L M T
+  - 'openaicomproductionae4b.blob.core.windows.net'  # A K L M T U
+  - 'self.events.data.microsoft.com'  # K
+  - '7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe'  # N

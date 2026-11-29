@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-28 12:39:24 (UTC+8)
+# UPDATED: 2026-11-29 14:51:07 (UTC+8)
 # TYPE: domain
-# TOTAL: 5512
+# TOTAL: 5513
 # SOURCE A: MetaCubeX · geosite/category-social-media-cn.yaml
 # SOURCE B: MetaCubeX · geosite/category-media-cn.yaml
 # SOURCE C: blackmatrix7 · ChinaMedia/ChinaMedia.list
@@ -3439,6 +3439,7 @@ payload:
   - '+.smartont.net'           # W
   - '+.smtcdns.net'            # C
   - '+.snk-corp.info'          # E G
+  - '+.snkesports.com'         # E G
   - '+.snkplaymore.info'       # E G
   - '+.snowballsecurities.com'  # B
   - '+.snssdk.com'             # C
