@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 51, "fetched_at": "2026-11-08T23:58:07+00:00", "format": "auto", "invalid": 0, "raw_sha256": "6c65a1a343202aeab12279c427d72bf8f1508629d6b906f39accbe76fe58434e", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 51, "fetched_at": "2026-12-01T10:21:01+00:00", "format": "auto", "invalid": 0, "raw_sha256": "60aae448fe370fd655f2670254a38d9ab28674e51402f9bb41474aaad88f4dce", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt", "version": 1}
 d +.azuremigrate.download.prss.microsoft.com
 d +.azuremigratetest.download.prss.microsoft.com
 d +.azurestackhub.download.prss.microsoft.com
@@ -44,7 +44,7 @@ d +.volic.download.prss.microsoft.com
 d +.vscode.download.prss.microsoft.com
 d +.vz.download.prss.microsoft.com
 d +.windbg.download.prss.microsoft.com
-d 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 d res-1.cdn.office.net
 d res-2.cdn.office.net
 d res-h3.public.cdn.office.net

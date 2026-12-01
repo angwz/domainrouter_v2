@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 84, "fetched_at": "2026-11-08T23:58:20+00:00", "format": "auto", "invalid": 0, "raw_sha256": "1cc7293548c9f251adf9e373a57bfef3501f6e6756d8234aed5415a5ead4e439", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/microsoft.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 84, "fetched_at": "2026-12-01T10:21:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3de90401acbd7b9d4ea9cd4b81569ad719060530e7018a0ad5b4aa26d8341f76", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/microsoft.txt", "version": 1}
 c DOMAIN-KEYWORD,1drv
 c DOMAIN-KEYWORD,hotmail
 c DOMAIN-KEYWORD,microsoft
@@ -82,4 +82,4 @@ d +.xboxlive.com
 d +.xboxservices.com
 d +.yammer.com
 d +.yammerusercontent.com
-d 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

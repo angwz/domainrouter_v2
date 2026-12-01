@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-text/auto", "entries": 53, "fetched_at": "2026-11-08T23:58:07+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c3549cee2590fd0f0ccd3febd77159d64cec7335361217f667b5de609248d7a3", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/domainset/game-download.txt", "version": 1}
+# {"detected_format": "auto→mihomo-text/auto", "entries": 53, "fetched_at": "2026-12-01T10:21:01+00:00", "format": "auto", "invalid": 0, "raw_sha256": "a3138ec83d585a3ba4614b9d1348d78c215ea96945df777a9d0485d0e6a74cf9", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/domainset/game-download.txt", "version": 1}
 d +.cdn.blizzard.com
 d +.cdn.ea.com
 d +.cdn.nintendo.net
@@ -15,7 +15,7 @@ d +.epicgamescdn.com
 d +.steamcontent.com
 d +.wup.eshop.nintendo.net
 d +.wup.shop.nintendo.net
-d 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 d assets1.xboxlive.com
 d assets2.xboxlive.com
 d blizzard.gcdn.cloudn.co.kr

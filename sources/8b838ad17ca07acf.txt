@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-text/auto", "entries": 160, "fetched_at": "2026-11-08T23:58:10+00:00", "format": "auto", "invalid": 0, "raw_sha256": "353e7f1244fe816019036274f13762ecaf25c29b3f4a01ab952fc3f1281626d3", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt", "version": 1}
+# {"detected_format": "auto→mihomo-text/auto", "entries": 160, "fetched_at": "2026-12-01T10:21:03+00:00", "format": "auto", "invalid": 0, "raw_sha256": "8baeaa965e91b8109f013da0e986aaa2c4b774ae73fd4e7bd0c0cc312de6d47d", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt", "version": 1}
 d +.a1.mzstatic.com
 d +.a2.mzstatic.com
 d +.a3.mzstatic.com
@@ -158,4 +158,4 @@ d +.weatherkit.apple.com
 d +.www.apple.com
 d +.www.apple.com.edgekey.net.globalredir.akadns.net
 d +.xp.apple.com
-d 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

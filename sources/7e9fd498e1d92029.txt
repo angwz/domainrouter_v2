@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 15, "fetched_at": "2026-11-08T23:58:16+00:00", "format": "auto", "invalid": 0, "raw_sha256": "bccbd162554d2cb56b16cdd59fbc2d1abec645bd53c9db18460137ffccbbc2a2", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/telegram.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 15, "fetched_at": "2026-12-01T10:21:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c9a9f62feb3215ac8d3583d4d0666ae3000474fdc0a404b4208d643c0a1724ff", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/telegram.txt", "version": 1}
 d +.cdn-telegram.org
 d +.graph.org
 d +.legra.ph
@@ -13,4 +13,4 @@ d +.telegram.space
 d +.telesco.pe
 d +.tg.dev
 d +.tx.me
-d 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
