@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-28 12:39:24 (UTC+8)
+# UPDATED: 2026-12-01 18:21:57 (UTC+8)
 # TYPE: domain
-# TOTAL: 29917
+# TOTAL: 29918
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -21536,6 +21536,7 @@ payload:
   - '+.sngb.ru'              # B C
   - '+.snjulebu.com'         # B C
   - '+.snk-corp.info'        # B C
+  - '+.snkesports.com'       # B
   - '+.snkplaymore.info'     # B C
   - '+.snmc.io'              # B C
   - '+.snow.me'              # B C

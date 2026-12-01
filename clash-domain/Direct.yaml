@@ -1,7 +1,7 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-17 12:18:37 (UTC+8)
+# UPDATED: 2026-12-01 18:21:57 (UTC+8)
 # TYPE: domain
 # TOTAL: 1980
 # SOURCE A: my.wei
@@ -2019,4 +2019,4 @@ payload:
   - 'starfish.qd.aliyun.001.qingting.fm'  # T
   - 'starfish.qd.aliyun.005.qingting.fm'  # T
   - 'gs.hdp.ds.lunbocl.ott.cibntv.net'  # T
-  - '7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe'  # B C D E
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'  # B C D E

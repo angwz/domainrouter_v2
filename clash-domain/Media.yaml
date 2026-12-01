@@ -1,7 +1,7 @@
 # NAME: Media
 # GROUP: 🛖 国际流媒体
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-23 10:09:04 (UTC+8)
+# UPDATED: 2026-12-01 18:21:57 (UTC+8)
 # TYPE: domain
 # TOTAL: 11121
 # SOURCE A: blackmatrix7 · GlobalMedia/GlobalMedia.list
@@ -11133,4 +11133,4 @@ payload:
   - 'vasanth.live.cdn.bitgravity.com'  # C
   - 'wshdl.load.cdn.zhanqi.tv'  # C
   - 'xapp510394368c1000199.f.l.z.lb.core-cdn.net'  # C
-  - '7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe'  # D E
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'  # D E
