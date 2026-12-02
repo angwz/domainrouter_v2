@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27250, "fetched_at": "2026-12-01T10:21:01+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c8f1af75b97e482fb1b5425d6a485dd45824c231504355cbb128a01e5bac8039", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27251, "fetched_at": "2026-12-02T15:09:16+00:00", "format": "auto", "invalid": 0, "raw_sha256": "8cb16fda74a878e297e0722e7aee6c1a8a284bfa1be413e21cb96a2da3fa1d4b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -1343,6 +1343,7 @@ d +.alibabacloud.com.hk
 d +.alibabacloud.com.my
 d +.alibabacloud.com.sg
 d +.alibabacloud.com.tw
+d +.alibabacloudsso.com
 d +.alicloud.com
 d +.alienware.ae
 d +.alienware.at

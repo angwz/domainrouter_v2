@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 467, "fetched_at": "2026-11-20T02:48:00+00:00", "format": "auto", "invalid": 0, "raw_sha256": "12c6531dc4662e24082fd17ec46f6f748c937e19363ac8a721e384dba8e67f73", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 468, "fetched_at": "2026-12-02T15:09:19+00:00", "format": "auto", "invalid": 0, "raw_sha256": "16f53a2de6aa39475626c36ec6440d723aa0e31ab3710e507ecb24f78f74cbbf", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml", "version": 1}
 d +.11222.cn
 d +.1688.com
 d +.25pp.com
@@ -56,6 +56,7 @@ d +.alibabacloud.com.hk
 d +.alibabacloud.com.my
 d +.alibabacloud.com.sg
 d +.alibabacloud.com.tw
+d +.alibabacloudsso.com
 d +.alibabacorp.com
 d +.alibabadesign.com
 d +.alibabadns.com

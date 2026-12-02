@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 38, "fetched_at": "2026-11-08T23:58:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0d505ff28db42c5220e3874d88fd3d458a34ea88b01ab71547259ebb89135088", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba%40!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 39, "fetched_at": "2026-12-02T15:09:17+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e94d4579d33cdca97b99ef2e70fa9c692a72c9c2ea7fbc64cfae608b8629ec9c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba%40!cn.yaml", "version": 1}
 d +.ae-rus.net
 d +.aedns.ru
 d +.aeplatform.ru
@@ -10,6 +10,7 @@ d +.alibabacloud.com.hk
 d +.alibabacloud.com.my
 d +.alibabacloud.com.sg
 d +.alibabacloud.com.tw
+d +.alibabacloudsso.com
 d +.alicloud.com
 d +.aliexpress.ru
 d +.alihealth.hk

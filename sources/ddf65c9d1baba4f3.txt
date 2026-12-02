@@ -1,0 +1,7 @@
+# {"detected_format": "auto→surge", "entries": 6, "fetched_at": "2026-12-02T15:09:18+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7a65da91de1a31482825b65cdb25482220f2f9d4914bde5ab6ac35fdd97a7a3b", "skipped": 0, "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleDrive/GoogleDrive.list", "version": 1}
+c PROCESS-NAME,BackupandSync
+d +.docs.google.com
+d +.drive.google.com
+d +.googledrive.com
+d +.googleusercontent.com
+d www.googleapis.com
