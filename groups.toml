@@ -22,7 +22,7 @@ type = "select"
 
 [[custom_groups]]
 name = "📺 哔哩哔哩"
-rule = ["[]DIRECT", "[]🛫 香港专线", "[]✈️ 手动切换"]
+rule = ["[]DIRECT", "[]🛫 香港专线", "[]🌺 日本专线", "[]✈️ 手动切换"]
 type = "select"
 
 [[custom_groups]]

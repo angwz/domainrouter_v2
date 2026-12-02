@@ -1,9 +1,9 @@
 # NAME: Apple
 # GROUP: 🍎 Apple
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-01 18:21:57 (UTC+8)
+# UPDATED: 2026-12-02 23:10:04 (UTC+8)
 # TYPE: domain
-# TOTAL: 1561
+# TOTAL: 1559
 # SOURCE A: ruleset.skk.moe · non_ip/apple_cn.txt
 # SOURCE B: ruleset.skk.moe · domainset/apple_cdn.txt
 # SOURCE C: MetaCubeX · geosite/apple.yaml
@@ -54,7 +54,7 @@ payload:
   - '+.airtunes.info'               # C D
   - '+.airtunes.net'                # C D
   - '+.ajtalk.com'                  # D
-  - '+.akadns.net'                  # D  覆盖 +.courier-push-apple.com.akadns.net C, +.itunes-apple.com.akadns.net B C 等 83 条
+  - '+.akadns.net'                  # D  覆盖 +.apple-support.akadns.net C, +.apple.com.akadns.net C 等 86 条
   - '+.albeats.com'                 # C D
   - '+.alchemysynth.com'            # C D
   - '+.annstores.net'               # D
@@ -1552,15 +1552,14 @@ payload:
   - '+.swiftui.com.cn'              # C D
   - '+.webobjects.co.uk'            # C D
   - '+.apple.com.cdn20.com'         # D
+  - '+.apple.com.edgekey.net'       # C  覆盖 +.store.apple.com.edgekey.net B D, +.www.apple.com.edgekey.net D 等 5 条
   - '+.apple.com.mwcloudcdn.com'    # D
   - '+.apple.com.mwcname.com'       # D
   - '+.dispatcher.is.autonavi.com'  # D
+  - '+.icloud.com.edgekey.net'      # C
   - '+.itunes.com.edgekey.net'      # D
   - '+.appldnld.apple.com.edgesuite.net'  # D
   - '+.ls.apple.com.edgesuite.net'  # D
-  - '+.store.apple.com.edgekey.net'  # B D  合并 store.apple.com.edgekey.net C
-  - '+.www.apple.com.edgekey.net'   # D
-  - '+.gsp4-cn.ls.apple.com.edgekey.net'  # D
   - 'apple-events.akamaized.net'    # D
   - 'p-events-delivery.akamaized.net'  # C D
   - 'appleworldwidedeveloper.hb-api.omtrdc.net'  # C D
@@ -1568,6 +1567,5 @@ payload:
   - 'beatselectronicsllc.tt.omtrdc.net'  # C D
   - 'e16991.b.akamaiedge.net'       # D
   - 'notary-submissions-prod.s3-accelerate.amazonaws.com'  # C
-  - 'lookup-api.apple.com.edgekey.net'  # D
   - 'notary-submissions-prod.s3.us-west-2.amazonaws.com'  # C
   - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'  # A B

@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-29 14:51:07 (UTC+8)
+# UPDATED: 2026-12-02 23:10:04 (UTC+8)
 # TYPE: domain
-# TOTAL: 5513
+# TOTAL: 5514
 # SOURCE A: MetaCubeX · geosite/category-social-media-cn.yaml
 # SOURCE B: MetaCubeX · geosite/category-media-cn.yaml
 # SOURCE C: blackmatrix7 · ChinaMedia/ChinaMedia.list
@@ -299,6 +299,7 @@ payload:
   - '+.alibabachengdun.com'    # L M
   - '+.alibabachengdun.net'    # L M
   - '+.alibabacloud.com'       # L M  覆盖 account-cn.alibabacloud.com L, api.alibabacloud.com L 等 4 条
+  - '+.alibabacloudsso.com'    # L
   - '+.alibabacorp.com'        # L M
   - '+.alibabadesign-enable.com'  # M
   - '+.alibabadesign.cn'       # M

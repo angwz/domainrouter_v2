@@ -1,9 +1,9 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-01 18:21:57 (UTC+8)
+# UPDATED: 2026-12-02 23:10:04 (UTC+8)
 # TYPE: domain
-# TOTAL: 1980
+# TOTAL: 1985
 # SOURCE A: my.wei
 # SOURCE B: ruleset.skk.moe · non_ip/microsoft_cdn.txt
 # SOURCE C: ruleset.skk.moe · domainset/game-download.txt
@@ -145,6 +145,8 @@ payload:
   - '+.chaoxing.com'               # K
   - '+.chaoxingv.com'              # K
   - '+.chatglm.cn'                 # W
+  - '+.chatterfly.cn'              # W
+  - '+.chatterflycdn.com'          # W
   - '+.chaz.fun'                   # Y
   - '+.china-ric.com'              # AA
   - '+.chinabooktrading.com'       # K
@@ -266,6 +268,7 @@ payload:
   - '+.gitcode.net'                # L AC
   - '+.gitee.com'                  # L AC
   - '+.gitee.io'                   # L AC
+  - '+.giteeusercontent.com'       # L AC
   - '+.gneec.com'                  # L AC
   - '+.gneec3.com'                 # L AC
   - '+.gneec4.com'                 # L AC
@@ -550,6 +553,7 @@ payload:
   - '+.wifi.cmcc'                  # F
   - '+.wmsjsteam.com'              # I  合并 wmsjsteam.com J
   - '+.workbuddy.cn'               # W
+  - '+.workbuddy.host'             # W
   - '+.wxsbank.com'                # V
   - '+.xa-bank.com'                # V
   - '+.xiaoaiassist.com'           # W
@@ -616,6 +620,7 @@ payload:
   - '+.cdn.nintendo.net'           # C
   - '+.cdn.ubi.com'                # C G
   - '+.cgbchina.com.cn'            # V
+  - '+.chatterfly.tencent.com'     # W
   - '+.china-railway.com.cn'       # AA
   - '+.chinaunionpay.com.cn'       # V
   - '+.cib.com.cn'                 # V

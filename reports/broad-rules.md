@@ -389,7 +389,7 @@
 
 - 手写 · 整个国家/地区或站点分类：`GEOSITE,geolocation-!cn` `GEOSITE,geolocation-cn@!cn`
 
-## 已发布：进程与用户（155）
+## 已发布：进程与用户（156）
 
 `clash-classic/America-classic.yaml` → ⛳ 美国专线
 
@@ -450,6 +450,10 @@
 `clash-classic/TikTok-classic.yaml` → 📱 TikTok
 
 - 该程序的全部流量：`PROCESS-NAME,com.zhiliaoapp.musically`
+
+`clash-classic/YouTube-classic.yaml` → 💻 YouTube
+
+- 该程序的全部流量：`PROCESS-NAME,BackupandSync`
 
 ## 已发布：连接属性（2）
 

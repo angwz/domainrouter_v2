@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:21:57+00:00",
-  "generation": "db4224dca69a4bcc4096ca1128f195357bdb3338f924bbaf144ff6a6552e5c3e",
+  "generated_at": "2026-12-02T15:10:04+00:00",
+  "generation": "3aecc6ab4c62e67646111a1b138d8957b6eacffb5505f3e80b06eabe0b248fc3",
   "changed": true,
   "files": [
     {
@@ -147,20 +147,18 @@
     {
       "path": "clash-classic/YouTube-classic.yaml",
       "before": 1,
-      "after": 1,
-      "added": [],
+      "after": 2,
+      "added": [
+        "PROCESS-NAME,BackupandSync"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/AI.yaml",
       "before": 1108,
       "after": 1108,
-      "added": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
-      ],
-      "removed": [
-        "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-      ]
+      "added": [],
+      "removed": []
     },
     {
       "path": "clash-domain/America.yaml",
@@ -172,12 +170,16 @@
     {
       "path": "clash-domain/Apple.yaml",
       "before": 1561,
-      "after": 1561,
+      "after": 1559,
       "added": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        "+.apple.com.edgekey.net",
+        "+.icloud.com.edgekey.net"
       ],
       "removed": [
-        "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
+        "+.gsp4-cn.ls.apple.com.edgekey.net",
+        "+.store.apple.com.edgekey.net",
+        "+.www.apple.com.edgekey.net",
+        "lookup-api.apple.com.edgekey.net"
       ]
     },
     {
@@ -197,20 +199,24 @@
     {
       "path": "clash-domain/ChinaMedia.yaml",
       "before": 5513,
-      "after": 5513,
-      "added": [],
+      "after": 5514,
+      "added": [
+        "+.alibabacloudsso.com"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/Direct.yaml",
       "before": 1980,
-      "after": 1980,
+      "after": 1985,
       "added": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+        "+.chatterfly.cn",
+        "+.chatterfly.tencent.com",
+        "+.chatterflycdn.com",
+        "+.giteeusercontent.com",
+        "+.workbuddy.host"
       ],
-      "removed": [
-        "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-      ]
+      "removed": []
     },
     {
       "path": "clash-domain/Google.yaml",
@@ -222,8 +228,10 @@
     {
       "path": "clash-domain/HK.yaml",
       "before": 1063,
-      "after": 1063,
-      "added": [],
+      "after": 1064,
+      "added": [
+        "+.alibabacloudsso.com"
+      ],
       "removed": []
     },
     {
@@ -237,23 +245,15 @@
       "path": "clash-domain/Media.yaml",
       "before": 11121,
       "after": 11121,
-      "added": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
-      ],
-      "removed": [
-        "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-      ]
+      "added": [],
+      "removed": []
     },
     {
       "path": "clash-domain/Microsoft.yaml",
       "before": 764,
       "after": 764,
-      "added": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
-      ],
-      "removed": [
-        "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-      ]
+      "added": [],
+      "removed": []
     },
     {
       "path": "clash-domain/NS.yaml",
@@ -278,10 +278,10 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29917,
-      "after": 29918,
+      "before": 29918,
+      "after": 29919,
       "added": [
-        "+.snkesports.com"
+        "+.alibabacloudsso.com"
       ],
       "removed": []
     },
@@ -294,11 +294,9 @@
     },
     {
       "path": "clash-domain/Telegram.yaml",
-      "before": 31,
+      "before": 32,
       "after": 32,
-      "added": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -318,9 +316,17 @@
     {
       "path": "clash-domain/YouTube.yaml",
       "before": 180,
-      "after": 180,
-      "added": [],
-      "removed": []
+      "after": 184,
+      "added": [
+        "+.docs.google.com",
+        "+.drive.google.com",
+        "+.googledrive.com",
+        "+.googleusercontent.com",
+        "www.googleapis.com"
+      ],
+      "removed": [
+        "yt3.googleusercontent.com"
+      ]
     },
     {
       "path": "clash-ipcidr/AI-ipcidr.yaml",
@@ -519,7 +525,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml",
       "format": "auto",
-      "entries": 134,
+      "entries": 135,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -615,7 +621,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml",
       "format": "auto",
-      "entries": 129,
+      "entries": 133,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -663,7 +669,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev-cn.yaml",
       "format": "auto",
-      "entries": 134,
+      "entries": 135,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -727,7 +733,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 27250,
+      "entries": 27251,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -839,7 +845,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba%40!cn.yaml",
       "format": "auto",
-      "entries": 38,
+      "entries": 39,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1247,7 +1253,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
       "format": "auto",
-      "entries": 1668,
+      "entries": 1673,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1821,6 +1827,14 @@
       "error": ""
     },
     {
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleDrive/GoogleDrive.list",
+      "format": "auto",
+      "entries": 6,
+      "failures": 0,
+      "failed_days": 0,
+      "error": ""
+    },
+    {
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia.list",
       "format": "auto",
       "entries": 2265,
@@ -1975,7 +1989,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml",
       "format": "auto",
-      "entries": 467,
+      "entries": 468,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2121,9 +2135,9 @@
   "optimization": [
     {
       "collections": "Direct",
-      "input": 3781,
-      "output": 2569,
-      "duplicates": 347,
+      "input": 3787,
+      "output": 2574,
+      "duplicates": 348,
       "covered": 22,
       "merged": 859
     },
@@ -2177,10 +2191,10 @@
     },
     {
       "collections": "YouTube",
-      "input": 361,
-      "output": 184,
+      "input": 367,
+      "output": 189,
       "duplicates": 176,
-      "covered": 1,
+      "covered": 2,
       "merged": 0
     },
     {
@@ -2209,19 +2223,19 @@
     },
     {
       "collections": "HK",
-      "input": 4612,
-      "output": 3778,
+      "input": 4613,
+      "output": 3779,
       "duplicates": 540,
       "covered": 42,
       "merged": 286
     },
     {
       "collections": "Apple",
-      "input": 3468,
-      "output": 1594,
+      "input": 3473,
+      "output": 1592,
       "duplicates": 1428,
-      "covered": 285,
-      "merged": 4
+      "covered": 292,
+      "merged": 2
     },
     {
       "collections": "Singapore",
@@ -2241,8 +2255,8 @@
     },
     {
       "collections": "ChinaMedia",
-      "input": 9989,
-      "output": 7258,
+      "input": 9990,
+      "output": 7259,
       "duplicates": 2225,
       "covered": 426,
       "merged": 117
@@ -2273,8 +2287,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69515,
-      "output": 30076,
+      "input": 69516,
+      "output": 30077,
       "duplicates": 32796,
       "covered": 6541,
       "merged": 102
@@ -2293,6 +2307,12 @@
   ],
   "broad": {
     "filtered": [],
-    "new": []
+    "new": [
+      {
+        "path": "clash-classic/YouTube-classic.yaml",
+        "rule": "PROCESS-NAME,BackupandSync",
+        "reason": "该程序的全部流量"
+      }
+    ]
   }
 }

@@ -1,9 +1,14 @@
 # NAME: YouTube
 # GROUP: 💻 YouTube
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-09 07:59:16 (UTC+8)
+# UPDATED: 2026-12-02 23:10:04 (UTC+8)
 # TYPE: classical
-# TOTAL: 1
+# TOTAL: 2
+# DOMAIN-KEYWORD: 1
+# PROCESS-NAME: 1
 # SOURCE A: blackmatrix7 · YouTube/YouTube.list
+# SOURCE B: blackmatrix7 · GoogleDrive/GoogleDrive.list
 payload:
-  - 'DOMAIN-KEYWORD,youtube'  # A
+  - 'DOMAIN-KEYWORD,youtube'      # A
+
+  - 'PROCESS-NAME,BackupandSync'  # B

@@ -1,9 +1,9 @@
 # NAME: HK
 # GROUP: 🛫 香港专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-26 19:40:32 (UTC+8)
+# UPDATED: 2026-12-02 23:10:04 (UTC+8)
 # TYPE: domain
-# TOTAL: 1063
+# TOTAL: 1064
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/duolingo.yaml
 # SOURCE C: blackmatrix7 · Duolingo/Duolingo.list
@@ -63,6 +63,7 @@ payload:
   - '+.aestatic.net'               # M
   - '+.aggresmart.com'             # G
   - '+.alibabacloud.com'           # M
+  - '+.alibabacloudsso.com'        # M
   - '+.alice.sh'                   # A
   - '+.alice.ws'                   # A
   - '+.alicloud.com'               # M

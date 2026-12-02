@@ -1,15 +1,18 @@
 # NAME: YouTube
 # GROUP: 💻 YouTube
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-09 07:59:16 (UTC+8)
+# UPDATED: 2026-12-02 23:10:04 (UTC+8)
 # TYPE: domain
-# TOTAL: 180
+# TOTAL: 184
 # SOURCE A: MetaCubeX · geosite/youtube.yaml
 # SOURCE B: blackmatrix7 · YouTube/YouTube.list
+# SOURCE C: blackmatrix7 · GoogleDrive/GoogleDrive.list
 payload:
   - '+.youtube'          # A B
   - '+.ggpht.cn'         # A B
   - '+.ggpht.com'        # A B
+  - '+.googledrive.com'  # C
+  - '+.googleusercontent.com'  # C  覆盖 yt3.googleusercontent.com A
   - '+.googlevideo.com'  # A B
   - '+.gvt1.com'         # B
   - '+.gvt2.com'         # B
@@ -108,6 +111,8 @@ payload:
   - '+.youtubemobilesupport.com'  # A B
   - '+.yt.be'            # A B
   - '+.ytimg.com'        # A B
+  - '+.docs.google.com'  # C
+  - '+.drive.google.com'  # C
   - '+.video.google.com'  # B
   - '+.youtube.co.ae'    # A B
   - '+.youtube.co.at'    # A B
@@ -186,4 +191,4 @@ payload:
   - '+.youtubei.googleapis.com'  # A B
   - '+.wide-youtube.l.google.com'  # A B
   - '+.youtube-ui.l.google.com'  # A B
-  - 'yt3.googleusercontent.com'  # A
+  - 'www.googleapis.com'  # C

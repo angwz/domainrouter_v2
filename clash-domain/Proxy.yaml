@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-01 18:21:57 (UTC+8)
+# UPDATED: 2026-12-02 23:10:04 (UTC+8)
 # TYPE: domain
-# TOTAL: 29918
+# TOTAL: 29919
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -1440,6 +1440,7 @@ payload:
   - '+.aliasvisualizationstudio.com'  # B C
   - '+.aliaswavefront.com'   # B C
   - '+.alibabacloud.com'     # B
+  - '+.alibabacloudsso.com'  # B
   - '+.alicloud.com'         # B
   - '+.aliengu.com'          # A C
   - '+.alienware.ae'         # B C
