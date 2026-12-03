@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 39, "fetched_at": "2026-11-08T23:58:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "dd1ede7d38b60224a2d328fa2df263639addf78403bb6755174612e74597c3f8", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/chinamobile.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 41, "fetched_at": "2026-12-03T21:17:55+00:00", "format": "auto", "invalid": 0, "raw_sha256": "07a541306113805d3dd10661bf8a82656b3162e0a62fc1cc7e302f3f06bc972b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/chinamobile.yaml", "version": 1}
 d +.10086.cn
 d +.139.com
 d +.5gxcx.net
@@ -9,6 +9,7 @@ d +.chinamobiledevice.com
 d +.chinamobileltd.com
 d +.cmcc-cs.cn
 d +.cmdcxls.com
+d +.cmecloud.cn
 d +.cmft.com.cn
 d +.cmicapm.com
 d +.cmicrwx.cn
@@ -19,6 +20,7 @@ d +.cmread.com
 d +.cmvideo.cn
 d +.cxzx10086.cn
 d +.cytxl.com.cn
+d +.ecpan.cn
 d +.fetion-portal.com
 d +.fetionpic.com
 d +.fxltsbl.com

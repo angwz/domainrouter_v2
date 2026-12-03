@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 461, "fetched_at": "2026-11-20T02:48:00+00:00", "format": "auto", "invalid": 0, "raw_sha256": "1c0488ce4abd87dd9a0f2b825a15377215183517f3d07612289b6358ee202c60", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 464, "fetched_at": "2026-12-03T21:17:55+00:00", "format": "auto", "invalid": 0, "raw_sha256": "66829a558027feb034cc4c14b83eb24ea12ded88e498dec955f8700eb6b3a4e0", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.yaml", "version": 1}
 d +.0033.cn
 d +.10jqka.com.cn
 d +.17173.com
@@ -58,6 +58,7 @@ d +.ccreports.com.cn
 d +.cctime.com
 d +.cctv.cn
 d +.cctv.com
+d +.cctv.com.cn
 d +.cctv4g.com
 d +.cctvlib.cn
 d +.cctvlib.com.cn
@@ -97,6 +98,7 @@ d +.cih-index.com
 d +.citv.net.cn
 d +.ckxx.net
 d +.cls.cn
+d +.cmgadx.com
 d +.cneo.com.cn
 d +.cnfol.com
 d +.cnfolimg.com
@@ -441,6 +443,7 @@ d +.ynet.cn
 d +.ynet.com
 d +.ynet.com.cn
 d +.youth.cn
+d +.yspapp.cn
 d +.yundzh.com
 d +.yunnan.cn
 d +.yzwb.net

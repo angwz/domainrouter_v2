@@ -1,5 +1,6 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1068, "fetched_at": "2026-11-29T06:50:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b57acf2950fc91bd4581e1338f64c73c7bc1e9bdf22d1e41c10495d966ff51d1", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1081, "fetched_at": "2026-12-03T21:17:55+00:00", "format": "auto", "invalid": 0, "raw_sha256": "028a0170d1b730f75169201187fa02d9d4fa92eae891f9ad8486eae4125b7e1e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml", "version": 1}
 d +.100classicbooks.com
+d +.123u.com
 d +.17173.com
 d +.17173cdn.com
 d +.1y.com
@@ -54,6 +55,7 @@ d +.66rpg.com
 d +.71acg.com
 d +.71acg.net
 d +.7k7k.com
+d +.7road.com
 d +.9game.cn
 d +.9xgame.com
 d +.abdf002.com
@@ -338,6 +340,7 @@ d +.honkaistarrail.com
 d +.hoyo.link
 d +.hoyolab.com
 d +.hoyoverse.com
+d +.huanle.com
 d +.humancoexperience.com
 d +.humblebundle.com
 d +.hutpromos.com
@@ -356,6 +359,7 @@ d +.jiaoyimao.com
 d +.joinsquad.com
 d +.joyjoy.net
 d +.juequling.com
+d +.juwan.com
 d +.kgisystems.com
 d +.king.com
 d +.kirbysepicyarn.com
@@ -375,6 +379,7 @@ d +.konamiopen.jp
 d +.konamisportsclub.jp
 d +.konamistyle.jp
 d +.kraftonde.com
+d +.ku25.com
 d +.kyurem.com
 d +.langrenclub.com
 d +.laohu.com
@@ -396,6 +401,7 @@ d +.ledu.com
 d +.legendofzelda.cn
 d +.legendofzelda.com.cn
 d +.leyuansu.com
+d +.lezi.com
 d +.limbuscompany.global
 d +.limbuscompanyapi.com
 d +.limbuscompanycdn.org
@@ -413,6 +419,7 @@ d +.lolstatic.com
 d +.lolusercontent.com
 d +.longtugame.com
 d +.lordofultima.com
+d +.lovengame.com
 d +.loverslab.com
 d +.lowiro.com
 d +.lpl.com.cn
@@ -699,7 +706,9 @@ d +.rsg.ms
 d +.rsg.sc
 d +.rstatic.net
 d +.ruinedking.com
+d +.ruyi.cn
 d +.s.team
+d +.sanguosha.cn
 d +.sanguosha.com
 d +.sdo.com
 d +.seagroup.com
@@ -866,6 +875,7 @@ d +.vrzwk.com
 d +.vrzwk.net
 d +.vrzwk.top
 d +.wahlap.net
+d +.wan.com
 d +.wanmei.com
 d +.wanwan4399.com
 d +.wargaming.com
@@ -947,6 +957,7 @@ d +.ylands.com
 d +.ynoproject.net
 d +.yo-star.com
 d +.yogify.com
+d +.yokagames.com
 d +.yokaverse.com
 d +.yoshisnewisland.com
 d +.yostar-pictures.co.jp
@@ -964,6 +975,8 @@ d +.yysls.cn
 d +.zenlesszonezero.com
 d +.zhuoyou.com
 d +.zjshulong.com
+d +.zt-g.com
+d +.ztgame.com
 d +.zx.com
 d +.zynga.com
 d +.zyngaplayersupport.com

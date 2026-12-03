@@ -1,8 +1,10 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 219, "fetched_at": "2026-11-25T04:44:02+00:00", "format": "auto", "invalid": 0, "raw_sha256": "96e443ca5e2daba4fe980977eea417491d9f2c49b4ad61d4f1e5ae399d813d55", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 223, "fetched_at": "2026-12-03T21:17:53+00:00", "format": "auto", "invalid": 0, "raw_sha256": "21e7899b1e4928ff9e29cdd601ae02d98041008e7b47e94527d02f9e6485265d", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
+d +.ai.meta.com
 d +.ai.studio
 d +.aicode.googleapis.com
 d +.aida.googleapis.com
+d +.aidemos.meta.com
 d +.aisandbox-pa.googleapis.com
 d +.aistudio.google.com
 d +.ant.dev
@@ -115,6 +117,7 @@ d +.labs.google.com
 d +.labstailwind.pa.googleapis.com
 d +.langchain.com
 d +.liveperson.net
+d +.llama.com
 d +.lmstudio.ai
 d +.lovart.ai
 d +.lpsnmedia.net
@@ -175,6 +178,7 @@ d +.trae.ai
 d +.tripo3d.ai
 d +.turn.livekit.cloud
 d +.typesafe.ai
+d +.vibes.ai
 d +.windsurf.build
 d +.windsurf.com
 d +.x.ai

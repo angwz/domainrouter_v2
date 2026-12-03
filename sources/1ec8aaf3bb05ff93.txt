@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 54, "fetched_at": "2026-11-08T23:58:20+00:00", "format": "auto", "invalid": 0, "raw_sha256": "1b71ea1fe8d42d34dc233a4c9aa41278b552584ed9175b645bde5f059be04993", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-social-media-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 57, "fetched_at": "2026-12-03T21:17:55+00:00", "format": "auto", "invalid": 0, "raw_sha256": "48b6b924230eddfa323680b3d920369e95bee7ef50979bac45559c9e627ca374", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-social-media-cn.yaml", "version": 1}
 d +.baihe.com
 d +.coolapk.com
 d +.coolapkmarket.com
@@ -23,6 +23,7 @@ d +.izuiyou.com
 d +.jiayuan.com
 d +.jike.city
 d +.jikecdn.com
+d +.jyimg.com
 d +.laiyagushi.com
 d +.maimai.cn
 d +.meipian.cn
@@ -35,6 +36,7 @@ d +.qianliaowang.com
 d +.qlchat.com
 d +.ruguoapp.com
 d +.shihuo.cn
+d +.shihuocdn.cn
 d +.soulapp.cn
 d +.tancdn.com
 d +.tantanapp.com
@@ -44,6 +46,7 @@ d +.tieba.com
 d +.uboxs.com
 d +.uneed.com
 d +.uneedx.com
+d +.vipbaihe.com
 d +.vzuu.com
 d +.xiaochuankeji.cn
 d +.zastatic.com

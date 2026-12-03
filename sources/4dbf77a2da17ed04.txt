@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27251, "fetched_at": "2026-12-02T15:09:16+00:00", "format": "auto", "invalid": 0, "raw_sha256": "8cb16fda74a878e297e0722e7aee6c1a8a284bfa1be413e21cb96a2da3fa1d4b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27247, "fetched_at": "2026-12-03T21:17:52+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7e8daf4e0f3b33d26d3a8df2c6e6cf4d77ff666f1f3dcf0ac2dfd539e8d813be", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -26523,7 +26523,6 @@ d api.viu.now.com
 d apkmirror.disqus.com
 d apl-hamivideo.cdn.hinet.net
 d apple-tv-plus-press.apple.com
-d apple.com.akadns.net
 d appleworldwidedeveloper.hb-api.omtrdc.net
 d appleworldwidedeveloper.sc.omtrdc.net
 d appsgenaiserver-pa.clients.google.com
@@ -26575,7 +26574,6 @@ d clients1.google.com
 d cloudaicompanion.googleapis.com
 d cloudcode-pa.googleapis.com
 d cloudsync-prod.s3.amazonaws.com
-d configuration-lb.ls-apple.com.akadns.net
 d copilot-proxy.githubusercontent.com
 d copilot-telemetry-service.githubusercontent.com
 d copilot-telemetry.githubusercontent.com
@@ -26888,7 +26886,6 @@ d psg-int-eastus.cloudapp.net
 d pubg1.battleye.com
 d public-us-pingsx.api.clonoth.com
 d publicca.googleapis.com
-d push-apple.com.akadns.net
 d pvr-hamivideo.cdn.hinet.net
 d q676790b.pmhcjk.com
 d qualcomm.sc.omtrdc.net
@@ -27241,7 +27238,6 @@ d wwis-dubc1-vip96.adobe.com
 d wwis-dubc1-vip97.adobe.com
 d wwis-dubc1-vip98.adobe.com
 d wwis-dubc1-vip99.adobe.com
-d www-cdn.icloud.com.akadns.net
 d www.microsoft.com
 d www.quora.com.cdn.cloudflare.net
 d xtls.github.io

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 556, "fetched_at": "2026-11-08T23:58:14+00:00", "format": "auto", "invalid": 0, "raw_sha256": "669b0e0fe828a60578a9230b48006d6b97aa6242a392716223c3edefd9a2e1e7", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 557, "fetched_at": "2026-12-03T21:17:53+00:00", "format": "auto", "invalid": 0, "raw_sha256": "195773a64b1346f1e46afcd15521ce21154909cf998121d1b016daf2c04ec027", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.yaml", "version": 1}
 d +.aboutfacebook.com
 d +.accessfacebookfromschool.com
 d +.accountkit.com
@@ -528,6 +528,7 @@ d +.theinstagramhack.com
 d +.threads.com
 d +.threads.net
 d +.toplayerserver.com
+d +.vibes.ai
 d +.viewpointsfromfacebook.com
 d +.wa.me
 d +.web-instagram.net
