@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-01 18:21:57 (UTC+8)
+# UPDATED: 2026-12-04 05:18:58 (UTC+8)
 # TYPE: domain
-# TOTAL: 1108
+# TOTAL: 1109
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -646,7 +646,7 @@ payload:
   - '+.liveperson.net'          # L M
   - '+.liverail.com'            # D E F
   - '+.liverail.tv'             # D E F
-  - '+.llama.com'               # F
+  - '+.llama.com'               # F L M
   - '+.lmstudio.ai'             # L M
   - '+.lnstagram-help.com'      # E F
   - '+.loanbuilder.com'         # B C
@@ -668,7 +668,7 @@ payload:
   - '+.messenger.com'           # E F
   - '+.messengerdevelopers.com'  # E F
   - '+.meta.ai'                 # F L M N
-  - '+.meta.com'                # E F
+  - '+.meta.com'                # E F  覆盖 +.ai.meta.com L M, +.aidemos.meta.com L M
   - '+.metaaiusercontent.com'   # F L M
   - '+.metaaivm.com'            # F L M
   - '+.microsoft-give.com'      # I
@@ -987,6 +987,7 @@ payload:
   - '+.venmo.info'              # B C
   - '+.venmo.net'               # B C
   - '+.venmo.org'               # B C
+  - '+.vibes.ai'                # F L M
   - '+.viewpointsfromfacebook.com'  # D E F
   - '+.vine.co'                 # G H
   - '+.wa.me'                   # E F

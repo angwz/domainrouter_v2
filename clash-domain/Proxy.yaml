@@ -1,7 +1,7 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-02 23:10:04 (UTC+8)
+# UPDATED: 2026-12-04 05:18:58 (UTC+8)
 # TYPE: domain
 # TOTAL: 29919
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
@@ -1334,7 +1334,7 @@ payload:
   - '+.akadeem.net'          # B C
   - '+.akademiye.org'        # A B C
   - '+.akadns.com'           # B C
-  - '+.akadns.net'           # B  覆盖 apple.com.akadns.net B C, courier-push-apple.com.akadns.net C 等 5 条
+  - '+.akadns.net'           # B  覆盖 apple.com.akadns.net C, courier-push-apple.com.akadns.net C 等 5 条
   - '+.akadns6.net'          # B C
   - '+.akaeai.com'           # B C
   - '+.akafms.net'           # B C
