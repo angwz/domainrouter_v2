@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27247, "fetched_at": "2026-12-03T21:17:52+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7e8daf4e0f3b33d26d3a8df2c6e6cf4d77ff666f1f3dcf0ac2dfd539e8d813be", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27250, "fetched_at": "2026-12-04T10:53:33+00:00", "format": "auto", "invalid": 0, "raw_sha256": "cb9b75897fe7073523fb4bacd39675127791e5b7f1b892196c32e44805d72066", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -17970,6 +17970,7 @@ d +.paysitesreviews.net
 d +.paywb.com
 d +.paywb.ru
 d +.payypal.com
+d +.payzonaecom.com
 d +.pbabes.com
 d +.pbjar1205.pro
 d +.pbs.org
@@ -23638,6 +23639,7 @@ d +.viacomcbspressexpress.com
 d +.viber.co
 d +.viber.com
 d +.viber.me
+d +.vibes.ai
 d +.victimsofcommunism.org
 d +.vid.me
 d +.vidble.com
@@ -25880,6 +25882,7 @@ d +.yazhouse8.com
 d +.yb-payment.ru
 d +.yccdn.ru
 d +.yclients.com
+d +.yclients.ru
 d +.ycombinator.com
 d +.ydb.tech
 d +.ydn.com.tw
