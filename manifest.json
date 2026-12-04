@@ -515,20 +515,20 @@
       "collections": [
         "Proxy"
       ],
-      "entries": 29919,
+      "entries": 29922,
       "format": "mrs",
       "path": "clash-domain/Proxy.mrs",
-      "sha256": "20ec67ead8a65c70ad7eeae0af89e7f6922650abcd0a51c2c142ea1205291e5d"
+      "sha256": "18ae2fb83c150423fc74a6b31ab5f30dc575cd337841a600cfb74b1a8ce5b9bd"
     },
     {
       "behavior": "domain",
       "collections": [
         "Proxy"
       ],
-      "entries": 29919,
+      "entries": 29922,
       "format": "yaml",
       "path": "clash-domain/Proxy.yaml",
-      "sha256": "def6230fb1659977c94d9070abd9f32700befc37d02dc5298c81f5dc121d7be6"
+      "sha256": "6cf48bead68fac2b28f95f15143b0be10e5e5e3c739f036db8e106fa29604a02"
     },
     {
       "behavior": "domain",
@@ -635,20 +635,20 @@
       "collections": [
         "AI"
       ],
-      "entries": 164,
+      "entries": 166,
       "format": "mrs",
       "path": "clash-ipcidr/AI-ipcidr.mrs",
-      "sha256": "411fcb0b6c954fef801aa47a664b7a64994ea3c06f677cf349569459a6c365d8"
+      "sha256": "ce925434fdcd584c08ea2e0da48bca8c8a487310a5e8892aa006da12bf3c5c22"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "AI"
       ],
-      "entries": 164,
+      "entries": 166,
       "format": "yaml",
       "path": "clash-ipcidr/AI-ipcidr.yaml",
-      "sha256": "74e1822938e1a33b11b121fa9f800bb469a2a2f05789a993aa568523c09e3be2"
+      "sha256": "6ef14d9b8b06c5bc60ba0d02601e55a8301c7078259ea4989cf1ce522e1c2453"
     },
     {
       "behavior": "ipcidr",
@@ -695,20 +695,20 @@
       "collections": [
         "China"
       ],
-      "entries": 12584,
+      "entries": 12571,
       "format": "mrs",
       "path": "clash-ipcidr/China-ipcidr.mrs",
-      "sha256": "134c53b86375c297993253ce652638a1f097dbdeb57e63bda64cb680bfd234c1"
+      "sha256": "73c8a7f9f801816341ad77abd8d14242e3eb8e283f7496db9e969edb2960e90d"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "China"
       ],
-      "entries": 12584,
+      "entries": 12571,
       "format": "yaml",
       "path": "clash-ipcidr/China-ipcidr.yaml",
-      "sha256": "d4a612d2cd3eca77047c3b189fef983de9522b3b37d5f7be22eb2f72882b2015"
+      "sha256": "7d1f61d8202e2a256edf4917451de363154a922556884a4703761778828f88d6"
     },
     {
       "behavior": "ipcidr",
@@ -755,20 +755,20 @@
       "collections": [
         "Google"
       ],
-      "entries": 6915,
+      "entries": 6788,
       "format": "mrs",
       "path": "clash-ipcidr/Google-ipcidr.mrs",
-      "sha256": "042d0455cf31008cc5b12684ecc4cde092c3f6ef7bbf2e3868dfff7d3040c7b5"
+      "sha256": "44f1ba6ef45a5c044c0133e957ba9e2d92f649831ca5f52fee49e6fc1a1770f0"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "Google"
       ],
-      "entries": 6915,
+      "entries": 6788,
       "format": "yaml",
       "path": "clash-ipcidr/Google-ipcidr.yaml",
-      "sha256": "191369b281056270482b5402166fc6c833ac8f98ee2cc3aed975bd7e3a21a7e8"
+      "sha256": "8784a9f4ebec6bf681160c30559ad91d6d7f8a1ac484fabfc205d535f1b3bf52"
     },
     {
       "behavior": "ipcidr",
@@ -952,11 +952,11 @@
     }
   ],
   "documents": {
-    "README.md": "cde8bae4bafe16f75d496d41199168b5fcf22ca5eb64315f53fd3338fee3c829",
+    "README.md": "919411fb62b43a61489d723e8afcc58592c49cb4783d5516bfc97926c7b7d8be",
     "reports/broad-rules.md": "a654c7c5a145148aa817fd88e40c584e247e57bdfdca7da3fcf228440f9e6035"
   },
   "engine": "9feac1bb2da74cc90b5d702b80962993e21b86b3f565ceb8ac4d95579cc5f30e",
-  "generation": "3a8ddd9a9c00b53dc70dbd5fe11242c801be8e85d7f0509c02e55a37f79c1ea3",
+  "generation": "2e5aba7edfea87bd3a1f8489bcdf4c9d608d8a25d285958b0a8c62e725e5dbdb",
   "generator": "domainrouter_v2 2.0.0",
   "groups": {
     "sha256": "d5325d990ea2be5ff13bd4113e7f8a4338c599fca67254233bab10cb3aa2b69e"
@@ -1033,7 +1033,7 @@
       "3f0588e46e5788a3": "3a88c4da6b373f498236f658f62ce694c89dab19b3b5e8b53d4be99c6edba9c4",
       "3f9efe38c6932d85": "93ffcadcc8fd3ab012f8b6f2d57e70443ca8ed2f619ba178175e85c21eae4734",
       "3ffe475e11ce3b02": "dcfe2498face7fe73bf36945e69f6f13dd7501b564df7aab8797980d31b3b5b5",
-      "4523ab808e700920": "5933478592713f505849b326a0fc69b060d88bcb7ad5f0bbf8c401857fd1af96",
+      "4523ab808e700920": "2643d9be5fd8879bb8d1d6bc9cb10b3ee72bf567abdeb216b5c0683e8877d055",
       "463dcf0e8d0bdc0f": "23664e623e615ff67bb35fc2edca189c34bd371c67aa87d5afefc1c763cff163",
       "464c77502871830a": "8f8789395b55fbbc9d16d66e588f8d6acb9d5b761f4a9cc5f3901e49a6503ff3",
       "4702a22012077b6e": "7a995a3092d36486cd5e34f4a34842cceb0cbf5fdf4972255f9a9277f87a487a",
@@ -1043,10 +1043,10 @@
       "4ade71e90a28c580": "1439b798167ff8db69fbe63be1be21a861f437399e829d16de9cf8428a39190e",
       "4b40d5e7e5100aed": "f387e3cd6acac7c0746d92d015a3ace108621229f4baf49a052c23b1437bb177",
       "4ca06a8d9fc5525f": "7a680e0c1d5fc1902915a2a020a3d5d255d6cb3329f37efd7552c3ae6a141f63",
-      "4d4a906da5693139": "f123c1a7be2384d490b11d07c0a248b1ebb5bf6f700d191ac36116f94b0356ce",
+      "4d4a906da5693139": "876f8187de0cb73e9ae9ffb710befaebfd4e76efda6b148998cc47bf92cf005d",
       "4d7e6dda0407aefc": "8e9b1274f3f92ac1f1da78e5c61fff2c4bb91065b9f96548fb40dfd5b0789108",
       "4d8f9eac3c2b44b4": "38ef6215ebf6cf6caf7449f9e45c99b2acd758472913b85d47de5c05b4f76308",
-      "4dbf77a2da17ed04": "16e9057aae72ca837070bea1bf302484aaf4ab1de5f353590a0dd015d7b6192a",
+      "4dbf77a2da17ed04": "fc2a99d6562365e5fc19bbc73d2326b2ed9e6533e335cee5ad7970898861ee6f",
       "4fab523dea5d3ee4": "2dd14e5f987c24db37114d13de930e976fa2f864028dec5adff768b78b61b4a3",
       "5025f4667e1d962f": "708809f5d4364f0d5f2bbd813eea8061295bcefece145ce8a4cd2bab70a645f6",
       "5178625e0840c548": "113f065eab71ee3757d421e922811d7524e89f01b9b504e68f74cec160cba5e7",
@@ -1171,7 +1171,7 @@
       "f4da0136c14623d9": "714c21ef617d496bbb6b8e703226226690824173b90aec02ab2eab8bd471a629",
       "f56fdcb20e68d4f3": "d55830f987df2ad879ea4f4ba0e7a9759682c667e35697bd497cb702a07dafbf",
       "f57cfe0afb0794e9": "31d4613b40f237f91dd31e2304645e941b37dad8d89cb5effd7b6a7f69f47500",
-      "f960d4f9ac71e7be": "1228ed444f14075fdbfec4f930a0472a9f814bcd1adcf0d8b853190b87a67369",
+      "f960d4f9ac71e7be": "421c00b711fecfb1f4b9c93ae300c03f0cf5b7038c46cbf486e0cb4df930d041",
       "fb602fa1f905165c": "f25e60df602a47d9d8271dfa008d4102250c3c1a61b62c309679ae86ae68f264",
       "fc179e1d6331d819": "c38071db1b489e18648fa9d4201b31ad59d6d7e3ef8b698abfd2dfb43acbb727",
       "fe478933d63b4ceb": "58c1b44413a3daee0dfe3418f74f0cf0bc3c3303f010503e3104b6d3af747fe1",

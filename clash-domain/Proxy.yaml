@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-04 05:18:58 (UTC+8)
+# UPDATED: 2026-12-04 18:54:37 (UTC+8)
 # TYPE: domain
-# TOTAL: 29919
+# TOTAL: 29922
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -18374,6 +18374,7 @@ payload:
   - '+.paywb.com'            # B C
   - '+.paywb.ru'             # B C
   - '+.payypal.com'          # B C
+  - '+.payzonaecom.com'      # B
   - '+.pbabes.com'           # B C
   - '+.pbjar1205.pro'        # B C
   - '+.pbs.org'              # A B C
@@ -24411,6 +24412,7 @@ payload:
   - '+.viber.co'             # B C
   - '+.viber.com'            # A B C
   - '+.viber.me'             # B C
+  - '+.vibes.ai'             # B
   - '+.vica.info'            # A C
   - '+.victimsofcommunism.org'  # A B C
   - '+.vid.me'               # B C
@@ -26591,6 +26593,7 @@ payload:
   - '+.yb-payment.ru'        # B
   - '+.yccdn.ru'             # B C
   - '+.yclients.com'         # B C
+  - '+.yclients.ru'          # B
   - '+.ycombinator.com'      # A B C
   - '+.ydb.tech'             # B C
   - '+.ydy.com'              # A C

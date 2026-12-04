@@ -1,11 +1,11 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-29 14:51:07 (UTC+8)
+# UPDATED: 2026-12-04 18:54:37 (UTC+8)
 # TYPE: ipcidr
-# TOTAL: 164
+# TOTAL: 166
 # IP-CIDR: 119
-# IP-CIDR6: 45
+# IP-CIDR6: 47
 # SOURCE A: blackmatrix7 · Facebook/Facebook.list
 # SOURCE B: MetaCubeX · geoip/facebook.yaml
 # SOURCE C: blackmatrix7 · Twitter/Twitter.list
@@ -138,18 +138,18 @@ payload:
   - '2620:10d:c090::/44'   # B
   - '2a03:2880::/32'       # B
   - '2a03:2887:ff00::/48'  # B
-  - '2a03:2887:ff03::/48'  # B
-  - '2a03:2887:ff05::/48'  # B
-  - '2a03:2887:ff06::/47'  # B
+  - '2a03:2887:ff04::/46'  # B
   - '2a03:2887:ff09::/48'  # B
   - '2a03:2887:ff0a::/48'  # B
   - '2a03:2887:ff1b::/48'  # B
+  - '2a03:2887:ff1d::/48'  # B
   - '2a03:2887:ff1e::/48'  # B
   - '2a03:2887:ff20::/48'  # B
   - '2a03:2887:ff22::/47'  # B
   - '2a03:2887:ff27::/48'  # B
   - '2a03:2887:ff28::/46'  # B
   - '2a03:2887:ff2e::/47'  # B
+  - '2a03:2887:ff30::/48'  # B
   - '2a03:2887:ff33::/48'  # B
   - '2a03:2887:ff37::/48'  # B
   - '2a03:2887:ff38::/46'  # B
@@ -159,7 +159,9 @@ payload:
   - '2a03:2887:ff48::/46'  # B
   - '2a03:2887:ff4d::/48'  # B
   - '2a03:2887:ff4e::/47'  # B
-  - '2a03:2887:ff50::/45'  # B
+  - '2a03:2887:ff51::/48'  # B
+  - '2a03:2887:ff52::/47'  # B
+  - '2a03:2887:ff54::/46'  # B
   - '2a03:2887:ff58::/47'  # B
   - '2a03:2887:ff5a::/48'  # B
   - '2a03:2887:ff5f::/48'  # B
