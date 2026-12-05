@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-04 18:54:37 (UTC+8)
+# UPDATED: 2026-12-05 11:17:19 (UTC+8)
 # TYPE: domain
-# TOTAL: 29922
+# TOTAL: 29925
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -19609,6 +19609,7 @@ payload:
   - '+.qctconnect.com'       # B C
   - '+.qdiehzz7.me'          # B C
   - '+.qdmomentum.com'       # C
+  - '+.qgcmz.com'            # B
   - '+.qhigh.com'            # A C
   - '+.qi-gong.me'           # A B C
   - '+.qianbai.tw'           # A B C
@@ -25042,6 +25043,7 @@ payload:
   - '+.waccas.com'           # B C
   - '+.waffle1999.com'       # A B C
   - '+.wahas.com'            # A C
+  - '+.waifulabs.com'        # B
   - '+.waigaobu.com'         # A C
   - '+.waikeung.org'         # A C
   - '+.wailaike.net'         # A C
@@ -26084,6 +26086,7 @@ payload:
   - '+.xn--ruq8a011kt6y.xn--hxt814e'  # B C
   - '+.xn--sgt856gbjl.cc'    # B
   - '+.xn--sjqr38j.com'      # B C
+  - '+.xn--tiq30f9x7a5ym3tz.com'  # B
   - '+.xn--tkry91n.com'      # B C
   - '+.xn--u2u927b.com'      # A B C
   - '+.xn--ubt498knmf.com'   # B C
