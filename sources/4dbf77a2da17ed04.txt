@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27250, "fetched_at": "2026-12-04T10:53:33+00:00", "format": "auto", "invalid": 0, "raw_sha256": "cb9b75897fe7073523fb4bacd39675127791e5b7f1b892196c32e44805d72066", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27253, "fetched_at": "2026-12-05T03:16:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "fc527516a3411ac6ef2371b87918271ded2ed4c47dee90bd9b522800697ef027", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -19133,6 +19133,7 @@ d +.qcmod.xyz
 d +.qcomgeo2.com
 d +.qctconnect.com
 d +.qdiehzz7.me
+d +.qgcmz.com
 d +.qgirl.com.tw
 d +.qi-gong.me
 d +.qianbai.tw
@@ -24331,6 +24332,7 @@ d +.waa.tw
 d +.waccas.com
 d +.wadax.ne.jp
 d +.waffle1999.com
+d +.waifulabs.com
 d +.waildberies.ru
 d +.wainao.me
 d +.waisongcha.com
@@ -25310,6 +25312,7 @@ d +.xn--r8jwklh769hk43amcfoyl3z3a.com
 d +.xn--ruq8a011kt6y.xn--hxt814e
 d +.xn--sgt856gbjl.cc
 d +.xn--sjqr38j.com
+d +.xn--tiq30f9x7a5ym3tz.com
 d +.xn--tkry91n.com
 d +.xn--u2u927b.com
 d +.xn--ubt498knmf.com
