@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 223, "fetched_at": "2026-12-03T21:17:53+00:00", "format": "auto", "invalid": 0, "raw_sha256": "21e7899b1e4928ff9e29cdd601ae02d98041008e7b47e94527d02f9e6485265d", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 227, "fetched_at": "2026-12-06T02:55:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e64b714c61f622db83902ffc2a06154ca0781657114e38ade40a481ed7d17a14", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.meta.com
 d +.ai.studio
@@ -151,6 +151,7 @@ d +.opal.google.com
 d +.openai.com
 d +.openai.com.cdn.cloudflare.net
 d +.openai.org
+d +.openaimerge.com
 d +.openart.ai
 d +.openclaw.ai
 d +.opencode.ai
@@ -166,6 +167,7 @@ d +.pplx.ai
 d +.proactivebackend-pa.googleapis.com
 d +.qoder.com
 d +.robinfrontend-pa.googleapis.com
+d +.searchgpt.com
 d +.sider.ai
 d +.sora.com
 d +.spicywriter.com
@@ -208,6 +210,8 @@ d http-intake.logs.us5.datadoghq.com
 d notebooklm-pa.googleapis.com
 d notebooklm.googleapis.com
 d o1158394.ingest.us.sentry.io
+d o207216.ingest.sentry.io
+d o207216.ingest.us.sentry.io
 d o33249.ingest.sentry.io
 d o33249.ingest.us.sentry.io
 d openai.qualtrics.com

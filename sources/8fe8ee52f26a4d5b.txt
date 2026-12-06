@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 241, "fetched_at": "2026-11-17T04:17:33+00:00", "format": "auto", "invalid": 0, "raw_sha256": "51a8c0a36002c9dbb2282fe77c77d593b8bb0525f775de67c1f6cb5c8973d375", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 247, "fetched_at": "2026-12-06T02:55:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b98fb88f66603ee98212b93eed5078d442f3a59a84eaf9f7a33ac1649dfabc8e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.yaml", "version": 1}
 d +.1inch.io
 d +.aave.com
 d +.asproex.com
@@ -74,6 +74,9 @@ d +.bybit-global.com
 d +.bybit.biz
 d +.bybit.cloud
 d +.bybit.com
+d +.bybit.eu
+d +.bybit.kz
+d +.bybit.org
 d +.bybitglobal.com
 d +.bycbe.com
 d +.bycsi.com
@@ -115,6 +118,8 @@ d +.ethereum.org
 d +.etherscan.io
 d +.fantom.foundation
 d +.fantom.network
+d +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
+d +.ffe390afd658c19dcbf707e0597b846d.de
 d +.fiat24.com
 d +.flare.network
 d +.fundingrates.xyz
@@ -222,6 +227,7 @@ d +.wisecoin.com
 d +.wiseid.com
 d +.wisekey.com
 d +.wisekey.com.hk
+d +.wsot2022.com
 d +.wynd.network
 d +.wyndlabs.ai
 d +.xhpjc6-cdn-settings.appsflyersdk.com

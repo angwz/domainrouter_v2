@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27253, "fetched_at": "2026-12-05T03:16:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "fc527516a3411ac6ef2371b87918271ded2ed4c47dee90bd9b522800697ef027", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27255, "fetched_at": "2026-12-06T02:55:07+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ed2aa3d614311af9c1f637da8f871df5a61094e35831a4c4341f315dba6f2b08", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -17485,6 +17485,7 @@ d +.opac-project.eu
 d +.open.firstory.me
 d +.openai.com
 d +.openai.org
+d +.openaimerge.com
 d +.openamt.com
 d +.openapiplatform.com
 d +.openapiservice.com
@@ -20187,6 +20188,7 @@ d +.seaporn.org
 d +.search.aol.com
 d +.search.com
 d +.search.xxx
+d +.searchgpt.com
 d +.searchlightpictures.com
 d +.searx.me
 d +.seasidestory.tokyo
