@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-05 11:17:19 (UTC+8)
+# UPDATED: 2026-12-06 10:56:00 (UTC+8)
 # TYPE: domain
-# TOTAL: 29925
+# TOTAL: 29927
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -17843,6 +17843,7 @@ payload:
   - '+.opac-project.eu'      # B C
   - '+.openai.com'           # B  覆盖 +.chat.openai.com A
   - '+.openai.org'           # B C
+  - '+.openaimerge.com'      # B
   - '+.openallweb.com'       # A C
   - '+.openamt.com'          # B C
   - '+.openapiplatform.com'  # B C
@@ -20705,6 +20706,7 @@ payload:
   - '+.seapuff.com'          # A C
   - '+.search.com'           # A B C
   - '+.search.xxx'           # A B C
+  - '+.searchgpt.com'        # B
   - '+.searchlightpictures.com'  # B C
   - '+.searchtruth.com'      # A C
   - '+.searx.me'             # A B C

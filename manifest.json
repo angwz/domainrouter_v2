@@ -215,20 +215,20 @@
       "collections": [
         "AI"
       ],
-      "entries": 1109,
+      "entries": 1111,
       "format": "mrs",
       "path": "clash-domain/AI.mrs",
-      "sha256": "37851c02d006ff95099cedd029cb6146cd3541b28990bd3233945082a646f4bd"
+      "sha256": "2d704783776077bc80c98e7072b803084d359cabdbd5e0d87774aa73259d202b"
     },
     {
       "behavior": "domain",
       "collections": [
         "AI"
       ],
-      "entries": 1109,
+      "entries": 1111,
       "format": "yaml",
       "path": "clash-domain/AI.yaml",
-      "sha256": "e7a93360737c98f1377264d283718067fb4d1ce2e47023400aa6dedff797bc84"
+      "sha256": "509f245b4ab47f32ca5a3b7e59a0ca7a0aa88f83988bd70e7d6a6cdae1bcbed3"
     },
     {
       "behavior": "domain",
@@ -515,40 +515,40 @@
       "collections": [
         "Proxy"
       ],
-      "entries": 29925,
+      "entries": 29927,
       "format": "mrs",
       "path": "clash-domain/Proxy.mrs",
-      "sha256": "44ca09af8c3bc70f7b22f9c1c4fdb7d20de098df5612ca1d18e338664c2b6cfb"
+      "sha256": "85972127b90163ac2dda34c76c37ef22cf80817d0150ff3062e820b607a9fbf5"
     },
     {
       "behavior": "domain",
       "collections": [
         "Proxy"
       ],
-      "entries": 29925,
+      "entries": 29927,
       "format": "yaml",
       "path": "clash-domain/Proxy.yaml",
-      "sha256": "455efc3dd3fb3bfe8d63c483f1f51d2d7e2e3a0681634544a1485f899ac2cc94"
+      "sha256": "7d38c0889ca52484441216f0ba0ed69aba326a03dfc070818c46ce597e7bc3e9"
     },
     {
       "behavior": "domain",
       "collections": [
         "Singapore"
       ],
-      "entries": 388,
+      "entries": 394,
       "format": "mrs",
       "path": "clash-domain/Singapore.mrs",
-      "sha256": "098b9f9fd4eb2e4dafdabebd99963cc0d5839b4295c904ea66f634f74a41c7d3"
+      "sha256": "cf486327955b08f99660454eba7575d0378cedd2e8cb1fc660d48adea6fdb527"
     },
     {
       "behavior": "domain",
       "collections": [
         "Singapore"
       ],
-      "entries": 388,
+      "entries": 394,
       "format": "yaml",
       "path": "clash-domain/Singapore.yaml",
-      "sha256": "f85ff66f3aaf8f24a4e292860822fa38a43be20c7f12b235f73978aa59a9da1c"
+      "sha256": "e4d3229dc264fc239bde902bae31cdd6030c6402c63fcb1c0512552397303722"
     },
     {
       "behavior": "domain",
@@ -952,11 +952,11 @@
     }
   ],
   "documents": {
-    "README.md": "4114a2247753f180d202ff5e306b7bcf7a5f14a1d585e819debb29756f10d417",
+    "README.md": "fee97b67305b3c2ec3394f941e5bbcb2dc1c3a97a82b054d3787636224533eb8",
     "reports/broad-rules.md": "a654c7c5a145148aa817fd88e40c584e247e57bdfdca7da3fcf228440f9e6035"
   },
   "engine": "9feac1bb2da74cc90b5d702b80962993e21b86b3f565ceb8ac4d95579cc5f30e",
-  "generation": "cc9d3a903116c715cf0e1413a9110dadfe5da804314464b4c21884ce47e66163",
+  "generation": "98700b687c5f9f668fd83baf61963c82d6ef04b17466e8191c42793ff1012675",
   "generator": "domainrouter_v2 2.0.0",
   "groups": {
     "sha256": "d5325d990ea2be5ff13bd4113e7f8a4338c599fca67254233bab10cb3aa2b69e"
@@ -968,7 +968,7 @@
       "002e649058dcadcf": "47cbef120375369cc598bde820ca051fa22aadd0c3f6ba0a5ecdcac7012b8895",
       "008b3ec0423aef73": "aeab215b54dbef79fde0cc21a554e10bed27c5e1303b856c5f15e3f893e016f8",
       "01345f694c37249f": "6abdbe3af3f0edbe03288f9b7cd4963361824a2fbf1cd40307d58a395f43da18",
-      "015b9589de9e75ab": "5e12e3faf1fefe6970fb7e3101ace27917a30fc379a1c4ec0cd2927cce30a8dc",
+      "015b9589de9e75ab": "bc783b54d3405ef3ed506a7b217c4498673cc8c5d99dd985a092bb792b8ff4a3",
       "0200aa5ea0bde8f7": "5eaa1c80011359be7b205ee1aae5d62bc66fc056ce68ab4cf513aa086bd26de9",
       "0293607df14456b1": "559ea68db96af2c0e09cb7f2697f642f092f4ef47c11db7b31448db01faedf7b",
       "02aa40e9b4d19aec": "42f2909450021fcbad762faf3a9ff6d1b6ba732c361d0fab2eaf7a26a3491f9e",
@@ -1027,7 +1027,7 @@
       "38be8a9332754ddc": "4c4a8c979519e43dffee50b8bd8471f90c4505782d615c70f114f4c93a50709c",
       "38ceb95814eaf88b": "f4f030d3fbb9275f0f0495a9f07631f70f62b70ef9105500e0e6f3561371faf5",
       "397fee53157b871c": "0d26a0deda6deac028354208cc86c41c8d88ef33f052ead8933ab32d516f1c2d",
-      "3c200bf363adf453": "aa411ff08b79a6ee1e99f505ef20a52cd8de62bc3b90da551958b3e21ea56bd5",
+      "3c200bf363adf453": "64e47816bec9c2cfbb6ed4bdce27f535f1c3e3eca97464a24177fa3df2e161e3",
       "3c9162b86e4a7292": "a48999f2bda07c77536236a5c4084323158e8fcf5f4f082dcdd5fe9c95c6bcfa",
       "3e7e24576198a71e": "8abf400d3a73ad4222dcd9cf7fc2ece85c62a6dd3c344cc19c6f77148fc9f4af",
       "3f0588e46e5788a3": "3a88c4da6b373f498236f658f62ce694c89dab19b3b5e8b53d4be99c6edba9c4",
@@ -1046,7 +1046,7 @@
       "4d4a906da5693139": "876f8187de0cb73e9ae9ffb710befaebfd4e76efda6b148998cc47bf92cf005d",
       "4d7e6dda0407aefc": "8e9b1274f3f92ac1f1da78e5c61fff2c4bb91065b9f96548fb40dfd5b0789108",
       "4d8f9eac3c2b44b4": "38ef6215ebf6cf6caf7449f9e45c99b2acd758472913b85d47de5c05b4f76308",
-      "4dbf77a2da17ed04": "aafb10f14b93c0504d84d2172b46da72da8474ef49d6a8b3b8b47700868c583e",
+      "4dbf77a2da17ed04": "63e2c9d3a24eeac837bdecd6c63578a532cbc9084431ba8beaaa21511ad8a364",
       "4fab523dea5d3ee4": "2dd14e5f987c24db37114d13de930e976fa2f864028dec5adff768b78b61b4a3",
       "5025f4667e1d962f": "708809f5d4364f0d5f2bbd813eea8061295bcefece145ce8a4cd2bab70a645f6",
       "5178625e0840c548": "113f065eab71ee3757d421e922811d7524e89f01b9b504e68f74cec160cba5e7",
@@ -1102,7 +1102,7 @@
       "8e952dab75ec9e53": "15b219069c2d758c35c7c134e6f6b78cd349a900283ad7560f2c1f58c650ad44",
       "8ed41fe930bd3cb3": "0e1927562d286f413803c4d83fc0c6d53ba9b4595ceebeb667de29d78a29132f",
       "8f4e8223969af0bb": "8442dadb89c172a3e3b7a6abd63a6e68841936855777e5bd67934992c61a7f51",
-      "8fe8ee52f26a4d5b": "881e54cc9d5f47b5681a1bda06f4467166c18414097625339bd3f15c5fb4bd4a",
+      "8fe8ee52f26a4d5b": "24ec4c0e7bd6e177d8026c8365407d1efd6c778d2ee1e426ee2f5f0a61efb6c3",
       "934ac3bb32f468ae": "15fde1cf5f118d69a0fbdbe98de6b15155dbc6478698ce321fc84828d1f55465",
       "9497d167676ce0dc": "a6b31f1cead7bcb6d47630537ff8e8588a111e8a2beff5b82a54b1f6fed3bff3",
       "970022d58484531a": "35fcec182c82a2d3cf6a04e5953fccaeaf92dba0d2f971a397683d1b045ce284",
@@ -1128,7 +1128,7 @@
       "c16f97951dedce98": "6474449d5bee0431a831f9e609f215cd9d3f617379b1395464eead2dc0095181",
       "c17451efbdd3c179": "bc31b0e2c3e6d8011b7c914cfd44f22c8984fc7bda33c06586947d50e676f9bb",
       "c2e73eb67fcfba99": "d385f1f8f40955906018868379f896b7aec5d886e4c95ded14c6e789aa5e4616",
-      "c491de0cff46dfae": "aa411ff08b79a6ee1e99f505ef20a52cd8de62bc3b90da551958b3e21ea56bd5",
+      "c491de0cff46dfae": "64e47816bec9c2cfbb6ed4bdce27f535f1c3e3eca97464a24177fa3df2e161e3",
       "c7dfdeb776dbe757": "8edb16918c7e37485ece855982afb58532f8806ff9a1070c8ee3fd8fe645d7cc",
       "caad5b99003d8515": "7bc88714418757b5f1b8c3b136baa34953f4efbe0746b51801634844d44dff88",
       "cb1ac05b7b01b188": "4663d2a3db628a5c34a3b5e0ec54d0f2edad660c9584d1b86a629add3236fd10",

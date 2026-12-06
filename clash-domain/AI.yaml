@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-04 05:18:58 (UTC+8)
+# UPDATED: 2026-12-06 10:56:00 (UTC+8)
 # TYPE: domain
-# TOTAL: 1109
+# TOTAL: 1111
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -727,6 +727,7 @@ payload:
   - '+.opal.google'             # L M R
   - '+.openai.com'              # A K L M T U
   - '+.openai.org'              # L M T
+  - '+.openaimerge.com'         # L M T
   - '+.openart.ai'              # L M N
   - '+.openclaw.ai'             # L M
   - '+.opencode.ai'             # L M N
@@ -924,10 +925,11 @@ payload:
   - '+.rocksdb.net'             # E F
   - '+.rocksdb.org'             # E F
   - '+.s-xoom.com'              # B C
+  - '+.searchgpt.com'           # L M T
   - '+.secure-paypal.info'      # B C
   - '+.securepaypal.info'       # B C
   - '+.segment.io'              # K U
-  - '+.sentry.io'               # A K U  覆盖 o33249.ingest.sentry.io A L M T, o1158394.ingest.us.sentry.io L M O 等 3 条
+  - '+.sentry.io'               # A K U  覆盖 o207216.ingest.sentry.io L M T, o33249.ingest.sentry.io A L M T 等 5 条
   - '+.shopfacebook.com'        # D E F
   - '+.sider.ai'                # L M
   - '+.simility.com'            # B C

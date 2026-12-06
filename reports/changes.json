@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:17:19+00:00",
-  "generation": "cc9d3a903116c715cf0e1413a9110dadfe5da804314464b4c21884ce47e66163",
+  "generated_at": "2026-12-06T02:56:00+00:00",
+  "generation": "98700b687c5f9f668fd83baf61963c82d6ef04b17466e8191c42793ff1012675",
   "changed": true,
   "files": [
     {
@@ -154,8 +154,11 @@
     {
       "path": "clash-domain/AI.yaml",
       "before": 1109,
-      "after": 1109,
-      "added": [],
+      "after": 1111,
+      "added": [
+        "+.openaimerge.com",
+        "+.searchgpt.com"
+      ],
       "removed": []
     },
     {
@@ -258,20 +261,26 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29922,
-      "after": 29925,
+      "before": 29925,
+      "after": 29927,
       "added": [
-        "+.qgcmz.com",
-        "+.waifulabs.com",
-        "+.xn--tiq30f9x7a5ym3tz.com"
+        "+.openaimerge.com",
+        "+.searchgpt.com"
       ],
       "removed": []
     },
     {
       "path": "clash-domain/Singapore.yaml",
       "before": 388,
-      "after": 388,
-      "added": [],
+      "after": 394,
+      "added": [
+        "+.bybit.eu",
+        "+.bybit.kz",
+        "+.bybit.org",
+        "+.ffbbbdc6d3c353211fe2ba39c9f744cd.com",
+        "+.ffe390afd658c19dcbf707e0597b846d.de",
+        "+.wsot2022.com"
+      ],
       "removed": []
     },
     {
@@ -707,7 +716,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 27253,
+      "entries": 27255,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1131,7 +1140,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml",
       "format": "auto",
-      "entries": 223,
+      "entries": 227,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1139,7 +1148,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml",
       "format": "auto",
-      "entries": 223,
+      "entries": 227,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1195,7 +1204,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.yaml",
       "format": "auto",
-      "entries": 24,
+      "entries": 28,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1475,7 +1484,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.yaml",
       "format": "auto",
-      "entries": 241,
+      "entries": 247,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2125,10 +2134,10 @@
     },
     {
       "collections": "AI",
-      "input": 3005,
-      "output": 1287,
-      "duplicates": 1660,
-      "covered": 28,
+      "input": 3017,
+      "output": 1289,
+      "duplicates": 1668,
+      "covered": 30,
       "merged": 47
     },
     {
@@ -2213,8 +2222,8 @@
     },
     {
       "collections": "Singapore",
-      "input": 557,
-      "output": 392,
+      "input": 563,
+      "output": 398,
       "duplicates": 165,
       "covered": 0,
       "merged": 0
@@ -2261,8 +2270,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69518,
-      "output": 30083,
+      "input": 69520,
+      "output": 30085,
       "duplicates": 32792,
       "covered": 6541,
       "merged": 102

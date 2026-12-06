@@ -1,9 +1,9 @@
 # NAME: Singapore
 # GROUP: 🧊 新加坡专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-29 14:51:07 (UTC+8)
+# UPDATED: 2026-12-06 10:56:00 (UTC+8)
 # TYPE: domain
-# TOTAL: 388
+# TOTAL: 394
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/category-cryptocurrency.yaml
 # SOURCE C: blackmatrix7 · Crypto/Crypto.list
@@ -13,389 +13,395 @@
 # SOURCE G: MetaCubeX · geosite/okx.yaml
 # SOURCE H: blackmatrix7 · OKX/OKX.list
 payload:
-  - '+.sg'                # A
-  - '+.1inch.io'          # B C
-  - '+.1ml.com'           # C
-  - '+.aave.com'          # B C
-  - '+.acinq.co'          # C
-  - '+.aex.com'           # C D
-  - '+.aicoin.com'        # C D
-  - '+.aimoon.com'        # C D
-  - '+.appsflayer.com'    # F
-  - '+.apy999.com'        # C
-  - '+.arbitrum.io'       # C
-  - '+.asproex.com'       # B C
-  - '+.asproexapi.com'    # B C
-  - '+.avax.network'      # C
-  - '+.base.org'          # B
-  - '+.bestchange.com'    # B
-  - '+.bestchange.net'    # B
-  - '+.bestchange.ru'     # B
-  - '+.bibox.com'         # C D
-  - '+.binance.cc'        # B D E
-  - '+.binance.charity'   # B E
-  - '+.binance.cloud'     # B D E F
-  - '+.binance.co'        # B E
-  - '+.binance.com'       # B D E F
-  - '+.binance.im'        # D
-  - '+.binance.info'      # B E
-  - '+.binance.me'        # B D E F
-  - '+.binance.net'       # B E
-  - '+.binance.org'       # B E
-  - '+.binance.us'        # B D E
-  - '+.binance.vision'    # B E
-  - '+.binanceapi.com'    # B E
-  - '+.binancecnt.com'    # B E F
+  - '+.sg'                 # A
+  - '+.1inch.io'           # B C
+  - '+.1ml.com'            # C
+  - '+.aave.com'           # B C
+  - '+.acinq.co'           # C
+  - '+.aex.com'            # C D
+  - '+.aicoin.com'         # C D
+  - '+.aimoon.com'         # C D
+  - '+.appsflayer.com'     # F
+  - '+.apy999.com'         # C
+  - '+.arbitrum.io'        # C
+  - '+.asproex.com'        # B C
+  - '+.asproexapi.com'     # B C
+  - '+.avax.network'       # C
+  - '+.base.org'           # B
+  - '+.bestchange.com'     # B
+  - '+.bestchange.net'     # B
+  - '+.bestchange.ru'      # B
+  - '+.bibox.com'          # C D
+  - '+.binance.cc'         # B D E
+  - '+.binance.charity'    # B E
+  - '+.binance.cloud'      # B D E F
+  - '+.binance.co'         # B E
+  - '+.binance.com'        # B D E F
+  - '+.binance.im'         # D
+  - '+.binance.info'       # B E
+  - '+.binance.me'         # B D E F
+  - '+.binance.net'        # B E
+  - '+.binance.org'        # B E
+  - '+.binance.us'         # B D E
+  - '+.binance.vision'     # B E
+  - '+.binanceapi.com'     # B E
+  - '+.binancecnt.com'     # B E F
   - '+.binancefuture.com'  # F
-  - '+.binanceru.net'     # B E
-  - '+.binancezh.be'      # B E
-  - '+.binancezh.biz'     # B E
-  - '+.binancezh.cc'      # B E
-  - '+.binancezh.co'      # B E
-  - '+.binancezh.com'     # B E
-  - '+.binancezh.info'    # B E
-  - '+.binancezh.ink'     # B E
-  - '+.binancezh.kim'     # B E
-  - '+.binancezh.link'    # B E
-  - '+.binancezh.live'    # B E
-  - '+.binancezh.mobi'    # B E
-  - '+.binancezh.net'     # B E
-  - '+.binancezh.pro'     # B E
-  - '+.binancezh.sh'      # B E
-  - '+.binancezh.top'     # B E
-  - '+.bingx.com'         # B
-  - '+.bisq.io'           # B C
-  - '+.bisq.network'      # B C
-  - '+.bitbank.cc'        # B C
-  - '+.bitcoin.it'        # C
-  - '+.bitcoin.org'       # B C
-  - '+.bitcoincore.org'   # B
-  - '+.bitcoinity.org'    # C
+  - '+.binanceru.net'      # B E
+  - '+.binancezh.be'       # B E
+  - '+.binancezh.biz'      # B E
+  - '+.binancezh.cc'       # B E
+  - '+.binancezh.co'       # B E
+  - '+.binancezh.com'      # B E
+  - '+.binancezh.info'     # B E
+  - '+.binancezh.ink'      # B E
+  - '+.binancezh.kim'      # B E
+  - '+.binancezh.link'     # B E
+  - '+.binancezh.live'     # B E
+  - '+.binancezh.mobi'     # B E
+  - '+.binancezh.net'      # B E
+  - '+.binancezh.pro'      # B E
+  - '+.binancezh.sh'       # B E
+  - '+.binancezh.top'      # B E
+  - '+.bingx.com'          # B
+  - '+.bisq.io'            # B C
+  - '+.bisq.network'       # B C
+  - '+.bitbank.cc'         # B C
+  - '+.bitcoin.it'         # C
+  - '+.bitcoin.org'        # B C
+  - '+.bitcoincore.org'    # B
+  - '+.bitcoinity.org'     # C
   - '+.bitcoinmagazine.com'  # C
-  - '+.bitcointalk.org'   # C D
+  - '+.bitcointalk.org'    # C D
   - '+.bitcoinvisuals.com'  # C
-  - '+.bitderiv.com'      # C
-  - '+.bitfinex.com'      # B C D
-  - '+.bitflyer.com'      # B C
-  - '+.bitflyer.jp'       # B C
-  - '+.bitget.com'        # B
-  - '+.bithumb.com'       # C D
-  - '+.bitlayer.org'      # B
-  - '+.bitmex.com'        # B C D
-  - '+.bitquick.co'       # B C
-  - '+.bitsquare.io'      # B C
-  - '+.bitstamp.net'      # B C D
-  - '+.bittrex.com'       # B C D
-  - '+.blast.io'          # B
-  - '+.block.one'         # C
-  - '+.blockchain.com'    # B C
-  - '+.blockchair.com'    # B C
-  - '+.blockchair.net'    # B
-  - '+.blockfrost.io'     # B
-  - '+.bloks.io'          # C
-  - '+.bmwweb.solutions'  # B E
-  - '+.bnappweb.black'    # B E
-  - '+.bnappzh.co'        # C D F
-  - '+.bnappzh.com'       # C D
-  - '+.bnappzh.mobi'      # C
-  - '+.bnbchain.org'      # B E
-  - '+.bnbstatic.com'     # B C D E F
-  - '+.bnbzh.ac'          # F
-  - '+.bntrace.com'       # B C D E F
-  - '+.boba.network'      # C
-  - '+.bsappapi.cc'       # B E
-  - '+.bsappapi.com'      # B E
-  - '+.bscdnweb.com'      # B E
-  - '+.bscscan.com'       # C
-  - '+.btc.com'           # C
-  - '+.byabcde.com'       # B
-  - '+.byapis.com'        # B
-  - '+.byapps.net'        # B
-  - '+.bybdc6.com'        # B
-  - '+.bybit-global.com'  # B
-  - '+.bybit.biz'         # B
-  - '+.bybit.cloud'       # B
-  - '+.bybit.com'         # B C D
-  - '+.bybitglobal.com'   # B
-  - '+.bycbe.com'         # B
-  - '+.bycsi.com'         # B
-  - '+.byd3c3.com'        # B
-  - '+.bymj.io'           # B
-  - '+.bytetree.com'      # C
-  - '+.bytick.com'        # B
-  - '+.cbeci.org'         # C
-  - '+.cex.io'            # B C
-  - '+.chainalysis.com'   # C
-  - '+.chainbroker.io'    # C
-  - '+.chainid.network'   # B
-  - '+.chippay.com'       # C
+  - '+.bitderiv.com'       # C
+  - '+.bitfinex.com'       # B C D
+  - '+.bitflyer.com'       # B C
+  - '+.bitflyer.jp'        # B C
+  - '+.bitget.com'         # B
+  - '+.bithumb.com'        # C D
+  - '+.bitlayer.org'       # B
+  - '+.bitmex.com'         # B C D
+  - '+.bitquick.co'        # B C
+  - '+.bitsquare.io'       # B C
+  - '+.bitstamp.net'       # B C D
+  - '+.bittrex.com'        # B C D
+  - '+.blast.io'           # B
+  - '+.block.one'          # C
+  - '+.blockchain.com'     # B C
+  - '+.blockchair.com'     # B C
+  - '+.blockchair.net'     # B
+  - '+.blockfrost.io'      # B
+  - '+.bloks.io'           # C
+  - '+.bmwweb.solutions'   # B E
+  - '+.bnappweb.black'     # B E
+  - '+.bnappzh.co'         # C D F
+  - '+.bnappzh.com'        # C D
+  - '+.bnappzh.mobi'       # C
+  - '+.bnbchain.org'       # B E
+  - '+.bnbstatic.com'      # B C D E F
+  - '+.bnbzh.ac'           # F
+  - '+.bntrace.com'        # B C D E F
+  - '+.boba.network'       # C
+  - '+.bsappapi.cc'        # B E
+  - '+.bsappapi.com'       # B E
+  - '+.bscdnweb.com'       # B E
+  - '+.bscscan.com'        # C
+  - '+.btc.com'            # C
+  - '+.byabcde.com'        # B
+  - '+.byapis.com'         # B
+  - '+.byapps.net'         # B
+  - '+.bybdc6.com'         # B
+  - '+.bybit-global.com'   # B
+  - '+.bybit.biz'          # B
+  - '+.bybit.cloud'        # B
+  - '+.bybit.com'          # B C D
+  - '+.bybit.eu'           # B
+  - '+.bybit.kz'           # B
+  - '+.bybit.org'          # B
+  - '+.bybitglobal.com'    # B
+  - '+.bycbe.com'          # B
+  - '+.bycsi.com'          # B
+  - '+.byd3c3.com'         # B
+  - '+.bymj.io'            # B
+  - '+.bytetree.com'       # C
+  - '+.bytick.com'         # B
+  - '+.cbeci.org'          # C
+  - '+.cex.io'             # B C
+  - '+.chainalysis.com'    # C
+  - '+.chainbroker.io'     # C
+  - '+.chainid.network'    # B
+  - '+.chippay.com'        # C
   - '+.clearpool.finance'  # B
-  - '+.coin.dance'        # C
-  - '+.coinalyze.net'     # B
-  - '+.coinbase.com'      # B C D
-  - '+.coincheck.com'     # C D
-  - '+.coincheckup.com'   # C
-  - '+.coincodex.com'     # C
-  - '+.coindesk.com'      # B
-  - '+.coingate.com'      # B
-  - '+.coingecko.com'     # B C D
-  - '+.coinglass.com'     # B
-  - '+.coinmap.org'       # B
+  - '+.coin.dance'         # C
+  - '+.coinalyze.net'      # B
+  - '+.coinbase.com'       # B C D
+  - '+.coincheck.com'      # C D
+  - '+.coincheckup.com'    # C
+  - '+.coincodex.com'      # C
+  - '+.coindesk.com'       # B
+  - '+.coingate.com'       # B
+  - '+.coingecko.com'      # B C D
+  - '+.coinglass.com'      # B
+  - '+.coinmap.org'        # B
   - '+.coinmarketcap.com'  # B C D
-  - '+.coinmetrics.io'    # C
-  - '+.coinonecore.com'   # B C
-  - '+.coinonecorp.com'   # B C
-  - '+.coinowo.com'       # C
-  - '+.cointrendz.com'    # C
-  - '+.compound.finance'  # C
-  - '+.coredao.org'       # B
-  - '+.crunchbase.com'    # C
-  - '+.crypto.com'        # B
-  - '+.crypto51.app'      # C
-  - '+.cryptoart.io'      # C
+  - '+.coinmetrics.io'     # C
+  - '+.coinonecore.com'    # B C
+  - '+.coinonecorp.com'    # B C
+  - '+.coinowo.com'        # C
+  - '+.cointrendz.com'     # C
+  - '+.compound.finance'   # C
+  - '+.coredao.org'        # B
+  - '+.crunchbase.com'     # C
+  - '+.crypto.com'         # B
+  - '+.crypto51.app'       # C
+  - '+.cryptoart.io'       # C
   - '+.cryptocompare.com'  # B C
-  - '+.cryptofees.info'   # C
-  - '+.cryptoid.info'     # B
-  - '+.cryptomus.com'     # B
-  - '+.cryptoquant.com'   # C
-  - '+.cryptorank.io'     # C
-  - '+.cryptoslam.io'     # C
-  - '+.curve.fi'          # B
-  - '+.cyberx.com'        # B
-  - '+.dapp.review'       # C
-  - '+.dappradar.com'     # C
-  - '+.dcabtc.com'        # C
-  - '+.debank.com'        # B C D
-  - '+.debot.ai'          # B
-  - '+.defieye.io'        # C
-  - '+.defillama.com'     # C
-  - '+.defipulse.com'     # C
-  - '+.defirate.com'      # C
-  - '+.delets.cash'       # B
-  - '+.delets.online'     # B
-  - '+.deribit.com'       # B
-  - '+.devcon.org'        # B C
-  - '+.dextools.io'       # C
-  - '+.digiconomist.net'  # C
-  - '+.dogecoin.com'      # B C
-  - '+.dovemetrics.com'   # C
-  - '+.dropsearn.com'     # C
-  - '+.drpc.org'          # B
+  - '+.cryptofees.info'    # C
+  - '+.cryptoid.info'      # B
+  - '+.cryptomus.com'      # B
+  - '+.cryptoquant.com'    # C
+  - '+.cryptorank.io'      # C
+  - '+.cryptoslam.io'      # C
+  - '+.curve.fi'           # B
+  - '+.cyberx.com'         # B
+  - '+.dapp.review'        # C
+  - '+.dappradar.com'      # C
+  - '+.dcabtc.com'         # C
+  - '+.debank.com'         # B C D
+  - '+.debot.ai'           # B
+  - '+.defieye.io'         # C
+  - '+.defillama.com'      # C
+  - '+.defipulse.com'      # C
+  - '+.defirate.com'       # C
+  - '+.delets.cash'        # B
+  - '+.delets.online'      # B
+  - '+.deribit.com'        # B
+  - '+.devcon.org'         # B C
+  - '+.dextools.io'        # C
+  - '+.digiconomist.net'   # C
+  - '+.dogecoin.com'       # B C
+  - '+.dovemetrics.com'    # C
+  - '+.dropsearn.com'      # C
+  - '+.drpc.org'           # B
   - '+.duneanalytics.com'  # C
-  - '+.dydx.exchange'     # B C
-  - '+.earni.fi'          # C
-  - '+.eos.io'            # C
-  - '+.eosflare.io'       # C
-  - '+.eospark.com'       # C
-  - '+.eostracker.io'     # C
+  - '+.dydx.exchange'      # B C
+  - '+.earni.fi'           # C
+  - '+.eos.io'             # C
+  - '+.eosflare.io'        # C
+  - '+.eospark.com'        # C
+  - '+.eostracker.io'      # C
   - '+.ethereum-magicians.org'  # C
-  - '+.ethereum.cn'       # C
+  - '+.ethereum.cn'        # C
   - '+.ethereum.foundation'  # B C
-  - '+.ethereum.org'      # B C
-  - '+.ethermine.org'     # C
-  - '+.ethernodes.org'    # C
-  - '+.etherscan.com'     # C
-  - '+.etherscan.io'      # B C D
-  - '+.ethfans.org'       # C
+  - '+.ethereum.org'       # B C
+  - '+.ethermine.org'      # C
+  - '+.ethernodes.org'     # C
+  - '+.etherscan.com'      # C
+  - '+.etherscan.io'       # B C D
+  - '+.ethfans.org'        # C
   - '+.ethgasstation.info'  # C
-  - '+.ewapool.net'       # C
-  - '+.f2pool.com'        # C
+  - '+.ewapool.net'        # C
+  - '+.f2pool.com'         # C
   - '+.fantom.foundation'  # B
-  - '+.fantom.network'    # B
-  - '+.fiat24.com'        # B
-  - '+.filecoin.io'       # C
-  - '+.flare.network'     # B
-  - '+.flashbots.net'     # C
-  - '+.fragment.com'      # C
-  - '+.ftx.com'           # C D
-  - '+.fundingrates.xyz'  # B
-  - '+.gate.ac'           # C
-  - '+.gate.com'          # B
-  - '+.gate.io'           # B C D
-  - '+.gate.tv'           # B
-  - '+.gateapi.io'        # B
-  - '+.gatedata.org'      # B
-  - '+.gateimg.com'       # B
-  - '+.gateio.live'       # B
-  - '+.gateio.services'   # B
-  - '+.gemini.com'        # B C D
-  - '+.glassnode.com'     # C
-  - '+.gmgn.ai'           # B
-  - '+.guardarian.com'    # B
-  - '+.hashflow.com'      # B
-  - '+.hbabit.com'        # B C
-  - '+.hbfile.net'        # B C
-  - '+.heco-scan.com'     # C
-  - '+.hecochain.com'     # C
-  - '+.hecoview.com'      # C
-  - '+.htx.com'           # B
-  - '+.huobi.com'         # B D
-  - '+.huobi.me'          # B
-  - '+.huobi.pro'         # B
-  - '+.huobi.sc'          # B
-  - '+.huobiasia.vip'     # B
-  - '+.huobigroup.com'    # B
-  - '+.huobitoken.com'    # B
-  - '+.hyperliquid.xyz'   # B
-  - '+.icodrops.com'      # C
-  - '+.infura.io'         # B
-  - '+.intotheblock.com'  # C
-  - '+.invity.io'         # B
-  - '+.ipfs.io'           # C
-  - '+.isafepal.com'      # B
-  - '+.jaxx.io'           # C
-  - '+.krak.app'          # A
-  - '+.kraken.com'        # B C D
-  - '+.kraken.onl'        # B
-  - '+.kucoin.com'        # B C D
-  - '+.kucoin.plus'       # B
-  - '+.kurs.expert'       # B
-  - '+.lighter.exchange'  # B
-  - '+.lighter.xyz'       # B
+  - '+.fantom.network'     # B
+  - '+.ffbbbdc6d3c353211fe2ba39c9f744cd.com'  # B
+  - '+.ffe390afd658c19dcbf707e0597b846d.de'  # B
+  - '+.fiat24.com'         # B
+  - '+.filecoin.io'        # C
+  - '+.flare.network'      # B
+  - '+.flashbots.net'      # C
+  - '+.fragment.com'       # C
+  - '+.ftx.com'            # C D
+  - '+.fundingrates.xyz'   # B
+  - '+.gate.ac'            # C
+  - '+.gate.com'           # B
+  - '+.gate.io'            # B C D
+  - '+.gate.tv'            # B
+  - '+.gateapi.io'         # B
+  - '+.gatedata.org'       # B
+  - '+.gateimg.com'        # B
+  - '+.gateio.live'        # B
+  - '+.gateio.services'    # B
+  - '+.gemini.com'         # B C D
+  - '+.glassnode.com'      # C
+  - '+.gmgn.ai'            # B
+  - '+.guardarian.com'     # B
+  - '+.hashflow.com'       # B
+  - '+.hbabit.com'         # B C
+  - '+.hbfile.net'         # B C
+  - '+.heco-scan.com'      # C
+  - '+.hecochain.com'      # C
+  - '+.hecoview.com'       # C
+  - '+.htx.com'            # B
+  - '+.huobi.com'          # B D
+  - '+.huobi.me'           # B
+  - '+.huobi.pro'          # B
+  - '+.huobi.sc'           # B
+  - '+.huobiasia.vip'      # B
+  - '+.huobigroup.com'     # B
+  - '+.huobitoken.com'     # B
+  - '+.hyperliquid.xyz'    # B
+  - '+.icodrops.com'       # C
+  - '+.infura.io'          # B
+  - '+.intotheblock.com'   # C
+  - '+.invity.io'          # B
+  - '+.ipfs.io'            # C
+  - '+.isafepal.com'       # B
+  - '+.jaxx.io'            # C
+  - '+.krak.app'           # A
+  - '+.kraken.com'         # B C D
+  - '+.kraken.onl'         # B
+  - '+.kucoin.com'         # B C D
+  - '+.kucoin.plus'        # B
+  - '+.kurs.expert'        # B
+  - '+.lighter.exchange'   # B
+  - '+.lighter.xyz'        # B
   - '+.lightning.community'  # C
   - '+.lightning.engineering'  # C
-  - '+.liquid.com'        # C D
-  - '+.litecoin.org'      # B
-  - '+.loanscan.io'       # C
+  - '+.liquid.com'         # C D
+  - '+.litecoin.org'       # B
+  - '+.loanscan.io'        # C
   - '+.localbitcoins.com'  # B C
   - '+.localbitcoinschain.com'  # B C
-  - '+.makerdao.com'      # C
-  - '+.makersplace.com'   # C
-  - '+.maple.finance'     # B
+  - '+.makerdao.com'       # C
+  - '+.makersplace.com'    # C
+  - '+.maple.finance'      # B
   - '+.masternodes.online'  # C
-  - '+.mdex.co'           # C
-  - '+.mdex.com'          # C
-  - '+.mdex.me'           # C
-  - '+.mdex.one'          # C
-  - '+.megaeth.com'       # B
-  - '+.merkl.xyz'         # B
-  - '+.metalpha.finance'  # B
-  - '+.metamask.io'       # B
-  - '+.mexc.co'           # B
-  - '+.mexc.com'          # B C
-  - '+.mexcsensors.com'   # B
+  - '+.mdex.co'            # C
+  - '+.mdex.com'           # C
+  - '+.mdex.me'            # C
+  - '+.mdex.one'           # C
+  - '+.megaeth.com'        # B
+  - '+.merkl.xyz'          # B
+  - '+.metalpha.finance'   # B
+  - '+.metamask.io'        # B
+  - '+.mexc.co'            # B
+  - '+.mexc.com'           # B C
+  - '+.mexcsensors.com'    # B
   - '+.myetherwallet.com'  # C
-  - '+.mytokenapi.com'    # B
-  - '+.nansen.ai'         # C
-  - '+.nexo.com'          # B
-  - '+.nexo.io'           # B
-  - '+.nftcalendar.io'    # C
-  - '+.nftgo.io'          # C
-  - '+.nftscan.com'       # C
-  - '+.nftstatic.com'     # B E
-  - '+.nodereal.io'       # B
-  - '+.nonfungible.com'   # C
-  - '+.nyctale.io'        # C
-  - '+.oasis.io'          # B
-  - '+.okex.com'          # B C D G H
-  - '+.oklink.com'        # B C G H
-  - '+.okx-dns.com'       # B G
-  - '+.okx-dns1.com'      # B G
-  - '+.okx-dns2.com'      # B G
-  - '+.okx.ac'            # B G
-  - '+.okx.cab'           # B G
-  - '+.okx.com'           # B D G H
-  - '+.onekey-asset.com'  # B
-  - '+.onekey.so'         # B
-  - '+.onekeycn.com'      # B
-  - '+.onemoment.cc'      # B
-  - '+.onfinality.io'     # B
-  - '+.opensea.io'        # B C
-  - '+.optimism.io'       # C
-  - '+.osl.com'           # B
-  - '+.pancakeswap.com'   # C
+  - '+.mytokenapi.com'     # B
+  - '+.nansen.ai'          # C
+  - '+.nexo.com'           # B
+  - '+.nexo.io'            # B
+  - '+.nftcalendar.io'     # C
+  - '+.nftgo.io'           # C
+  - '+.nftscan.com'        # C
+  - '+.nftstatic.com'      # B E
+  - '+.nodereal.io'        # B
+  - '+.nonfungible.com'    # C
+  - '+.nyctale.io'         # C
+  - '+.oasis.io'           # B
+  - '+.okex.com'           # B C D G H
+  - '+.oklink.com'         # B C G H
+  - '+.okx-dns.com'        # B G
+  - '+.okx-dns1.com'       # B G
+  - '+.okx-dns2.com'       # B G
+  - '+.okx.ac'             # B G
+  - '+.okx.cab'            # B G
+  - '+.okx.com'            # B D G H
+  - '+.onekey-asset.com'   # B
+  - '+.onekey.so'          # B
+  - '+.onekeycn.com'       # B
+  - '+.onemoment.cc'       # B
+  - '+.onfinality.io'      # B
+  - '+.opensea.io'         # B C
+  - '+.optimism.io'        # C
+  - '+.osl.com'            # B
+  - '+.pancakeswap.com'    # C
   - '+.pancakeswap.finance'  # C D
-  - '+.parity.io'         # C
-  - '+.paxful.com'        # B C
-  - '+.payget.pro'        # B
-  - '+.phantom.app'       # C
-  - '+.platov.co'         # B
-  - '+.poloniex.com'      # C D
-  - '+.poly.network'      # C
-  - '+.polymarket.com'    # B
-  - '+.poolin.com'        # C
-  - '+.ramon.cash'        # B
-  - '+.ramon.money'       # B
-  - '+.raydium.io'        # C
-  - '+.redotpay.com'      # B
-  - '+.ripple.com'        # B
-  - '+.rsk.co'            # B
-  - '+.saasexch.cc'       # B E F
-  - '+.saasexch.co'       # B E
-  - '+.saasexch.com'      # B E F
-  - '+.saasexch.info'     # B E
-  - '+.saasexch.io'       # B E
-  - '+.safepal.com'       # B
-  - '+.satoshilabs.com'   # B
-  - '+.solana.com'        # C
-  - '+.solidifi.app'      # B
+  - '+.parity.io'          # C
+  - '+.paxful.com'         # B C
+  - '+.payget.pro'         # B
+  - '+.phantom.app'        # C
+  - '+.platov.co'          # B
+  - '+.poloniex.com'       # C D
+  - '+.poly.network'       # C
+  - '+.polymarket.com'     # B
+  - '+.poolin.com'         # C
+  - '+.ramon.cash'         # B
+  - '+.ramon.money'        # B
+  - '+.raydium.io'         # C
+  - '+.redotpay.com'       # B
+  - '+.ripple.com'         # B
+  - '+.rsk.co'             # B
+  - '+.saasexch.cc'        # B E F
+  - '+.saasexch.co'        # B E
+  - '+.saasexch.com'       # B E F
+  - '+.saasexch.info'      # B E
+  - '+.saasexch.io'        # B E
+  - '+.safepal.com'        # B
+  - '+.satoshilabs.com'    # B
+  - '+.solana.com'         # C
+  - '+.solidifi.app'       # B
   - '+.stateofthedapps.com'  # C
-  - '+.stealthex.io'      # B
-  - '+.straitsx.com'      # B
-  - '+.sunswap.com'       # C
-  - '+.sushi.com'         # C D
-  - '+.synthetix.io'      # C
-  - '+.taiko.xyz'         # B
-  - '+.tether.to'         # C
-  - '+.theblock.co'       # B
-  - '+.thegraph.com'      # C
-  - '+.thetie.io'         # C
-  - '+.thirdweb.com'      # B
-  - '+.token.im'          # C
-  - '+.tokenpocket.pro'   # C
+  - '+.stealthex.io'       # B
+  - '+.straitsx.com'       # B
+  - '+.sunswap.com'        # C
+  - '+.sushi.com'          # C D
+  - '+.synthetix.io'       # C
+  - '+.taiko.xyz'          # B
+  - '+.tether.to'          # C
+  - '+.theblock.co'        # B
+  - '+.thegraph.com'       # C
+  - '+.thetie.io'          # C
+  - '+.thirdweb.com'       # B
+  - '+.token.im'           # C
+  - '+.tokenpocket.pro'    # C
   - '+.tokenterminal.com'  # C
-  - '+.tokenview.com'     # C
-  - '+.tradeblock.com'    # C
-  - '+.traderjoexyz.com'  # C
-  - '+.tradingview.com'   # C
-  - '+.trezor.io'         # B
-  - '+.tronlink.org'      # C
-  - '+.tronscan.org'      # C
-  - '+.truefi.io'         # B
-  - '+.trustwallet.com'   # B
+  - '+.tokenview.com'      # C
+  - '+.tradeblock.com'     # C
+  - '+.traderjoexyz.com'   # C
+  - '+.tradingview.com'    # C
+  - '+.trezor.io'          # B
+  - '+.tronlink.org'       # C
+  - '+.tronscan.org'       # C
+  - '+.truefi.io'          # B
+  - '+.trustwallet.com'    # B
   - '+.trustwalletapp.com'  # C
-  - '+.unisat.io'         # B C
-  - '+.uniswap.org'       # B C D
-  - '+.vfat.tools'        # C
-  - '+.viewbase.com'      # C
-  - '+.vitalik.ca'        # C
+  - '+.unisat.io'          # B C
+  - '+.uniswap.org'        # B C D
+  - '+.vfat.tools'         # C
+  - '+.viewbase.com'       # C
+  - '+.vitalik.ca'         # C
   - '+.walletconnect.com'  # B
   - '+.walletconnect.org'  # B
-  - '+.watchtheburn.com'  # C
-  - '+.wbtc.network'      # C
-  - '+.web3modal.org'     # B
-  - '+.wintermute.com'    # B
-  - '+.wisecoin.com'      # B
-  - '+.wiseid.com'        # B
-  - '+.wisekey.com'       # B
-  - '+.wynd.network'      # B
-  - '+.wyndlabs.ai'       # B
-  - '+.xlayer.tech'       # B G
-  - '+.zapper.fi'         # B
-  - '+.zb.app'            # B C
-  - '+.zb.com'            # B C D
-  - '+.zb.io'             # B C
-  - '+.zb.live'           # B C
-  - '+.zkscan.io'         # C
-  - '+.zksync.io'         # C
+  - '+.watchtheburn.com'   # C
+  - '+.wbtc.network'       # C
+  - '+.web3modal.org'      # B
+  - '+.wintermute.com'     # B
+  - '+.wisecoin.com'       # B
+  - '+.wiseid.com'         # B
+  - '+.wisekey.com'        # B
+  - '+.wsot2022.com'       # B
+  - '+.wynd.network'       # B
+  - '+.wyndlabs.ai'        # B
+  - '+.xlayer.tech'        # B G
+  - '+.zapper.fi'          # B
+  - '+.zb.app'             # B C
+  - '+.zb.com'             # B C D
+  - '+.zb.io'              # B C
+  - '+.zb.live'            # B C
+  - '+.zkscan.io'          # C
+  - '+.zksync.io'          # C
   - '+.bitnodes.earn.com'  # C
-  - '+.bsc.getblock.io'   # C
-  - '+.btcbox.co.jp'      # B C
-  - '+.coinone.co.kr'     # B C D
-  - '+.docs.lotu.sh'      # C
+  - '+.bsc.getblock.io'    # C
+  - '+.btcbox.co.jp'       # B C
+  - '+.coinone.co.kr'      # B C D
+  - '+.docs.lotu.sh'       # C
   - '+.ethereum.stackexchange.com'  # C
-  - '+.korbit.co.kr'      # C D
+  - '+.korbit.co.kr'       # C D
   - '+.pod-15-sunco-ws.zendesk.com'  # B
   - '+.redotpay.zendesk.com'  # B
-  - '+.wisekey.com.hk'    # B
+  - '+.wisekey.com.hk'     # B
   - '+.xhpjc6-cdn-settings.appsflyersdk.com'  # B
   - '+.zklighter.elliot.ai'  # B
   - '+.okx.com.cdn.cloudflare.net'  # B G
   - '+.rp-static-apne1.s3.ap-northeast-1.amazonaws.com'  # B
   - 'bybit-exchange.github.io'  # B
-  - 'bybit.ada.support'   # B
+  - 'bybit.ada.support'    # B
   - 'd3r7nsslvs6aaf.cloudfront.net'  # B
-  - 'onekey.zendesk.com'  # B
+  - 'onekey.zendesk.com'   # B
   - 'straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com'  # B
   - 'deribit.cdn.prismic.io'  # B
   - 'token-api.metaswap.codefi.network'  # C
