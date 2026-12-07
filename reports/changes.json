@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T02:56:00+00:00",
-  "generation": "98700b687c5f9f668fd83baf61963c82d6ef04b17466e8191c42793ff1012675",
+  "generated_at": "2026-12-07T02:59:00+00:00",
+  "generation": "b9477f6a798a5939dd130b2201e8710ee56765de0ef755b77d0c14ba0ce9634a",
   "changed": true,
   "files": [
     {
@@ -153,12 +153,9 @@
     },
     {
       "path": "clash-domain/AI.yaml",
-      "before": 1109,
+      "before": 1111,
       "after": 1111,
-      "added": [
-        "+.openaimerge.com",
-        "+.searchgpt.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -261,18 +258,8 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29925,
-      "after": 29927,
-      "added": [
-        "+.openaimerge.com",
-        "+.searchgpt.com"
-      ],
-      "removed": []
-    },
-    {
-      "path": "clash-domain/Singapore.yaml",
-      "before": 388,
-      "after": 394,
+      "before": 29927,
+      "after": 29933,
       "added": [
         "+.bybit.eu",
         "+.bybit.kz",
@@ -281,6 +268,13 @@
         "+.ffe390afd658c19dcbf707e0597b846d.de",
         "+.wsot2022.com"
       ],
+      "removed": []
+    },
+    {
+      "path": "clash-domain/Singapore.yaml",
+      "before": 394,
+      "after": 394,
+      "added": [],
       "removed": []
     },
     {
@@ -716,7 +710,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 27255,
+      "entries": 27261,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2270,8 +2264,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69520,
-      "output": 30085,
+      "input": 69526,
+      "output": 30091,
       "duplicates": 32792,
       "covered": 6541,
       "merged": 102

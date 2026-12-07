@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-06 10:56:00 (UTC+8)
+# UPDATED: 2026-12-07 10:59:00 (UTC+8)
 # TYPE: domain
-# TOTAL: 29927
+# TOTAL: 29933
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -4761,6 +4761,9 @@ payload:
   - '+.bybit.biz'            # B C
   - '+.bybit.cloud'          # B C
   - '+.bybit.com'            # A B C
+  - '+.bybit.eu'             # B
+  - '+.bybit.kz'             # B
+  - '+.bybit.org'            # B
   - '+.bybitglobal.com'      # B C
   - '+.bycbe.com'            # B C
   - '+.bycsi.com'            # B C
@@ -8908,7 +8911,9 @@ payload:
   - '+.fevernet.com'         # A C
   - '+.ff.im'                # A B C
   - '+.ffacebook.com'        # B C
+  - '+.ffbbbdc6d3c353211fe2ba39c9f744cd.com'  # B
   - '+.ffddff.com'           # B C
+  - '+.ffe390afd658c19dcbf707e0597b846d.de'  # B
   - '+.fffdm.com'            # B C
   - '+.fffff.at'             # A C
   - '+.fffucked.com'         # B C
@@ -25699,6 +25704,7 @@ payload:
   - '+.wsjplus.com'          # B C
   - '+.wsjshop.com'          # B C
   - '+.wsjwine.com'          # B C
+  - '+.wsot2022.com'         # B
   - '+.wtbn.org'             # A C
   - '+.wtfpass.com'          # A B C
   - '+.wtfpeople.com'        # A B C

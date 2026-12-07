@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-06T02:56:00+00:00
-- generation：`98700b687c5f9f66`
+- 生成时间（UTC）：2026-12-07T02:59:00+00:00
+- generation：`b9477f6a798a5939`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -16,36 +16,10 @@
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/AI.yaml` | 1109 → 1111 | 2 | 0 |
-| `clash-domain/Proxy.yaml` | 29925 → 29927 | 2 | 0 |
-| `clash-domain/Singapore.yaml` | 388 → 394 | 6 | 0 |
-
-<details>
-<summary><code>clash-domain/AI.yaml</code></summary>
-
-新增（2）：
-
-```text
-+.openaimerge.com
-+.searchgpt.com
-```
-
-</details>
+| `clash-domain/Proxy.yaml` | 29927 → 29933 | 6 | 0 |
 
 <details>
 <summary><code>clash-domain/Proxy.yaml</code></summary>
-
-新增（2）：
-
-```text
-+.openaimerge.com
-+.searchgpt.com
-```
-
-</details>
-
-<details>
-<summary><code>clash-domain/Singapore.yaml</code></summary>
 
 新增（6）：
 
@@ -83,7 +57,7 @@
 | OneDrive | 911 | 514 | 359 | 35 | 6 |
 | Microsoft | 1512 | 771 | 611 | 123 | 14 |
 | Media | 13903 | 12602 | 1002 | 262 | 55 |
-| Proxy | 69520 | 30085 | 32792 | 6541 | 102 |
+| Proxy | 69526 | 30091 | 32792 | 6541 | 102 |
 | China | 502598 | 123422 | 337589 | 72 | 41516 |
 
 ## 会触发 DNS 解析的手写内联规则

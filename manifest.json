@@ -515,20 +515,20 @@
       "collections": [
         "Proxy"
       ],
-      "entries": 29927,
+      "entries": 29933,
       "format": "mrs",
       "path": "clash-domain/Proxy.mrs",
-      "sha256": "85972127b90163ac2dda34c76c37ef22cf80817d0150ff3062e820b607a9fbf5"
+      "sha256": "901208f21646a3d2a5e94e9d2e5c5ae5ce3ca7677df32b7a8bac6379db3bf7af"
     },
     {
       "behavior": "domain",
       "collections": [
         "Proxy"
       ],
-      "entries": 29927,
+      "entries": 29933,
       "format": "yaml",
       "path": "clash-domain/Proxy.yaml",
-      "sha256": "7d38c0889ca52484441216f0ba0ed69aba326a03dfc070818c46ce597e7bc3e9"
+      "sha256": "96fd2775e12f64102a6bd4b56acb770d072e3f036d8424a8c09512641b7df55c"
     },
     {
       "behavior": "domain",
@@ -952,11 +952,11 @@
     }
   ],
   "documents": {
-    "README.md": "fee97b67305b3c2ec3394f941e5bbcb2dc1c3a97a82b054d3787636224533eb8",
+    "README.md": "ef3af19b7ab9a85d2328f21b754c94dd7c4b6b64582c55ae1b26aa413d0fda0f",
     "reports/broad-rules.md": "a654c7c5a145148aa817fd88e40c584e247e57bdfdca7da3fcf228440f9e6035"
   },
   "engine": "9feac1bb2da74cc90b5d702b80962993e21b86b3f565ceb8ac4d95579cc5f30e",
-  "generation": "98700b687c5f9f668fd83baf61963c82d6ef04b17466e8191c42793ff1012675",
+  "generation": "b9477f6a798a5939dd130b2201e8710ee56765de0ef755b77d0c14ba0ce9634a",
   "generator": "domainrouter_v2 2.0.0",
   "groups": {
     "sha256": "d5325d990ea2be5ff13bd4113e7f8a4338c599fca67254233bab10cb3aa2b69e"
@@ -1046,7 +1046,7 @@
       "4d4a906da5693139": "876f8187de0cb73e9ae9ffb710befaebfd4e76efda6b148998cc47bf92cf005d",
       "4d7e6dda0407aefc": "8e9b1274f3f92ac1f1da78e5c61fff2c4bb91065b9f96548fb40dfd5b0789108",
       "4d8f9eac3c2b44b4": "38ef6215ebf6cf6caf7449f9e45c99b2acd758472913b85d47de5c05b4f76308",
-      "4dbf77a2da17ed04": "63e2c9d3a24eeac837bdecd6c63578a532cbc9084431ba8beaaa21511ad8a364",
+      "4dbf77a2da17ed04": "299059a6eae008ae88d1c4dbb03c471b53d4561a6a8adf6252b067e1a5304fd8",
       "4fab523dea5d3ee4": "2dd14e5f987c24db37114d13de930e976fa2f864028dec5adff768b78b61b4a3",
       "5025f4667e1d962f": "708809f5d4364f0d5f2bbd813eea8061295bcefece145ce8a4cd2bab70a645f6",
       "5178625e0840c548": "113f065eab71ee3757d421e922811d7524e89f01b9b504e68f74cec160cba5e7",
