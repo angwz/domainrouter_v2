@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27255, "fetched_at": "2026-12-06T02:55:07+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ed2aa3d614311af9c1f637da8f871df5a61094e35831a4c4341f315dba6f2b08", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27261, "fetched_at": "2026-12-07T02:57:57+00:00", "format": "auto", "invalid": 0, "raw_sha256": "6802694655ae7d4859757464afd94e65417e04350b134f22a204b3ffb6b5416a", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -4769,6 +4769,9 @@ d +.bybit-global.com
 d +.bybit.biz
 d +.bybit.cloud
 d +.bybit.com
+d +.bybit.eu
+d +.bybit.kz
+d +.bybit.org
 d +.bybitglobal.com
 d +.bycbe.com
 d +.bycsi.com
@@ -8779,7 +8782,9 @@ d +.fetishshrine.com
 d +.fetlife.com
 d +.ff.im
 d +.ffacebook.com
+d +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 d +.ffddff.com
+d +.ffe390afd658c19dcbf707e0597b846d.de
 d +.fffdm.com
 d +.fffucked.com
 d +.fflick.com
@@ -24939,6 +24944,7 @@ d +.wsjmediakit.com
 d +.wsjplus.com
 d +.wsjshop.com
 d +.wsjwine.com
+d +.wsot2022.com
 d +.wtfpass.com
 d +.wtfpeople.com
 d +.wtmobile.com
