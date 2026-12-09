@@ -1,5 +1,5 @@
-# {"detected_format": "auto→surge", "entries": 15, "fetched_at": "2026-11-08T23:58:17+00:00", "format": "auto", "invalid": 0, "raw_sha256": "27f6bab896e98ec9631fd187ff5147fb101260fc7a322c0dc994bbd27ed0a81f", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/ip/telegram.txt", "version": 1}
-d 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+# {"detected_format": "auto→surge", "entries": 15, "fetched_at": "2026-12-09T06:19:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3c1ad41b409d0e7f1192bd9a2e6b5145592ce32fcf541a421aee28fed6d40abf", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/ip/telegram.txt", "version": 1}
+d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 n 149.154.160.0/20
 n 185.76.151.0/24
 n 194.221.250.50/32
