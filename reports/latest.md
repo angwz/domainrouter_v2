@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-07T02:59:00+00:00
-- generation：`b9477f6a798a5939`
+- 生成时间（UTC）：2026-12-09T06:20:23+00:00
+- generation：`ab36f3820d655960`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -16,20 +16,15 @@
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/Proxy.yaml` | 29927 → 29933 | 6 | 0 |
+| `clash-domain/Telegram.yaml` | 32 → 31 | 0 | 1 |
 
 <details>
-<summary><code>clash-domain/Proxy.yaml</code></summary>
+<summary><code>clash-domain/Telegram.yaml</code></summary>
 
-新增（6）：
+删除（1）：
 
 ```text
-+.bybit.eu
-+.bybit.kz
-+.bybit.org
-+.ffbbbdc6d3c353211fe2ba39c9f744cd.com
-+.ffe390afd658c19dcbf707e0597b846d.de
-+.wsot2022.com
+7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
 ```
 
 </details>
@@ -47,7 +42,7 @@
 | Netflix | 1303 | 1158 | 24 | 0 | 122 |
 | YouTube | 367 | 189 | 176 | 2 | 0 |
 | Google | 8568 | 7679 | 612 | 217 | 85 |
-| Telegram | 106 | 64 | 32 | 0 | 10 |
+| Telegram | 106 | 63 | 33 | 0 | 10 |
 | Japan | 547 | 308 | 195 | 43 | 0 |
 | HK | 4613 | 3779 | 540 | 42 | 286 |
 | Apple | 3473 | 1592 | 1428 | 292 | 2 |

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T02:59:00+00:00",
-  "generation": "b9477f6a798a5939dd130b2201e8710ee56765de0ef755b77d0c14ba0ce9634a",
+  "generated_at": "2026-12-09T06:20:23+00:00",
+  "generation": "ab36f3820d655960a9c7aec9e44f7d8463bb54f68ad09971a5573f22c0cd8083",
   "changed": true,
   "files": [
     {
@@ -258,16 +258,9 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29927,
+      "before": 29933,
       "after": 29933,
-      "added": [
-        "+.bybit.eu",
-        "+.bybit.kz",
-        "+.bybit.org",
-        "+.ffbbbdc6d3c353211fe2ba39c9f744cd.com",
-        "+.ffe390afd658c19dcbf707e0597b846d.de",
-        "+.wsot2022.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -280,9 +273,11 @@
     {
       "path": "clash-domain/Telegram.yaml",
       "before": 32,
-      "after": 32,
+      "after": 31,
       "added": [],
-      "removed": []
+      "removed": [
+        "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
+      ]
     },
     {
       "path": "clash-domain/Tencent.yaml",
@@ -2185,8 +2180,8 @@
     {
       "collections": "Telegram",
       "input": 106,
-      "output": 64,
-      "duplicates": 32,
+      "output": 63,
+      "duplicates": 33,
       "covered": 0,
       "merged": 10
     },

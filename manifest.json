@@ -555,20 +555,20 @@
       "collections": [
         "Telegram"
       ],
-      "entries": 32,
+      "entries": 31,
       "format": "mrs",
       "path": "clash-domain/Telegram.mrs",
-      "sha256": "add72f6393cd5149169c43243780fe876e40229c57c2014a58ad040285b52267"
+      "sha256": "d7e014dd5f50cdef08d222836bbf46f5d7c7ba928d9efc5e61b5478769732f06"
     },
     {
       "behavior": "domain",
       "collections": [
         "Telegram"
       ],
-      "entries": 32,
+      "entries": 31,
       "format": "yaml",
       "path": "clash-domain/Telegram.yaml",
-      "sha256": "6ea7c68d2e2279f4ac067900f9c4cf65d5f2432938728614e4d4b1f6444a024c"
+      "sha256": "e610a04bc8b26bbe5a57caf8627034265823f09db44ba0ced30d57d329eca20f"
     },
     {
       "behavior": "domain",
@@ -952,11 +952,11 @@
     }
   ],
   "documents": {
-    "README.md": "ef3af19b7ab9a85d2328f21b754c94dd7c4b6b64582c55ae1b26aa413d0fda0f",
+    "README.md": "ad3b494198b40807d8012f79b63f5d8a0417557c9e089f238f85939c468515e0",
     "reports/broad-rules.md": "a654c7c5a145148aa817fd88e40c584e247e57bdfdca7da3fcf228440f9e6035"
   },
   "engine": "9feac1bb2da74cc90b5d702b80962993e21b86b3f565ceb8ac4d95579cc5f30e",
-  "generation": "b9477f6a798a5939dd130b2201e8710ee56765de0ef755b77d0c14ba0ce9634a",
+  "generation": "ab36f3820d655960a9c7aec9e44f7d8463bb54f68ad09971a5573f22c0cd8083",
   "generator": "domainrouter_v2 2.0.0",
   "groups": {
     "sha256": "d5325d990ea2be5ff13bd4113e7f8a4338c599fca67254233bab10cb3aa2b69e"
@@ -1056,7 +1056,7 @@
       "5858eee73b33850e": "2aaab3bc10eb6025c075adec4274e71af65d050789f4078a75fa9b0912c6e976",
       "5b9b5807378147c5": "c9a9b098a63cad0bf3556856ade09887b337a9451f6321aae931f1f94c357025",
       "5ea0ee63fa66bfed": "f5fd8efc7967181463831b2a0cab154523df94ea63b7a8190db13de5c93d73a0",
-      "5f5be8bce7a29288": "666d712a9ce20a7a78d57c16cd551bfd09bf2147d2344ffd2f3c03de71bc848e",
+      "5f5be8bce7a29288": "aac91e35e101388cbb57e3b3e67e4df256f70d9ceda8dcf0356996ca3ee5db22",
       "5f95920ff233467f": "41091193ee23f3d8ac72beaef1869eb9ab637b77d6e179e3bb406bb14f5aa0d9",
       "5fc15e29b57ff61a": "304fb4f9198fcaaed3d2b3d75d9156ddc69829d71d5b93644727e787305a65ba",
       "615fb90377b98820": "22b9a08123e1f4f82f23eb534233e0c322746e2106c96a98acb627a5153ecc44",
