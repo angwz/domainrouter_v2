@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 133, "fetched_at": "2026-12-02T15:09:16+00:00", "format": "auto", "invalid": 0, "raw_sha256": "aeb5763c0371b708799534772f2fdce60cb18b2c13312b6579c05cdd11380f99", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 131, "fetched_at": "2026-12-11T11:20:14+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b1ce3d5aaf977a9db0844bc097fe8084d53ab98824c289e3617c26bc3750c9c5", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml", "version": 1}
 d +.ai-indeed.com
 d +.aispeech.com
 d +.antafu.com
@@ -91,8 +91,6 @@ d +.pixeldance.com
 d +.qianwen.aliyun.com
 d +.qianwen.com
 d +.qianwenai.com
-d +.qwen.ai
-d +.qwenlm.ai
 d +.rwkv.cn
 d +.rwkv.com
 d +.safeskill.cn

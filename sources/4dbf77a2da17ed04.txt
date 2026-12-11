@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27261, "fetched_at": "2026-12-07T02:57:57+00:00", "format": "auto", "invalid": 0, "raw_sha256": "6802694655ae7d4859757464afd94e65417e04350b134f22a204b3ffb6b5416a", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27260, "fetched_at": "2026-12-11T11:20:15+00:00", "format": "auto", "invalid": 0, "raw_sha256": "5b9aece1a52e6cd3e73f2578e696319abd42929762fa4c8150b71d022d93f937", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -17039,7 +17039,6 @@ d +.ntp.se
 d +.ntp.t.ring.gr.jp
 d +.ntp.tohoku.ac.jp
 d +.ntp.tut.ac.jp
-d +.ntp.ufe.cz
 d +.ntp0.ring.gr.jp
 d +.ntp1.jst.mfeed.ad.jp
 d +.ntp1.plala.or.jp
@@ -19254,6 +19253,8 @@ d +.qwant.com
 d +.qwant.de
 d +.qwant.fr
 d +.qwant.it
+d +.qwen.ai
+d +.qwenlm.ai
 d +.qysg.cc
 d +.qysg7.buzz
 d +.qysg8.buzz
@@ -22459,7 +22460,6 @@ d +.timdir.com
 d +.time-messenger.ru
 d +.time.com
 d +.time.gov
-d +.time.nrc.ca
 d +.timefxapp.com
 d +.timelinestoryteller.com
 d +.timerbank.ru
@@ -26823,12 +26823,9 @@ d ntdofifreemobile-tgc.cdn.hinet.net
 d ntdofifreepc-tgc.cdn.hinet.net
 d ntdofifreetv-tgc.cdn.hinet.net
 d ntdofifreevcpc-tgc.cdn.hinet.net
-d ntp-b.nist.gov
-d ntp-c.colorado.edu
-d ntp-d.nist.gov
-d ntp-wwv.nist.gov
 d ntp.time.nl
 d ntp.ubuntu.com
+d ntp.ufe.cz
 d ntp0.ntp-servers.net
 d ntp1.ntp-servers.net
 d ntp1.time.nl
@@ -27025,6 +27022,7 @@ d static.siege-amazon.com
 d statics-marketingsites-eas-ms-com.akamaized.net
 d statics-marketingsites-eus-ms-com.akamaized.net
 d statics-marketingsites-wcus-ms-com.akamaized.net
+d stdtime.gov.hk
 d steambroadcast.akamaized.net
 d steamcdn-a.akamaihd.net
 d steamcloudsweden.blob.core.windows.net
@@ -27067,11 +27065,16 @@ d time-e-wwv.nist.gov
 d time.apple.com
 d time.asia.apple.com
 d time.aws.com
+d time.chu.nrc.ca
 d time.cloudflare.com
 d time.euro.apple.com
 d time.facebook.com
 d time.google.com
+d time.hko.hk
 d time.nist.gov
+d time.nrc.ca
+d time.smg.gov.mo
+d time.ufe.cz
 d time.windows.com
 d time1.facebook.com
 d time1.google.com
@@ -27116,11 +27119,7 @@ d ubistatic7-a.akamaihd.net
 d ubistatic8-a.akamaihd.net
 d ubistatic9-a.akamaihd.net
 d ulrichsweb.serialssolutions.com
-d ut1-time.colorado.edu
 d ut1-wwv.nist.gov
-d utcnist.colorado.edu
-d utcnist2.colorado.edu
-d utcnist3.colorado.edu
 d uts-api.itunes.apple.com
 d ve-dash-uk-live.akamaized.net
 d ve-uhd-push-uk-live.akamaized.net

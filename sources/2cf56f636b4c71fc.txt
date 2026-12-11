@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 51, "fetched_at": "2026-12-01T10:21:01+00:00", "format": "auto", "invalid": 0, "raw_sha256": "60aae448fe370fd655f2670254a38d9ab28674e51402f9bb41474aaad88f4dce", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 48, "fetched_at": "2026-12-11T11:20:14+00:00", "format": "auto", "invalid": 0, "raw_sha256": "5c57848548b04ed99b524e8dceb9e478f9250347d7422da423794ba1f9eb417d", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt", "version": 1}
 d +.azuremigrate.download.prss.microsoft.com
 d +.azuremigratetest.download.prss.microsoft.com
 d +.azurestackhub.download.prss.microsoft.com
@@ -6,7 +6,6 @@ d +.azurestackhubuat.download.prss.microsoft.com
 d +.b.c2r.ts.cdn.office.net
 d +.cbdstest.download.prss.microsoft.com
 d +.collaborate.download.prss.microsoft.com
-d +.collaborateppe.download.prss.microsoft.com
 d +.ctldl.windowsupdate.com
 d +.dl.delivery.mp.microsoft.com
 d +.download.visualstudio.microsoft.com
@@ -22,7 +21,6 @@ d +.mbs.download.prss.microsoft.com
 d +.mpnbenefits.download.prss.microsoft.com
 d +.mpnbenefitsrtl.download.prss.microsoft.com
 d +.mpnbenefitsrtluat.download.prss.microsoft.com
-d +.msdn.download.prss.microsoft.com
 d +.msdprod-ad.download.prss.microsoft.com
 d +.msproduct.download.prss.microsoft.com
 d +.myvs.download.prss.microsoft.com
@@ -37,7 +35,6 @@ d +.sdx.microsoft.com
 d +.software.download.prss.microsoft.com
 d +.storecorefulfillment.download.prss.microsoft.com
 d +.storeedge.microsoft.com
-d +.surface.download.prss.microsoft.com
 d +.surface.downloads.prss.microsoft.com
 d +.vlportal.download.prss.microsoft.com
 d +.volic.download.prss.microsoft.com

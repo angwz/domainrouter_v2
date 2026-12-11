@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 227, "fetched_at": "2026-12-06T02:55:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e64b714c61f622db83902ffc2a06154ca0781657114e38ade40a481ed7d17a14", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 229, "fetched_at": "2026-12-11T11:20:15+00:00", "format": "auto", "invalid": 0, "raw_sha256": "950d0d23a1eac3c3a0579e86f42fa42978fbbbdff941a369f9fcd3bcbf94aebb", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.meta.com
 d +.ai.studio
@@ -166,6 +166,8 @@ d +.poecdn.net
 d +.pplx.ai
 d +.proactivebackend-pa.googleapis.com
 d +.qoder.com
+d +.qwen.ai
+d +.qwenlm.ai
 d +.robinfrontend-pa.googleapis.com
 d +.searchgpt.com
 d +.sider.ai
