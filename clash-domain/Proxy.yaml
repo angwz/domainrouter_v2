@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-07 10:59:00 (UTC+8)
+# UPDATED: 2026-12-11 19:21:02 (UTC+8)
 # TYPE: domain
-# TOTAL: 29933
+# TOTAL: 29940
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -17230,7 +17230,7 @@ payload:
   - '+.niosii.net'           # B C
   - '+.nipbank.ru'           # B C
   - '+.nirsoft.net'          # A B C
-  - '+.nist.gov'             # B C  覆盖 ntp-b.nist.gov B, ntp-d.nist.gov B 等 20 条
+  - '+.nist.gov'             # B C  覆盖 time-a-b.nist.gov B, time-a-g.nist.gov B 等 17 条
   - '+.nitter.cc'            # A B C
   - '+.nitter.net'           # A B C
   - '+.niu.moe'              # A B C
@@ -19729,6 +19729,8 @@ payload:
   - '+.qwant.fr'             # B C
   - '+.qwant.it'             # B C
   - '+.qwapi.com'            # C
+  - '+.qwen.ai'              # B
+  - '+.qwenlm.ai'            # B
   - '+.qx.net'               # A C
   - '+.qxbbs.org'            # A C  覆盖 +.yuming.qxbbs.org B
   - '+.qysg.cc'              # B C
@@ -28875,7 +28877,7 @@ payload:
   - '+.ntp.nic.cz'           # B C
   - '+.ntp.nict.jp'          # B C
   - '+.ntp.ripe.net'         # B C
-  - '+.ntp.ufe.cz'           # B C
+  - '+.ntp.ufe.cz'           # C  合并 ntp.ufe.cz B
   - '+.ntp1.wakwak.com'      # B C
   - '+.ntp2.wakwak.com'      # B C
   - '+.ntu.edu.tw'           # A C  覆盖 +.cbs.ntu.edu.tw B
@@ -29330,7 +29332,7 @@ payload:
   - '+.tibetoffice.com.au'   # A B C
   - '+.tibetrelieffund.co.uk'  # A B C
   - '+.ticket.com.tw'        # A C
-  - '+.time.nrc.ca'          # B C
+  - '+.time.nrc.ca'          # C  合并 time.nrc.ca B
   - '+.tma.co.jp'            # A B C
   - '+.tochigibank.co.jp'    # B C
   - '+.toget.com.tw'         # B C
@@ -29876,7 +29878,7 @@ payload:
   - 'medone-education.thieme.com'  # B C
   - 'muse.jhu.edu'           # B C
   - 'nbbb1bb7.pmhcjk.com'    # B C
-  - 'ntp-c.colorado.edu'     # B C
+  - 'ntp-c.colorado.edu'     # C
   - 'ntp.time.nl'            # B C
   - 'ntp0.ntp-servers.net'   # B C
   - 'ntp1.ntp-servers.net'   # B C
@@ -29913,13 +29915,16 @@ payload:
   - 'rsshub.woodland.cafe'   # B C
   - 'rsshub2.asailor.org'    # B C
   - 'scholar.google.cn'      # B
+  - 'stdtime.gov.hk'         # B
   - 'straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com'  # B C
   - 'tesla-cdn.thron.com'    # C
+  - 'time.hko.hk'            # B
+  - 'time.ufe.cz'            # B
   - 'translomatic.foxfortmobile.com'  # C
-  - 'ut1-time.colorado.edu'  # B C
-  - 'utcnist.colorado.edu'   # B C
-  - 'utcnist2.colorado.edu'  # B C
-  - 'utcnist3.colorado.edu'  # B C
+  - 'ut1-time.colorado.edu'  # C
+  - 'utcnist.colorado.edu'   # C
+  - 'utcnist2.colorado.edu'  # C
+  - 'utcnist3.colorado.edu'  # C
   - 'vsmarketplacebadge.apphb.com'  # B C
   - 'wetv.qq.com'            # C
   - 'widgets.stripst.com'    # B C
@@ -29935,6 +29940,8 @@ payload:
   - 'roovza.inapps.appsflyersdk.com'  # B C
   - 'roovza.launches.appsflyersdk.com'  # B C
   - 'roovza.skadsdk.appsflyersdk.com'  # B C
+  - 'time.chu.nrc.ca'        # B
+  - 'time.smg.gov.mo'        # B
   - 'ubisoft.siteintercept.qualtrics.com'  # B C
   - 'wrds-www.wharton.upenn.edu'  # B C
   - 'zftksc.cdn-settings.appsflyersdk.com'  # B C

@@ -1,11 +1,11 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-04 18:54:37 (UTC+8)
+# UPDATED: 2026-12-11 19:21:02 (UTC+8)
 # TYPE: ipcidr
-# TOTAL: 166
+# TOTAL: 165
 # IP-CIDR: 119
-# IP-CIDR6: 47
+# IP-CIDR6: 46
 # SOURCE A: blackmatrix7 · Facebook/Facebook.list
 # SOURCE B: MetaCubeX · geoip/facebook.yaml
 # SOURCE C: blackmatrix7 · Twitter/Twitter.list
@@ -149,7 +149,6 @@ payload:
   - '2a03:2887:ff27::/48'  # B
   - '2a03:2887:ff28::/46'  # B
   - '2a03:2887:ff2e::/47'  # B
-  - '2a03:2887:ff30::/48'  # B
   - '2a03:2887:ff33::/48'  # B
   - '2a03:2887:ff37::/48'  # B
   - '2a03:2887:ff38::/46'  # B
