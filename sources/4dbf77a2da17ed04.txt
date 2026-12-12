@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27260, "fetched_at": "2026-12-11T11:20:15+00:00", "format": "auto", "invalid": 0, "raw_sha256": "5b9aece1a52e6cd3e73f2578e696319abd42929762fa4c8150b71d022d93f937", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27261, "fetched_at": "2026-12-12T11:39:41+00:00", "format": "auto", "invalid": 0, "raw_sha256": "da61f312bc7705e2f05be5f3e5acef5f0e4930518f93f4ffe1345467f800eb47", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -4728,6 +4728,7 @@ d +.buycheapbeatsbydreshop.com
 d +.buycheapbeatsdreuk.com
 d +.buydrdrebeatbox.com
 d +.buyfast-paysmart.net
+d +.buygpt.pro
 d +.buyingfacebooklikes.com
 d +.buyitnow.com
 d +.buyitnow.net
