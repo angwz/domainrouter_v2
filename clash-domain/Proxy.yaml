@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-11 19:21:02 (UTC+8)
+# UPDATED: 2026-12-12 19:40:43 (UTC+8)
 # TYPE: domain
-# TOTAL: 29940
+# TOTAL: 29941
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -4714,6 +4714,7 @@ payload:
   - '+.buycheapbeatsdreuk.com'  # B C
   - '+.buydrdrebeatbox.com'  # B C
   - '+.buyfast-paysmart.net'  # B C
+  - '+.buygpt.pro'           # B
   - '+.buyingfacebooklikes.com'  # B C
   - '+.buyitnow.com'         # B C
   - '+.buyitnow.net'         # B C
