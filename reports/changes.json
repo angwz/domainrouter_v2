@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T11:40:43+00:00",
-  "generation": "9c3f2e85f026a0b0c5afedc7df5f7d61c2c3be23fdf1d7c8adbee665e98d04d8",
+  "generated_at": "2026-12-13T09:25:17+00:00",
+  "generation": "a0850624af621c04716e74f324a0dac3d84e6c8240b9e2d1b256af04b4bc9e82",
   "changed": true,
   "files": [
     {
@@ -154,15 +154,29 @@
     {
       "path": "clash-domain/AI.yaml",
       "before": 1113,
-      "after": 1113,
-      "added": [],
+      "after": 1121,
+      "added": [
+        "+.antigravity.google.com",
+        "+.qwen.com",
+        "aicode.clients.google.com",
+        "aicode.clients6.google.com",
+        "alkalicore-pa.clients.google.com",
+        "alkalimakersuite-pa.clients.google.com",
+        "antigravity.static.usercontent.goog",
+        "webchannel-alkalimakersuite-pa.clients.google.com"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/America.yaml",
       "before": 1694,
-      "after": 1694,
-      "added": [],
+      "after": 1698,
+      "added": [
+        "+.fsdn.com",
+        "+.sf.net",
+        "+.sourceforge.com",
+        "+.sourceforge.net"
+      ],
       "removed": []
     },
     {
@@ -258,11 +272,9 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29940,
+      "before": 29941,
       "after": 29941,
-      "added": [
-        "+.buygpt.pro"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -1129,7 +1141,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml",
       "format": "auto",
-      "entries": 229,
+      "entries": 237,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1137,7 +1149,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml",
       "format": "auto",
-      "entries": 229,
+      "entries": 237,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1177,7 +1189,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml",
       "format": "auto",
-      "entries": 50,
+      "entries": 57,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1257,7 +1269,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml",
       "format": "auto",
-      "entries": 701,
+      "entries": 705,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1369,7 +1381,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/cn.yaml",
       "format": "auto",
-      "entries": 5424,
+      "entries": 5431,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1761,7 +1773,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml",
       "format": "auto",
-      "entries": 1079,
+      "entries": 1085,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2123,9 +2135,9 @@
     },
     {
       "collections": "AI",
-      "input": 3020,
-      "output": 1290,
-      "duplicates": 1670,
+      "input": 3043,
+      "output": 1298,
+      "duplicates": 1685,
       "covered": 30,
       "merged": 47
     },
@@ -2171,10 +2183,10 @@
     },
     {
       "collections": "Google",
-      "input": 8461,
+      "input": 8467,
       "output": 7572,
       "duplicates": 612,
-      "covered": 217,
+      "covered": 223,
       "merged": 85
     },
     {
@@ -2219,8 +2231,8 @@
     },
     {
       "collections": "America",
-      "input": 2514,
-      "output": 1698,
+      "input": 2518,
+      "output": 1702,
       "duplicates": 631,
       "covered": 179,
       "merged": 8
@@ -2267,11 +2279,11 @@
     },
     {
       "collections": "China",
-      "input": 502620,
+      "input": 502627,
       "output": 123419,
       "duplicates": 337589,
       "covered": 72,
-      "merged": 41541
+      "merged": 41548
     }
   ],
   "dns_routes": [

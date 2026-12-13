@@ -1,9 +1,9 @@
 # NAME: America
 # GROUP: ⛳ 美国专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-29 14:51:07 (UTC+8)
+# UPDATED: 2026-12-13 17:25:17 (UTC+8)
 # TYPE: domain
-# TOTAL: 1694
+# TOTAL: 1698
 # SOURCE A: my.wei
 # SOURCE B: blackmatrix7 · USMedia/USMedia.list
 # SOURCE C: MetaCubeX · geosite/category-dev.yaml
@@ -457,6 +457,7 @@ payload:
   - '+.freehulu.com'            # B
   - '+.frescolib.org'           # C
   - '+.frontiersin.org'         # G H
+  - '+.fsdn.com'                # C
   - '+.ftcdn.net'               # E F
   - '+.fundinginstitutional.com'  # G
   - '+.fury.blog'               # C
@@ -1206,6 +1207,7 @@ payload:
   - '+.serialssolutions.com'    # G H  覆盖 ulrichsweb.serialssolutions.com G
   - '+.serverfault.com'         # C
   - '+.servicetalk.io'          # C D
+  - '+.sf.net'                  # C
   - '+.sg1lib.org'              # G H
   - '+.sharif.edu'              # G
   - '+.sharif.ir'               # G
@@ -1238,6 +1240,8 @@ payload:
   - '+.snapcraft.io'            # C
   - '+.snapstore.io'            # C
   - '+.sonatype.org'            # D
+  - '+.sourceforge.com'         # C
+  - '+.sourceforge.net'         # C
   - '+.sourcegraph.com'         # C D
   - '+.sourcehut.org'           # C
   - '+.spiedigitallibrary.org'  # G H

@@ -1,7 +1,7 @@
 # NAME: Google
 # GROUP: 📩 Google
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-25 12:44:47 (UTC+8)
+# UPDATED: 2026-12-13 17:25:17 (UTC+8)
 # TYPE: domain
 # TOTAL: 880
 # SOURCE A: MetaCubeX · geosite/google.yaml
@@ -13,7 +13,7 @@ payload:
   - '+.gbiz'                # A
   - '+.gle'                 # A  覆盖 +.c.gle B, +.chat.gle B 等 4 条
   - '+.gmail'               # A
-  - '+.goog'                # A  覆盖 +.pki.goog B, +.prod-controlbe.floonet.goog B 等 20 条
+  - '+.goog'                # A  覆盖 +.pki.goog B, +.prod-controlbe.floonet.goog B 等 21 条
   - '+.google'              # A  覆盖 +.adtrafficquality.google A, +.blog.google B 等 3 条
   - '+.guge'                # A
   - '+.hangout'             # A
@@ -285,7 +285,7 @@ payload:
   - '+.google.cm'           # A B
   - '+.google.cn'           # A B  覆盖 scholar.google.cn A
   - '+.google.co'           # A
-  - '+.google.com'          # A B  覆盖 +.adservice.google.com A, +.analytics-alv.google.com A 等 54 条
+  - '+.google.com'          # A B  覆盖 +.adservice.google.com A, +.analytics-alv.google.com A 等 59 条
   - '+.google.cv'           # A B
   - '+.google.cz'           # A B  覆盖 scholar.google.cz A
   - '+.google.de'           # A B  覆盖 scholar.google.de A
