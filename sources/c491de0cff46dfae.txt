@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 229, "fetched_at": "2026-12-11T11:20:15+00:00", "format": "auto", "invalid": 0, "raw_sha256": "950d0d23a1eac3c3a0579e86f42fa42978fbbbdff941a369f9fcd3bcbf94aebb", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 237, "fetched_at": "2026-12-13T09:24:25+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b77369b5d678a5aed5f24ff5f0a451ea53aef5e9db2ac6c4d33bbd86353275e2", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.meta.com
 d +.ai.studio
@@ -12,6 +12,7 @@ d +.anthropic.com
 d +.anthropic.team
 d +.antigravity-unleash.goog
 d +.antigravity.google
+d +.antigravity.google.com
 d +.antspace.dev
 d +.anythingllm.com
 d +.arena.ai
@@ -167,6 +168,7 @@ d +.pplx.ai
 d +.proactivebackend-pa.googleapis.com
 d +.qoder.com
 d +.qwen.ai
+d +.qwen.com
 d +.qwenlm.ai
 d +.robinfrontend-pa.googleapis.com
 d +.searchgpt.com
@@ -190,10 +192,15 @@ d +.youmind.ai
 d +.youmind.com
 d +.youmind.site
 d ai.google.dev
+d aicode.clients.google.com
+d aicode.clients6.google.com
+d alkalicore-pa.clients.google.com
 d alkalicore-pa.clients6.google.com
+d alkalimakersuite-pa.clients.google.com
 d alkalimakersuite-pa.clients6.google.com
 d antigravity-pa.googleapis.com
 d antigravity.googleapis.com
+d antigravity.static.usercontent.goog
 d appsgenaiserver-pa.clients.google.com
 d appsgenaiserver-pa.clients6.google.com
 d appsgenaiserver-pa.googleapis.com
@@ -227,4 +234,5 @@ d pplx-res.cloudinary.com
 d production-copilot-host-westus.webpubsub.azure.com
 d production-openaicom-storage.azureedge.net
 d servd-anthropic-website.b-cdn.net
+d webchannel-alkalimakersuite-pa.clients.google.com
 d webchannel-alkalimakersuite-pa.clients6.google.com

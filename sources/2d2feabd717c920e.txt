@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 701, "fetched_at": "2026-11-26T03:53:11+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b5af92fe1aa17aba8ee90a4dd7e0a7a18b54c1b86a7f23d9b44058a22519f76d", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 705, "fetched_at": "2026-12-13T09:24:25+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c278c8ae186b06c540dcb94f949d0c875d223d5c11cc016a7740d2bf321775b4", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
 d +.01.org
 d +.accountkit.com
 d +.acpica.com
@@ -168,6 +168,7 @@ d +.framerusercontent.com
 d +.freebsd.org
 d +.freebuff.com
 d +.frescolib.org
+d +.fsdn.com
 d +.fury.blog
 d +.fury.co
 d +.fury.dev
@@ -471,11 +472,14 @@ d +.sentry.dev
 d +.sentry.io
 d +.serverfault.com
 d +.servicetalk.io
+d +.sf.net
 d +.shellcheck.net
 d +.shields.io
 d +.snap-telemetry.io
 d +.snapcraft.io
 d +.snapstore.io
+d +.sourceforge.com
+d +.sourceforge.net
 d +.sourcegraph.com
 d +.sourcehut.org
 d +.sqlite.org
