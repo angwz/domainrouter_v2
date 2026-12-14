@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:25:17+00:00",
-  "generation": "a0850624af621c04716e74f324a0dac3d84e6c8240b9e2d1b256af04b4bc9e82",
+  "generated_at": "2026-12-14T09:49:07+00:00",
+  "generation": "1da84b369b85f80fe366159afabf55c80abf2c728dc235d9005b06eb73a8cd68",
   "changed": true,
   "files": [
     {
@@ -153,30 +153,16 @@
     },
     {
       "path": "clash-domain/AI.yaml",
-      "before": 1113,
+      "before": 1121,
       "after": 1121,
-      "added": [
-        "+.antigravity.google.com",
-        "+.qwen.com",
-        "aicode.clients.google.com",
-        "aicode.clients6.google.com",
-        "alkalicore-pa.clients.google.com",
-        "alkalimakersuite-pa.clients.google.com",
-        "antigravity.static.usercontent.goog",
-        "webchannel-alkalimakersuite-pa.clients.google.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
       "path": "clash-domain/America.yaml",
-      "before": 1694,
+      "before": 1698,
       "after": 1698,
-      "added": [
-        "+.fsdn.com",
-        "+.sf.net",
-        "+.sourceforge.com",
-        "+.sourceforge.net"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -273,8 +259,10 @@
     {
       "path": "clash-domain/Proxy.yaml",
       "before": 29941,
-      "after": 29941,
-      "added": [],
+      "after": 29942,
+      "added": [
+        "+.qwen.com"
+      ],
       "removed": []
     },
     {
@@ -717,7 +705,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 27261,
+      "entries": 27268,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1845,7 +1833,7 @@
     {
       "url": "https://ruleset.skk.moe/Clash/non_ip/stream.txt",
       "format": "auto",
-      "entries": 287,
+      "entries": 290,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2263,18 +2251,18 @@
     },
     {
       "collections": "Media",
-      "input": 13903,
+      "input": 13906,
       "output": 12602,
-      "duplicates": 1002,
+      "duplicates": 1005,
       "covered": 262,
       "merged": 55
     },
     {
       "collections": "Proxy",
-      "input": 69526,
-      "output": 30099,
+      "input": 69533,
+      "output": 30100,
       "duplicates": 32785,
-      "covered": 6538,
+      "covered": 6544,
       "merged": 106
     },
     {

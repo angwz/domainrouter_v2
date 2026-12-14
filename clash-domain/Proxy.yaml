@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-12 19:40:43 (UTC+8)
+# UPDATED: 2026-12-14 17:49:07 (UTC+8)
 # TYPE: domain
-# TOTAL: 29941
+# TOTAL: 29942
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -32,7 +32,7 @@ payload:
   - '+.gmail'                # B
   - '+.gmo'                  # B
   - '+.godaddy'              # B
-  - '+.goog'                 # B  覆盖 +.pki.goog A C, +.telephony.goog C 等 6 条
+  - '+.goog'                 # B  覆盖 +.pki.goog A C, +.telephony.goog C 等 7 条
   - '+.google'               # B
   - '+.gucci'                # B
   - '+.guge'                 # B
@@ -10522,7 +10522,7 @@ payload:
   - '+.google.cl'            # B C  覆盖 scholar.google.cl B
   - '+.google.cm'            # B C
   - '+.google.co'            # B C
-  - '+.google.com'           # B C  覆盖 alt1-mtalk.google.com B, alt2-mtalk.google.com B 等 28 条
+  - '+.google.com'           # B C  覆盖 alt1-mtalk.google.com B, alt2-mtalk.google.com B 等 33 条
   - '+.google.cv'            # B C
   - '+.google.cz'            # B C  覆盖 scholar.google.cz B
   - '+.google.de'            # B C  覆盖 scholar.google.de B
@@ -19731,6 +19731,7 @@ payload:
   - '+.qwant.it'             # B C
   - '+.qwapi.com'            # C
   - '+.qwen.ai'              # B
+  - '+.qwen.com'             # B
   - '+.qwenlm.ai'            # B
   - '+.qx.net'               # A C
   - '+.qxbbs.org'            # A C  覆盖 +.yuming.qxbbs.org B

@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-13T09:25:17+00:00
-- generation：`a0850624af621c04`
+- 生成时间（UTC）：2026-12-14T09:49:07+00:00
+- generation：`1da84b369b85f80f`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -16,37 +16,15 @@
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/AI.yaml` | 1113 → 1121 | 8 | 0 |
-| `clash-domain/America.yaml` | 1694 → 1698 | 4 | 0 |
+| `clash-domain/Proxy.yaml` | 29941 → 29942 | 1 | 0 |
 
 <details>
-<summary><code>clash-domain/AI.yaml</code></summary>
+<summary><code>clash-domain/Proxy.yaml</code></summary>
 
-新增（8）：
+新增（1）：
 
 ```text
-+.antigravity.google.com
 +.qwen.com
-aicode.clients.google.com
-aicode.clients6.google.com
-alkalicore-pa.clients.google.com
-alkalimakersuite-pa.clients.google.com
-antigravity.static.usercontent.goog
-webchannel-alkalimakersuite-pa.clients.google.com
-```
-
-</details>
-
-<details>
-<summary><code>clash-domain/America.yaml</code></summary>
-
-新增（4）：
-
-```text
-+.fsdn.com
-+.sf.net
-+.sourceforge.com
-+.sourceforge.net
 ```
 
 </details>
@@ -73,8 +51,8 @@ webchannel-alkalimakersuite-pa.clients.google.com
 | ChinaMedia | 10012 | 7279 | 2227 | 426 | 117 |
 | OneDrive | 911 | 514 | 359 | 35 | 6 |
 | Microsoft | 1512 | 771 | 611 | 123 | 14 |
-| Media | 13903 | 12602 | 1002 | 262 | 55 |
-| Proxy | 69526 | 30099 | 32785 | 6538 | 106 |
+| Media | 13906 | 12602 | 1005 | 262 | 55 |
+| Proxy | 69533 | 30100 | 32785 | 6544 | 106 |
 | China | 502627 | 123419 | 337589 | 72 | 41548 |
 
 ## 会触发 DNS 解析的手写内联规则

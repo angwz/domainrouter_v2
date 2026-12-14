@@ -1,7 +1,7 @@
 # NAME: Media
 # GROUP: 🛖 国际流媒体
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-01 18:21:57 (UTC+8)
+# UPDATED: 2026-12-14 17:49:07 (UTC+8)
 # TYPE: domain
 # TOTAL: 11121
 # SOURCE A: blackmatrix7 · GlobalMedia/GlobalMedia.list
@@ -3044,7 +3044,7 @@ payload:
   - '+.hao21.xyz'               # F
   - '+.hao62.xyz'               # F
   - '+.haori888.com'            # F
-  - '+.happyon.jp'              # A
+  - '+.happyon.jp'              # A D
   - '+.hardcore-sex-filme.com'  # F
   - '+.hardcoregayblog.com'     # F
   - '+.hardsex8.com'            # F
@@ -3299,7 +3299,7 @@ payload:
   - '+.hitxhot.com'             # F
   - '+.hjb246.top'              # F
   - '+.hjb7e9.top'              # F
-  - '+.hjholdings.jp'           # A
+  - '+.hjholdings.jp'           # A D
   - '+.hk01.com'                # B
   - '+.hkbigman.net'            # F
   - '+.hkcitizenmedia.com'      # B
@@ -3493,7 +3493,7 @@ payload:
   - '+.huloo.cc'                # A G
   - '+.huloo.tv'                # A G
   - '+.hulu.com'                # A D G
-  - '+.hulu.jp'                 # A G
+  - '+.hulu.jp'                 # A D G
   - '+.hulu.tv'                 # A D G
   - '+.hulu.us'                 # A D G
   - '+.huluaction.com'          # A G
