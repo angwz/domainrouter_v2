@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 287, "fetched_at": "2026-12-01T10:21:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0f159cee1cc0b182d159f0cac537e78fcc6c1da50889cd7e6536fbd3f8843e70", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/stream.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 290, "fetched_at": "2026-12-14T09:48:16+00:00", "format": "auto", "invalid": 0, "raw_sha256": "1e51fd1d4d85a88f9b6c734e931ec0b2618187e5c8ba566147462e2b1204a304", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/stream.txt", "version": 1}
 c DOMAIN-KEYWORD,-spotify-com
 c DOMAIN-KEYWORD,-tiktokcdn-com
 c DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
@@ -93,6 +93,7 @@ d +.fox.com
 d +.foxdcg.com
 d +.foxplus.com
 d +.googlevideo.com
+d +.happyon.jp
 d +.hayabusa.dev
 d +.hayabusa.io
 d +.hayabusa.media
@@ -109,7 +110,9 @@ d +.hbomax.com
 d +.hbomaxcdn.com
 d +.hbonow.com
 d +.himalaya.com
+d +.hjholdings.jp
 d +.hulu.com
+d +.hulu.jp
 d +.hulu.tv
 d +.hulu.us
 d +.huluim.com

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27261, "fetched_at": "2026-12-12T11:39:41+00:00", "format": "auto", "invalid": 0, "raw_sha256": "da61f312bc7705e2f05be5f3e5acef5f0e4930518f93f4ffe1345467f800eb47", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27268, "fetched_at": "2026-12-14T09:48:13+00:00", "format": "auto", "invalid": 0, "raw_sha256": "41064fb30c6ba617605cb32fff045f47a4fe1c82ecd6133335142f0472225ab7", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -19255,6 +19255,7 @@ d +.qwant.de
 d +.qwant.fr
 d +.qwant.it
 d +.qwen.ai
+d +.qwen.com
 d +.qwenlm.ai
 d +.qysg.cc
 d +.qysg7.buzz
@@ -26516,7 +26517,11 @@ d adobeereg.com
 d afa7f374f51cc8991.awsglobalaccelerator.com
 d agb9r0ad.qllfkl.com
 d ai.google.dev
+d aicode.clients.google.com
+d aicode.clients6.google.com
+d alkalicore-pa.clients.google.com
 d alkalicore-pa.clients6.google.com
+d alkalimakersuite-pa.clients.google.com
 d alkalimakersuite-pa.clients6.google.com
 d alt1-mtalk.google.com
 d alt2-mtalk.google.com
@@ -26532,6 +26537,7 @@ d angle.com.tw
 d anime-rule34-world.b-cdn.net
 d antigravity-pa.googleapis.com
 d antigravity.googleapis.com
+d antigravity.static.usercontent.goog
 d aod-pod-uk-live.akamaized.net
 d api-p.videomarket.jp
 d api.viu.now.com
@@ -27144,6 +27150,7 @@ d vscode.blob.core.windows.net
 d vscode.search.windows.net
 d vsmarketplacebadge.apphb.com
 d wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+d webchannel-alkalimakersuite-pa.clients.google.com
 d webchannel-alkalimakersuite-pa.clients6.google.com
 d weblive-hamivideo.cdn.hinet.net
 d weblivea-hamivideo.cdn.hinet.net
