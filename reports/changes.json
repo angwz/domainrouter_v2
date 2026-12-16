@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:49:07+00:00",
-  "generation": "1da84b369b85f80fe366159afabf55c80abf2c728dc235d9005b06eb73a8cd68",
+  "generated_at": "2026-12-16T09:42:05+00:00",
+  "generation": "5ea0c4c216bfcc365b8a2d96979225560bc8fed799ae29db22a3a04d5ecdbe3e",
   "changed": true,
   "files": [
     {
@@ -154,8 +154,10 @@
     {
       "path": "clash-domain/AI.yaml",
       "before": 1121,
-      "after": 1121,
-      "added": [],
+      "after": 1122,
+      "added": [
+        "+.undetectable.ai"
+      ],
       "removed": []
     },
     {
@@ -203,8 +205,12 @@
     {
       "path": "clash-domain/Google.yaml",
       "before": 880,
-      "after": 880,
-      "added": [],
+      "after": 883,
+      "added": [
+        "+.doubleclick.ne.jp",
+        "+.g.ai",
+        "+.youtube-3rd-party.com"
+      ],
       "removed": []
     },
     {
@@ -258,10 +264,19 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29941,
-      "after": 29942,
+      "before": 29942,
+      "after": 29952,
       "added": [
-        "+.qwen.com"
+        "+.alfabank.sale",
+        "+.t-static-wv.ru",
+        "+.tb.ru",
+        "+.timeweb.org",
+        "+.tw1.ru",
+        "+.tw1.su",
+        "+.twc1.net",
+        "+.undetectable.ai",
+        "+.webtm.ru",
+        "+.youtube-3rd-party.com"
       ],
       "removed": []
     },
@@ -296,8 +311,10 @@
     {
       "path": "clash-domain/YouTube.yaml",
       "before": 184,
-      "after": 184,
-      "added": [],
+      "after": 185,
+      "added": [
+        "+.youtube-3rd-party.com"
+      ],
       "removed": []
     },
     {
@@ -705,7 +722,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 27268,
+      "entries": 27278,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1129,7 +1146,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml",
       "format": "auto",
-      "entries": 237,
+      "entries": 239,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1137,7 +1154,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml",
       "format": "auto",
-      "entries": 237,
+      "entries": 239,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1177,7 +1194,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml",
       "format": "auto",
-      "entries": 57,
+      "entries": 58,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1761,7 +1778,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml",
       "format": "auto",
-      "entries": 1085,
+      "entries": 1088,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1785,7 +1802,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml",
       "format": "auto",
-      "entries": 178,
+      "entries": 179,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2123,9 +2140,9 @@
     },
     {
       "collections": "AI",
-      "input": 3043,
-      "output": 1298,
-      "duplicates": 1685,
+      "input": 3048,
+      "output": 1299,
+      "duplicates": 1689,
       "covered": 30,
       "merged": 47
     },
@@ -2163,16 +2180,16 @@
     },
     {
       "collections": "YouTube",
-      "input": 367,
-      "output": 189,
+      "input": 368,
+      "output": 190,
       "duplicates": 176,
       "covered": 2,
       "merged": 0
     },
     {
       "collections": "Google",
-      "input": 8467,
-      "output": 7572,
+      "input": 8470,
+      "output": 7575,
       "duplicates": 612,
       "covered": 223,
       "merged": 85
@@ -2259,8 +2276,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69533,
-      "output": 30100,
+      "input": 69543,
+      "output": 30110,
       "duplicates": 32785,
       "covered": 6544,
       "merged": 106

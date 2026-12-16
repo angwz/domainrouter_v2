@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-14 17:49:07 (UTC+8)
+# UPDATED: 2026-12-16 17:42:05 (UTC+8)
 # TYPE: domain
-# TOTAL: 29942
+# TOTAL: 29952
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -1419,6 +1419,7 @@ payload:
   - '+.alexlur.org'          # A C
   - '+.alfa.me'              # B C
   - '+.alfabank.ru'          # B C
+  - '+.alfabank.sale'        # B
   - '+.alfabank.st'          # B C
   - '+.alfadirect.ru'        # B C
   - '+.alfera.in'            # B C
@@ -22431,6 +22432,7 @@ payload:
   - '+.t-ofp.ru'             # B C
   - '+.t-pulse.ru'           # B C
   - '+.t-splines.com'        # B C
+  - '+.t-static-wv.ru'       # B
   - '+.t-static.ru'          # B C
   - '+.t-stekovka.ru'        # B C
   - '+.t-tech.dev'           # B C
@@ -22561,6 +22563,7 @@ payload:
   - '+.taylorfrancis.com'    # B C
   - '+.tb-esim.ru'           # B C
   - '+.tb.pro'               # B C
+  - '+.tb.ru'                # B
   - '+.tbank-online.com'     # B C
   - '+.tbank.ru'             # B C  覆盖 education.tbank.ru B
   - '+.tbcollege.org'        # A B C
@@ -23153,6 +23156,7 @@ payload:
   - '+.timestalks.com'       # B C
   - '+.timeweb.cloud'        # B C
   - '+.timeweb.com'          # B C
+  - '+.timeweb.org'          # B
   - '+.timeweb.tech'         # B C
   - '+.timewebcloud.kz'      # B C
   - '+.timi1.me'             # B C
@@ -23664,6 +23668,8 @@ payload:
   - '+.tw-blog.com'          # A B C
   - '+.tw-npo.org'           # A C
   - '+.tw01.org'             # A B C
+  - '+.tw1.ru'               # B
+  - '+.tw1.su'               # B
   - '+.tw985.com'            # B C
   - '+.twaitter.com'         # A C
   - '+.twapperkeeper.com'    # A B C
@@ -23673,6 +23679,7 @@ payload:
   - '+.twbbs.org'            # A C
   - '+.twbbs.tw'             # A C
   - '+.twblogger.com'        # A B C
+  - '+.twc1.net'             # B
   - '+.twcomix.com'          # B C
   - '+.twcstorage.ru'        # B C
   - '+.twdvd.com'            # A C
@@ -23969,6 +23976,7 @@ payload:
   - '+.underhentai.net'      # B C
   - '+.underlords.com'       # A B C
   - '+.underwoodammo.com'    # A B C
+  - '+.undetectable.ai'      # B
   - '+.unext-info.jp'        # B C
   - '+.unext.jp'             # B C
   - '+.unfiltered.news'      # A B C
@@ -25259,6 +25267,7 @@ payload:
   - '+.website.new'          # A B C
   - '+.websitepulse.com'     # A C
   - '+.websnapr.com'         # A C  覆盖 +.www.websnapr.com B
+  - '+.webtm.ru'             # B
   - '+.webtoons.com'         # B C
   - '+.webtoonscorp.com'     # B C
   - '+.webtype.com'          # A B C
@@ -26782,6 +26791,7 @@ payload:
   - '+.youtrack.cloud'       # B C
   - '+.youtrannytube.com'    # B C
   - '+.youtu.be'             # A B C
+  - '+.youtube-3rd-party.com'  # B
   - '+.youtube-nocookie.com'  # B C
   - '+.youtube.ae'           # B C
   - '+.youtube.al'           # B C

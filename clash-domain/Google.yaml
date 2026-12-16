@@ -1,9 +1,9 @@
 # NAME: Google
 # GROUP: 📩 Google
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-13 17:25:17 (UTC+8)
+# UPDATED: 2026-12-16 17:42:05 (UTC+8)
 # TYPE: domain
-# TOTAL: 880
+# TOTAL: 883
 # SOURCE A: MetaCubeX · geosite/google.yaml
 # SOURCE B: blackmatrix7 · Google/Google.list
 payload:
@@ -212,6 +212,7 @@ payload:
   - '+.froogle.com'         # A B
   - '+.fuchsia.dev'         # A B
   - '+.g-tun.com'           # A B
+  - '+.g.ai'                # A
   - '+.g.cn'                # A B
   - '+.g.co'                # A B
   - '+.g.dev'               # A B
@@ -608,6 +609,7 @@ payload:
   - '+.xn--p8j9a0d9c9a.xn--q9jyb4c'  # A B
   - '+.xplr.co'             # A B
   - '+.youtu.be'            # A
+  - '+.youtube-3rd-party.com'  # A
   - '+.youtube-nocookie.com'  # A
   - '+.youtube.ae'          # A
   - '+.youtube.al'          # A
@@ -726,6 +728,7 @@ payload:
   - '+.blogspot.com.tr'     # A B
   - '+.blogspot.com.uy'     # A B
   - '+.clickserve.cc-dt.com'  # B  合并 clickserve.cc-dt.com A
+  - '+.doubleclick.ne.jp'   # A
   - '+.google.co.ao'        # A B
   - '+.google.co.bw'        # A B
   - '+.google.co.ck'        # A B

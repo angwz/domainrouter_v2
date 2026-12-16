@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-14T09:49:07+00:00
-- generation：`1da84b369b85f80f`
+- 生成时间（UTC）：2026-12-16T09:42:05+00:00
+- generation：`5ea0c4c216bfcc36`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -16,15 +16,62 @@
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/Proxy.yaml` | 29941 → 29942 | 1 | 0 |
+| `clash-domain/AI.yaml` | 1121 → 1122 | 1 | 0 |
+| `clash-domain/Google.yaml` | 880 → 883 | 3 | 0 |
+| `clash-domain/Proxy.yaml` | 29942 → 29952 | 10 | 0 |
+| `clash-domain/YouTube.yaml` | 184 → 185 | 1 | 0 |
 
 <details>
-<summary><code>clash-domain/Proxy.yaml</code></summary>
+<summary><code>clash-domain/AI.yaml</code></summary>
 
 新增（1）：
 
 ```text
-+.qwen.com
++.undetectable.ai
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/Google.yaml</code></summary>
+
+新增（3）：
+
+```text
++.doubleclick.ne.jp
++.g.ai
++.youtube-3rd-party.com
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/Proxy.yaml</code></summary>
+
+新增（10）：
+
+```text
++.alfabank.sale
++.t-static-wv.ru
++.tb.ru
++.timeweb.org
++.tw1.ru
++.tw1.su
++.twc1.net
++.undetectable.ai
++.webtm.ru
++.youtube-3rd-party.com
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/YouTube.yaml</code></summary>
+
+新增（1）：
+
+```text
++.youtube-3rd-party.com
 ```
 
 </details>
@@ -35,13 +82,13 @@
 | --- | --- | --- | --- | --- | --- |
 | Direct | 3782 | 2569 | 348 | 22 | 859 |
 | NS | 9 | 8 | 1 | 0 | 0 |
-| AI | 3043 | 1298 | 1685 | 30 | 47 |
+| AI | 3048 | 1299 | 1689 | 30 | 47 |
 | TikTok | 75 | 61 | 12 | 2 | 0 |
 | Bilibili | 1539 | 1177 | 310 | 48 | 8 |
 | Tencent | 3376 | 2650 | 558 | 167 | 0 |
 | Netflix | 1303 | 1158 | 24 | 0 | 122 |
-| YouTube | 367 | 189 | 176 | 2 | 0 |
-| Google | 8467 | 7572 | 612 | 223 | 85 |
+| YouTube | 368 | 190 | 176 | 2 | 0 |
+| Google | 8470 | 7575 | 612 | 223 | 85 |
 | Telegram | 106 | 63 | 33 | 0 | 10 |
 | Japan | 547 | 308 | 195 | 43 | 0 |
 | HK | 4613 | 3779 | 540 | 42 | 286 |
@@ -52,7 +99,7 @@
 | OneDrive | 911 | 514 | 359 | 35 | 6 |
 | Microsoft | 1512 | 771 | 611 | 123 | 14 |
 | Media | 13906 | 12602 | 1005 | 262 | 55 |
-| Proxy | 69533 | 30100 | 32785 | 6544 | 106 |
+| Proxy | 69543 | 30110 | 32785 | 6544 | 106 |
 | China | 502627 | 123419 | 337589 | 72 | 41548 |
 
 ## 会触发 DNS 解析的手写内联规则
