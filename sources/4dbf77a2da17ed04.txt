@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27268, "fetched_at": "2026-12-14T09:48:13+00:00", "format": "auto", "invalid": 0, "raw_sha256": "41064fb30c6ba617605cb32fff045f47a4fe1c82ecd6133335142f0472225ab7", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27278, "fetched_at": "2026-12-16T09:41:12+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e11aec2b481e995a58ee100ea946b337c665abf0d8e28bb591533225e6790f35", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -1316,6 +1316,7 @@ d +.alexa.com
 d +.alexanderstreet.com
 d +.alfa.me
 d +.alfabank.ru
+d +.alfabank.sale
 d +.alfabank.st
 d +.alfadirect.ru
 d +.alfera.com.hk
@@ -21836,6 +21837,7 @@ d +.t-msedge.net
 d +.t-ofp.ru
 d +.t-pulse.ru
 d +.t-splines.com
+d +.t-static-wv.ru
 d +.t-static.ru
 d +.t-stekovka.ru
 d +.t-tech.dev
@@ -21947,6 +21949,7 @@ d +.taylorandfrancis.com
 d +.taylorfrancis.com
 d +.tb-esim.ru
 d +.tb.pro
+d +.tb.ru
 d +.tbank-online.com
 d +.tbank.ru
 d +.tbcollege.org
@@ -22471,6 +22474,7 @@ d +.timesofindia.indiatimes.com
 d +.timestalks.com
 d +.timeweb.cloud
 d +.timeweb.com
+d +.timeweb.org
 d +.timeweb.tech
 d +.timewebcloud.kz
 d +.timi1.me
@@ -22935,11 +22939,14 @@ d +.tvunetworks.com
 d +.tw-blog.com
 d +.tw.jiepang.com
 d +.tw01.org
+d +.tw1.ru
+d +.tw1.su
 d +.tw985.com
 d +.twapperkeeper.com
 d +.twaud.io
 d +.twavking.com
 d +.twblogger.com
+d +.twc1.net
 d +.twca.com.tw
 d +.twcomix.com
 d +.twcstorage.ru
@@ -23190,6 +23197,7 @@ d +.uncyclopedia.tw
 d +.underhentai.net
 d +.underlords.com
 d +.underwoodammo.com
+d +.undetectable.ai
 d +.unext-info.jp
 d +.unext.co.jp
 d +.unext.jp
@@ -24536,6 +24544,7 @@ d +.websdr.org
 d +.webshare.io
 d +.website-files.com
 d +.website.new
+d +.webtm.ru
 d +.webtoons.com
 d +.webtoonscorp.com
 d +.webtype.com
@@ -26053,6 +26062,7 @@ d +.youtrack.cloud
 d +.youtrannytube.com
 d +.youtu.be
 d +.youtube
+d +.youtube-3rd-party.com
 d +.youtube-nocookie.com
 d +.youtube.ae
 d +.youtube.al

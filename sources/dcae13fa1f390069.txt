@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 57, "fetched_at": "2026-12-13T09:24:25+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0acb822a8475f1fdab9d183570c58a7c32e69104c61bcf18242053d0ffa59620", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 58, "fetched_at": "2026-12-16T09:41:13+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e6704007ca4e867797f5059789633461867a4dacbee02044976a5695d9108eed", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml", "version": 1}
 d +.ai.studio
 d +.aicode.googleapis.com
 d +.aida.googleapis.com
@@ -12,6 +12,7 @@ d +.deepmind.com
 d +.deepmind.google
 d +.flow.google
 d +.flow.google.com
+d +.g.ai
 d +.geller-pa.googleapis.com
 d +.gemini.google
 d +.gemini.google.com

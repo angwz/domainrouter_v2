@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 178, "fetched_at": "2026-11-08T23:58:20+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ec32854438b8ad4e2f2f2ee0d578834c667f1d0cec4c82357e34629452d2fc5d", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 179, "fetched_at": "2026-12-16T09:41:14+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ae6e8fe930634b6f7c15d75ee6fbe4b5a5e04c12e7aaaeaabe22316d4d5c0c0a", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml", "version": 1}
 d +.ads.youtube.com
 d +.ggpht.cn
 d +.ggpht.com
@@ -7,6 +7,7 @@ d +.wide-youtube.l.google.com
 d +.withyoutube.com
 d +.youtu.be
 d +.youtube
+d +.youtube-3rd-party.com
 d +.youtube-nocookie.com
 d +.youtube-ui.l.google.com
 d +.youtube.ae

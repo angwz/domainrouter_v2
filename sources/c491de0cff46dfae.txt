@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 237, "fetched_at": "2026-12-13T09:24:25+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b77369b5d678a5aed5f24ff5f0a451ea53aef5e9db2ac6c4d33bbd86353275e2", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 239, "fetched_at": "2026-12-16T09:41:13+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f72f22ae18ec5d85668e1ccbde59425a7ccd7899069d467e3d124432cac9d696", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.meta.com
 d +.ai.studio
@@ -86,6 +86,7 @@ d +.envato.com
 d +.envatousercontent.com
 d +.flow.google
 d +.flow.google.com
+d +.g.ai
 d +.gateway.ai.cloudflare.com
 d +.geller-pa.googleapis.com
 d +.gemini.google
@@ -184,6 +185,7 @@ d +.trae.ai
 d +.tripo3d.ai
 d +.turn.livekit.cloud
 d +.typesafe.ai
+d +.undetectable.ai
 d +.vibes.ai
 d +.windsurf.build
 d +.windsurf.com

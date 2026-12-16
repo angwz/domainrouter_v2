@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1085, "fetched_at": "2026-12-13T09:24:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "a568269f8f132227d2c2667ca9a38a827d37e0855e636945ffde24e38b44fc55", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1088, "fetched_at": "2026-12-16T09:41:14+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f437638dd6d4c6e1153663e4b67839c48f77a5e381e077da25c575bb38a57e4b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
 d +.0emm.com
 d +.1e100.net
 d +.1ucrs.com
@@ -179,6 +179,7 @@ d +.docs.new
 d +.doubleclick-cn.net
 d +.doubleclick.cn
 d +.doubleclick.com
+d +.doubleclick.ne.jp
 d +.doubleclick.net
 d +.episodic.com
 d +.fastlane.ci
@@ -199,6 +200,7 @@ d +.foofle.com
 d +.froogle.com
 d +.fuchsia.dev
 d +.g-tun.com
+d +.g.ai
 d +.g.cn
 d +.g.co
 d +.g.dev
@@ -673,6 +675,7 @@ d +.xn--qcka1pmc
 d +.xplr.co
 d +.youtu.be
 d +.youtube
+d +.youtube-3rd-party.com
 d +.youtube-nocookie.com
 d +.youtube.ae
 d +.youtube.al
