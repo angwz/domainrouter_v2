@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 135, "fetched_at": "2026-12-02T15:09:16+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3bdec6848f265150decbab85ff2c441c1f359c537ed957aedcd0725817e37b7c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 136, "fetched_at": "2026-12-17T02:00:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "405726b26f3ca8bdf33e26630676008c3f1cd7791122d15f23121ecf8e4e8e9e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml", "version": 1}
 d +.aardio.com
 d +.ads.unitychina.cn
 d +.aixcoder.com
@@ -71,6 +71,7 @@ d +.juejin.im
 d +.kaifayun.com
 d +.kaihong.com
 d +.mindspore.cn
+d +.moark.com
 d +.mysxl.cn
 d +.nnthink.com
 d +.oend.net

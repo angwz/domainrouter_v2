@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 28, "fetched_at": "2026-12-06T02:55:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "86b952c619431df4bafb58b83b81b6ddbba9202d96494c98672738f985f08153", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 29, "fetched_at": "2026-12-17T02:00:29+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b6834f52a10ea59d84a9c1128dd603343c94e25b61f1d6054af3074edeca9e6c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.yaml", "version": 1}
 d +.chat.com
 d +.chatgpt.com
 d +.chatgpt.livekit.cloud
@@ -11,6 +11,7 @@ d +.oaiusercontent.com
 d +.openai.com
 d +.openai.com.cdn.cloudflare.net
 d +.openai.org
+d +.openaifoundation.org
 d +.openaimerge.com
 d +.searchgpt.com
 d +.sora.com
