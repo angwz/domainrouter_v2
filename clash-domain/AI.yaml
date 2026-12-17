@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-16 17:42:05 (UTC+8)
+# UPDATED: 2026-12-17 10:01:18 (UTC+8)
 # TYPE: domain
-# TOTAL: 1122
+# TOTAL: 1124
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -727,6 +727,7 @@ payload:
   - '+.opal.google'              # L M R
   - '+.openai.com'               # A K L M T U
   - '+.openai.org'               # L M T
+  - '+.openaifoundation.org'     # L M T
   - '+.openaimerge.com'          # L M T
   - '+.openart.ai'               # L M N
   - '+.openclaw.ai'              # L M
@@ -952,6 +953,7 @@ payload:
   - '+.swiftfinancial.net'       # B C
   - '+.syntx.ai'                 # L M
   - '+.t.co'                     # G H
+  - '+.tabbit.ai'                # L M
   - '+.talkai.info'              # L M
   - '+.tapnow.ai'                # L M
   - '+.tellapart.com'            # G H

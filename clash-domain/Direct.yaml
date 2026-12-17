@@ -1,9 +1,9 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-11 19:21:02 (UTC+8)
+# UPDATED: 2026-12-17 10:01:18 (UTC+8)
 # TYPE: domain
-# TOTAL: 1980
+# TOTAL: 1983
 # SOURCE A: my.wei
 # SOURCE B: ruleset.skk.moe · non_ip/microsoft_cdn.txt
 # SOURCE C: ruleset.skk.moe · domainset/game-download.txt
@@ -95,6 +95,7 @@ payload:
   - '+.apifox.com'                 # L AC
   - '+.apipost.cn'                 # L AC
   - '+.apipost.net'                # L AC
+  - '+.appmiaoda.com'              # W
   - '+.askdiandian.com'            # W
   - '+.asktug.com'                 # L AC
   - '+.assoc-amazon.cn'            # N O U
@@ -370,6 +371,7 @@ payload:
   - '+.mindspore.cn'               # L AC
   - '+.minimaxi.com'               # W
   - '+.mndqlib.net'                # K
+  - '+.moark.com'                  # L AC
   - '+.moonshot.cn'                # W
   - '+.ms-bank.cn'                 # V
   - '+.mti100.com'                 # K
@@ -488,6 +490,7 @@ payload:
   - '+.sxl.cn'                     # L AC
   - '+.sxlcdn.cn'                  # L AC
   - '+.sxlcdn.com'                 # L AC
+  - '+.tabbit.com'                 # W
   - '+.tapnow.top'                 # W
   - '+.tctpwebankcdn.net'          # V
   - '+.tcwqqdy.guru'               # W

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:42:05+00:00",
-  "generation": "5ea0c4c216bfcc365b8a2d96979225560bc8fed799ae29db22a3a04d5ecdbe3e",
+  "generated_at": "2026-12-17T02:01:18+00:00",
+  "generation": "782f2f2b6bfb26b73972c9cc8d417ba4ca9433995d30d61b2636dae141222769",
   "changed": true,
   "files": [
     {
@@ -153,10 +153,11 @@
     },
     {
       "path": "clash-domain/AI.yaml",
-      "before": 1121,
-      "after": 1122,
+      "before": 1122,
+      "after": 1124,
       "added": [
-        "+.undetectable.ai"
+        "+.openaifoundation.org",
+        "+.tabbit.ai"
       ],
       "removed": []
     },
@@ -198,19 +199,19 @@
     {
       "path": "clash-domain/Direct.yaml",
       "before": 1980,
-      "after": 1980,
-      "added": [],
+      "after": 1983,
+      "added": [
+        "+.appmiaoda.com",
+        "+.moark.com",
+        "+.tabbit.com"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/Google.yaml",
-      "before": 880,
+      "before": 883,
       "after": 883,
-      "added": [
-        "+.doubleclick.ne.jp",
-        "+.g.ai",
-        "+.youtube-3rd-party.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -264,20 +265,9 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29942,
+      "before": 29952,
       "after": 29952,
-      "added": [
-        "+.alfabank.sale",
-        "+.t-static-wv.ru",
-        "+.tb.ru",
-        "+.timeweb.org",
-        "+.tw1.ru",
-        "+.tw1.su",
-        "+.twc1.net",
-        "+.undetectable.ai",
-        "+.webtm.ru",
-        "+.youtube-3rd-party.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -310,11 +300,9 @@
     },
     {
       "path": "clash-domain/YouTube.yaml",
-      "before": 184,
+      "before": 185,
       "after": 185,
-      "added": [
-        "+.youtube-3rd-party.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -514,7 +502,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml",
       "format": "auto",
-      "entries": 135,
+      "entries": 136,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -610,7 +598,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml",
       "format": "auto",
-      "entries": 131,
+      "entries": 133,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -658,7 +646,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev-cn.yaml",
       "format": "auto",
-      "entries": 135,
+      "entries": 136,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1146,7 +1134,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml",
       "format": "auto",
-      "entries": 239,
+      "entries": 241,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1154,7 +1142,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml",
       "format": "auto",
-      "entries": 239,
+      "entries": 241,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1210,7 +1198,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.yaml",
       "format": "auto",
-      "entries": 28,
+      "entries": 29,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2124,9 +2112,9 @@
   "optimization": [
     {
       "collections": "Direct",
-      "input": 3782,
-      "output": 2569,
-      "duplicates": 348,
+      "input": 3786,
+      "output": 2572,
+      "duplicates": 349,
       "covered": 22,
       "merged": 859
     },
@@ -2140,9 +2128,9 @@
     },
     {
       "collections": "AI",
-      "input": 3048,
-      "output": 1299,
-      "duplicates": 1689,
+      "input": 3053,
+      "output": 1301,
+      "duplicates": 1692,
       "covered": 30,
       "merged": 47
     },
