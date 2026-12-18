@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-17 10:01:18 (UTC+8)
+# UPDATED: 2026-12-18 09:10:25 (UTC+8)
 # TYPE: domain
-# TOTAL: 1124
+# TOTAL: 1123
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -1149,4 +1149,3 @@ payload:
   - 'openaiassets.blob.core.windows.net'  # L M T
   - 'openaicomproductionae4b.blob.core.windows.net'  # A K L M T U
   - 'self.events.data.microsoft.com'  # K
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'  # N

@@ -1,14 +1,13 @@
 # NAME: Telegram
 # GROUP: 🛸 Telegram
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-09 14:20:23 (UTC+8)
+# UPDATED: 2026-12-18 09:10:25 (UTC+8)
 # TYPE: domain
-# TOTAL: 31
+# TOTAL: 30
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/telegram.yaml
 # SOURCE C: blackmatrix7 · Telegram/Telegram.list
 # SOURCE D: ruleset.skk.moe · non_ip/telegram.txt
-# SOURCE E: ruleset.skk.moe · ip/telegram.txt
 payload:
   - '+.cdn-telegram.org'      # B C D
   - '+.comments.app'          # B C
@@ -40,4 +39,3 @@ payload:
   - '+.push-apple.com.akadns.net'  # A
   - 'api.imem.app'            # C
   - 'api.swiftgram.app'       # C
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'  # D E

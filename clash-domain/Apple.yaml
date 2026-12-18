@@ -1,9 +1,9 @@
 # NAME: Apple
 # GROUP: 🍎 Apple
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-02 23:10:04 (UTC+8)
+# UPDATED: 2026-12-18 09:10:25 (UTC+8)
 # TYPE: domain
-# TOTAL: 1559
+# TOTAL: 1558
 # SOURCE A: ruleset.skk.moe · non_ip/apple_cn.txt
 # SOURCE B: ruleset.skk.moe · domainset/apple_cdn.txt
 # SOURCE C: MetaCubeX · geosite/apple.yaml
@@ -1568,4 +1568,3 @@ payload:
   - 'e16991.b.akamaiedge.net'       # D
   - 'notary-submissions-prod.s3-accelerate.amazonaws.com'  # C
   - 'notary-submissions-prod.s3.us-west-2.amazonaws.com'  # C
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'  # A B

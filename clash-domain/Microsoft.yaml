@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # GROUP: 🪟 Microsoft
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-01 18:21:57 (UTC+8)
+# UPDATED: 2026-12-18 09:10:25 (UTC+8)
 # TYPE: domain
-# TOTAL: 764
+# TOTAL: 763
 # SOURCE A: MetaCubeX · geosite/microsoft.yaml
 # SOURCE B: blackmatrix7 · Microsoft/Microsoft.list
 # SOURCE C: ruleset.skk.moe · non_ip/microsoft.txt
@@ -771,4 +771,3 @@ payload:
   - 'github-production-repository-image-32fea6.s3.amazonaws.com'  # A
   - 'github-production-upload-manifest-file-7fdce7.s3.amazonaws.com'  # A
   - 'github-production-user-asset-6210df.s3.amazonaws.com'  # A
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'  # C

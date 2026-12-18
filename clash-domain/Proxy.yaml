@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-16 17:42:05 (UTC+8)
+# UPDATED: 2026-12-18 09:10:25 (UTC+8)
 # TYPE: domain
-# TOTAL: 29952
+# TOTAL: 29954
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -17850,6 +17850,7 @@ payload:
   - '+.opac-project.eu'      # B C
   - '+.openai.com'           # B  覆盖 +.chat.openai.com A
   - '+.openai.org'           # B C
+  - '+.openaifoundation.org'  # B
   - '+.openaimerge.com'      # B
   - '+.openallweb.com'       # A C
   - '+.openamt.com'          # B C
@@ -22449,6 +22450,7 @@ payload:
   - '+.t91y.com'             # A C  覆盖 +.esg.t91y.com B
   - '+.taa-usa.org'          # A B C
   - '+.taaze.tw'             # A B C
+  - '+.tabbit.ai'            # B
   - '+.tablesgenerator.com'  # A C  覆盖 +.www.tablesgenerator.com B
   - '+.taboola.com'          # B
   - '+.tabooporn.tv'         # B C
