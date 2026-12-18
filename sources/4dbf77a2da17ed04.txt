@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27278, "fetched_at": "2026-12-16T09:41:12+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e11aec2b481e995a58ee100ea946b337c665abf0d8e28bb591533225e6790f35", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27280, "fetched_at": "2026-12-18T01:09:19+00:00", "format": "auto", "invalid": 0, "raw_sha256": "46d048dee6dd730584e962178643ee61535657e894c4095a3aec82ccad73f9c6", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -17491,6 +17491,7 @@ d +.opac-project.eu
 d +.open.firstory.me
 d +.openai.com
 d +.openai.org
+d +.openaifoundation.org
 d +.openaimerge.com
 d +.openamt.com
 d +.openapiplatform.com
@@ -21852,6 +21853,7 @@ d +.t2.ru
 d +.t66y.com
 d +.taa-usa.org
 d +.taaze.tw
+d +.tabbit.ai
 d +.taboola.com
 d +.tabooporn.tv
 d +.tabooporns.com

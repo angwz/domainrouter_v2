@@ -1,5 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 12, "fetched_at": "2026-12-01T10:21:01+00:00", "format": "auto", "invalid": 0, "raw_sha256": "dd1c51d734086b24c3308f689687004d62dec62dee1355f80c50ae7fe9d0cb69", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/ip/download.txt", "version": 1}
-d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# {"detected_format": "auto→surge", "entries": 11, "fetched_at": "2026-12-18T01:09:19+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3415206d695ea3b7621d0c30c025920417d4148d384c9c33429343dae91425db", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/ip/download.txt", "version": 1}
 n 162.208.16.0/24
 n 185.206.24.0/22
 n 2a0b:e40:1::/48

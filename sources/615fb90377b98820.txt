@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 60, "fetched_at": "2026-12-01T10:21:03+00:00", "format": "auto", "invalid": 0, "raw_sha256": "108f79409ce07e312e00308c5e780c507bf91fd360f7f63bfc74ec37af792398", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/ai.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 59, "fetched_at": "2026-12-18T01:09:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "9709ac80a9d44ca5d91fca8aa988977d8c166f4cc8f817f14a3545b6a78ea8b6", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/ai.txt", "version": 1}
 c DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 c DOMAIN-KEYWORD,openai
 d +.ai.com
@@ -38,7 +38,6 @@ d +.poe.com
 d +.proactivebackend-pa.googleapis.com
 d +.sora.com
 d +.x.ai
-d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 d ai.google.dev
 d aicode.googleapis.com
 d aida.googleapis.com

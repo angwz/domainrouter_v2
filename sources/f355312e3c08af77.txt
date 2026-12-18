@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 290, "fetched_at": "2026-12-14T09:48:16+00:00", "format": "auto", "invalid": 0, "raw_sha256": "1e51fd1d4d85a88f9b6c734e931ec0b2618187e5c8ba566147462e2b1204a304", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/stream.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 289, "fetched_at": "2026-12-18T01:09:22+00:00", "format": "auto", "invalid": 0, "raw_sha256": "2af0e2718f728e694aeaa63c6f350b24f676073df0384d55f9d04d47741ae36b", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/stream.txt", "version": 1}
 c DOMAIN-KEYWORD,-spotify-com
 c DOMAIN-KEYWORD,-tiktokcdn-com
 c DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
@@ -231,7 +231,6 @@ d +.youtubegaming.com
 d +.youtubekids.com
 d 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 d 4gtvfreepcvod-cds.cdn.hinet.net
-d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 d akmcdnoversea-tw.inter.ptqy.gitv.tv
 d ana.video.friday.tw
 d apm-misaka.biliapi.net

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 123, "fetched_at": "2026-12-11T11:20:15+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b9b4d4cf1a33ac143587041e22b2de01f18322b5f4de2aa15e5302b46c104891", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/facebook.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 125, "fetched_at": "2026-12-18T01:09:20+00:00", "format": "auto", "invalid": 0, "raw_sha256": "bbb6b20e62986a8c946a3a06f16354c3386922389031c07ae9fa098aae83bcbb", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/facebook.yaml", "version": 1}
 n 102.132.112.0/24
 n 102.132.115.0/24
 n 102.132.116.0/23
@@ -78,7 +78,8 @@ n 2a03:2887:ff33::/48
 n 2a03:2887:ff37::/48
 n 2a03:2887:ff38::/46
 n 2a03:2887:ff3e::/47
-n 2a03:2887:ff40::/46
+n 2a03:2887:ff41::/48
+n 2a03:2887:ff42::/47
 n 2a03:2887:ff44::/47
 n 2a03:2887:ff48::/46
 n 2a03:2887:ff4d::/48
@@ -102,6 +103,7 @@ n 2c0f:ef78:3::/48
 n 2c0f:ef78:5::/48
 n 2c0f:ef78:9::/48
 n 2c0f:ef78:c::/47
+n 2c0f:ef78:e::/48
 n 31.13.24.0/21
 n 31.13.64.0/18
 n 45.64.40.0/22

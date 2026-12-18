@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 10, "fetched_at": "2026-12-01T10:21:01+00:00", "format": "auto", "invalid": 0, "raw_sha256": "6dc4a07e3889b7d7d2c47b61d49bc32c49400615dfc1ee5b16f6ac85080fabe6", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/download.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 9, "fetched_at": "2026-12-18T01:09:19+00:00", "format": "auto", "invalid": 0, "raw_sha256": "07f2bb7ce6c116caaabe9cd920b757e7234f8ea1bcc32fbaa639759c832a67c5", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/download.txt", "version": 1}
 c DOMAIN-WILDCARD,*.s3.*.backblazeb2.com
 c DOMAIN-WILDCARD,cdn-*.comaps.app
 c DOMAIN-WILDCARD,cdn-*.comaps.tech
@@ -8,4 +8,3 @@ c DOMAIN-WILDCARD,download*.mediafire.com
 c DOMAIN-WILDCARD,ftp.??.debian.org
 c DOMAIN-WILDCARD,ftp.??.freebsd.org
 c DOMAIN-WILDCARD,s3.*.backblazeb2.com
-d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

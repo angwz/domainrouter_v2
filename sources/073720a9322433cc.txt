@@ -1,5 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 20, "fetched_at": "2026-12-01T10:21:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "1cd4c282a8d98f9e2b496a018cd4562028d926bc1f0565c8a64ad605a601dcd8", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/ip/stream.txt", "version": 1}
-d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# {"detected_format": "auto→surge", "entries": 19, "fetched_at": "2026-12-18T01:09:22+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0af59b7d94c403283349f6df72342a7fb7abea47d056dcaa6fd66bd3e6906fe2", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/ip/stream.txt", "version": 1}
 n 108.175.32.0/20
 n 150.109.28.51/32
 n 185.2.220.0/22

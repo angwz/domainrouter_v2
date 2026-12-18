@@ -1,11 +1,10 @@
-# {"detected_format": "auto→surge", "entries": 10, "fetched_at": "2026-12-01T10:21:03+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d3ff77f2cd869f4054f6d0aff4bc1c11c7715e5c28de4f0b8af05602b59c5370", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/apple_cn.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 9, "fetched_at": "2026-12-18T01:09:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "dab7ab087fa610067ac0c936ba9a27dde6a1a0a8d8580c3b8fb2933e78a4c815", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/apple_cn.txt", "version": 1}
 d +.apple.com.cn
 d +.cn-ssl.ls.apple.com
 d +.cn.apple.com
 d +.cn.ls.apple.com
 d +.gspe19-cn-ssl.ls.apple.com
 d +.icloud.com.cn
-d 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 d api.smoot.apple.cn
 d appleintelligencefeedback.care.apple.com
 d gs-loc-cn.apple.com
