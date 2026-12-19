@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1673, "fetched_at": "2026-12-02T15:09:17+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d518367ff328a692883efad24f89b1accfffbd8e48a8415be161e5ca28a2172e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1675, "fetched_at": "2026-12-19T00:58:59+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ba17f445de0217decb77f342129fd4c13298d1abe832be7771a4be3a528a2cea", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml", "version": 1}
 d +.100beatscheap.com
 d +.12diasdepresentesdeitunes.com
 d +.12diasderegalosdeitunes.cl
@@ -1429,6 +1429,7 @@ d adcdownload.apple.com.akadns.net
 d amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 d amp-api-edge-lb.itunes-apple.com.akadns.net
 d amp-api-edge.apps.apple.com
+d amp-api-edge.media.apple.com
 d amp-api-edge.music.apple.com
 d amp-api-search-edge.apps.apple.com
 d amp-api-updates.apps.apple.com
@@ -1609,6 +1610,7 @@ d s2.mzstatic.com
 d s3.mzstatic.com
 d s4.mzstatic.com
 d s5.mzstatic.com
+d sandbox.itunes.apple.com
 d se-edge.itunes.apple.com
 d se2.itunes.apple.com
 d search.itunes.apple.com
