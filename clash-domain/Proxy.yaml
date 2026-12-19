@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-18 09:10:25 (UTC+8)
+# UPDATED: 2026-12-19 09:00:02 (UTC+8)
 # TYPE: domain
-# TOTAL: 29954
+# TOTAL: 29989
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -32,7 +32,7 @@ payload:
   - '+.gmail'                # B
   - '+.gmo'                  # B
   - '+.godaddy'              # B
-  - '+.goog'                 # B  覆盖 +.pki.goog A C, +.telephony.goog C 等 7 条
+  - '+.goog'                 # B  覆盖 +.pki.goog A C, +.telephony.goog C 等 6 条
   - '+.google'               # B
   - '+.gucci'                # B
   - '+.guge'                 # B
@@ -380,7 +380,7 @@ payload:
   - '+.2lipstube.com'        # A C
   - '+.2mdn-cn.net'          # B C
   - '+.2mdn.net'             # B C
-  - '+.2o7.net'              # B  覆盖 lgelectronics.122.2o7.net B C
+  - '+.2o7.net'              # B  覆盖 lgelectronics.122.2o7.net C
   - '+.2shared.com'          # A C
   - '+.2w.ru'                # B C
   - '+.2waky.com'            # A C
@@ -920,6 +920,7 @@ payload:
   - '+.addtodropbox.com'     # B C
   - '+.addyoutube.com'       # B C
   - '+.adelaidebbs.com'      # A C
+  - '+.adfox.ru'             # B
   - '+.adgoogle.net'         # B C
   - '+.adguard-dns.com'      # B C
   - '+.adguard-dns.io'       # B C
@@ -997,12 +998,13 @@ payload:
   - '+.adidasusnews.com'     # B C
   - '+.adinst.com'           # B C
   - '+.admeld.com'           # B C
+  - '+.admetrica.ru'         # B
   - '+.admob-cn.com'         # B C
   - '+.admob.com'            # A B
   - '+.adobe-aemassets-value.com'  # B C
   - '+.adobe-audience-finder.com'  # B C
   - '+.adobe-video-partner-finder.com'  # B C
-  - '+.adobe.com'            # A B C  覆盖 3dns-1.adobe.com B, 3dns-2.adobe.com B 等 131 条
+  - '+.adobe.com'            # A B C
   - '+.adobe.io'             # B C
   - '+.adobe.ly'             # B C
   - '+.adobeaemcloud.com'    # B C
@@ -1046,11 +1048,13 @@ payload:
   - '+.adorevids.com'        # B C
   - '+.adporn.cc'            # B C
   - '+.adpornu.xyz'          # B C
-  - '+.ads-pixiv.net'        # C
+  - '+.ads-pixiv.net'        # B C
   - '+.ads-twitter.com'      # B
+  - '+.adsadvisor.io'        # B
   - '+.adsense.com'          # A B C
-  - '+.adsensecustomsearchads.com'  # C
-  - '+.adsenseformobileapps.com'  # C
+  - '+.adsensecustomsearchads.com'  # B C
+  - '+.adsenseformobileapps.com'  # B C
+  - '+.adsgram.ai'           # B
   - '+.adskcloud.com'        # B C
   - '+.adskcloud.net'        # B C
   - '+.adskeng.net'          # B C
@@ -1119,10 +1123,10 @@ payload:
   - '+.adventuresbydisney.com'  # B C
   - '+.advertfan.com'        # A B C
   - '+.advertisercommunity.com'  # A B C
-  - '+.advertiserscommunity.com'  # C
-  - '+.adwords-community.com'  # C
-  - '+.adwords.com'          # C
-  - '+.adwordsexpress.com'   # C
+  - '+.advertiserscommunity.com'  # B C
+  - '+.adwords-community.com'  # B C
+  - '+.adwords.com'          # B C
+  - '+.adwordsexpress.com'   # B C
   - '+.adx.promo'            # B C
   - '+.ae.org'               # A C
   - '+.aeasyshop.com'        # C
@@ -1357,7 +1361,7 @@ payload:
   - '+.akamai-thailand.net'  # B C
   - '+.akamai-trials.com'    # B C
   - '+.akamai.net'           # A B C
-  - '+.akamaiedge.net'       # B C  覆盖 e122475.dscg.akamaiedge.net B
+  - '+.akamaiedge.net'       # B C
   - '+.akamaientrypoint.net'  # B C
   - '+.akamaietpcnctest.com'  # B C
   - '+.akamaietpcompromisedcnctest.com'  # B C
@@ -1366,7 +1370,7 @@ payload:
   - '+.akamaietpphishingtest.com'  # B C
   - '+.akamaihd-staging.net'  # B C
   - '+.akamaihd.com'         # B C
-  - '+.akamaihd.net'         # A B C  覆盖 avatargarenanow-a.akamaihd.net B, bcovlive-a.akamaihd.net B 等 48 条
+  - '+.akamaihd.net'         # A B C
   - '+.akamaimagicmath.net'  # B C
   - '+.akamainewzealand.com'  # B C
   - '+.akamaiphillipines.com'  # B C
@@ -1378,7 +1382,7 @@ payload:
   - '+.akamaitechnologies.com'  # B C
   - '+.akamaitechnologies.net'  # B C
   - '+.akamaized-staging.net'  # B C
-  - '+.akamaized.net'        # B C  覆盖 abematv.akamaized.net B, amp.akamaized.net B 等 49 条
+  - '+.akamaized.net'        # B C  覆盖 assets-priconne-redive-us.akamaized.net A, p16-tiktokcdn-com.akamaized.net B
   - '+.akamaizercentral.com'  # B C
   - '+.akamak.com'           # B C
   - '+.akamam.com'           # B C
@@ -1641,7 +1645,7 @@ payload:
   - '+.amatporn.com'         # B C
   - '+.amatura.com'          # B C
   - '+.amazingcuckold.com'   # B C
-  - '+.amazon-adsystem.com'  # C
+  - '+.amazon-adsystem.com'  # B C
   - '+.amazon-fashions.com'  # B C
   - '+.amazon-jp-recruiting.com'  # B C
   - '+.amazon-lantern.com'   # B C
@@ -1672,7 +1676,7 @@ payload:
   - '+.amazonauthorinsights.com'  # B C
   - '+.amazonaws-china.com'  # B C
   - '+.amazonaws.biz'        # B C
-  - '+.amazonaws.com'        # A B C  覆盖 cloudsync-prod.s3.amazonaws.com B, csis-prod.s3.amazonaws.com B 等 27 条
+  - '+.amazonaws.com'        # A B C
   - '+.amazonaws.info'       # B C
   - '+.amazonaws.net'        # B C
   - '+.amazonaws.org'        # B C
@@ -1956,6 +1960,8 @@ payload:
   - '+.apornotube.net'       # B C
   - '+.aporntv.com'          # B C
   - '+.apornvideo.com'       # B C
+  - '+.app-ads-services.com'  # B
+  - '+.app-analytics-services-att.com'  # B
   - '+.app-analytics-services.com'  # B C
   - '+.app-dynamics.com'     # B C
   - '+.app-measurement-cn.com'  # B C
@@ -2020,7 +2026,7 @@ payload:
   - '+.apple.cl'             # B C
   - '+.apple.cm'             # B C
   - '+.apple.co'             # B C
-  - '+.apple.com'            # B C  覆盖 +.blobstore.apple.com A, apple-tv-plus-press.apple.com B 等 12 条
+  - '+.apple.com'            # B C  覆盖 +.blobstore.apple.com A, developer.apple.com A 等 3 条
   - '+.apple.cz'             # B C
   - '+.apple.de'             # B C
   - '+.apple.dk'             # B C
@@ -2129,7 +2135,7 @@ payload:
   - '+.applemasters.info'    # B C
   - '+.applemusic.berlin'    # B C
   - '+.applemusic.co'        # B C
-  - '+.applemusic.com'       # B C  覆盖 tv.applemusic.com B
+  - '+.applemusic.com'       # B C
   - '+.applemusic.hamburg'   # B C
   - '+.applemusic.wang'      # B C
   - '+.applemusicconnect.com'  # B C
@@ -2235,6 +2241,7 @@ payload:
   - '+.appstore.hk'          # B C
   - '+.appstore.my'          # B C
   - '+.appstore.ph'          # B C
+  - '+.apptracer.ru'         # B
   - '+.appule.com'           # B C
   - '+.appye.com'            # B C
   - '+.appyq.com'            # B C
@@ -2334,7 +2341,7 @@ payload:
   - '+.as.mr'                # A B C
   - '+.asacp.org'            # A B C
   - '+.asagaku.com'          # B C
-  - '+.asahi.com'            # B C  覆盖 database.asahi.com B
+  - '+.asahi.com'            # B C
   - '+.asahicom.jp'          # B C
   - '+.ascelibrary.org'      # B
   - '+.asdfg.jp'             # A C
@@ -2727,7 +2734,7 @@ payload:
   - '+.avira.com'            # B C
   - '+.avistaz.to'           # A B C
   - '+.avito.com'            # B C
-  - '+.avito.ru'             # B C
+  - '+.avito.ru'             # B C  覆盖 stats.avito.ru B
   - '+.avito.st'             # B C
   - '+.avito.tech'           # B C
   - '+.avizoon.site'         # B C
@@ -2793,7 +2800,7 @@ payload:
   - '+.awflapp.top'          # B C
   - '+.awjq.cc'              # B C
   - '+.aws-iot-hackathon.com'  # B C
-  - '+.aws.com'              # B C  覆盖 time.aws.com B
+  - '+.aws.com'              # B C
   - '+.aws.dev'              # B C
   - '+.awsapprunner.com'     # B C
   - '+.awsapps.com'          # B C
@@ -2805,7 +2812,7 @@ payload:
   - '+.awseducate.com'       # B C
   - '+.awseducate.net'       # B C
   - '+.awseducate.org'       # B C
-  - '+.awsglobalaccelerator.com'  # B C  覆盖 acd89244c803f7181.awsglobalaccelerator.com B, afa7f374f51cc8991.awsglobalaccelerator.com B
+  - '+.awsglobalaccelerator.com'  # B C
   - '+.awsloft-johannesburg.com'  # B C
   - '+.awsloft-stockholm.com'  # B C
   - '+.awssecworkshops.com'  # B C
@@ -2849,7 +2856,7 @@ payload:
   - '+.azure-mobile.net'     # B C
   - '+.azure-sphere.com'     # B C
   - '+.azure-test.net'       # B C
-  - '+.azure.com'            # A B C  覆盖 dc.applicationinsights.azure.com B, live.applicationinsights.azure.com B 等 4 条
+  - '+.azure.com'            # A B C  覆盖 dc.applicationinsights.azure.com B, live.applicationinsights.azure.com B
   - '+.azure.net'            # B C
   - '+.azurecomcdn.net'      # B C
   - '+.azurecomm.net'        # B C
@@ -2867,9 +2874,9 @@ payload:
   - '+.azuredns-prd.info'    # B C
   - '+.azuredns-prd.org'     # B C
   - '+.azureedge-test.net'   # B C
-  - '+.azureedge.net'        # A B C  覆盖 gigabyte2.azureedge.net B, openaiapi-site.azureedge.net B 等 3 条
+  - '+.azureedge.net'        # A B C
   - '+.azureedge.us'         # B C
-  - '+.azurefd.net'          # B C  覆盖 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net B
+  - '+.azurefd.net'          # B C
   - '+.azureiotcentral.com'  # B C
   - '+.azureiotsolutions.com'  # B C
   - '+.azureiotsuite.com'    # B C
@@ -2880,7 +2887,7 @@ payload:
   - '+.azurestackvalidation.com'  # B C
   - '+.azurestaticapps.net'  # B C
   - '+.azurewebsites.net'    # A B C
-  - '+.b-cdn.net'            # B C  覆盖 anime-rule34-world.b-cdn.net B, servd-anthropic-website.b-cdn.net B 等 4 条
+  - '+.b-cdn.net'            # B C
   - '+.b-eroland.net'        # B C
   - '+.b-ok.africa'          # B C
   - '+.b-ok.asia'            # B C
@@ -2950,7 +2957,7 @@ payload:
   - '+.baltimorebmw.com'     # B C
   - '+.baltnews.com'         # B C
   - '+.baltnews.lt'          # B C
-  - '+.bamgrid.com'          # A B C  覆盖 espn.api.edge.bamgrid.com B, hulu.playback.edge.bamgrid.com B
+  - '+.bamgrid.com'          # A B C
   - '+.bamtech.net'          # B C
   - '+.bamtoki.com'          # B C
   - '+.banan.tv'             # B C
@@ -3042,7 +3049,7 @@ payload:
   - '+.battlefrontii.com'    # B C
   - '+.battlelog.com'        # B C
   - '+.battlenet.com'        # A C
-  - '+.battleye.com'         # B C  覆盖 pubg1.battleye.com B
+  - '+.battleye.com'         # B C
   - '+.baxsound.com'         # C
   - '+.bayareabmw.com'       # B C
   - '+.bayvoice.net'         # A B C
@@ -3713,7 +3720,7 @@ payload:
   - '+.bing.com'             # A B C
   - '+.bing.net'             # A B C
   - '+.bing123.com'          # B C
-  - '+.bingads.com'          # C
+  - '+.bingads.com'          # B C
   - '+.bingagencyawards.com'  # B C
   - '+.bingapis.com'         # A B C
   - '+.bingapistatistics.com'  # B C
@@ -3725,7 +3732,7 @@ payload:
   - '+.bingworld.com'        # B C
   - '+.bingx.com'            # B C
   - '+.binoculus.com'        # B C
-  - '+.bintray.com'          # A B C  覆盖 homebrew.bintray.com B
+  - '+.bintray.com'          # A B C
   - '+.binux.me'             # A C
   - '+.binwang.me'           # A C
   - '+.biologists.com'       # B C
@@ -3972,7 +3979,7 @@ payload:
   - '+.bluefootcms.com'      # B C
   - '+.bluehatil.com'        # B C
   - '+.bluehatnights.com'    # B C
-  - '+.bluekai.com'          # C
+  - '+.bluekai.com'          # B C
   - '+.bluemix.com'          # B C
   - '+.bluemix.net'          # B C
   - '+.bluestacks.com'       # B C
@@ -5004,9 +5011,9 @@ payload:
   - '+.carrd.co'             # A B C
   - '+.carrot-mail.io'       # B C
   - '+.carrotquest-mail.io'  # B C
-  - '+.carrotquest.app'      # B C
-  - '+.carrotquest.io'       # B C
-  - '+.carrottrack.app'      # B C
+  - '+.carrotquest.app'      # B C  覆盖 api-eu.carrotquest.app B, api-ru.carrotquest.app B 等 4 条
+  - '+.carrotquest.io'       # B C  覆盖 api-eu.carrotquest.io B, api-ru.carrotquest.io B 等 3 条
+  - '+.carrottrack.app'      # B C  覆盖 api-secure.carrottrack.app B, api.carrottrack.app B
   - '+.carryzhou.com'        # A C
   - '+.carstagram.com'       # B C
   - '+.cartoon-sex.tv'       # B C
@@ -5140,7 +5147,7 @@ payload:
   - '+.cdn-terapeak.com'     # B C
   - '+.cdn-tinkoff.ru'       # B C
   - '+.cdn-vk.net'           # B C
-  - '+.cdn-vk.ru'            # B C  覆盖 st-ok-pts.cdn-vk.ru B, st-ok.cdn-vk.ru B
+  - '+.cdn-vk.ru'            # B C
   - '+.cdn77.com'            # B C
   - '+.cdn77.org'            # B C
   - '+.cdnblackmyth.club'    # B C
@@ -5606,6 +5613,7 @@ payload:
   - '+.clannad-movie.jp'     # B C
   - '+.claravenger.com'      # B C
   - '+.clarionproject.org'   # A C
+  - '+.clarity.ms'           # B
   - '+.clarivate.com'        # B
   - '+.clash.com'            # B C
   - '+.clashmi.app'          # B C
@@ -5669,7 +5677,7 @@ payload:
   - '+.clitgames.com'        # B C
   - '+.cloakpoint.com'       # A C
   - '+.clojure.org'          # B C
-  - '+.cloudapp.net'         # B C  覆盖 dtlgalleryint.cloudapp.net B, poshtestgallery.cloudapp.net B 等 4 条
+  - '+.cloudapp.net'         # B C
   - '+.cloudappsecurity.com'  # B C
   - '+.cloudburstresearch.com'  # B C
   - '+.cloudc.one'           # B C
@@ -5688,9 +5696,9 @@ payload:
   - '+.cloudflare-quic.com'  # B C
   - '+.cloudflare-terms-of-service-abuse.com'  # B C
   - '+.cloudflare.app'       # B C
-  - '+.cloudflare.com'       # A B C  覆盖 time.cloudflare.com B
+  - '+.cloudflare.com'       # A B C
   - '+.cloudflare.dev'       # B C
-  - '+.cloudflare.net'       # B C  覆盖 teamviewer.com.cdn.cloudflare.net B, www.quora.com.cdn.cloudflare.net B
+  - '+.cloudflare.net'       # B C
   - '+.cloudflare.pay'       # B C
   - '+.cloudflare.tv'        # B C
   - '+.cloudflareaccess.com'  # B C
@@ -5710,20 +5718,20 @@ payload:
   - '+.cloudflareresolve.com'  # B C
   - '+.cloudflaressl.com'    # B C
   - '+.cloudflarestatus.com'  # A B C
-  - '+.cloudflarestorage.com'  # B C  覆盖 docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com B
+  - '+.cloudflarestorage.com'  # B C
   - '+.cloudflarestream.com'  # B C
   - '+.cloudflaresupport.com'  # B C
   - '+.cloudflaretest.com'   # B C
   - '+.cloudflarewarp.com'   # B C
   - '+.cloudflareworkers.com'  # B C
   - '+.cloudfront.com'       # B C
-  - '+.cloudfront.net'       # A B C  覆盖 d1d0w7op819ely.cloudfront.net B, d1fijc56o1fzod.cloudfront.net B 等 61 条
+  - '+.cloudfront.net'       # A B C
   - '+.cloudfunctions.net'   # A B C
   - '+.cloudgarage.jp'       # A C
   - '+.cloudhealthtech.com'  # B C
   - '+.cloudimage.io'        # B C
   - '+.cloudimg.io'          # B C
-  - '+.cloudinary.com'       # B C  覆盖 pplx-res.cloudinary.com B
+  - '+.cloudinary.com'       # B C
   - '+.cloudinary.net'       # B C
   - '+.cloudinsights.com'    # B C
   - '+.cloudlatex.io'        # B C
@@ -6150,7 +6158,7 @@ payload:
   - '+.csgfnmdb.com'         # C
   - '+.cshive.com'           # B C
   - '+.csifund.org'          # B C
-  - '+.csis.org'             # A B C  覆盖 chinapower.csis.org B
+  - '+.csis.org'             # A B C
   - '+.csmonitor.com'        # A B C
   - '+.csnjcbnxdnb.com'      # C
   - '+.csrankings.org'       # B C
@@ -6226,7 +6234,7 @@ payload:
   - '+.curvybbwwives.com'    # B C
   - '+.curvyerotic.com'      # B C
   - '+.cusp.hk'              # A B C
-  - '+.custhelp.com'         # B C  覆盖 nvidia.custhelp.com B
+  - '+.custhelp.com'         # B C
   - '+.custody.ru'           # B C
   - '+.custom-iphonecase.com'  # B C
   - '+.custombeatsbydrebuy.com'  # B C
@@ -6247,6 +6255,7 @@ payload:
   - '+.cve.org'              # B C
   - '+.cwcams.com'           # B C
   - '+.cxacg.com'            # B
+  - '+.cxhub.ru'             # B
   - '+.cy22.tv'              # B C
   - '+.cyber-bay.info'       # B C
   - '+.cyber-bay.org'        # B C
@@ -6312,7 +6321,7 @@ payload:
   - '+.dagelijksestandaard.nl'  # A C
   - '+.dagfs.com'            # B C
   - '+.dahl.su'              # B C
-  - '+.dahlmessenger.com'    # B C
+  - '+.dahlmessenger.com'    # B C  覆盖 ads.dahlmessenger.com B, adsapp.dahlmessenger.com B 等 3 条
   - '+.daidostup.ru'         # A B C
   - '+.dailidaili.com'       # A C
   - '+.dailybasis.com'       # B C
@@ -6391,11 +6400,11 @@ payload:
   - '+.dasaob.online'        # B C
   - '+.dash.ai'              # B C
   - '+.dashlane.com'         # A B C
-  - '+.dashly.app'           # B C
+  - '+.dashly.app'           # B C  覆盖 api.dashly.app B
   - '+.dashly.help'          # B C
   - '+.dashly.io'            # B C
   - '+.dashly.me'            # B C
-  - '+.dashlytrack.app'      # B C
+  - '+.dashlytrack.app'      # B C  覆盖 api.dashlytrack.app B
   - '+.dashwood360.com'      # B C
   - '+.dastanhisexy.cc'      # B C
   - '+.dastrassi.org'        # A C
@@ -6619,7 +6628,7 @@ payload:
   - '+.deltacredit.ru'       # B C
   - '+.delvenetworks.com'    # B C
   - '+.demandware.com'       # B C
-  - '+.demdex.net'           # C
+  - '+.demdex.net'           # B C
   - '+.demfhz.xyz'           # C
   - '+.democracy.earth'      # B C
   - '+.democrats.org'        # A C
@@ -6703,8 +6712,8 @@ payload:
   - '+.deutschepornos-kostenlos.net'  # B C
   - '+.deutschsex.com'       # B C
   - '+.dev-guardianapis.com'  # B C
-  - '+.dev-my.com'           # B C
-  - '+.dev-my.games'         # B C
+  - '+.dev-my.com'           # B C  覆盖 sentry.dev-my.com B
+  - '+.dev-my.games'         # B C  覆盖 sentry.dev-my.games B
   - '+.dev-theguardian.com'  # B C
   - '+.dev.to'               # B C
   - '+.devcon.org'           # B C
@@ -6980,12 +6989,12 @@ payload:
   - '+.disneyworld-go.com'   # B C
   - '+.disp.cc'              # A B C
   - '+.disq.us'              # A B C
-  - '+.disqus.com'           # A B C  覆盖 apkmirror.disqus.com B
+  - '+.disqus.com'           # A B C
   - '+.disquscdn.com'        # A B C
   - '+.disqusservice.com'    # B C
   - '+.dit-inc.us'           # A B C
   - '+.divdyn.com'           # A B C
-  - '+.diwodiwo.xyz'         # A B C
+  - '+.diwodiwo.xyz'         # A B C  覆盖 ad-channel.diwodiwo.xyz B, ad-display.diwodiwo.xyz B
   - '+.diyarbakirescort.com'  # B C
   - '+.diyin.org'            # A B C
   - '+.diyuser.buzz'         # B C
@@ -7185,6 +7194,7 @@ payload:
   - '+.doubibackup.com'      # A B C
   - '+.doubiyunbackup.com'   # A B C
   - '+.doubleclick-cn.net'   # B C
+  - '+.doubleclick.com'      # B
   - '+.doubleclick.net'      # B
   - '+.doublethinklab.org'   # A B C
   - '+.doubmirror.cf'        # A C
@@ -7524,7 +7534,7 @@ payload:
   - '+.e53w.com'             # B C
   - '+.e621.net'             # A B C
   - '+.ea-anz-press.com'     # B C
-  - '+.ea.com'               # B C  覆盖 ssl-lvlt.cdn.ea.com B
+  - '+.ea.com'               # B C
   - '+.eaaccess.com'         # B C
   - '+.eablackbox.com'       # B C
   - '+.eac-cdn.com'          # B C
@@ -7788,7 +7798,7 @@ payload:
   - '+.edgefonts.net'        # B C
   - '+.edgekey.net'          # A B C
   - '+.edgemeplease.com'     # B C
-  - '+.edgesuite.net'        # A B C  覆盖 steamcommunity-a.akamaihd.net.edgesuite.net B
+  - '+.edgesuite.net'        # A B C
   - '+.edicypages.com'       # A C
   - '+.edigest.hk'           # A B C
   - '+.edisebay.com'         # B C
@@ -7843,7 +7853,7 @@ payload:
   - '+.elama.ru'             # B C
   - '+.elastic.co'           # A C
   - '+.elastic.com'          # A C
-  - '+.elasticbeanstalk.com'  # B C  覆盖 nurofensk-prod-env.eu-west-1.elasticbeanstalk.com B
+  - '+.elasticbeanstalk.com'  # B C
   - '+.elconfidencial.com'   # A B C
   - '+.elderscrolls.com'     # B C
   - '+.electbabe.com'        # B C
@@ -8266,7 +8276,7 @@ payload:
   - '+.exoav.com'            # B C
   - '+.exotic-ghana.com'     # B C
   - '+.exoticuganda.com'     # B C
-  - '+.exp-tas.com'          # B C  覆盖 default.exp-tas.com B
+  - '+.exp-tas.com'          # B C
   - '+.expatshield.com'      # A B C
   - '+.expecthim.com'        # A B C
   - '+.expekt.com'           # A B C
@@ -8405,7 +8415,7 @@ payload:
   - '+.facebook.br'          # B C
   - '+.facebook.ca'          # B C
   - '+.facebook.cc'          # B C
-  - '+.facebook.com'         # B C  覆盖 developers.facebook.com B, time.facebook.com B 等 7 条
+  - '+.facebook.com'         # B C
   - '+.facebook.de'          # B C
   - '+.facebook.design'      # B C
   - '+.facebook.hu'          # B C
@@ -8423,7 +8433,7 @@ payload:
   - '+.facebook30.net'       # B C
   - '+.facebook30.org'       # B C
   - '+.facebook4business.com'  # B C
-  - '+.facebookads.com'      # C
+  - '+.facebookads.com'      # B C
   - '+.facebookadvertisingsecrets.com'  # B C
   - '+.facebookappcenter.info'  # B C
   - '+.facebookappcenter.net'  # B C
@@ -8758,15 +8768,15 @@ payload:
   - '+.fastindianporn.com'   # B C
   - '+.fastlane.ci'          # B C
   - '+.fastlane.tools'       # B C
-  - '+.fastly-edge.com'      # B C  覆盖 google-ohttp-relay-safebrowsing.fastly-edge.com B, mozilla-ohttp.fastly-edge.com B
+  - '+.fastly-edge.com'      # B C
   - '+.fastly-insights.com'  # B
   - '+.fastly-terrarium.com'  # B C
   - '+.fastly.com'           # B C
   - '+.fastly.io'            # B C
-  - '+.fastly.net'           # A B C  覆盖 lastfm-img.freetls.fastly.net B, lastfm.freetls.fastly.net B 等 5 条
+  - '+.fastly.net'           # A B C
   - '+.fastlydns.net'        # B
   - '+.fastlylabs.com'       # B C
-  - '+.fastlylb.net'         # B C  覆盖 spotify.map.fastlylb.net B
+  - '+.fastlylb.net'         # B C
   - '+.fastmail.com'         # A C
   - '+.fastpic.ru'           # A B C
   - '+.fastssh.com'          # A B C
@@ -9258,6 +9268,7 @@ payload:
   - '+.fountmedia.io'        # A B C
   - '+.fourthinternational.org'  # A B C
   - '+.fourthns.systems'     # B C
+  - '+.fout.jp'              # B
   - '+.fox-corporation.com'  # B C
   - '+.fox-news.com'         # B C
   - '+.fox.com'              # B C
@@ -10254,7 +10265,7 @@ payload:
   - '+.git-scm.com'          # B C
   - '+.git.io'               # A B C
   - '+.gitbook.com'          # A B C
-  - '+.gitbook.io'           # A B C  覆盖 rabbit-hole-1.gitbook.io B
+  - '+.gitbook.io'           # A B C
   - '+.gitbooks.io'          # A C  覆盖 +.softwaredownload.gitbooks.io B
   - '+.gitgud.io'            # B C
   - '+.githack.com'          # A C  覆盖 +.raw.githack.com B
@@ -10264,19 +10275,19 @@ payload:
   - '+.github.com'           # B C
   - '+.github.community'     # B C
   - '+.github.dev'           # B C
-  - '+.github.io'            # B C  覆盖 bybit-exchange.github.io B, matsuridayo.github.io B 等 7 条
+  - '+.github.io'            # B C
   - '+.github1s.com'         # B C
   - '+.githubapp.com'        # B C
   - '+.githubassets.com'     # B C
   - '+.githubcopilot.com'    # B C
   - '+.githubhackathon.com'  # B C
   - '+.githubhelp.com'       # B
-  - '+.githubnext.com'       # B C  覆盖 copilot-workspace.githubnext.com B
+  - '+.githubnext.com'       # B C
   - '+.githubpreview.dev'    # B C
   - '+.githubstatus.com'     # B C
   - '+.githubsupport.com'    # B C
   - '+.githubuniverse.com'   # B C
-  - '+.githubusercontent.com'  # B C  覆盖 copilot-proxy.githubusercontent.com B, copilot-telemetry-service.githubusercontent.com B 等 3 条
+  - '+.githubusercontent.com'  # B C  覆盖 copilot-telemetry-service.githubusercontent.com B, copilot-telemetry.githubusercontent.com B
   - '+.gitlab-static.net'    # B C
   - '+.gitlab.com'           # A B C
   - '+.gitlab.io'            # A B C
@@ -10373,6 +10384,7 @@ payload:
   - '+.gmoney.org'           # B C
   - '+.gmopg.jp'             # B C
   - '+.gmosign.com'          # B C
+  - '+.gmossp-sp.jp'         # B
   - '+.gmossp.jp'            # B C
   - '+.gmp4.com'             # A B C
   - '+.gmx.net'              # A C  覆盖 +.suche.gmx.net B
@@ -10495,78 +10507,78 @@ payload:
   - '+.google-syndication.com'  # B C
   - '+.google.ac'            # B C
   - '+.google.ad'            # B C
-  - '+.google.ae'            # B C  覆盖 scholar.google.ae B
+  - '+.google.ae'            # B C
   - '+.google.af'            # B C
   - '+.google.ai'            # B C
   - '+.google.al'            # B C
   - '+.google.am'            # B C
   - '+.google.as'            # B C
-  - '+.google.at'            # B C  覆盖 scholar.google.at B
+  - '+.google.at'            # B C
   - '+.google.az'            # B C
   - '+.google.ba'            # B C
-  - '+.google.be'            # B C  覆盖 scholar.google.be B
+  - '+.google.be'            # B C
   - '+.google.berlin'        # B C
   - '+.google.bf'            # B C
-  - '+.google.bg'            # B C  覆盖 scholar.google.bg B
+  - '+.google.bg'            # B C
   - '+.google.bi'            # B C
   - '+.google.bj'            # B C
   - '+.google.bs'            # B C
   - '+.google.bt'            # B C
   - '+.google.by'            # B C
-  - '+.google.ca'            # B C  覆盖 scholar.google.ca B
-  - '+.google.cat'           # B C  覆盖 scholar.google.cat B
+  - '+.google.ca'            # B C
+  - '+.google.cat'           # B C
   - '+.google.cd'            # B C
   - '+.google.cf'            # B C
   - '+.google.cg'            # B C
-  - '+.google.ch'            # B C  覆盖 scholar.google.ch B
+  - '+.google.ch'            # B C
   - '+.google.ci'            # B C
-  - '+.google.cl'            # B C  覆盖 scholar.google.cl B
+  - '+.google.cl'            # B C
   - '+.google.cm'            # B C
   - '+.google.co'            # B C
-  - '+.google.com'           # B C  覆盖 alt1-mtalk.google.com B, alt2-mtalk.google.com B 等 33 条
+  - '+.google.com'           # B C  覆盖 alt1-mtalk.google.com B, alt2-mtalk.google.com B 等 8 条
   - '+.google.cv'            # B C
-  - '+.google.cz'            # B C  覆盖 scholar.google.cz B
-  - '+.google.de'            # B C  覆盖 scholar.google.de B
-  - '+.google.dev'           # B C  覆盖 ai.google.dev B
+  - '+.google.cz'            # B C
+  - '+.google.de'            # B C
+  - '+.google.dev'           # B C
   - '+.google.dj'            # B C
-  - '+.google.dk'            # B C  覆盖 scholar.google.dk B
+  - '+.google.dk'            # B C
   - '+.google.dm'            # B C
   - '+.google.dz'            # B C
   - '+.google.ee'            # B C
-  - '+.google.es'            # B C  覆盖 scholar.google.es B
+  - '+.google.es'            # B C
   - '+.google.eu'            # B C
-  - '+.google.fi'            # B C  覆盖 scholar.google.fi B
+  - '+.google.fi'            # B C
   - '+.google.fm'            # B C
-  - '+.google.fr'            # B C  覆盖 scholar.google.fr B
+  - '+.google.fr'            # B C
   - '+.google.ga'            # B C
   - '+.google.ge'            # B C
   - '+.google.gg'            # B C
   - '+.google.gl'            # B C
   - '+.google.gm'            # B C
   - '+.google.gp'            # B C
-  - '+.google.gr'            # B C  覆盖 scholar.google.gr B
+  - '+.google.gr'            # B C
   - '+.google.gy'            # B C
   - '+.google.hk'            # B C
-  - '+.google.hn'            # B C  覆盖 scholar.google.hn B
-  - '+.google.hr'            # B C  覆盖 scholar.google.hr B
+  - '+.google.hn'            # B C
+  - '+.google.hr'            # B C
   - '+.google.ht'            # B C
-  - '+.google.hu'            # B C  覆盖 scholar.google.hu B
+  - '+.google.hu'            # B C
   - '+.google.ie'            # B C
   - '+.google.im'            # B C
   - '+.google.iq'            # B C
-  - '+.google.is'            # B C  覆盖 scholar.google.is B
-  - '+.google.it'            # B C  覆盖 scholar.google.it B
+  - '+.google.is'            # B C
+  - '+.google.it'            # B C
   - '+.google.je'            # B C
   - '+.google.jo'            # B C
   - '+.google.kg'            # B C
   - '+.google.ki'            # B C
   - '+.google.kz'            # B C
   - '+.google.la'            # B C
-  - '+.google.li'            # B C  覆盖 scholar.google.li B
+  - '+.google.li'            # B C
   - '+.google.lk'            # B C
-  - '+.google.lt'            # B C  覆盖 scholar.google.lt B
-  - '+.google.lu'            # B C  覆盖 scholar.google.lu B
-  - '+.google.lv'            # B C  覆盖 scholar.google.lv B
+  - '+.google.lt'            # B C
+  - '+.google.lu'            # B C
+  - '+.google.lv'            # B C
   - '+.google.md'            # B C
   - '+.google.me'            # B C
   - '+.google.mg'            # B C
@@ -10580,24 +10592,24 @@ payload:
   - '+.google.mx'            # B C
   - '+.google.ne'            # B C
   - '+.google.net'           # B C
-  - '+.google.nl'            # B C  覆盖 scholar.google.nl B
-  - '+.google.no'            # B C  覆盖 scholar.google.no B
+  - '+.google.nl'            # B C
+  - '+.google.no'            # B C
   - '+.google.nr'            # B C
   - '+.google.nu'            # B C
   - '+.google.org'           # B C
-  - '+.google.pl'            # B C  覆盖 scholar.google.pl B
+  - '+.google.pl'            # B C
   - '+.google.pn'            # B C
   - '+.google.ps'            # B C
-  - '+.google.pt'            # B C  覆盖 scholar.google.pt B
-  - '+.google.ro'            # B C  覆盖 scholar.google.ro B
+  - '+.google.pt'            # B C
+  - '+.google.ro'            # B C
   - '+.google.rs'            # B C
-  - '+.google.ru'            # B C  覆盖 scholar.google.ru B
+  - '+.google.ru'            # B C
   - '+.google.rw'            # B C
   - '+.google.sc'            # B C
-  - '+.google.se'            # B C  覆盖 scholar.google.se B
+  - '+.google.se'            # B C
   - '+.google.sh'            # B C
-  - '+.google.si'            # B C  覆盖 scholar.google.si B
-  - '+.google.sk'            # B C  覆盖 scholar.google.sk B
+  - '+.google.si'            # B C
+  - '+.google.sk'            # B C
   - '+.google.sm'            # B C
   - '+.google.sn'            # B C
   - '+.google.so'            # B C
@@ -10618,12 +10630,14 @@ payload:
   - '+.google.vu'            # B C
   - '+.google.ws'            # B C
   - '+.googleacquisitionmigration.com'  # B C
-  - '+.googleadapis.com'     # C
+  - '+.googleadapis.com'     # B C
+  - '+.googleads-cn.com'     # B
+  - '+.googleads.com'        # B  覆盖 +.clickserver.googleads.com C
   - '+.googleadservices-cn.com'  # B C
   - '+.googleadservices.com'  # B C
   - '+.googleanalytics.com'  # B C
   - '+.googleapis-cn.com'    # B C
-  - '+.googleapis.com'       # B C  覆盖 antigravity-pa.googleapis.com B, antigravity.googleapis.com B 等 24 条
+  - '+.googleapis.com'       # B C  覆盖 firebaselogging-pa.googleapis.com B, firebaselogging.googleapis.com B
   - '+.googleapps-cn.com'    # B C
   - '+.googleapps.com'       # B C
   - '+.googlearth.com'       # B C
@@ -10664,7 +10678,7 @@ payload:
   - '+.googlescholar.com'    # B C
   - '+.googlescholar.comusa'  # C
   - '+.googlesile.com'       # C
-  - '+.googlesource.com'     # B C  覆盖 android.googlesource.com B
+  - '+.googlesource.com'     # B C
   - '+.googlestore.com'      # B C
   - '+.googlesverige.com'    # B C
   - '+.googlesyndication-cn.com'  # B C
@@ -10675,7 +10689,7 @@ payload:
   - '+.googletagservices.com'  # B
   - '+.googletraveladservices-cn.com'  # B C
   - '+.googletraveladservices.com'  # B C
-  - '+.googleusercontent.com'  # B C  覆盖 scholar.googleusercontent.com B, yt3.googleusercontent.com B
+  - '+.googleusercontent.com'  # B C
   - '+.googlevads-cn.com'    # B C
   - '+.googleventures.com'   # B C
   - '+.googlevideo.com'      # B C
@@ -11351,7 +11365,7 @@ payload:
   - '+.hetzner-cloud.de'     # B C
   - '+.hetzner.cloud'        # B C
   - '+.hetzner.com'          # B C
-  - '+.hetzner.company'      # B C
+  - '+.hetzner.company'      # B C  覆盖 sentry.hetzner.company B
   - '+.hetzner.de'           # B C
   - '+.hetzner.social'       # B C
   - '+.heungkongdiscuss.com'  # A C
@@ -11438,7 +11452,7 @@ payload:
   - '+.hindawi.com'          # B C
   - '+.hindiweb.com'         # B C
   - '+.hindustantimes.com'   # A B C
-  - '+.hinet.net'            # A B C  覆盖 hamivideo.hinet.net B, apl-hamivideo.cdn.hinet.net B 等 30 条
+  - '+.hinet.net'            # A B C
   - '+.hipaa6020.com'        # C
   - '+.hiporn.net'           # B C
   - '+.hippyhillscomix.com'  # B C
@@ -12211,7 +12225,7 @@ payload:
   - '+.icq.asia'             # B C
   - '+.icq.at'               # B C
   - '+.icq.biz'              # B C
-  - '+.icq.com'              # B C
+  - '+.icq.com'              # B C  覆盖 ads.icq.com B
   - '+.icq.de'               # B C
   - '+.icq.eu'               # B C
   - '+.icq.fr'               # B C
@@ -12466,7 +12480,7 @@ payload:
   - '+.ilovelongtoes.com'    # A B C
   - '+.iloveprettylolimm.com'  # C
   - '+.ilovexs.com'          # B C
-  - '+.im-apps.net'          # C
+  - '+.im-apps.net'          # B C
   - '+.im.tv'                # A C
   - '+.im88.tw'              # A B C
   - '+.imac-apple.com'       # B C
@@ -12513,7 +12527,7 @@ payload:
   - '+.imgchili.net'         # A B C
   - '+.imgcrl.org'           # B C
   - '+.imgix.com'            # B C
-  - '+.imgix.net'            # B C  覆盖 brightcove.imgix.net B, hb.imgix.net B 等 3 条
+  - '+.imgix.net'            # B C
   - '+.imgmega.com'          # A C
   - '+.imgschan.xyz'         # B C
   - '+.imgsmail.ru'          # B C
@@ -12535,6 +12549,7 @@ payload:
   - '+.imovie.eu'            # B C
   - '+.imoviegallery.com'    # B C
   - '+.imoviestage.com'      # B C
+  - '+.impact-ad.jp'         # B
   - '+.impactdesignhub.com'  # B C
   - '+.imperialbusiness.school'  # B C
   - '+.imperiodefamosas.com'  # B C
@@ -14172,7 +14187,7 @@ payload:
   - '+.lacomics.org'         # B C
   - '+.ladbrokes.com'        # A C
   - '+.ladies.com'           # B C
-  - '+.ladsp.com'            # C
+  - '+.ladsp.com'            # B C
   - '+.ladybaba.net'         # B C
   - '+.ladyboygold.com'      # B C
   - '+.ladyboygold.eu'       # B C
@@ -14556,7 +14571,7 @@ payload:
   - '+.llnw.com'             # B C
   - '+.llnw.net'             # B C
   - '+.llnwd.net'            # A B C
-  - '+.llnwi.net'            # B C  覆盖 robloxcorp.s.llnwi.net B
+  - '+.llnwi.net'            # B C
   - '+.llss.me'              # A C
   - '+.llwht88.xyz'          # B C
   - '+.lmarena.ai'           # A B C
@@ -14869,7 +14884,7 @@ payload:
   - '+.mail-archive.com'     # A C
   - '+.mail-carrotquest.io'  # B C
   - '+.mail.com'             # B C
-  - '+.mail.ru'              # A B C
+  - '+.mail.ru'              # A B C  覆盖 1l-hit.mail.ru B, ad4.mail.ru B 等 13 条
   - '+.mailchimp.com'        # A B C
   - '+.maildns.xyz'          # A C
   - '+.maileoch.com'         # B C
@@ -15409,6 +15424,7 @@ payload:
   - '+.mickey.tv'            # B C
   - '+.mickybells.com'       # B C
   - '+.micoach.com'          # B C
+  - '+.microad.jp'           # B
   - '+.microbit.org'         # B C
   - '+.microsoft-falcon.io'  # A B C
   - '+.microsoft-give.com'   # B C
@@ -15423,7 +15439,7 @@ payload:
   - '+.microsoft.cat'        # B C
   - '+.microsoft.ch'         # B C
   - '+.microsoft.cl'         # B C
-  - '+.microsoft.com'        # A B C  覆盖 azure.microsoft.com B, azuremarketplace.microsoft.com B 等 11 条
+  - '+.microsoft.com'        # A B C
   - '+.microsoft.cz'         # B C
   - '+.microsoft.de'         # B C
   - '+.microsoft.dk'         # B C
@@ -15457,7 +15473,7 @@ payload:
   - '+.microsoft365.com'     # B C
   - '+.microsoftaccountguard.com'  # B C
   - '+.microsoftadc.com'     # B C
-  - '+.microsoftads.com'     # C
+  - '+.microsoftads.com'     # B C
   - '+.microsoftadvertising.com'  # B C
   - '+.microsoftadvertisingregionalawards.com'  # B C
   - '+.microsoftaffiliates.com'  # B C
@@ -15579,9 +15595,9 @@ payload:
   - '+.minbrowser.org'       # B C
   - '+.mind-box.ru'          # B C
   - '+.mindbox-notifications.ru'  # B C
-  - '+.mindbox.cloud'        # B C
+  - '+.mindbox.cloud'        # B C  覆盖 api-ru.mindbox.cloud B, api.mindbox.cloud B
   - '+.mindbox.group'        # B C
-  - '+.mindbox.ru'           # B C
+  - '+.mindbox.ru'           # B C  覆盖 api-js.mindbox.ru B, api-staging.mindbox.ru B 等 4 条
   - '+.mindbox.site'         # B C
   - '+.mindbox.so'           # B C
   - '+.mindgeek.com'         # B C
@@ -15930,6 +15946,7 @@ payload:
   - '+.mobileview.page'      # B C
   - '+.mobilevrxxx.com'      # B C
   - '+.mobileways.de'        # A B C
+  - '+.mobilism.org'         # B
   - '+.mobmyanmar.com'       # B C
   - '+.moby.to'              # A B C
   - '+.mobypicture.com'      # A C
@@ -16191,12 +16208,12 @@ payload:
   - '+.mozilla.jp'           # B C
   - '+.mozilla.lt'           # B C
   - '+.mozilla.net'          # B C
-  - '+.mozilla.org'          # A B C  覆盖 incoming.telemetry.mozilla.org B
+  - '+.mozilla.org'          # A B C  覆盖 ads-img.mozilla.org B, ads.mozilla.org B 等 3 条
   - '+.mozilla.pe'           # B C
   - '+.mozilla.pt'           # B C
   - '+.mozilla.ro'           # B C
   - '+.mozillabd.org'        # B C
-  - '+.mozillademos.org'     # B C  覆盖 mdn.mozillademos.org B
+  - '+.mozillademos.org'     # B C
   - '+.mozillafactory.org'   # B C
   - '+.mozillafoundation.org'  # B C
   - '+.mozillaignite.org'    # B C
@@ -16221,7 +16238,7 @@ payload:
   - '+.mql5.com'             # B C
   - '+.mqxd.org'             # A C
   - '+.mr-tireman.jp'        # B C
-  - '+.mradx.net'            # B C
+  - '+.mradx.net'            # B C  覆盖 r0.mradx.net B
   - '+.mray.club'            # B C
   - '+.mrbasic.com'          # C
   - '+.mrbdsm.com'           # B C
@@ -16246,6 +16263,7 @@ payload:
   - '+.ms365surfaceoffer.com'  # B C
   - '+.ms4dre.com'           # B C
   - '+.msa-it.org'           # A B C
+  - '+.msads.net'            # B
   - '+.msauth.net'           # B
   - '+.mschallenge2018.com'  # B C
   - '+.msdn.com'             # B C
@@ -16381,7 +16399,7 @@ payload:
   - '+.my-manager-account.com'  # B C
   - '+.my-proxy.com'         # A C
   - '+.my-tbank.ru'          # B C
-  - '+.my.com'               # B C
+  - '+.my.com'               # B C  覆盖 alt-r.my.com B
   - '+.my.games'             # B C
   - '+.my03.com'             # A C
   - '+.my13la.com'           # B C
@@ -16396,6 +16414,7 @@ payload:
   - '+.my9nj.com'            # B C
   - '+.myaccountglobalcash.com'  # B C
   - '+.myactimes.com'        # A C
+  - '+.myadx.net'            # B
   - '+.myamateurgirls.net'   # B C
   - '+.myamateurtv.com'      # B C
   - '+.myanmar-porn.com'     # C
@@ -16770,6 +16789,7 @@ payload:
   - '+.nejm.org'             # B C
   - '+.nekoslovakia.net'     # A B C
   - '+.nekoxxx.com'          # B C
+  - '+.nelreports.net'       # B
   - '+.nenastran.com'        # B C
   - '+.nenitas.club'         # B C
   - '+.nentindo.net'         # B C
@@ -17232,7 +17252,7 @@ payload:
   - '+.niosii.net'           # B C
   - '+.nipbank.ru'           # B C
   - '+.nirsoft.net'          # A B C
-  - '+.nist.gov'             # B C  覆盖 time-a-b.nist.gov B, time-a-g.nist.gov B 等 17 条
+  - '+.nist.gov'             # B C
   - '+.nitter.cc'            # A B C
   - '+.nitter.net'           # A B C
   - '+.niu.moe'              # A B C
@@ -17337,7 +17357,7 @@ payload:
   - '+.novostrong.com'       # B C
   - '+.now-ashare.com'       # B C
   - '+.now-tv.com'           # B C
-  - '+.now.com'              # A B C  覆盖 api.viu.now.com B
+  - '+.now.com'              # A B C
   - '+.now.im'               # A C
   - '+.now.sh'               # B C
   - '+.nowe.com'             # B C
@@ -17734,7 +17754,7 @@ payload:
   - '+.omorashi.jp'          # B C
   - '+.omorashi.org'         # B C
   - '+.omscr.com'            # B C
-  - '+.omtrdc.net'           # B  覆盖 +.disneyplus.com.ssl.sc.omtrdc.net A C, appleworldwidedeveloper.hb-api.omtrdc.net B C 等 16 条
+  - '+.omtrdc.net'           # B  覆盖 +.disneyplus.com.ssl.sc.omtrdc.net A C, appleworldwidedeveloper.hb-api.omtrdc.net C 等 15 条
   - '+.omy.sg'               # C  覆盖 +.cling.omy.sg A, +.forum.omy.sg A 等 4 条
   - '+.on-media.ru'          # B C
   - '+.on.cc'                # A B C
@@ -18060,15 +18080,15 @@ payload:
   - '+.ozon-dostavka.ru'     # B C
   - '+.ozon-tech.ru'         # B C
   - '+.ozon.app'             # B C
-  - '+.ozon.by'              # B C
-  - '+.ozon.com'             # B C
+  - '+.ozon.by'              # B C  覆盖 xapi.ozon.by B
+  - '+.ozon.com'             # B C  覆盖 xapi.ozon.com B
   - '+.ozon.dev'             # B C
   - '+.ozon.express'         # B C
   - '+.ozon.global'          # B C
-  - '+.ozon.kz'              # B C
+  - '+.ozon.kz'              # B C  覆盖 xapi.ozon.kz B
   - '+.ozon.li'              # B C
   - '+.ozon.market'          # B C
-  - '+.ozon.ru'              # B C
+  - '+.ozon.ru'              # B C  覆盖 adv.ozon.ru B, agency-adv.ozon.ru B 等 11 条
   - '+.ozon.tech'            # B C
   - '+.ozon.tm'              # B C
   - '+.ozon.travel'          # B C
@@ -18076,7 +18096,7 @@ payload:
   - '+.ozoncard.ru'          # B C
   - '+.ozoncom.by'           # B C
   - '+.ozoncorporate.ru'     # B C
-  - '+.ozone.ru'             # B C
+  - '+.ozone.ru'             # B C  覆盖 ad.ozone.ru B
   - '+.ozonglobalevents.com'  # B C
   - '+.ozonpartners.by'      # B C
   - '+.ozonpartners.ru'      # B C
@@ -18084,7 +18104,7 @@ payload:
   - '+.ozonroket.by'         # B C
   - '+.ozonru.com'           # B C
   - '+.ozonru.eu'            # B C
-  - '+.ozonru.me'            # B C
+  - '+.ozonru.me'            # B C  覆盖 xapi.ozonru.me B
   - '+.ozonsport.ru'         # B C
   - '+.ozonstatus.ru'        # B C
   - '+.ozonusercontent.com'  # B C
@@ -18877,7 +18897,7 @@ payload:
   - '+.popcornjs.org'        # B C
   - '+.popjav.tv'            # B C
   - '+.popmechanic.io'       # B C
-  - '+.popmechanic.ru'       # B C
+  - '+.popmechanic.ru'       # B C  覆盖 sentry.popmechanic.ru B
   - '+.popo.tw'              # A C
   - '+.popo8.com'            # B C
   - '+.popporn-world.com'    # B C
@@ -19302,7 +19322,7 @@ payload:
   - '+.ppnnpp.com'           # B C
   - '+.ppp91.cc'             # B C
   - '+.pppds.com'            # B C
-  - '+.ppy.sh'               # A B C  覆盖 a.ppy.sh B, assets.ppy.sh B 等 9 条
+  - '+.ppy.sh'               # A B C  覆盖 sentry.ppy.sh B
   - '+.practicalbusinessskills.com'  # B C
   - '+.practicalmoneyskills.ca'  # B C
   - '+.practicalmoneyskills.jp'  # B C
@@ -19731,7 +19751,7 @@ payload:
   - '+.qwant.de'             # B C
   - '+.qwant.fr'             # B C
   - '+.qwant.it'             # B C
-  - '+.qwapi.com'            # C
+  - '+.qwapi.com'            # B C
   - '+.qwen.ai'              # B
   - '+.qwen.com'             # B
   - '+.qwenlm.ai'            # B
@@ -20315,7 +20335,7 @@ payload:
   - '+.rt-school.online'     # B C
   - '+.rt.com'               # B C
   - '+.rt.rs'                # B C
-  - '+.rt.ru'                # B C
+  - '+.rt.ru'                # B C  覆盖 sentry.iptv.rt.ru B
   - '+.rtalabel.org'         # A B C
   - '+.rtarabic.com'         # B C
   - '+.rtarabic.net'         # B C
@@ -20420,7 +20440,7 @@ payload:
   - '+.russoutdoor.ru'       # B C
   - '+.rust-lang.org'        # B C
   - '+.rustdesk.com'         # A B C
-  - '+.rustore.ru'           # B C
+  - '+.rustore.ru'           # B C  覆盖 ads-integration.rustore.ru B, ads.rustore.ru B 等 7 条
   - '+.rustore.team'         # B C
   - '+.rustore.tv'           # B C
   - '+.rustup.rs'            # B C
@@ -20519,6 +20539,8 @@ payload:
   - '+.sambhota.org'         # A C
   - '+.samebags.com'         # C
   - '+.samsung.com'          # B C
+  - '+.samsungadhub.com'     # B
+  - '+.samsungads.com'       # B
   - '+.samsungapps.com'      # B C
   - '+.samsungcloud.com'     # B C
   - '+.samsungconsent.com'   # B C
@@ -20605,7 +20627,7 @@ payload:
   - '+.sber-bank.by'         # B C
   - '+.sber.ru'              # B C
   - '+.sberbank.com'         # B C
-  - '+.sberbank.ru'          # B C
+  - '+.sberbank.ru'          # B C  覆盖 visor.sberbank.ru B
   - '+.sberspasibo.ru'       # B C
   - '+.sbgkstv.shop'         # B C
   - '+.sbibankllc.ru'        # B C
@@ -20643,7 +20665,7 @@ payload:
   - '+.scatvids.club'        # B C
   - '+.scatville.com'        # B C
   - '+.scb.ru'               # B C
-  - '+.scdn.co'              # A B C
+  - '+.scdn.co'              # A B C  覆盖 adstudio-assets.scdn.co B
   - '+.scea.com'             # B C
   - '+.scene7.com'           # B C
   - '+.scenesource.me'       # B C
@@ -20801,7 +20823,7 @@ payload:
   - '+.sensueel.net'         # B C
   - '+.sentry-cdn.com'       # B C
   - '+.sentry.dev'           # B C
-  - '+.sentry.io'            # B  覆盖 +.disney.my.sentry.io C, o1158394.ingest.us.sentry.io B
+  - '+.sentry.io'            # B  覆盖 +.disney.my.sentry.io C, disney.my.sentry.io B 等 8 条
   - '+.senzuritv.net'        # B C
   - '+.seo-dash.net'         # B C
   - '+.seodirector.ai'       # B C
@@ -20814,7 +20836,7 @@ payload:
   - '+.serakon.com'          # B C
   - '+.seraph.me'            # A C
   - '+.serbiporno.net'       # B C
-  - '+.serialssolutions.com'  # B C  覆盖 ulrichsweb.serialssolutions.com B
+  - '+.serialssolutions.com'  # B C
   - '+.serlucap.lol'         # B C
   - '+.serlutv258.xyz'       # B C
   - '+.servebom.com'         # C
@@ -20830,6 +20852,7 @@ payload:
   - '+.services-exchange.com'  # B C
   - '+.serviceshp.com'       # B C
   - '+.servicetalk.io'       # B C
+  - '+.serving-sys.com'      # B
   - '+.serviporno.com'       # B C
   - '+.sesawe.net'           # A B C
   - '+.sesawe.org'           # A C
@@ -21265,7 +21288,7 @@ payload:
   - '+.sidelinesnews.com'    # A B C
   - '+.sidelinessportseatery.com'  # A C
   - '+.sider.ai'             # A B C
-  - '+.siege-amazon.com'     # B C  覆盖 static.siege-amazon.com B
+  - '+.siege-amazon.com'     # B C
   - '+.sierrafriendsoftibet.org'  # A C
   - '+.sierragames.com'      # B C
   - '+.sifangclub.com'       # B
@@ -21366,7 +21389,7 @@ payload:
   - '+.sissy-university.com'  # B C
   - '+.sissy.game'           # B C
   - '+.sissyporncrossdresser.com'  # B C
-  - '+.site.com'             # B C  覆盖 dell.my.site.com B, funko.my.site.com B
+  - '+.site.com'             # B C
   - '+.site.new'             # A B C
   - '+.site2unblock.com'     # A C
   - '+.site90.net'           # A C
@@ -21484,7 +21507,7 @@ payload:
   - '+.sm.ms'                # B C
   - '+.sm3ha.ru'             # A C
   - '+.smaad.net'            # B C
-  - '+.smailru.net'          # B C
+  - '+.smailru.net'          # B C  覆盖 sentry-ng.g.smailru.net B, srch-telemeter10.g.smailru.net B
   - '+.smallteenpussy.com'   # B C
   - '+.smart-edge.com'       # B C
   - '+.smart-edge.info'      # B C
@@ -21533,7 +21556,7 @@ payload:
   - '+.snap-dev.net'         # B C
   - '+.snap-telemetry.io'    # B C
   - '+.snap.com'             # B C
-  - '+.snapads.com'          # C
+  - '+.snapads.com'          # B C
   - '+.snapchat.com'         # A B C
   - '+.snapcraft.io'         # B C
   - '+.snapdragonbooth.com'  # B C
@@ -21567,7 +21590,7 @@ payload:
   - '+.socalbmw.com'         # B C
   - '+.soccerfinancier.ca'   # B C
   - '+.soccermatchpass.com'  # B C
-  - '+.socdm.com'            # C
+  - '+.socdm.com'            # B C
   - '+.social.com'           # B C
   - '+.socialblade.com'      # A B C
   - '+.socialcam.com'        # B C
@@ -21834,7 +21857,7 @@ payload:
   - '+.spotflux.com'         # A B C
   - '+.spoti.fi'             # B C
   - '+.spotify-everywhere.com'  # B C
-  - '+.spotify.com'          # B C
+  - '+.spotify.com'          # B C  覆盖 adeventtracker.spotify.com B, bloodhound.spotify.com B
   - '+.spotify.design'       # B C
   - '+.spotify.link'         # B C
   - '+.spotifycdn.com'       # B C
@@ -21908,7 +21931,7 @@ payload:
   - '+.sshs.pw'              # B C
   - '+.sshs.xyz'             # B C
   - '+.ssl-certificate.ch'   # B C
-  - '+.ssl-images-amazon.com'  # B C  覆盖 images-eu.ssl-images-amazon.com B, images-fe.ssl-images-amazon.com B 等 3 条
+  - '+.ssl-images-amazon.com'  # B C
   - '+.ssl.com'              # B C
   - '+.ssl443.org'           # A C
   - '+.sslpaypal.org'        # B C
@@ -22567,7 +22590,7 @@ payload:
   - '+.tb.pro'               # B C
   - '+.tb.ru'                # B
   - '+.tbank-online.com'     # B C
-  - '+.tbank.ru'             # B C  覆盖 education.tbank.ru B
+  - '+.tbank.ru'             # B C
   - '+.tbcollege.org'        # A B C
   - '+.tbib.org'             # B C
   - '+.tbicn.org'            # A C
@@ -22675,7 +22698,7 @@ payload:
   - '+.tele2.ru'             # B C
   - '+.telebay.com'          # B C
   - '+.telecomspace.com'     # A C
-  - '+.telega.info'          # B C
+  - '+.telega.info'          # B C  覆盖 adsapp.telega.info B, stats.telega.info B 等 4 条
   - '+.telega.me'            # B C
   - '+.telega.one'           # A B C
   - '+.telegra.ph'           # A B C
@@ -23179,7 +23202,7 @@ payload:
   - '+.tinkoff-edu.ru'       # B C
   - '+.tinkoff-group.com'    # B C
   - '+.tinkoff.ai'           # B C
-  - '+.tinkoff.ru'           # B C  覆盖 edu.tinkoff.ru B
+  - '+.tinkoff.ru'           # B C
   - '+.tinkoffcapital.ru'    # B C
   - '+.tinkoffinsurance.ru'  # B C
   - '+.tinkoffinsurancefuture.ru'  # B C
@@ -23231,7 +23254,7 @@ payload:
   - '+.tngrnow.net'          # A C
   - '+.tnntoday.com'         # B C
   - '+.tnp.org'              # A B C
-  - '+.tnt-ea.com'           # A B C  覆盖 rtm.tnt-ea.com B
+  - '+.tnt-ea.com'           # A B C
   - '+.to-porno.com'         # B C
   - '+.tochka-tech.com'      # B C
   - '+.tochka.com'           # B C
@@ -23383,6 +23406,7 @@ payload:
   - '+.tpension.ru'          # B C
   - '+.tpornstars.com'       # B C
   - '+.tr.com'               # B C
+  - '+.trace-flow.ru'        # B
   - '+.tracfone.com'         # A B C
   - '+.tracker.gg'           # B C
   - '+.tracker.network'      # B C
@@ -23392,7 +23416,7 @@ payload:
   - '+.tradingview.com'      # A B C
   - '+.trae.ai'              # B C
   - '+.traffichaus.com'      # C
-  - '+.trafficmanager.net'   # B C  覆盖 bingsettingssearch.trafficmanager.net B, client-teamviewer-com.trafficmanager.net B 等 6 条
+  - '+.trafficmanager.net'   # B C
   - '+.trakt.tv'             # A C
   - '+.tranny.one'           # B C
   - '+.trannygem.com'        # B C
@@ -23568,7 +23592,7 @@ payload:
   - '+.tubeislam.com'        # A B C
   - '+.tubelombia.net'       # B C
   - '+.tubemature.tv'        # B C
-  - '+.tubemogul.com'        # C
+  - '+.tubemogul.com'        # B C
   - '+.tubemovies4k.com'     # B C
   - '+.tubeorigin.com'       # B C
   - '+.tubepatrol.org'       # B C
@@ -23865,7 +23889,7 @@ payload:
   - '+.ubrr.ru'              # B C
   - '+.ubs.com'              # B C
   - '+.ubuntu-touch.io'      # B C
-  - '+.ubuntu.com'           # B C  覆盖 ntp.ubuntu.com B
+  - '+.ubuntu.com'           # B C
   - '+.ubuntu.net'           # B C
   - '+.ubuntuforums.org'     # B C
   - '+.uc-japan.org'         # A B C
@@ -24528,7 +24552,7 @@ payload:
   - '+.vipoo.es'             # B C
   - '+.vipshoes2.com'        # C
   - '+.vipstudiocali.com'    # B C
-  - '+.viqeo.tv'             # B C
+  - '+.viqeo.tv'             # B C  覆盖 sentry.viqeo.tv B
   - '+.viqeotv.com'          # B C
   - '+.viralcum.com'         # B C
   - '+.viralporn.com'        # B C
@@ -24646,21 +24670,22 @@ payload:
   - '+.vixvids.to'           # B C
   - '+.vizvaz.com'           # A C
   - '+.vjav.com'             # A B C
+  - '+.vk-analytics.ru'      # B
   - '+.vk-apps.com'          # B C
   - '+.vk-apps.ru'           # B C
   - '+.vk-cdn.me'            # B C
   - '+.vk-cdn.net'           # B C
-  - '+.vk-portal.net'        # B C
+  - '+.vk-portal.net'        # B C  覆盖 stacks.vk-portal.net B, stats.vk-portal.net B
   - '+.vk-records.ru'        # B C
   - '+.vk-stadium.ru'        # B C
   - '+.vk.cc'                # B C
-  - '+.vk.com'               # A B C
+  - '+.vk.com'               # A B C  覆盖 adblogger.vk.com B, ads.vk.com B 等 3 条
   - '+.vk.company'           # B C
   - '+.vk.design'            # B C
   - '+.vk.kz'                # B C
   - '+.vk.link'              # B C
   - '+.vk.me'                # B C
-  - '+.vk.ru'                # B C
+  - '+.vk.ru'                # B C  覆盖 adblogger.vk.ru B, ads.vk.ru B 等 5 条
   - '+.vk.team'              # B C
   - '+.vkcache.com'          # B C
   - '+.vkcdnservice.com'     # B C
@@ -24682,7 +24707,7 @@ payload:
   - '+.vkpay.ru'             # B C
   - '+.vkplay-arena.ru'      # B C
   - '+.vkplay.live'          # B C
-  - '+.vkplay.ru'            # B C
+  - '+.vkplay.ru'            # B C  覆盖 1l-hit.vkplay.ru B
   - '+.vktech-static.ru'     # B C
   - '+.vkuser.net'           # B C
   - '+.vkuseraudio.com'      # B C
@@ -25181,7 +25206,7 @@ payload:
   - '+.wb.am'                # B C
   - '+.wb.kg'                # B C
   - '+.wb.kz'                # B C
-  - '+.wb.ru'                # B C
+  - '+.wb.ru'                # B C  覆盖 advert-api-sandbox.wb.ru B, advert-api.wb.ru B 等 5 条
   - '+.wbagora.com'          # B C
   - '+.wballiance.com'       # B C
   - '+.wbautomation.ru'      # B C
@@ -25273,6 +25298,8 @@ payload:
   - '+.webtoons.com'         # B C
   - '+.webtoonscorp.com'     # B C
   - '+.webtype.com'          # A B C
+  - '+.webvisor.com'         # B
+  - '+.webvisor.org'         # B
   - '+.webwarper.net'        # A B C
   - '+.webworkerdaily.com'   # A C
   - '+.wechatlawsuit.com'    # A B C
@@ -25494,7 +25521,7 @@ payload:
   - '+.wildberries.kg'       # B C
   - '+.wildberries.kz'       # B C
   - '+.wildberries.lt'       # B C
-  - '+.wildberries.ru'       # B C
+  - '+.wildberries.ru'       # B C  覆盖 ads-gate.wildberries.ru B, ads-media.wildberries.ru B 等 10 条
   - '+.wildberries.tj'       # B C
   - '+.wildberries.tm'       # B C
   - '+.wildberries.uz'       # B C
@@ -25521,8 +25548,8 @@ payload:
   - '+.wilsoncenter.org'     # A B C
   - '+.wimpmusic.com'        # B C
   - '+.windows-int.net'      # B C
-  - '+.windows.com'          # B  覆盖 time.windows.com B C
-  - '+.windows.net'          # B  覆盖 +.blob.core.windows.net C, +.streaming.mediaservices.windows.net C 等 30 条
+  - '+.windows.com'          # B  覆盖 time.windows.com C
+  - '+.windows.net'          # B  覆盖 +.blob.core.windows.net C, +.streaming.mediaservices.windows.net C 等 3 条
   - '+.windows.nl'           # B C
   - '+.windows8.hk'          # B C
   - '+.windowsazure.com'     # B C
@@ -26432,6 +26459,7 @@ payload:
   - '+.yaddal.tv'            # B C
   - '+.yadi.sk'              # A B C
   - '+.yadori.club'          # B C
+  - '+.yads.tech'            # B
   - '+.yaeby.info'           # B C
   - '+.yaeby.pro'            # B C
   - '+.yahoo.ae'             # B C
@@ -26536,6 +26564,7 @@ payload:
   - '+.yamoon.club'          # B C
   - '+.yande.re'             # A B C
   - '+.yandex-bank.net'      # B C
+  - '+.yandex-metrica.ru'    # B
   - '+.yandex-team.com'      # B C
   - '+.yandex-team.ru'       # B C
   - '+.yandex.aero'          # B C
@@ -26543,7 +26572,7 @@ payload:
   - '+.yandex.az'            # B C
   - '+.yandex.by'            # B C
   - '+.yandex.cloud'         # B C
-  - '+.yandex.com'           # A B C
+  - '+.yandex.com'           # A B C  覆盖 ads.yandex.com B, clck.yandex.com B 等 4 条
   - '+.yandex.de'            # B C
   - '+.yandex.ee'            # B C
   - '+.yandex.eu'            # B C
@@ -26558,11 +26587,11 @@ payload:
   - '+.yandex.market'        # B C
   - '+.yandex.md'            # B C
   - '+.yandex.mobi'          # B C
-  - '+.yandex.net'           # A B C
+  - '+.yandex.net'           # A B C  覆盖 clck.yandex.net B, mc.yandex.net B 等 3 条
   - '+.yandex.org'           # B C
   - '+.yandex.pl'            # B C
   - '+.yandex.pro'           # B C
-  - '+.yandex.ru'            # A B C
+  - '+.yandex.ru'            # A B C  覆盖 adfstat.yandex.ru B, adsdk.yandex.ru B 等 5 条
   - '+.yandex.st'            # B C
   - '+.yandex.sx'            # B C
   - '+.yandex.taxi'          # B C
@@ -26579,17 +26608,19 @@ payload:
   - '+.yandexdataschool.ru'  # B C
   - '+.yandexgo.com'         # B C
   - '+.yandexlyceum.ru'      # B C
+  - '+.yandexmetrica.com'    # B
   - '+.yandexwebcache.net'   # B C
   - '+.yandexwebcache.org'   # C
   - '+.yanghengjun.com'      # A C
   - '+.yangjianli.com'       # A C
+  - '+.yango-ads.com'        # B
   - '+.yango-b2b.com'        # B C
   - '+.yango-team.com'       # B C
   - '+.yango-tech.com'       # B C
   - '+.yango.africa'         # B C
   - '+.yango.ao'             # B C
   - '+.yango.bh'             # B C
-  - '+.yango.com'            # B C
+  - '+.yango.com'            # B C  覆盖 ads.yango.com B, clck.yango.com B 等 3 条
   - '+.yango.fi'             # B C
   - '+.yango.qa'             # B C
   - '+.yango.taxi'           # B C
@@ -27049,7 +27080,7 @@ payload:
   - '+.zen8ok.xyz'           # B C
   - '+.zencdn.net'           # B C
   - '+.zencoder.com'         # B C
-  - '+.zendesk.com'          # B C  覆盖 dropbox.zendesk.com B, fandom.zendesk.com B 等 6 条
+  - '+.zendesk.com'          # B C
   - '+.zengjinyan.org'       # A C
   - '+.zenit-card.ru'        # B C
   - '+.zenit.ru'             # B C
@@ -27406,7 +27437,7 @@ payload:
   - '+.altera.co.jp'         # B C
   - '+.am730.com.hk'         # A B C
   - '+.amazon.co.jp'         # A B C
-  - '+.amazon.co.uk'         # B C  覆盖 msh.amazon.co.uk B
+  - '+.amazon.co.uk'         # B C
   - '+.amazon.co.za'         # B C
   - '+.amazon.com.au'        # B C
   - '+.amazon.com.be'        # B C
@@ -27777,7 +27808,6 @@ payload:
   - '+.clb.org.hk'           # A C
   - '+.clickedu.co.uk'       # B C
   - '+.clickserve.cc-dt.com'  # B C
-  - '+.clickserver.googleads.com'  # B C
   - '+.clock.isc.org'        # B C
   - '+.cmi.org.tw'           # A B C
   - '+.cmmedia.com.tw'       # B C
@@ -27944,6 +27974,7 @@ payload:
   - '+.domain.club.tw'       # A C
   - '+.domaintoday.com.au'   # A C
   - '+.dombosco.com.br'      # B C
+  - '+.doubleclick.ne.jp'    # B
   - '+.download.dappcdn.com'  # A B C
   - '+.download.qatp1.net'   # C
   - '+.download.qcpp1.net'   # C
@@ -28173,85 +28204,85 @@ payload:
   - '+.google.co.ao'         # B C
   - '+.google.co.bw'         # B C
   - '+.google.co.ck'         # B C
-  - '+.google.co.cr'         # B C  覆盖 scholar.google.co.cr B
-  - '+.google.co.id'         # B C  覆盖 scholar.google.co.id B
-  - '+.google.co.il'         # B C  覆盖 scholar.google.co.il B
-  - '+.google.co.in'         # B C  覆盖 scholar.google.co.in B
-  - '+.google.co.jp'         # B C  覆盖 scholar.google.co.jp B
+  - '+.google.co.cr'         # B C
+  - '+.google.co.id'         # B C
+  - '+.google.co.il'         # B C
+  - '+.google.co.in'         # B C
+  - '+.google.co.jp'         # B C
   - '+.google.co.ke'         # B C
-  - '+.google.co.kr'         # B C  覆盖 scholar.google.co.kr B
+  - '+.google.co.kr'         # B C
   - '+.google.co.ls'         # B C
   - '+.google.co.ma'         # B C
   - '+.google.co.mz'         # B C
-  - '+.google.co.nz'         # B C  覆盖 scholar.google.co.nz B
-  - '+.google.co.th'         # B C  覆盖 scholar.google.co.th B
+  - '+.google.co.nz'         # B C
+  - '+.google.co.th'         # B C
   - '+.google.co.tz'         # B C
   - '+.google.co.ug'         # B C
-  - '+.google.co.uk'         # B C  覆盖 scholar.google.co.uk B
+  - '+.google.co.uk'         # B C
   - '+.google.co.uz'         # B C
-  - '+.google.co.ve'         # B C  覆盖 scholar.google.co.ve B
+  - '+.google.co.ve'         # B C
   - '+.google.co.vi'         # B C
-  - '+.google.co.za'         # B C  覆盖 scholar.google.co.za B
+  - '+.google.co.za'         # B C
   - '+.google.co.zm'         # B C
   - '+.google.co.zw'         # B C
   - '+.google.com.af'        # B C
   - '+.google.com.ag'        # B C
   - '+.google.com.ai'        # B C
-  - '+.google.com.ar'        # B C  覆盖 scholar.google.com.ar B
-  - '+.google.com.au'        # B C  覆盖 scholar.google.com.au B
+  - '+.google.com.ar'        # B C
+  - '+.google.com.au'        # B C
   - '+.google.com.bd'        # B C
   - '+.google.com.bh'        # B C
   - '+.google.com.bn'        # B C
-  - '+.google.com.bo'        # B C  覆盖 scholar.google.com.bo B
-  - '+.google.com.br'        # B C  覆盖 scholar.google.com.br B
+  - '+.google.com.bo'        # B C
+  - '+.google.com.br'        # B C
   - '+.google.com.bz'        # B C
-  - '+.google.com.co'        # B C  覆盖 scholar.google.com.co B
-  - '+.google.com.cu'        # B C  覆盖 scholar.google.com.cu B
+  - '+.google.com.co'        # B C
+  - '+.google.com.cu'        # B C
   - '+.google.com.cy'        # B C
-  - '+.google.com.do'        # B C  覆盖 scholar.google.com.do B
-  - '+.google.com.ec'        # B C  覆盖 scholar.google.com.ec B
-  - '+.google.com.eg'        # B C  覆盖 scholar.google.com.eg B
+  - '+.google.com.do'        # B C
+  - '+.google.com.ec'        # B C
+  - '+.google.com.eg'        # B C
   - '+.google.com.et'        # B C
   - '+.google.com.fj'        # B C
   - '+.google.com.gh'        # B C
   - '+.google.com.gi'        # B C
-  - '+.google.com.gt'        # B C  覆盖 scholar.google.com.gt B
-  - '+.google.com.hk'        # B C  覆盖 scholar.google.com.hk B
+  - '+.google.com.gt'        # B C
+  - '+.google.com.hk'        # B C
   - '+.google.com.jm'        # B C
   - '+.google.com.kh'        # B C
   - '+.google.com.kw'        # B C
   - '+.google.com.lb'        # B C
-  - '+.google.com.ly'        # B C  覆盖 scholar.google.com.ly B
+  - '+.google.com.ly'        # B C
   - '+.google.com.mm'        # B C
   - '+.google.com.mt'        # B C
-  - '+.google.com.mx'        # B C  覆盖 scholar.google.com.mx B
-  - '+.google.com.my'        # B C  覆盖 scholar.google.com.my B
+  - '+.google.com.mx'        # B C
+  - '+.google.com.my'        # B C
   - '+.google.com.na'        # B C
   - '+.google.com.nf'        # B C
   - '+.google.com.ng'        # B C
-  - '+.google.com.ni'        # B C  覆盖 scholar.google.com.ni B
+  - '+.google.com.ni'        # B C
   - '+.google.com.np'        # B C
   - '+.google.com.om'        # B C
-  - '+.google.com.pa'        # B C  覆盖 scholar.google.com.pa B
-  - '+.google.com.pe'        # B C  覆盖 scholar.google.com.pe B
+  - '+.google.com.pa'        # B C
+  - '+.google.com.pe'        # B C
   - '+.google.com.pg'        # B C
-  - '+.google.com.ph'        # B C  覆盖 scholar.google.com.ph B
-  - '+.google.com.pk'        # B C  覆盖 scholar.google.com.pk B
-  - '+.google.com.pr'        # B C  覆盖 scholar.google.com.pr B
-  - '+.google.com.py'        # B C  覆盖 scholar.google.com.py B
+  - '+.google.com.ph'        # B C
+  - '+.google.com.pk'        # B C
+  - '+.google.com.pr'        # B C
+  - '+.google.com.py'        # B C
   - '+.google.com.qa'        # B C
   - '+.google.com.sa'        # B C
   - '+.google.com.sb'        # B C
-  - '+.google.com.sg'        # B C  覆盖 scholar.google.com.sg B
+  - '+.google.com.sg'        # B C
   - '+.google.com.sl'        # B C
-  - '+.google.com.sv'        # B C  覆盖 scholar.google.com.sv B
+  - '+.google.com.sv'        # B C
   - '+.google.com.tj'        # B C
-  - '+.google.com.tr'        # B C  覆盖 scholar.google.com.tr B
-  - '+.google.com.tw'        # B C  覆盖 scholar.google.com.tw B
-  - '+.google.com.ua'        # B C  覆盖 scholar.google.com.ua B
-  - '+.google.com.uy'        # B C  覆盖 scholar.google.com.uy B
+  - '+.google.com.tr'        # B C
+  - '+.google.com.tw'        # B C
+  - '+.google.com.ua'        # B C
+  - '+.google.com.uy'        # B C
   - '+.google.com.vc'        # B C
-  - '+.google.com.vn'        # B C  覆盖 scholar.google.com.vn B
+  - '+.google.com.vn'        # B C
   - '+.google.it.ao'         # B C
   - '+.googlecompare.co.uk'  # B C
   - '+.gouhuo.qq.com'        # C
@@ -28363,6 +28394,7 @@ payload:
   - '+.hwayue.org.tw'        # A B C
   - '+.hyakugo.co.jp'        # B C
   - '+.hyread.com.tw'        # A C  覆盖 +.ebook.hyread.com.tw B
+  - '+.i-mobile.co.jp'       # B
   - '+.i-part.com.tw'        # A C
   - '+.i69.com.tw'           # B C
   - '+.ib.metapix.net'       # C
@@ -28696,6 +28728,7 @@ payload:
   - '+.mi9.com.au'           # B C
   - '+.micb.gov.mm'          # B C
   - '+.michinokubank.co.jp'  # B C
+  - '+.microad.co.jp'        # B
   - '+.microsoftstore.com.hk'  # B C
   - '+.mie.co.jp'            # B C
   - '+.minghui.or.kr'        # A B C
@@ -28864,7 +28897,7 @@ payload:
   - '+.nike.com.hk'          # B C
   - '+.nikestore.com.au'     # B C
   - '+.nikkei-cnbc.co.jp'    # B C
-  - '+.nikkei.co.jp'         # B C  覆盖 t21.nikkei.co.jp B, t21ipau.nikkei.co.jp B
+  - '+.nikkei.co.jp'         # B C
   - '+.nikkeibp.co.jp'       # B C
   - '+.nine.com.au'          # B C
   - '+.nineentertainment.com.au'  # B C
@@ -28952,15 +28985,15 @@ payload:
   - '+.oss-us-west-1.aliyuncs.com'  # C
   - '+.oursteps.com.au'      # A B C
   - '+.overseas.weibo.com'   # C
-  - '+.ozon.com.by'          # B C
-  - '+.ozon.com.kz'          # B C
+  - '+.ozon.com.by'          # B C  覆盖 xapi.ozon.com.by B
+  - '+.ozon.com.kz'          # B C  覆盖 xapi.ozon.com.kz B
   - '+.ozonru.co.il'         # B C
   - '+.paypal.com.hk'        # B C
   - '+.paypal.com.sg'        # B C
   - '+.paypay-bank.co.jp'    # B C
   - '+.pcdvd.com.tw'         # A C
   - '+.pchome.com.tw'        # A B C
-  - '+.pchomeonline.com.tw'  # B C  合并 pchomeonline.com.tw B
+  - '+.pchomeonline.com.tw'  # B C
   - '+.pchomepay.com.tw'     # B C
   - '+.pcmarket.com.hk'      # B C
   - '+.pcstore.com.tw'       # A B C
@@ -29856,6 +29889,7 @@ payload:
   - '+.steam.cdn.orcon.net.nz'  # B
   - '+.steam.cdn.slingshot.co.nz'  # B
   - 'adobeereg.com'          # B C
+  - 'browser-intake-datadoghq.com'  # B
   - 'practivate.adobe'       # C
   - 'yangzhi.app'            # B C
   - 'ztedevices.com'         # C
@@ -29907,6 +29941,7 @@ payload:
   - 'ntppool1.time.nl'       # B C
   - 'ntppool2.time.nl'       # B C
   - 'ood.opsource.net'       # B C
+  - 'openai.qualtrics.com'   # B
   - 'practivate.adobe.ipp'   # C
   - 'practivate.adobe.newoa'  # C
   - 'practivate.adobe.ntp'   # C
@@ -29928,7 +29963,6 @@ payload:
   - 'rsshub.umzzz.com'       # B C
   - 'rsshub.woodland.cafe'   # B C
   - 'rsshub2.asailor.org'    # B C
-  - 'scholar.google.cn'      # B
   - 'stdtime.gov.hk'         # B
   - 'straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com'  # B C
   - 'tesla-cdn.thron.com'    # C
@@ -29951,6 +29985,7 @@ payload:
   - 'gog-cdn-lumen.secure2.footprint.net'  # B C
   - 'licdn.cn.cdn20.com'     # B
   - 'public-us-pingsx.api.clonoth.com'  # B C
+  - 'report.ap.yandex-net.ru'  # B
   - 'roovza.inapps.appsflyersdk.com'  # B C
   - 'roovza.launches.appsflyersdk.com'  # B C
   - 'roovza.skadsdk.appsflyersdk.com'  # B C
