@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-19T01:00:02+00:00
-- generation：`14fe0da67cad72bd`
+- 生成时间（UTC）：2026-12-20T00:22:13+00:00
+- generation：`5ea2d687343424ef`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -16,58 +16,15 @@
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/Proxy.yaml` | 29954 → 29989 | 37 | 2 |
+| `clash-domain/Proxy.yaml` | 29989 → 29990 | 1 | 0 |
 
 <details>
 <summary><code>clash-domain/Proxy.yaml</code></summary>
 
-新增（37）：
+新增（1）：
 
 ```text
-+.adfox.ru
-+.admetrica.ru
-+.adsadvisor.io
-+.adsgram.ai
-+.app-ads-services.com
-+.app-analytics-services-att.com
-+.apptracer.ru
-+.clarity.ms
-+.cxhub.ru
-+.doubleclick.com
-+.doubleclick.ne.jp
-+.fout.jp
-+.gmossp-sp.jp
-+.googleads-cn.com
-+.googleads.com
-+.i-mobile.co.jp
-+.impact-ad.jp
-+.microad.co.jp
-+.microad.jp
-+.mobilism.org
-+.msads.net
-+.myadx.net
-+.nelreports.net
-+.samsungadhub.com
-+.samsungads.com
-+.serving-sys.com
-+.trace-flow.ru
-+.vk-analytics.ru
-+.webvisor.com
-+.webvisor.org
-+.yads.tech
-+.yandex-metrica.ru
-+.yandexmetrica.com
-+.yango-ads.com
-browser-intake-datadoghq.com
-openai.qualtrics.com
-report.ap.yandex-net.ru
-```
-
-删除（2）：
-
-```text
-+.clickserver.googleads.com
-scholar.google.cn
++.itsacg.com
 ```
 
 </details>
@@ -95,7 +52,7 @@ scholar.google.cn
 | OneDrive | 911 | 514 | 359 | 35 | 6 |
 | Microsoft | 1511 | 770 | 611 | 123 | 14 |
 | Media | 13904 | 12601 | 1004 | 262 | 55 |
-| Proxy | 69075 | 30147 | 32787 | 6038 | 104 |
+| Proxy | 69076 | 30148 | 32787 | 6038 | 104 |
 | China | 502623 | 123419 | 337589 | 72 | 41544 |
 
 ## 会触发 DNS 解析的手写内联规则

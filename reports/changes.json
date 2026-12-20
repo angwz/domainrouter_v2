@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T01:00:02+00:00",
-  "generation": "14fe0da67cad72bd4ba2e856223468d839bf727f365c34e1d3c3d5b1c3eaa56d",
+  "generated_at": "2026-12-20T00:22:13+00:00",
+  "generation": "5ea2d687343424ef4115f014cff720b562af0d026e3f19b4c0a9eab9cd0ae642",
   "changed": true,
   "files": [
     {
@@ -258,51 +258,12 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29954,
-      "after": 29989,
+      "before": 29989,
+      "after": 29990,
       "added": [
-        "+.adfox.ru",
-        "+.admetrica.ru",
-        "+.adsadvisor.io",
-        "+.adsgram.ai",
-        "+.app-ads-services.com",
-        "+.app-analytics-services-att.com",
-        "+.apptracer.ru",
-        "+.clarity.ms",
-        "+.cxhub.ru",
-        "+.doubleclick.com",
-        "+.doubleclick.ne.jp",
-        "+.fout.jp",
-        "+.gmossp-sp.jp",
-        "+.googleads-cn.com",
-        "+.googleads.com",
-        "+.i-mobile.co.jp",
-        "+.impact-ad.jp",
-        "+.microad.co.jp",
-        "+.microad.jp",
-        "+.mobilism.org",
-        "+.msads.net",
-        "+.myadx.net",
-        "+.nelreports.net",
-        "+.samsungadhub.com",
-        "+.samsungads.com",
-        "+.serving-sys.com",
-        "+.trace-flow.ru",
-        "+.vk-analytics.ru",
-        "+.webvisor.com",
-        "+.webvisor.org",
-        "+.yads.tech",
-        "+.yandex-metrica.ru",
-        "+.yandexmetrica.com",
-        "+.yango-ads.com",
-        "browser-intake-datadoghq.com",
-        "openai.qualtrics.com",
-        "report.ap.yandex-net.ru"
+        "+.itsacg.com"
       ],
-      "removed": [
-        "+.clickserver.googleads.com",
-        "scholar.google.cn"
-      ]
+      "removed": []
     },
     {
       "path": "clash-domain/Singapore.yaml",
@@ -744,7 +705,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 26810,
+      "entries": 26811,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2298,8 +2259,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69075,
-      "output": 30147,
+      "input": 69076,
+      "output": 30148,
       "duplicates": 32787,
       "covered": 6038,
       "merged": 104

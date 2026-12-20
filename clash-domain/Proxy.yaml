@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-19 09:00:02 (UTC+8)
+# UPDATED: 2026-12-20 08:22:13 (UTC+8)
 # TYPE: domain
-# TOTAL: 29989
+# TOTAL: 29990
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -13182,6 +13182,7 @@ payload:
   - '+.itnel.com'            # B C
   - '+.itools.info'          # B C
   - '+.itripto.com'          # B C
+  - '+.itsacg.com'           # B
   - '+.itsaol.com'           # A C
   - '+.itsbetterwhenyouwinit.com'  # B C
   - '+.itsfuck.com'          # B C
