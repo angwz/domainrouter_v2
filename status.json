@@ -183,12 +183,12 @@
     },
     "0c4b61b9473e8323": {
       "consecutive_failures": 0,
-      "etag": "W/\"8a0a6c8eb653af66e9b9d6fd9c4216c07844e4e848cf504603bcbace5f1a627c\"",
+      "etag": "W/\"d56e92517203c1b6c012e2af77b8bdf2a0122c52aeaecbad5f8e683970dead49\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "83a3cb239a0c612baa000fa7ed9002b7ad1d47ad29a860d06cf8e006c82068fa",
+      "raw_sha256": "6560a137ddc06cdcdd88285d582c8a19d579d6e4f0f760539e7e31cad3847522",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.yaml"
     },
     "0cb093921db082d9": {
@@ -263,12 +263,12 @@
     },
     "1767afbd4e10a3d5": {
       "consecutive_failures": 0,
-      "etag": "W/\"84f5bd151e11f82c79a833d318544b63d45fe88839c044adee18c343ed188d8f\"",
+      "etag": "W/\"ad7f54a0b563a0e2bd59114cdf688071709f218449d61411543f229262a3bcc5\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "e6fca3c1d6d5333d8ae05a39201aec9873d59b645282bdf7f8124ead9af71fc7",
+      "raw_sha256": "9a2faf0514fe9c79a58882fb4f357300b4cde4e54696b5145cc501fe4db3c7ff",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.yaml"
     },
     "1b340780562b2088": {
@@ -283,12 +283,12 @@
     },
     "1be7fd22752ae1b3": {
       "consecutive_failures": 0,
-      "etag": "W/\"6c583a48c5ff8754410e0f9aea621d9f9fc36883c66769433bfa088fbd2c7c38\"",
+      "etag": "W/\"43f1839d7bf5d5043f5418d418bda6cc15498c50d2022e75a9fd893b81275371\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "78026fe0f0c1495697fcb7f7d6fe1bb8be47aba68b91f1bd504fe7c9212369ed",
+      "raw_sha256": "f7cc262922409ed9d34eaa2eadfcf84bccbafa748cdfd30b01b8992de19c6cfe",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media.yaml"
     },
     "1c4f75a4a2f565d2": {
@@ -323,22 +323,22 @@
     },
     "1ec8aaf3bb05ff93": {
       "consecutive_failures": 0,
-      "etag": "W/\"ad0b9ae3cbc0d98942b103a0943993e120a44eb279ee226129ecc906eb32f2dc\"",
+      "etag": "W/\"426a2b32f4974bae8648534f65cb229f6fa0ff3802977b026ac1229f1f2043fa\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "9a8dcf24d8cfb3c80accb67bb102e349b038ff47fb8a68d53e53e07ac8656a25",
+      "raw_sha256": "a707a89f2a59175579e1606d4f085298a01e50a88a139fb5d07f7fa57f04cd09",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-social-media-cn.yaml"
     },
     "1fc192c6d8e3ff4a": {
       "consecutive_failures": 0,
-      "etag": "W/\"ad9c50ab9ac9d76d1522a68b79fe59433861e4a836bff1cf3b02a4baed11445d\"",
+      "etag": "W/\"3e166d00bd1a05721fd5db24cd5301d0063fa507ba5fb3f11d66e6da19e099a4\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "541cf769b721e98ad24c8c98f89ba575080b8a10f3b604a18db7a01259b3931a",
+      "raw_sha256": "d3f9c266a82410c79059e369ef7ff5c2cb56088295648b142ea4220e2cabf183",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml"
     },
     "1ffc472249847e58": {
@@ -393,12 +393,12 @@
     },
     "26170e20482760e2": {
       "consecutive_failures": 0,
-      "etag": "W/\"285cf77568dcb5bf383098ce489dd5b84b577cb70ea42fde0bcff916c49b649e\"",
+      "etag": "W/\"c55108555a12f6541c7e0a732fb94032e01ed4fa00069f6e675313efcb165594\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "66b56a0bddd8dd3f2a254777538557eabf6504a23c749577a6abcf3adbf617d0",
+      "raw_sha256": "985f2b781ce477fc7f25e2c6faf0e4356687902318e50e527bb4f6217dd8d6af",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml"
     },
     "27a51a072263e01b": {
@@ -483,12 +483,12 @@
     },
     "2d2feabd717c920e": {
       "consecutive_failures": 0,
-      "etag": "W/\"41c68c02fec5ffc8a117f4255a11025f9e7b1e1ead850cdaff03e3c22b3778dc\"",
+      "etag": "W/\"adf6789ce066da96b3797882fcea5f7ae5a39d29b0afc770c2d98515d0632952\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "e5aa79b34aedc7b6adc878cb6eb10142b16f7721e11c39e62102c29fe13cdb9e",
+      "raw_sha256": "a57f43ae661e0454961ed6724149b66ed61a81de4814512e922a8dcc36cab29d",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml"
     },
     "2d74978d11bec76e": {
@@ -573,22 +573,22 @@
     },
     "3813db0e0261e6ea": {
       "consecutive_failures": 0,
-      "etag": "W/\"12c1127ca59bd89892a3be9f221356b82bb26d8de99fc3fddcff85bea275983c\"",
+      "etag": "W/\"2a7f6a20cc53c8a95ae19654bb40e66a54f3f89f0f07736eb79489338a425379\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "8c3bd6124940023816231f513a4eb87718dc05305834517b9e3656c301ce826f",
+      "raw_sha256": "b95bdc856d9e703bcef15e6c0ae960da7e85013d0dce7fb0983de579b0dc7ab2",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml"
     },
     "3815a4bda1a884da": {
       "consecutive_failures": 0,
-      "etag": "W/\"92bab3c4c5e964e982801ccf5cdc6d61799c69b15a92387a18b11c700f9fcdf7\"",
+      "etag": "W/\"00d239b3302fe2263231a0254cbf19c9e89c5e2166ddd039a237ffb10528bfb1\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "79d40e1663107d2f09e5abb0016b2774af7c471450d15d24e30b27d1a6c907bc",
+      "raw_sha256": "0bd39bb5aa80afaa9c2985285d04800e61a4cd07fd393f882eb1868b75cbbca1",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml"
     },
     "38be8a9332754ddc": {
@@ -623,12 +623,12 @@
     },
     "3c200bf363adf453": {
       "consecutive_failures": 0,
-      "etag": "W/\"266f439dbd486690540b92d3807df59ae0d4512af109805c6cf73635e6d06a68\"",
+      "etag": "W/\"69c4a7498ef48abb35d1d10e82fc121ecf6e6e67d3ae19e15793c5ccb9fd752f\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "218d2b076c06c455a4b738e16e77fb840725c930f1a36f6fdf05ce29f1df509a",
+      "raw_sha256": "17d6569b224750c39a552145dcad29898b61968c284455720059b39eaf95a297",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml"
     },
     "3c9162b86e4a7292": {
@@ -793,12 +793,12 @@
     },
     "4d7e6dda0407aefc": {
       "consecutive_failures": 0,
-      "etag": "W/\"0261e0e26a8b3bb7ce730a6d7263b99afb46f33d0bb367aadfa26995b9d9cf9c\"",
+      "etag": "W/\"8b4b919d857ae8b0f161797b2e248b2f4ffeea53157025ab09490a04e638e69b\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "d81c6ac0e719bd1c690c234d3a48fc701dbc71af48a800de7ae39e64e6e10300",
+      "raw_sha256": "1b33176d7526e19dddeaa3d14f0b1a21da0b65a31d931ff4f6bd865fd130f02e",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev%40cn.yaml"
     },
     "4d8f9eac3c2b44b4": {
@@ -813,22 +813,22 @@
     },
     "4dbf77a2da17ed04": {
       "consecutive_failures": 0,
-      "etag": "W/\"bccbe9cfa24145674d30f818a591158b33086249ae0adff8ae0ac54851d71bde\"",
+      "etag": "W/\"e2c2685b1554cf87abb92d867efd839902303c17486dcd286f011429c6430683\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "2151b0170ef4dd509d4eedf9abc207c27148c9674de5481850f98abe09414855",
+      "raw_sha256": "f41ca2846111d38db1c198332d311347cf619aecec21a7bdd8dc5bc7efa64678",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml"
     },
     "4fab523dea5d3ee4": {
       "consecutive_failures": 0,
-      "etag": "W/\"b97e455c5b53f373d91930239bc420c350bad9a603f08c59044eea06de5686a5\"",
+      "etag": "W/\"508464041407c2d65b68d73820a5b861f0c5fafebec78c9627c1f30f7af38e3d\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "4cf1f24891566faa8210dab89a4eab829689d81a7ea3c269eecd0400dcc04427",
+      "raw_sha256": "736ef8824fc1b1e582960a30ede6b9ff20217a25c5d99157cde4da1a957991a5",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-cn.yaml"
     },
     "5025f4667e1d962f": {
@@ -1053,22 +1053,22 @@
     },
     "735ae8d108872927": {
       "consecutive_failures": 0,
-      "etag": "W/\"4b996cd244b7e3c3750452293214d00fbda235628dccacc2ee183d239f5e132e\"",
+      "etag": "W/\"7a3b354ed89354dbee8ceab812875ff1d56120245d9741c6a6ecf3a7596f81f0\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "9b5c90352ddcdeb7a39942eeed5650ecca4be04d7114db53b4e0eb083e5f581e",
+      "raw_sha256": "ad67f9348af2f906b2a6bf3a134be390c1ac983dc833388335e2b36aea116476",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-porn.yaml"
     },
     "7429d4c64fa94473": {
       "consecutive_failures": 0,
-      "etag": "W/\"ca3f15a5c64627f7a48f2b3f0d873e0599e5b8210014f23a1241fa8834e3997d\"",
+      "etag": "W/\"ca4d566a5b52d7bd0228c9e7bf0298cb43ec66dec36b0b8210d6ac7524579b0a\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "030277e1a35e96d8caa1c380324e491a3c7b47e16b3f18d5df9495065bea7b3b",
+      "raw_sha256": "3005fe09f91c8dd15018e6e032f8eab0c0cb351dbe4e64227c0e90c916838ba6",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.yaml"
     },
     "7462aedeaaf6c0b5": {
@@ -1083,12 +1083,12 @@
     },
     "75a696d6b3965e48": {
       "consecutive_failures": 0,
-      "etag": "W/\"bb1202652e40e87ab9372b6b14a9c623290cd9bef037477f2b2d520d7cdd0458\"",
+      "etag": "W/\"e512007459aa4f56d3849fec1a77594e0da9ba27090bc50e116ccae4b369d588\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "31b68b7d49f75799bc7c7559f15c0a6e318ea1a08f5c00e821edb3499cdb0437",
+      "raw_sha256": "854092fd6388ce2718463efda55e80c78a092ca5ac47b7fe89902020cde45436",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/oracle.yaml"
     },
     "75ede580cb646f5a": {
@@ -1293,12 +1293,12 @@
     },
     "894a478fa7b79828": {
       "consecutive_failures": 0,
-      "etag": "W/\"6584157f3c75b347f95b367240825feb3559671ab0284a41adb9eed5da11595f\"",
+      "etag": "W/\"1370f568a628f26a26822be79dbf79993a1b896486c6187f7af749fc231e9305\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "400b11174e754b166ddd138c9a3a32c3974da5a9704dae04739f089b1249ede8",
+      "raw_sha256": "5f4a949ca011ee6b9fe7d1b54c2bd1d9ae508938949250de5f13c7fdc42c8c4f",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml"
     },
     "8b838ad17ca07acf": {
@@ -1373,12 +1373,12 @@
     },
     "8fe8ee52f26a4d5b": {
       "consecutive_failures": 0,
-      "etag": "W/\"8b09d4b17b453fe7a5b375af9a97ea3a3f62dcf61d3b3db5ac9a86d7cf40ad0f\"",
+      "etag": "W/\"bec440ea759b9bda9fae8d63e45763fa7de1729c56d38debf501dbaa01edb9ab\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "fd2b9d9072e267f2d56f0361040dcf41a5827f22e83c68cadead5a1f68fc24c2",
+      "raw_sha256": "6a473e03ec31ee0270139831e1baa071cca9873bb1cdeb6411602e3352825286",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.yaml"
     },
     "934ac3bb32f468ae": {
@@ -1433,12 +1433,12 @@
     },
     "a59868913c63275c": {
       "consecutive_failures": 0,
-      "etag": "W/\"6cabf4ba3874410ea35d15fc1c3fe14b5f14eb2508fc33ca35fbf21dfc6281a2\"",
+      "etag": "W/\"c7799554d24c837837684d3f3a669d067928e2e5a7425564a38e92e43a8e727e\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "228d84391d452cf7a245b600eeef6927934159316bb13995ddfc451b748e8827",
+      "raw_sha256": "8931d356f6fdd841a74cbc0bd19f32c1b8a2e97f27ab0e5dc2116b84d9c519d2",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/disney.yaml"
     },
     "a7d45f4027076d61": {
@@ -1533,12 +1533,12 @@
     },
     "b3cd74b9cece1e3d": {
       "consecutive_failures": 0,
-      "etag": "W/\"115cef6172e9c9f4e816425f51e23477fa7e77a1e9c01cd1689d6c4852a937c0\"",
+      "etag": "W/\"ae7ba1eabf930fc981b799c45ed1318fdfb713481f641dedd3bb6ba845f8fefc\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "84d09888a0c730fc9c61961b1ff7704d2ba810999a86b42b50cbe4fd7295cc1f",
+      "raw_sha256": "5d572215fbe9e0039bf240528a38fdd852564e2414d017253d283ed021ce0957",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev-cn.yaml"
     },
     "b4dad5c1972df4bd": {
@@ -1573,12 +1573,12 @@
     },
     "bb3a89fea724ebf8": {
       "consecutive_failures": 0,
-      "etag": "W/\"f0cc4d53d9beb9303373f2660e612da9b3714d649efa937d63ddcc08eec1edf9\"",
+      "etag": "W/\"ca2e0fbe54f3b47e190b9289ecbd74cd9e603583838d10cbb7e57af002fd8a7c\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "ebf1c2a95e94a7564114e28d0356ad51ae5d796ca2a996f5522c2a2074462b09",
+      "raw_sha256": "4aa16615386797bcbf8c7461acc3949fcfe9bdbeb6977456811b829881a70b6c",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.yaml"
     },
     "bdbdeb6141a55695": {
@@ -1633,12 +1633,12 @@
     },
     "c491de0cff46dfae": {
       "consecutive_failures": 0,
-      "etag": "W/\"266f439dbd486690540b92d3807df59ae0d4512af109805c6cf73635e6d06a68\"",
+      "etag": "W/\"69c4a7498ef48abb35d1d10e82fc121ecf6e6e67d3ae19e15793c5ccb9fd752f\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "218d2b076c06c455a4b738e16e77fb840725c930f1a36f6fdf05ce29f1df509a",
+      "raw_sha256": "17d6569b224750c39a552145dcad29898b61968c284455720059b39eaf95a297",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml"
     },
     "c7dfdeb776dbe757": {
@@ -1863,22 +1863,22 @@
     },
     "de950ae107ddff41": {
       "consecutive_failures": 0,
-      "etag": "W/\"7519f2adf3336ab7063e1f7b95c5957618e8ef5da03da7ec425c415672bd8b4f\"",
+      "etag": "W/\"e6ece4fbc1ebdc2287d0cb9d1480e1488341f6cfedcf36b460ba432042a858fb\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "34a24f48c9a5f4866222dfe03d4188941041ae4f06eb2d5a78c67adfdbcc1912",
+      "raw_sha256": "a5745ba2b2dd4ae7b8708d231026d094cf5a9867c4267df561f878e6fcfd6d5a",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml"
     },
     "e124cb03f6a19776": {
       "consecutive_failures": 0,
-      "etag": "W/\"04244d50853f11c8901f77361fd8ec66cdf8b45043975a78b2605b1e887fb8a2\"",
+      "etag": "W/\"6b4876fe5e169d5c7d2cc08d8d9e9eae45767ace184724bf88579606e2bbb44e\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "e2d85759ecbaf1ec514255f810f6ba6d638d95019828efabf3aa794af833ab8f",
+      "raw_sha256": "41ab3cbfd3cda3b89bd1e8bd2189c148a4c6e10a7cd4051237b6f1ee5971513a",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-!cn.yaml"
     },
     "e27bb0b77b787910": {
@@ -1903,12 +1903,12 @@
     },
     "e612e3ef57f06591": {
       "consecutive_failures": 0,
-      "etag": "W/\"f539f5b0f086e5e14083279a22024e9d98e31fd273c0e155a704de37306ae564\"",
+      "etag": "W/\"22ea673c997cf60ec8fc0a7bf85683cb28226e8df0ce6eb6bccffeb59408d84f\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "55240c9f7aa0785ca7633de3fde0f63e843d5c2fe5079c05b30124d4f67a97c1",
+      "raw_sha256": "fb680959916266d79c5a3780744d9f76a48b76179a55e4c81dccdde34e0b3cd4",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba%40!cn.yaml"
     },
     "e71d279bb772385b": {
@@ -1923,12 +1923,12 @@
     },
     "e7a2d02299e51bf6": {
       "consecutive_failures": 0,
-      "etag": "W/\"115cef6172e9c9f4e816425f51e23477fa7e77a1e9c01cd1689d6c4852a937c0\"",
+      "etag": "W/\"ae7ba1eabf930fc981b799c45ed1318fdfb713481f641dedd3bb6ba845f8fefc\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "84d09888a0c730fc9c61961b1ff7704d2ba810999a86b42b50cbe4fd7295cc1f",
+      "raw_sha256": "5d572215fbe9e0039bf240528a38fdd852564e2414d017253d283ed021ce0957",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml"
     },
     "e9e9627514356a45": {

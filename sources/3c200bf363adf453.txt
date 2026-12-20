@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 241, "fetched_at": "2026-12-17T02:00:29+00:00", "format": "auto", "invalid": 0, "raw_sha256": "dc0d1bb1c5a2429b6a1804b57f681938bb72b126c5ec9d5e8aa44766d9737c10", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 249, "fetched_at": "2026-12-20T12:49:50+00:00", "format": "auto", "invalid": 0, "raw_sha256": "17d6569b224750c39a552145dcad29898b61968c284455720059b39eaf95a297", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.meta.com
 d +.ai.studio
@@ -18,6 +18,7 @@ d +.anythingllm.com
 d +.arena.ai
 d +.artificialanalysis.ai
 d +.bard.google.com
+d +.bolt.new
 d +.cerebras.ai
 d +.chat.com
 d +.chatbotclaude.com
@@ -121,6 +122,9 @@ d +.langchain.com
 d +.liveperson.net
 d +.llama.com
 d +.lmstudio.ai
+d +.lovable.app
+d +.lovable.dev
+d +.lovableproject.com
 d +.lovart.ai
 d +.lpsnmedia.net
 d +.magnific.com
@@ -178,6 +182,8 @@ d +.sider.ai
 d +.sora.com
 d +.spicywriter.com
 d +.stitch.withgoogle.com
+d +.suno.ai
+d +.suno.com
 d +.syntx.ai
 d +.tabbit.ai
 d +.talkai.info
@@ -188,6 +194,8 @@ d +.tripo3d.ai
 d +.turn.livekit.cloud
 d +.typesafe.ai
 d +.undetectable.ai
+d +.v0.app
+d +.v0.dev
 d +.vibes.ai
 d +.windsurf.build
 d +.windsurf.com

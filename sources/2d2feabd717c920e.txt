@@ -1,9 +1,10 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 705, "fetched_at": "2026-12-13T09:24:25+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c278c8ae186b06c540dcb94f949d0c875d223d5c11cc016a7740d2bf321775b4", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 738, "fetched_at": "2026-12-20T12:49:50+00:00", "format": "auto", "invalid": 0, "raw_sha256": "a57f43ae661e0454961ed6724149b66ed61a81de4814512e922a8dcc36cab29d", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
 d +.01.org
 d +.accountkit.com
 d +.acpica.com
 d +.adaptivecards.io
 d +.adventofcode.com
+d +.ai-sdk.dev
 d +.almalinux.org
 d +.alpinelinux.org
 d +.amp.dev
@@ -120,6 +121,7 @@ d +.elrepo.org
 d +.embed.ly
 d +.embedly.com
 d +.erlang.org
+d +.err.sh
 d +.f8.com
 d +.facebookappcenter.info
 d +.facebookappcenter.net
@@ -239,6 +241,7 @@ d +.hex.pm
 d +.hexdocs.pm
 d +.hhvm.com
 d +.hivepress.io
+d +.hyper.is
 d +.hyperscan.io
 d +.iads.unity3d.com
 d +.imageglass.org
@@ -346,6 +349,7 @@ d +.mystrikingly.com
 d +.neovim.io
 d +.netfilter.org
 d +.newpipe.net
+d +.nextjs.org
 d +.nftables.org
 d +.nginx.com
 d +.nginx.org
@@ -362,6 +366,7 @@ d +.nodejs.org
 d +.nodesource.com
 d +.nomadproject.io
 d +.notepad-plus-plus.org
+d +.now.sh
 d +.npm.community
 d +.npmjs.com
 d +.npmjs.org
@@ -473,8 +478,10 @@ d +.sentry.io
 d +.serverfault.com
 d +.servicetalk.io
 d +.sf.net
+d +.shadcn.com
 d +.shellcheck.net
 d +.shields.io
+d +.skills.sh
 d +.snap-telemetry.io
 d +.snapcraft.io
 d +.snapstore.io
@@ -503,6 +510,7 @@ d +.stackoverflowjobs.com
 d +.stackoverflowsolutions.com
 d +.stackoverflowteams.com
 d +.stacksnippets.net
+d +.static.fun
 d +.stockagainstphotography.com
 d +.strikingly.com
 d +.strikinglycdn.com
@@ -531,9 +539,12 @@ d +.tildacdn.com
 d +.tildacdn.net
 d +.timelinestoryteller.com
 d +.timestamp.apple.com
+d +.title.sh
 d +.tmimgcdn.com
 d +.topcoder.com
 d +.tortoisegit.org
+d +.turborepo.dev
+d +.turborepo.org
 d +.ubuntu-touch.io
 d +.ubuntu.com
 d +.ubuntu.net
@@ -544,11 +555,26 @@ d +.unityads.unity3d.com
 d +.universalscalablefirmware.org
 d +.unpkg.com
 d +.uwpcommunitytoolkit.com
+d +.v0.app
+d +.v0.com
 d +.v8.dev
 d +.v8project.org
 d +.vagrantcloud.com
 d +.vagrantup.com
 d +.vaultproject.io
+d +.vercel-dns.com
+d +.vercel-insights.com
+d +.vercel-status.com
+d +.vercel-storage.com
+d +.vercel.app
+d +.vercel.blog
+d +.vercel.com
+d +.vercel.dev
+d +.vercel.events
+d +.vercel.live
+d +.vercel.pub
+d +.vercel.sh
+d +.vercel.store
 d +.vfsforgit.com
 d +.vfsforgit.org
 d +.videojs.com
@@ -606,6 +632,13 @@ d +.yarnpkg.com
 d +.yogalayout.com
 d +.youtrack.cloud
 d +.zed.dev
+d +.zeit-world.co.uk
+d +.zeit-world.com
+d +.zeit-world.net
+d +.zeit-world.org
+d +.zeit.co
+d +.zeit.sh
+d +.zeitworld.com
 d +.ziglang.org
 d +.zsh.org
 d amp.akamaized.net
