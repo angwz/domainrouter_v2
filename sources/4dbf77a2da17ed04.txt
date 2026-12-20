@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26810, "fetched_at": "2026-12-19T00:58:57+00:00", "format": "auto", "invalid": 0, "raw_sha256": "672679ce109fb995e8379ef1df6da4292aabe79ee909b00c64d2b1f99c54ad6c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26811, "fetched_at": "2026-12-20T00:21:12+00:00", "format": "auto", "invalid": 0, "raw_sha256": "2151b0170ef4dd509d4eedf9abc207c27148c9674de5481850f98abe09414855", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -12975,6 +12975,7 @@ d +.itmedia.co.jp
 d +.itnel.com
 d +.itools.info
 d +.itripto.com
+d +.itsacg.com
 d +.itsbetterwhenyouwinit.com
 d +.itsfuck.com
 d +.itshidden.com
