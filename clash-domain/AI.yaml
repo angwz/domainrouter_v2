@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-18 09:10:25 (UTC+8)
+# UPDATED: 2026-12-20 20:50:53 (UTC+8)
 # TYPE: domain
-# TOTAL: 1123
+# TOTAL: 1131
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -88,6 +88,7 @@ payload:
   - '+.binoculus.com'            # E F
   - '+.bluehatnights.com'        # I
   - '+.bml.info'                 # B C
+  - '+.bolt.new'                 # L M
   - '+.bookstagram.com'          # E F
   - '+.botorch.org'              # E F
   - '+.braintreegateway.com'     # B C
@@ -653,6 +654,9 @@ payload:
   - '+.login-account.net'        # D E F
   - '+.login-paypal.com'         # B C
   - '+.login-paypal.info'        # B C
+  - '+.lovable.app'              # L M
+  - '+.lovable.dev'              # L M
+  - '+.lovableproject.com'       # L M
   - '+.lovart.ai'                # L M
   - '+.lpsnmedia.net'            # L M
   - '+.m.me'                     # E F
@@ -944,6 +948,8 @@ payload:
   - '+.sprinklesapp.com'         # I
   - '+.sslpaypal.org'            # B C
   - '+.stripe.com'               # A K U
+  - '+.suno.ai'                  # L M
+  - '+.suno.com'                 # L M
   - '+.supportfacebook.com'      # D E F
   - '+.swiftbank.info'           # B C
   - '+.swiftbank.us'             # B C
@@ -990,6 +996,8 @@ payload:
   - '+.twvid.com'                # G H
   - '+.typesafe.ai'              # L M
   - '+.undetectable.ai'          # L M
+  - '+.v0.app'                   # L M
+  - '+.v0.dev'                   # L M
   - '+.venmo-touch.com'          # B C
   - '+.venmo.com'                # B C
   - '+.venmo.info'               # B C

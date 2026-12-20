@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-20 08:22:13 (UTC+8)
+# UPDATED: 2026-12-20 20:50:53 (UTC+8)
 # TYPE: domain
-# TOTAL: 29990
+# TOTAL: 30003
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -4349,6 +4349,7 @@ payload:
   - '+.boldgrid.com'         # B
   - '+.bolehvpn.net'         # A B C
   - '+.bollywoodlife.com'    # B C
+  - '+.bolt.new'             # B
   - '+.boltdns.net'          # B C
   - '+.bonbonme.com'         # A C
   - '+.bonbonsex.com'        # C
@@ -10706,6 +10707,7 @@ payload:
   - '+.gopivotal.net'        # B C
   - '+.goporngate.com'       # B C
   - '+.goproxing.net'        # A C
+  - '+.goqsystem.com'        # B
   - '+.goragay.com'          # B C
   - '+.gordonmoore.com'      # B C
   - '+.goreforum.com'        # A B C
@@ -14666,6 +14668,9 @@ payload:
   - '+.lotcrap.com'          # B C
   - '+.lotsawahouse.org'     # A C
   - '+.louisvuitton.com'     # B C
+  - '+.lovable.app'          # B
+  - '+.lovable.dev'          # B
+  - '+.lovableproject.com'   # B
   - '+.lovart.ai'            # A B C
   - '+.love4porn.com'        # B C
   - '+.love6.tv'             # B C
@@ -21081,6 +21086,7 @@ payload:
   - '+.sh-xuxingda.com'      # B C
   - '+.sh83.xyz'             # B C
   - '+.shadbase.com'         # B C
+  - '+.shadcn.com'           # B
   - '+.shadeyouvpn.com'      # A B C
   - '+.shadow.ma'            # A C
   - '+.shadowcomplex.com'    # B C
@@ -23658,6 +23664,7 @@ payload:
   - '+.turbogvideos.com'     # B C
   - '+.turbohide.com'        # A B C
   - '+.turbopages.org'       # B C
+  - '+.turborepo.dev'        # B
   - '+.turborepo.org'        # B C
   - '+.turbotax.com'         # B C
   - '+.turbotwitter.com'     # C
@@ -24201,6 +24208,9 @@ payload:
   - '+.v.ps'                 # B C
   - '+.v.recipes'            # A B C
   - '+.v.roucdn'             # A C
+  - '+.v0.app'               # B
+  - '+.v0.com'               # B
+  - '+.v0.dev'               # B
   - '+.v2.help'              # A B C
   - '+.v2ex.co'              # A B C
   - '+.v2ex.com'             # A B C
@@ -24346,7 +24356,9 @@ payload:
   - '+.vepornhd.club'        # B C
   - '+.veporno.net'          # B C
   - '+.vercel-dns.com'       # B C
+  - '+.vercel-insights.com'  # B
   - '+.vercel-status.com'    # B C
+  - '+.vercel-storage.com'   # B
   - '+.vercel.app'           # A B C
   - '+.vercel.blog'          # B C
   - '+.vercel.com'           # B C
@@ -28286,6 +28298,7 @@ payload:
   - '+.google.com.vn'        # B C
   - '+.google.it.ao'         # B C
   - '+.googlecompare.co.uk'  # B C
+  - '+.goq.co.jp'            # B
   - '+.gouhuo.qq.com'        # C
   - '+.gputechconf.co.kr'    # B C
   - '+.gputechconf.com.au'   # B C

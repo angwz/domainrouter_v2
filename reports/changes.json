@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T00:22:13+00:00",
-  "generation": "5ea2d687343424ef4115f014cff720b562af0d026e3f19b4c0a9eab9cd0ae642",
+  "generated_at": "2026-12-20T12:50:53+00:00",
+  "generation": "266ba59b2b7a0c5570b6814563f93948a1a0c7b15c21cadbc5503c4c19f8bb28",
   "changed": true,
   "files": [
     {
@@ -154,15 +154,58 @@
     {
       "path": "clash-domain/AI.yaml",
       "before": 1123,
-      "after": 1123,
-      "added": [],
+      "after": 1131,
+      "added": [
+        "+.bolt.new",
+        "+.lovable.app",
+        "+.lovable.dev",
+        "+.lovableproject.com",
+        "+.suno.ai",
+        "+.suno.com",
+        "+.v0.app",
+        "+.v0.dev"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/America.yaml",
       "before": 1698,
-      "after": 1698,
-      "added": [],
+      "after": 1731,
+      "added": [
+        "+.ai-sdk.dev",
+        "+.err.sh",
+        "+.hyper.is",
+        "+.nextjs.org",
+        "+.now.sh",
+        "+.shadcn.com",
+        "+.skills.sh",
+        "+.static.fun",
+        "+.title.sh",
+        "+.turborepo.dev",
+        "+.turborepo.org",
+        "+.v0.app",
+        "+.v0.com",
+        "+.vercel-dns.com",
+        "+.vercel-insights.com",
+        "+.vercel-status.com",
+        "+.vercel-storage.com",
+        "+.vercel.app",
+        "+.vercel.blog",
+        "+.vercel.com",
+        "+.vercel.dev",
+        "+.vercel.events",
+        "+.vercel.live",
+        "+.vercel.pub",
+        "+.vercel.sh",
+        "+.vercel.store",
+        "+.zeit-world.co.uk",
+        "+.zeit-world.com",
+        "+.zeit-world.net",
+        "+.zeit-world.org",
+        "+.zeit.co",
+        "+.zeit.sh",
+        "+.zeitworld.com"
+      ],
       "removed": []
     },
     {
@@ -258,10 +301,22 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29989,
-      "after": 29990,
+      "before": 29990,
+      "after": 30003,
       "added": [
-        "+.itsacg.com"
+        "+.bolt.new",
+        "+.goq.co.jp",
+        "+.goqsystem.com",
+        "+.lovable.app",
+        "+.lovable.dev",
+        "+.lovableproject.com",
+        "+.shadcn.com",
+        "+.turborepo.dev",
+        "+.v0.app",
+        "+.v0.com",
+        "+.v0.dev",
+        "+.vercel-insights.com",
+        "+.vercel-storage.com"
       ],
       "removed": []
     },
@@ -338,8 +393,12 @@
     {
       "path": "clash-ipcidr/Direct-ipcidr.yaml",
       "before": 536,
-      "after": 536,
-      "added": [],
+      "after": 539,
+      "added": [
+        "149.202.79.0/24",
+        "189.24.108.0/24",
+        "2001:41d0:1004:374::/64"
+      ],
       "removed": []
     },
     {
@@ -705,7 +764,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 26811,
+      "entries": 26824,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1129,7 +1188,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml",
       "format": "auto",
-      "entries": 241,
+      "entries": 249,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1137,7 +1196,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml",
       "format": "auto",
-      "entries": 241,
+      "entries": 249,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1257,7 +1316,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml",
       "format": "auto",
-      "entries": 705,
+      "entries": 738,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2107,8 +2166,8 @@
   "optimization": [
     {
       "collections": "Direct",
-      "input": 3782,
-      "output": 2571,
+      "input": 3785,
+      "output": 2574,
       "duplicates": 346,
       "covered": 22,
       "merged": 859
@@ -2123,9 +2182,9 @@
     },
     {
       "collections": "AI",
-      "input": 3054,
-      "output": 1302,
-      "duplicates": 1692,
+      "input": 3070,
+      "output": 1310,
+      "duplicates": 1700,
       "covered": 30,
       "merged": 47
     },
@@ -2219,8 +2278,8 @@
     },
     {
       "collections": "America",
-      "input": 2518,
-      "output": 1702,
+      "input": 2551,
+      "output": 1735,
       "duplicates": 631,
       "covered": 179,
       "merged": 8
@@ -2259,8 +2318,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69076,
-      "output": 30148,
+      "input": 69089,
+      "output": 30161,
       "duplicates": 32787,
       "covered": 6038,
       "merged": 104
