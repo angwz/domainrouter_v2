@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 884, "fetched_at": "2026-11-29T06:50:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "75956ba534df4028ea42601c314e3f2d94ce919dbf7f00dd5976a8c631a4f260", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 906, "fetched_at": "2026-12-22T02:58:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "76de181291615b78361578c8bd95db671bf86d6b6f5f00be209e3551a1ebbfc3", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
 d +.100classicbooks.com
 d +.2k.com
 d +.2kcoretech.online
@@ -19,6 +19,7 @@ d +.amiibo.com
 d +.anthemgame.com
 d +.anthemthegame.com
 d +.apexlegends.com
+d +.arcane.com
 d +.arcraiders.com
 d +.arma3.com
 d +.armaplatform.com
@@ -27,6 +28,7 @@ d +.artstationmedia.com
 d +.artstorm.com
 d +.awayoutgame.com
 d +.ayudanintendo.com
+d +.bandletale.com
 d +.battle.net
 d +.battlebreakers.com
 d +.battlefield.com
@@ -89,6 +91,7 @@ d +.clashroyaleapp.com
 d +.client-update.queniuqe.com
 d +.cncrivals.com
 d +.commandandconquer.com
+d +.competetft.com
 d +.conquerwithcharacter.com
 d +.convrgencegame.com
 d +.crashbandicoot.com
@@ -172,6 +175,7 @@ d +.electronicarts.com
 d +.electronicarts.fr
 d +.embark-studios.com
 d +.embark.games
+d +.emea-competitiveops.com
 d +.enlisted.net
 d +.epicgames.com
 d +.epicgames.dev
@@ -240,6 +244,7 @@ d +.hayday.com
 d +.haydaygame.com
 d +.heroesofdragonage.com
 d +.heroesofthestorm.com
+d +.hextechmayhem.com
 d +.highmoonstudios.com
 d +.historyofdota.com
 d +.historyofdota.net
@@ -456,6 +461,8 @@ d +.playhearthstone.com
 d +.playnintendo.com
 d +.playoverwatch.com
 d +.playparagon.com
+d +.playriftbound.com
+d +.playruneterra.com
 d +.playstation
 d +.playstation.com
 d +.playstation.net
@@ -514,25 +521,33 @@ d +.rbxcdn.com
 d +.rbxinfra.net
 d +.rbxlabs.com
 d +.rbxtrk.com
+d +.rdatasrv.net
 d +.reachthefinals.com
 d +.realityscan.com
 d +.renovacionxboxlive.com
 d +.resella.jp
 d +.resellablue.com
+d +.rgmerch.io
 d +.rgpub.io
 d +.riot-games.com
+d +.riot-store.co.kr
 d +.riot.com
 d +.riot.net
+d +.riotcdn.com
 d +.riotcdn.net
+d +.riotesports.com
+d +.riotesportsdata.com
 d +.riotforgegames.com
 d +.riotgames.co.kr
 d +.riotgames.com
 d +.riotgames.info
+d +.riotgames.io
 d +.riotgames.jp
 d +.riotgames.net
 d +.riotgames.tv
 d +.riotpin.com
 d +.riotpoints.com
+d +.riotsports.com
 d +.ro-blox.com
 d +.roadblocks.com
 d +.roblocks.com
@@ -594,6 +609,7 @@ d +.snk-corp.info
 d +.snkesports.com
 d +.snkplaymore.info
 d +.solidstate.com
+d +.songofnunu.com
 d +.sonyentertainmentnetwork.com
 d +.spearhead.kr
 d +.speedhunters.com
@@ -671,10 +687,13 @@ d +.swtor.com
 d +.swtor.net
 d +.take2games.com
 d +.tarkov.com
+d +.teamfighttactics.com
 d +.teamneedforspeed.com
 d +.tellmewhygame.com
+d +.tellstones.com
 d +.thedreadwolfrises.com
 d +.thelegendarystarfy.com
+d +.themageseeker.com
 d +.thesims.com
 d +.thesims3.com
 d +.thesims4.com
@@ -706,6 +725,7 @@ d +.unrealtournament.com
 d +.uo.com
 d +.uoherald.com
 d +.uplay.com
+d +.valorantesports.com
 d +.valve.net
 d +.valvesoftware.com
 d +.vigorgame.com
@@ -732,6 +752,7 @@ d +.wiisports.com
 d +.wiisportsresort.com
 d +.wiiugamepad.com
 d +.wiivc.net
+d +.wildriftesports.com
 d +.wmsjsteam.com
 d +.worldflipper.akamaized.net
 d +.worldflipper.jp
@@ -830,6 +851,7 @@ d osu.ppy.sh
 d prd-priconne-redive.akamaized.net
 d prodforza.blob.core.windows.net
 d pubg1.battleye.com
+d riotgamespatcher-a.akamaihd.net
 d roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 d roblox-poc.global.ssl.fastly.net
 d robloxcorp.s.llnwi.net

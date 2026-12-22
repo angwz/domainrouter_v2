@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26824, "fetched_at": "2026-12-20T12:49:49+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f41ca2846111d38db1c198332d311347cf619aecec21a7bdd8dc5bc7efa64678", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26854, "fetched_at": "2026-12-22T02:58:25+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7d02d884421b47115c9bba454aabd116f3b69da0120f52071aafebd7af3d13fe", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -2253,6 +2253,7 @@ d +.arabysexy.com
 d +.arabysexy.mobi
 d +.aranzadi.es
 d +.arcadewank.com
+d +.arcane.com
 d +.arcgis.com
 d +.arcgisonline.com
 d +.architectural-cadcam.com
@@ -2936,6 +2937,7 @@ d +.band.us
 d +.bandag.cc
 d +.bandag.com
 d +.bandcamp.com
+d +.bandletale.com
 d +.bandpage.com
 d +.bandwagonhost.com
 d +.bang-dream.com
@@ -3086,7 +3088,9 @@ d +.bdsmtubexxx.com
 d +.bdsmtv.cc
 d +.bearteach.com
 d +.beascoremodel.com
+d +.beastgames.com
 d +.beastiegals.com
+d +.beastphilanthropy.org
 d +.beastysexlinks.com
 d +.beastythumbs.com
 d +.beatbd.com
@@ -5884,6 +5888,7 @@ d +.comparitech.com
 d +.compass-system.com
 d +.compass-systems.com
 d +.compass.is
+d +.competetft.com
 d +.compileheart.com
 d +.componentkit.org
 d +.compose-spec.io
@@ -7844,6 +7849,7 @@ d +.emblstatic.net
 d +.embs.org
 d +.emc.com
 d +.emcs.org
+d +.emea-competitiveops.com
 d +.emerald.com
 d +.emergingsolutions.com
 d +.emojipedia.org
@@ -8755,6 +8761,7 @@ d +.feacbook.com
 d +.feacbooke.com
 d +.feacebook.com
 d +.feanonlinear.com
+d +.feastables.com
 d +.featurecam.com
 d +.fecbbok.com
 d +.fecbooc.com
@@ -11192,6 +11199,7 @@ d +.hexatronik.com
 d +.hexdocs.pm
 d +.hexieshe.com
 d +.hexieshe.xyz
+d +.hextechmayhem.com
 d +.hexxeh.net
 d +.hey.boo
 d +.heydoga.com
@@ -13782,6 +13790,7 @@ d +.kktix.com
 d +.kktv.com.tw
 d +.kktv.me
 d +.klik.me
+d +.kling.ai
 d +.kmdhyy.com
 d +.kmeleonbrowser.org
 d +.kmff17.com
@@ -14398,6 +14407,7 @@ d +.luckymobile.ca
 d +.luckysrv.de
 d +.ludepress.com
 d +.lululu.one
+d +.lunchly.com
 d +.lunchwithpype.com
 d +.luoli.info
 d +.luotihg-tv.buzz
@@ -15952,6 +15962,9 @@ d +.mr-tireman.jp
 d +.mradx.net
 d +.mray.club
 d +.mrbdsm.com
+d +.mrbeast.store
+d +.mrbeastburger.com
+d +.mrbeastjobs.com
 d +.mrchewsasianbeaver.com
 d +.mrcong.com
 d +.mrdeepfakes.com
@@ -18395,6 +18408,8 @@ d +.playpcesor.com
 d +.playporngame.com
 d +.playporngames.com
 d +.playpornogames.com
+d +.playriftbound.com
+d +.playruneterra.com
 d +.playsexgames.xxx
 d +.playsexygame.com
 d +.playshow.io
@@ -19454,6 +19469,7 @@ d +.rcinet.ca
 d +.rcl07.xyz
 d +.rclon.com
 d +.rd.com
+d +.rdatasrv.net
 d +.rdb.ru
 d +.rdrom.ru
 d +.rds-yes.buzz
@@ -19689,6 +19705,7 @@ d +.rfa.org
 d +.rferl.org
 d +.rfi.fr
 d +.rfi.my
+d +.rgmerch.io
 d +.rgpub.io
 d +.rhodeislandbmw.com
 d +.rhyw.me
@@ -19701,19 +19718,25 @@ d +.riku.me
 d +.rimg.com.tw
 d +.rinvdh7.xyz
 d +.riot-games.com
+d +.riot-store.co.kr
 d +.riot.com
 d +.riot.im
 d +.riot.net
+d +.riotcdn.com
 d +.riotcdn.net
+d +.riotesports.com
+d +.riotesportsdata.com
 d +.riotforgegames.com
 d +.riotgames.co.kr
 d +.riotgames.com
 d +.riotgames.info
+d +.riotgames.io
 d +.riotgames.jp
 d +.riotgames.net
 d +.riotgames.tv
 d +.riotpin.com
 d +.riotpoints.com
+d +.riotsports.com
 d +.ripple.com
 d +.riseup.net
 d +.risextube.com
@@ -21087,6 +21110,7 @@ d +.somee.com
 d +.sonematic.net
 d +.sonemic.com
 d +.songjianjun.com
+d +.songofnunu.com
 d +.sonorousporn.com
 d +.sony
 d +.sony-africa.com
@@ -22019,6 +22043,7 @@ d +.tdev.by
 d +.teacherfucksteens.com
 d +.teachmyass.com
 d +.teachparentstech.org
+d +.teamfighttactics.com
 d +.teamneedforspeed.com
 d +.teamskeet.com
 d +.teamspeak-services.com
@@ -22112,6 +22137,7 @@ d +.telex.cc
 d +.tellapart.com
 d +.tellme.pw
 d +.tellmewhygame.com
+d +.tellstones.com
 d +.temetube.xyz
 d +.temp-mail.org
 d +.templatemonster.com
@@ -22271,6 +22297,7 @@ d +.thelancet.com
 d +.theleakbay.com
 d +.thelegendarystarfy.com
 d +.thelittleslush.com
+d +.themageseeker.com
 d +.theman.in
 d +.themarvelexperiencetour.com
 d +.themathsfactor.com
@@ -22278,6 +22305,7 @@ d +.themeforest.net
 d +.themercury.com.au
 d +.themessengeradelaide.com.au
 d +.themilfmovies.com
+d +.themostdangerousgames.com
 d +.themoviedb.org
 d +.thenationalpulse.com
 d +.thenewgirlspooping.com
@@ -23441,6 +23469,7 @@ d +.vagrantcloud.com
 d +.vagrantup.com
 d +.valeursactuelles.com
 d +.valor.com.br
+d +.valorantesports.com
 d +.valoreconomico.com.br
 d +.valorinveste.com
 d +.valorinveste.com.br
@@ -24829,6 +24858,7 @@ d +.wildeberies.ru
 d +.wildeberris.ru
 d +.wildfanny.com
 d +.wildfreevideos.com
+d +.wildriftesports.com
 d +.wildxxxhardcore.com
 d +.wiley.com
 d +.wiliberes.ru

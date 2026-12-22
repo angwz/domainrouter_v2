@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 249, "fetched_at": "2026-12-20T12:49:50+00:00", "format": "auto", "invalid": 0, "raw_sha256": "17d6569b224750c39a552145dcad29898b61968c284455720059b39eaf95a297", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 250, "fetched_at": "2026-12-22T02:58:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ff6d4184cff547dba51f8ceed490d01678b29efc05bd3813060b407f0a153efd", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.meta.com
 d +.ai.studio
@@ -115,6 +115,7 @@ d +.jules.google
 d +.jules.google.com
 d +.kimi.ai
 d +.kiro.dev
+d +.kling.ai
 d +.labs.google
 d +.labs.google.com
 d +.labstailwind.pa.googleapis.com

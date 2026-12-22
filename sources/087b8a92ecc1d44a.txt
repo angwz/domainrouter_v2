@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 133, "fetched_at": "2026-12-17T02:00:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "dfbc07255ed55f2a82d2dd65ffc523ae4ff3251bde2e903397b93f92ef59e21a", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 140, "fetched_at": "2026-12-22T02:58:24+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0ccae876ad8ee101ba25973ddcd8ff0b9ed469055350c05165db492262193846", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml", "version": 1}
 d +.ai-indeed.com
 d +.aispeech.com
 d +.antafu.com
@@ -54,6 +54,7 @@ d +.hailuoai.com
 d +.happyhorse.cn
 d +.happyshrimp.cn
 d +.hi-butterfly.cn
+d +.hivoice.cn
 d +.hunyuan.tencent.com
 d +.instreet.com
 d +.kakaxing.com
@@ -68,6 +69,7 @@ d +.linka2a.net
 d +.maoxiangai.com
 d +.marscode.cn
 d +.marscode.com.cn
+d +.marvis.qq.com
 d +.mcbaas.work
 d +.mcdemo.show
 d +.mchost.guru
@@ -78,6 +80,8 @@ d +.metaso.cn
 d +.miaibox.com
 d +.miaoda.cn
 d +.miaoyanai.com
+d +.mimo.mi.com
+d +.mimo.xiaomi.com
 d +.minimaxi.com
 d +.moonshot.cn
 d +.myparallelstory.com
@@ -104,6 +108,7 @@ d +.sensetime.com
 d +.shunjing.xin
 d +.skillhub.cn
 d +.sleeplesshorizon.cn
+d +.stepfun.com
 d +.tabbit.com
 d +.tapnow.top
 d +.tcwqqdy.guru
@@ -113,6 +118,8 @@ d +.tongyi.com
 d +.trae.cn
 d +.trae.com.cn
 d +.trae.guru
+d +.unisound.com
+d +.wenxin.baidu.com
 d +.workbuddy.cn
 d +.workbuddy.host
 d +.xiaoaiassist.com
@@ -121,10 +128,10 @@ d +.xiaomimimo.com
 d +.xiezuocat.com
 d +.xinghuo.xfyun.cn
 d +.xingyeai.com
-d +.yiyan.baidu.com
 d +.yoma.cn
 d +.yuanbao.tencent.com
 d +.yuanqi.tencent.com
+d +.yunzhisheng.cn
 d +.yzsgo.com
 d +.z.ai
 d +.zhiexa.com
