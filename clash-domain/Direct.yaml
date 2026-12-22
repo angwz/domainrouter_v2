@@ -1,9 +1,9 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-18 09:10:25 (UTC+8)
+# UPDATED: 2026-12-22 10:59:08 (UTC+8)
 # TYPE: domain
-# TOTAL: 1982
+# TOTAL: 1989
 # SOURCE A: my.wei
 # SOURCE B: ruleset.skk.moe · non_ip/microsoft_cdn.txt
 # SOURCE C: ruleset.skk.moe · domainset/game-download.txt
@@ -294,6 +294,7 @@ payload:
   - '+.hikunpeng.com'              # J AA
   - '+.hikunpeng.net'              # J AA
   - '+.hisilicon.com'              # J AA
+  - '+.hivoice.cn'                 # U
   - '+.hiwifi.com'                 # D
   - '+.home.arpa'                  # D
   - '+.hongbo100.com'              # I
@@ -480,6 +481,7 @@ payload:
   - '+.steampp.net'                # N
   - '+.steamserver.net'            # G H
   - '+.steamusercontent.com'       # G H
+  - '+.stepfun.com'                # U
   - '+.sun.com'                    # AF AG
   - '+.suningbank.com'             # T
   - '+.superlib.com'               # I
@@ -530,6 +532,7 @@ payload:
   - '+.unionpayintl.cn'            # T
   - '+.unionpayintl.com'           # T
   - '+.unionpaysecure.com'         # T
+  - '+.unisound.com'               # U
   - '+.unity.cn'                   # J AA  覆盖 +.unityads.unity.cn J AA, +.splash-ads.cdn.unity.cn J AA
   - '+.unity3dcloud.cn'            # J AA
   - '+.unitychina.cn'              # J AA  覆盖 +.ads.unitychina.cn J AA, +.splash-ads.unitychina.cn J AA 等 3 条
@@ -577,6 +580,7 @@ payload:
   - '+.ymbank.com'                 # T
   - '+.yoma.cn'                    # U
   - '+.yuelun.com'                 # N
+  - '+.yunzhisheng.cn'             # U
   - '+.yzsgo.com'                  # U
   - '+.z-bank.com'                 # T
   - '+.z.ai'                       # U
@@ -665,7 +669,10 @@ payload:
   - '+.kiwivm.64clouds.com'        # A
   - '+.las.ac.cn'                  # I
   - '+.marscode.com.cn'            # U
+  - '+.marvis.qq.com'              # U
   - '+.microsoftreactor.com.cn'    # AB
+  - '+.mimo.mi.com'                # U
+  - '+.mimo.xiaomi.com'            # U
   - '+.njcb.com.cn'                # T
   - '+.ntp.aliyun.com'             # Q
   - '+.ntp.tencent.com'            # Q
@@ -726,10 +733,10 @@ payload:
   - '+.unihan.com.cn'              # I
   - '+.uu.163.com'                 # N
   - '+.wanfangdata.com.cn'         # I
+  - '+.wenxin.baidu.com'           # U
   - '+.wind.com.cn'                # I
   - '+.xinghuo.xfyun.cn'           # U
   - '+.xuexi365.com.cn'            # I
-  - '+.yiyan.baidu.com'            # U
   - '+.yuanbao.tencent.com'        # U
   - '+.yuanqi.tencent.com'         # U
   - '+.zaifan.com.cn'              # I

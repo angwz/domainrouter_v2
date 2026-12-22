@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-20T12:50:53+00:00
-- generation：`266ba59b2b7a0c55`
+- 生成时间（UTC）：2026-12-22T02:59:08+00:00
+- generation：`33900610003689fc`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -16,68 +16,74 @@
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/AI.yaml` | 1123 → 1131 | 8 | 0 |
-| `clash-domain/America.yaml` | 1698 → 1731 | 33 | 0 |
-| `clash-domain/Proxy.yaml` | 29990 → 30003 | 13 | 0 |
-| `clash-ipcidr/Direct-ipcidr.yaml` | 536 → 539 | 3 | 0 |
+| `clash-domain/AI.yaml` | 1131 → 1132 | 1 | 0 |
+| `clash-domain/ChinaMedia.yaml` | 5534 → 5556 | 22 | 0 |
+| `clash-domain/Direct.yaml` | 1982 → 1989 | 8 | 1 |
+| `clash-domain/Proxy.yaml` | 30003 → 30033 | 30 | 0 |
 
 <details>
 <summary><code>clash-domain/AI.yaml</code></summary>
 
-新增（8）：
+新增（1）：
 
 ```text
-+.bolt.new
-+.lovable.app
-+.lovable.dev
-+.lovableproject.com
-+.suno.ai
-+.suno.com
-+.v0.app
-+.v0.dev
++.kling.ai
 ```
 
 </details>
 
 <details>
-<summary><code>clash-domain/America.yaml</code></summary>
+<summary><code>clash-domain/ChinaMedia.yaml</code></summary>
 
-新增（33）：
+新增（22）：
 
 ```text
-+.ai-sdk.dev
-+.err.sh
-+.hyper.is
-+.nextjs.org
-+.now.sh
-+.shadcn.com
-+.skills.sh
-+.static.fun
-+.title.sh
-+.turborepo.dev
-+.turborepo.org
-+.v0.app
-+.v0.com
-+.vercel-dns.com
-+.vercel-insights.com
-+.vercel-status.com
-+.vercel-storage.com
-+.vercel.app
-+.vercel.blog
-+.vercel.com
-+.vercel.dev
-+.vercel.events
-+.vercel.live
-+.vercel.pub
-+.vercel.sh
-+.vercel.store
-+.zeit-world.co.uk
-+.zeit-world.com
-+.zeit-world.net
-+.zeit-world.org
-+.zeit.co
-+.zeit.sh
-+.zeitworld.com
++.arcane.com
++.bandletale.com
++.competetft.com
++.emea-competitiveops.com
++.hextechmayhem.com
++.playriftbound.com
++.playruneterra.com
++.rdatasrv.net
++.rgmerch.io
++.riot-store.co.kr
++.riotcdn.com
++.riotesports.com
++.riotesportsdata.com
++.riotgames.io
++.riotsports.com
++.songofnunu.com
++.teamfighttactics.com
++.tellstones.com
++.themageseeker.com
++.valorantesports.com
++.wildriftesports.com
+riotgamespatcher-a.akamaihd.net
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/Direct.yaml</code></summary>
+
+新增（8）：
+
+```text
++.hivoice.cn
++.marvis.qq.com
++.mimo.mi.com
++.mimo.xiaomi.com
++.stepfun.com
++.unisound.com
++.wenxin.baidu.com
++.yunzhisheng.cn
+```
+
+删除（1）：
+
+```text
++.yiyan.baidu.com
 ```
 
 </details>
@@ -85,35 +91,39 @@
 <details>
 <summary><code>clash-domain/Proxy.yaml</code></summary>
 
-新增（13）：
+新增（30）：
 
 ```text
-+.bolt.new
-+.goq.co.jp
-+.goqsystem.com
-+.lovable.app
-+.lovable.dev
-+.lovableproject.com
-+.shadcn.com
-+.turborepo.dev
-+.v0.app
-+.v0.com
-+.v0.dev
-+.vercel-insights.com
-+.vercel-storage.com
-```
-
-</details>
-
-<details>
-<summary><code>clash-ipcidr/Direct-ipcidr.yaml</code></summary>
-
-新增（3）：
-
-```text
-149.202.79.0/24
-189.24.108.0/24
-2001:41d0:1004:374::/64
++.arcane.com
++.bandletale.com
++.beastgames.com
++.beastphilanthropy.org
++.competetft.com
++.emea-competitiveops.com
++.feastables.com
++.hextechmayhem.com
++.kling.ai
++.lunchly.com
++.mrbeast.store
++.mrbeastburger.com
++.mrbeastjobs.com
++.playriftbound.com
++.playruneterra.com
++.rdatasrv.net
++.rgmerch.io
++.riot-store.co.kr
++.riotcdn.com
++.riotesports.com
++.riotesportsdata.com
++.riotgames.io
++.riotsports.com
++.songofnunu.com
++.teamfighttactics.com
++.tellstones.com
++.themageseeker.com
++.themostdangerousgames.com
++.valorantesports.com
++.wildriftesports.com
 ```
 
 </details>
@@ -122,9 +132,9 @@
 
 | 规则组 | 输入 | 输出 | 重复 | 被覆盖 | 合并 |
 | --- | --- | --- | --- | --- | --- |
-| Direct | 3785 | 2574 | 346 | 22 | 859 |
+| Direct | 3792 | 2581 | 346 | 22 | 859 |
 | NS | 9 | 8 | 1 | 0 | 0 |
-| AI | 3070 | 1310 | 1700 | 30 | 47 |
+| AI | 3072 | 1311 | 1701 | 30 | 47 |
 | TikTok | 75 | 61 | 12 | 2 | 0 |
 | Bilibili | 1539 | 1177 | 310 | 48 | 8 |
 | Tencent | 3376 | 2650 | 558 | 167 | 0 |
@@ -137,11 +147,11 @@
 | Apple | 3473 | 1591 | 1428 | 293 | 2 |
 | Singapore | 563 | 398 | 165 | 0 | 0 |
 | America | 2551 | 1735 | 631 | 179 | 8 |
-| ChinaMedia | 10012 | 7279 | 2227 | 426 | 117 |
+| ChinaMedia | 10056 | 7301 | 2249 | 426 | 117 |
 | OneDrive | 911 | 514 | 359 | 35 | 6 |
 | Microsoft | 1511 | 770 | 611 | 123 | 14 |
 | Media | 13904 | 12601 | 1004 | 262 | 55 |
-| Proxy | 69089 | 30161 | 32787 | 6038 | 104 |
+| Proxy | 69119 | 30191 | 32787 | 6038 | 104 |
 | China | 502623 | 123419 | 337589 | 72 | 41544 |
 
 ## 会触发 DNS 解析的手写内联规则

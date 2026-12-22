@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-20 20:50:53 (UTC+8)
+# UPDATED: 2026-12-22 10:59:08 (UTC+8)
 # TYPE: domain
-# TOTAL: 1131
+# TOTAL: 1132
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -640,6 +640,7 @@ payload:
   - '+.kingstagram.com'          # E F
   - '+.kiro.dev'                 # L M
   - '+.klik.me'                  # D E F
+  - '+.kling.ai'                 # L M
   - '+.krakenjs.com'             # B C
   - '+.labs.google'              # L M R
   - '+.langchain.com'            # L M

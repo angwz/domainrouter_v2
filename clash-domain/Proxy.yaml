@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-20 20:50:53 (UTC+8)
+# UPDATED: 2026-12-22 10:59:08 (UTC+8)
 # TYPE: domain
-# TOTAL: 30003
+# TOTAL: 30033
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -2262,6 +2262,7 @@ payload:
   - '+.arabysexy.mobi'       # B C
   - '+.aranzadi.es'          # B C
   - '+.arcadewank.com'       # B C
+  - '+.arcane.com'           # B
   - '+.arcgis.com'           # A B C
   - '+.arcgisonline.com'     # B C
   - '+.architectural-cadcam.com'  # B C
@@ -2972,6 +2973,7 @@ payload:
   - '+.bandcamp.com'         # A B C
   - '+.bandgirlz.com'        # C
   - '+.bandisoft.com'        # A C
+  - '+.bandletale.com'       # B
   - '+.bandpage.com'         # A B C
   - '+.bandwagonhost.com'    # A B C
   - '+.bang-dream.com'       # B C
@@ -3130,7 +3132,9 @@ payload:
   - '+.beaconevents.com'     # A C
   - '+.bearteach.com'        # A B C
   - '+.beascoremodel.com'    # B C
+  - '+.beastgames.com'       # B
   - '+.beastiegals.com'      # B C
+  - '+.beastphilanthropy.org'  # B
   - '+.beastysexlinks.com'   # B C
   - '+.beastythumbs.com'     # B C
   - '+.beatbd.com'           # B C
@@ -5934,6 +5938,7 @@ payload:
   - '+.compass-system.com'   # B C
   - '+.compass-systems.com'  # B C
   - '+.compass.is'           # B C
+  - '+.competetft.com'       # B
   - '+.compileheart.com'     # A B C
   - '+.componentkit.org'     # B C
   - '+.compose-spec.io'      # A B C
@@ -7922,6 +7927,7 @@ payload:
   - '+.embs.org'             # B C
   - '+.emc.com'              # B C
   - '+.emcs.org'             # B C
+  - '+.emea-competitiveops.com'  # B
   - '+.emerald.com'          # B
   - '+.emergingsolutions.com'  # B C
   - '+.emojipedia.org'       # B C
@@ -8866,6 +8872,7 @@ payload:
   - '+.feacbooke.com'        # B C
   - '+.feacebook.com'        # B C
   - '+.feanonlinear.com'     # B C
+  - '+.feastables.com'       # B
   - '+.featurecam.com'       # B C
   - '+.fecbbok.com'          # B C
   - '+.fecbooc.com'          # B C
@@ -11382,6 +11389,7 @@ payload:
   - '+.hexdocs.pm'           # B C
   - '+.hexieshe.com'         # A B C
   - '+.hexieshe.xyz'         # A B C
+  - '+.hextechmayhem.com'    # B
   - '+.hexxeh.net'           # A B C
   - '+.hey.boo'              # B C
   - '+.heydoga.com'          # B C
@@ -14053,6 +14061,7 @@ payload:
   - '+.kktix.com'            # B C
   - '+.kktv.me'              # B C
   - '+.klik.me'              # B C
+  - '+.kling.ai'             # B
   - '+.klip.me'              # A C
   - '+.kmc-av.com'           # C
   - '+.kmdhyy.com'           # B C
@@ -14744,6 +14753,7 @@ payload:
   - '+.luke54.com'           # A C
   - '+.luke54.org'           # A C
   - '+.lululu.one'           # B C
+  - '+.lunchly.com'          # B
   - '+.lunchwithpype.com'    # B C
   - '+.luoli.info'           # B C
   - '+.luotihg-tv.buzz'      # B C
@@ -16248,6 +16258,9 @@ payload:
   - '+.mray.club'            # B C
   - '+.mrbasic.com'          # C
   - '+.mrbdsm.com'           # B C
+  - '+.mrbeast.store'        # B
+  - '+.mrbeastburger.com'    # B
+  - '+.mrbeastjobs.com'      # B
   - '+.mrbonus.com'          # A C
   - '+.mrchewsasianbeaver.com'  # B C
   - '+.mrcong.com'           # B C
@@ -18782,6 +18795,8 @@ payload:
   - '+.playporngame.com'     # B C
   - '+.playporngames.com'    # B C
   - '+.playpornogames.com'   # B C
+  - '+.playriftbound.com'    # B
+  - '+.playruneterra.com'    # B
   - '+.playsexgames.xxx'     # B C
   - '+.playsexygame.com'     # B C
   - '+.playshow.io'          # B C
@@ -19918,6 +19933,7 @@ payload:
   - '+.rcl07.xyz'            # B C
   - '+.rclon.com'            # B C
   - '+.rd.com'               # A B C
+  - '+.rdatasrv.net'         # B
   - '+.rdb.ru'               # B C
   - '+.rdio.com'             # C
   - '+.rdrom.ru'             # B C
@@ -20169,6 +20185,7 @@ payload:
   - '+.rferl.org'            # A B C
   - '+.rfi.fr'               # A B C
   - '+.rfi.my'               # A B C
+  - '+.rgmerch.io'           # B
   - '+.rgpub.io'             # B C
   - '+.rhodeislandbmw.com'   # B C
   - '+.rhyw.me'              # B C
@@ -20188,15 +20205,20 @@ payload:
   - '+.riot.com'             # B C
   - '+.riot.im'              # B C
   - '+.riot.net'             # B C
+  - '+.riotcdn.com'          # B
   - '+.riotcdn.net'          # A B C
+  - '+.riotesports.com'      # B
+  - '+.riotesportsdata.com'  # B
   - '+.riotforgegames.com'   # B C
   - '+.riotgames.com'        # A B C
   - '+.riotgames.info'       # B C
+  - '+.riotgames.io'         # B
   - '+.riotgames.jp'         # B C
   - '+.riotgames.net'        # B C
   - '+.riotgames.tv'         # B C
   - '+.riotpin.com'          # B C
   - '+.riotpoints.com'       # B C
+  - '+.riotsports.com'       # B
   - '+.ripple.com'           # B C
   - '+.riseup.net'           # A B C
   - '+.risextube.com'        # B C
@@ -21667,6 +21689,7 @@ payload:
   - '+.sonematic.net'        # B C
   - '+.sonemic.com'          # B C
   - '+.songjianjun.com'      # A B C
+  - '+.songofnunu.com'       # B
   - '+.sonicbbs.cc'          # A C
   - '+.sonidodelaesperanza.org'  # A C
   - '+.sonorousporn.com'     # B C
@@ -22631,6 +22654,7 @@ payload:
   - '+.teachmyass.com'       # B C
   - '+.teachparentstech.org'  # A B C
   - '+.teamamericany.com'    # A C
+  - '+.teamfighttactics.com'  # B
   - '+.teamneedforspeed.com'  # B C
   - '+.teamskeet.com'        # B C
   - '+.teamspeak-services.com'  # B C
@@ -22727,6 +22751,7 @@ payload:
   - '+.tellapart.com'        # B
   - '+.tellme.pw'            # A B C
   - '+.tellmewhygame.com'    # B C
+  - '+.tellstones.com'       # B
   - '+.temetube.xyz'         # B C
   - '+.temp-mail.org'        # B C
   - '+.templatemonster.com'  # B C
@@ -22897,11 +22922,13 @@ payload:
   - '+.theleakbay.com'       # B C
   - '+.thelegendarystarfy.com'  # B C
   - '+.thelittleslush.com'   # B C
+  - '+.themageseeker.com'    # B
   - '+.theman.in'            # B C
   - '+.themarvelexperiencetour.com'  # B C
   - '+.themathsfactor.com'   # B C
   - '+.themeforest.net'      # B C
   - '+.themilfmovies.com'    # B C
+  - '+.themostdangerousgames.com'  # B
   - '+.themoviedb.org'       # A B C
   - '+.thenationalpulse.com'  # B C
   - '+.thenewgirlspooping.com'  # B C
@@ -24233,6 +24260,7 @@ payload:
   - '+.vagrantcloud.com'     # B C
   - '+.vagrantup.com'        # B C
   - '+.valeursactuelles.com'  # A B C
+  - '+.valorantesports.com'  # B
   - '+.valorinveste.com'     # B C
   - '+.valoryirene.com'      # B C
   - '+.value-domain.com'     # B C
@@ -25550,6 +25578,7 @@ payload:
   - '+.wildeberris.ru'       # B C
   - '+.wildfanny.com'        # B C
   - '+.wildfreevideos.com'   # B C
+  - '+.wildriftesports.com'  # B
   - '+.wildxxxhardcore.com'  # B C
   - '+.wiley.com'            # B
   - '+.wiliberes.ru'         # B C
@@ -29126,6 +29155,7 @@ payload:
   - '+.revistaquem.com.br'   # B C
   - '+.revistavalor.com.br'  # B C
   - '+.rimg.com.tw'          # B C
+  - '+.riot-store.co.kr'     # B
   - '+.riotgames.co.kr'      # B C
   - '+.roblox-api.arkoselabs.com'  # B C
   - '+.roblox.co.jp'         # B C

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:50:53+00:00",
-  "generation": "266ba59b2b7a0c5570b6814563f93948a1a0c7b15c21cadbc5503c4c19f8bb28",
+  "generated_at": "2026-12-22T02:59:08+00:00",
+  "generation": "33900610003689fc6e6e0ed45f360b2e711710c0d6d7a117300a24f2763e0c52",
   "changed": true,
   "files": [
     {
@@ -153,59 +153,18 @@
     },
     {
       "path": "clash-domain/AI.yaml",
-      "before": 1123,
-      "after": 1131,
+      "before": 1131,
+      "after": 1132,
       "added": [
-        "+.bolt.new",
-        "+.lovable.app",
-        "+.lovable.dev",
-        "+.lovableproject.com",
-        "+.suno.ai",
-        "+.suno.com",
-        "+.v0.app",
-        "+.v0.dev"
+        "+.kling.ai"
       ],
       "removed": []
     },
     {
       "path": "clash-domain/America.yaml",
-      "before": 1698,
+      "before": 1731,
       "after": 1731,
-      "added": [
-        "+.ai-sdk.dev",
-        "+.err.sh",
-        "+.hyper.is",
-        "+.nextjs.org",
-        "+.now.sh",
-        "+.shadcn.com",
-        "+.skills.sh",
-        "+.static.fun",
-        "+.title.sh",
-        "+.turborepo.dev",
-        "+.turborepo.org",
-        "+.v0.app",
-        "+.v0.com",
-        "+.vercel-dns.com",
-        "+.vercel-insights.com",
-        "+.vercel-status.com",
-        "+.vercel-storage.com",
-        "+.vercel.app",
-        "+.vercel.blog",
-        "+.vercel.com",
-        "+.vercel.dev",
-        "+.vercel.events",
-        "+.vercel.live",
-        "+.vercel.pub",
-        "+.vercel.sh",
-        "+.vercel.store",
-        "+.zeit-world.co.uk",
-        "+.zeit-world.com",
-        "+.zeit-world.net",
-        "+.zeit-world.org",
-        "+.zeit.co",
-        "+.zeit.sh",
-        "+.zeitworld.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -232,16 +191,50 @@
     {
       "path": "clash-domain/ChinaMedia.yaml",
       "before": 5534,
-      "after": 5534,
-      "added": [],
+      "after": 5556,
+      "added": [
+        "+.arcane.com",
+        "+.bandletale.com",
+        "+.competetft.com",
+        "+.emea-competitiveops.com",
+        "+.hextechmayhem.com",
+        "+.playriftbound.com",
+        "+.playruneterra.com",
+        "+.rdatasrv.net",
+        "+.rgmerch.io",
+        "+.riot-store.co.kr",
+        "+.riotcdn.com",
+        "+.riotesports.com",
+        "+.riotesportsdata.com",
+        "+.riotgames.io",
+        "+.riotsports.com",
+        "+.songofnunu.com",
+        "+.teamfighttactics.com",
+        "+.tellstones.com",
+        "+.themageseeker.com",
+        "+.valorantesports.com",
+        "+.wildriftesports.com",
+        "riotgamespatcher-a.akamaihd.net"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/Direct.yaml",
       "before": 1982,
-      "after": 1982,
-      "added": [],
-      "removed": []
+      "after": 1989,
+      "added": [
+        "+.hivoice.cn",
+        "+.marvis.qq.com",
+        "+.mimo.mi.com",
+        "+.mimo.xiaomi.com",
+        "+.stepfun.com",
+        "+.unisound.com",
+        "+.wenxin.baidu.com",
+        "+.yunzhisheng.cn"
+      ],
+      "removed": [
+        "+.yiyan.baidu.com"
+      ]
     },
     {
       "path": "clash-domain/Google.yaml",
@@ -301,22 +294,39 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 29990,
-      "after": 30003,
+      "before": 30003,
+      "after": 30033,
       "added": [
-        "+.bolt.new",
-        "+.goq.co.jp",
-        "+.goqsystem.com",
-        "+.lovable.app",
-        "+.lovable.dev",
-        "+.lovableproject.com",
-        "+.shadcn.com",
-        "+.turborepo.dev",
-        "+.v0.app",
-        "+.v0.com",
-        "+.v0.dev",
-        "+.vercel-insights.com",
-        "+.vercel-storage.com"
+        "+.arcane.com",
+        "+.bandletale.com",
+        "+.beastgames.com",
+        "+.beastphilanthropy.org",
+        "+.competetft.com",
+        "+.emea-competitiveops.com",
+        "+.feastables.com",
+        "+.hextechmayhem.com",
+        "+.kling.ai",
+        "+.lunchly.com",
+        "+.mrbeast.store",
+        "+.mrbeastburger.com",
+        "+.mrbeastjobs.com",
+        "+.playriftbound.com",
+        "+.playruneterra.com",
+        "+.rdatasrv.net",
+        "+.rgmerch.io",
+        "+.riot-store.co.kr",
+        "+.riotcdn.com",
+        "+.riotesports.com",
+        "+.riotesportsdata.com",
+        "+.riotgames.io",
+        "+.riotsports.com",
+        "+.songofnunu.com",
+        "+.teamfighttactics.com",
+        "+.tellstones.com",
+        "+.themageseeker.com",
+        "+.themostdangerousgames.com",
+        "+.valorantesports.com",
+        "+.wildriftesports.com"
       ],
       "removed": []
     },
@@ -392,13 +402,9 @@
     },
     {
       "path": "clash-ipcidr/Direct-ipcidr.yaml",
-      "before": 536,
+      "before": 539,
       "after": 539,
-      "added": [
-        "149.202.79.0/24",
-        "189.24.108.0/24",
-        "2001:41d0:1004:374::/64"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -652,7 +658,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml",
       "format": "auto",
-      "entries": 133,
+      "entries": 140,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -764,7 +770,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 26824,
+      "entries": 26854,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1188,7 +1194,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml",
       "format": "auto",
-      "entries": 249,
+      "entries": 250,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1196,7 +1202,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml",
       "format": "auto",
-      "entries": 249,
+      "entries": 250,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1964,7 +1970,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml",
       "format": "auto",
-      "entries": 1081,
+      "entries": 1103,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1980,7 +1986,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml",
       "format": "auto",
-      "entries": 884,
+      "entries": 906,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2166,8 +2172,8 @@
   "optimization": [
     {
       "collections": "Direct",
-      "input": 3785,
-      "output": 2574,
+      "input": 3792,
+      "output": 2581,
       "duplicates": 346,
       "covered": 22,
       "merged": 859
@@ -2182,9 +2188,9 @@
     },
     {
       "collections": "AI",
-      "input": 3070,
-      "output": 1310,
-      "duplicates": 1700,
+      "input": 3072,
+      "output": 1311,
+      "duplicates": 1701,
       "covered": 30,
       "merged": 47
     },
@@ -2286,9 +2292,9 @@
     },
     {
       "collections": "ChinaMedia",
-      "input": 10012,
-      "output": 7279,
-      "duplicates": 2227,
+      "input": 10056,
+      "output": 7301,
+      "duplicates": 2249,
       "covered": 426,
       "merged": 117
     },
@@ -2318,8 +2324,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69089,
-      "output": 30161,
+      "input": 69119,
+      "output": 30191,
       "duplicates": 32787,
       "covered": 6038,
       "merged": 104

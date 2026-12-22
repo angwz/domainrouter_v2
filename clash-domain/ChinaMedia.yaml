@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-04 05:18:58 (UTC+8)
+# UPDATED: 2026-12-22 10:59:08 (UTC+8)
 # TYPE: domain
-# TOTAL: 5534
+# TOTAL: 5556
 # SOURCE A: MetaCubeX · geosite/category-social-media-cn.yaml
 # SOURCE B: MetaCubeX · geosite/category-media-cn.yaml
 # SOURCE C: blackmatrix7 · ChinaMedia/ChinaMedia.list
@@ -555,6 +555,7 @@ payload:
   - '+.appeeres.com'           # E
   - '+.aqviwv.com'             # M
   - '+.arcaea.cn'              # E
+  - '+.arcane.com'             # E G
   - '+.arcraiders.com'         # E G
   - '+.arma3.com'              # E G
   - '+.armaplatform.com'       # E G
@@ -645,6 +646,7 @@ payload:
   - '+.bakshifen.com'          # S
   - '+.ban-ma.cn'              # M
   - '+.bandao.cn'              # B
+  - '+.bandletale.com'         # E G
   - '+.banyuetan.org'          # B
   - '+.baobaoaichi.cn'         # T
   - '+.battle.net'             # E F G
@@ -1114,6 +1116,7 @@ payload:
   - '+.cnzz.net'               # M
   - '+.combofin.com'           # R
   - '+.commandandconquer.com'  # E F G
+  - '+.competetft.com'         # E G
   - '+.conquerwithcharacter.com'  # E F G
   - '+.content4ads.com'        # S
   - '+.convrgencegame.com'     # E F G
@@ -1422,6 +1425,7 @@ payload:
   - '+.emas-poc.com'           # L M
   - '+.embark-studios.com'     # E G
   - '+.embark.games'           # E G
+  - '+.emea-competitiveops.com'  # E G
   - '+.enlisted.net'           # E G
   - '+.epicgames.com'          # E F G
   - '+.epicgames.dev'          # E F G
@@ -2051,6 +2055,7 @@ payload:
   - '+.heroesports.com'        # E
   - '+.herogame.com'           # E
   - '+.hexin.cn'               # B
+  - '+.hextechmayhem.com'      # E G
   - '+.hexun.com'              # B
   - '+.hfx.net'                # V
   - '+.hgfdrf.com'             # M
@@ -3086,6 +3091,8 @@ payload:
   - '+.playnintendo.com'       # E F G
   - '+.playoverwatch.com'      # E F G
   - '+.playparagon.com'        # E F G
+  - '+.playriftbound.com'      # E G
+  - '+.playruneterra.com'      # E G
   - '+.playstation.com'        # E F G
   - '+.playstation.net'        # E F G
   - '+.playstationnetwork.com'  # E F G
@@ -3207,6 +3214,7 @@ payload:
   - '+.rbxinfra.net'           # E G
   - '+.rbxlabs.com'            # E G
   - '+.rbxtrk.com'             # E G
+  - '+.rdatasrv.net'           # E G
   - '+.rdcnzz.com'             # M
   - '+.reachthefinals.com'     # E G
   - '+.realityscan.com'        # E G
@@ -3216,19 +3224,25 @@ payload:
   - '+.resella.jp'             # E G
   - '+.resellablue.com'        # E G
   - '+.rexpos.cn'              # L M
+  - '+.rgmerch.io'             # E G
   - '+.rgpub.io'               # E F G
   - '+.riot-games.com'         # E F G
   - '+.riot.com'               # E F G
   - '+.riot.net'               # E F G
+  - '+.riotcdn.com'            # E G
   - '+.riotcdn.net'            # E F G
+  - '+.riotesports.com'        # E G
+  - '+.riotesportsdata.com'    # E G
   - '+.riotforgegames.com'     # E F G
   - '+.riotgames.com'          # E F G
   - '+.riotgames.info'         # E F G
+  - '+.riotgames.io'           # E G
   - '+.riotgames.jp'           # E F G
   - '+.riotgames.net'          # E F G
   - '+.riotgames.tv'           # E F G
   - '+.riotpin.com'            # E F G
   - '+.riotpoints.com'         # E F G
+  - '+.riotsports.com'         # E G
   - '+.ro-blox.com'            # E G
   - '+.roadblocks.com'         # E G
   - '+.roblocks.com'           # E G
@@ -3464,6 +3478,7 @@ payload:
   - '+.soku.com'               # C L M
   - '+.solidot.org'            # B
   - '+.solidstate.com'         # E G
+  - '+.songofnunu.com'         # E G
   - '+.sony.com'               # F
   - '+.sonyentertainmentnetwork.com'  # E F G
   - '+.sootoo.com'             # B
@@ -3600,10 +3615,12 @@ payload:
   - '+.teambition.com'         # L M
   - '+.teambition.net'         # L M
   - '+.teambitionapis.com'     # L M
+  - '+.teamfighttactics.com'   # E G
   - '+.teamneedforspeed.com'   # E F G
   - '+.techwalker.com'         # B
   - '+.teleows.com'            # N O
   - '+.tellmewhygame.com'      # E F G
+  - '+.tellstones.com'         # E G
   - '+.tencentmusic.com'       # C
   - '+.testplus.cn'            # E
   - '+.tfcaijing.com'          # B
@@ -3614,6 +3631,7 @@ payload:
   - '+.thecover.cn'            # B
   - '+.thedreadwolfrises.com'  # E F G
   - '+.thelegendarystarfy.com'  # E F G
+  - '+.themageseeker.com'      # E G
   - '+.themisweeps.com'        # E
   - '+.thepaper.cn'            # B
   - '+.thesims.com'            # E F G
@@ -3741,6 +3759,7 @@ payload:
   - '+.uwtmy.cn'               # N
   - '+.uyunad.com'             # L M
   - '+.v-56.com'               # C
+  - '+.valorantesports.com'    # E G
   - '+.valve.net'              # E F G
   - '+.valvesoftware.com'      # E F G
   - '+.vbdata.cn'              # B
@@ -3821,6 +3840,7 @@ payload:
   - '+.wiisportsresort.com'    # E F G
   - '+.wiiugamepad.com'        # E F G
   - '+.wiivc.net'              # E F G
+  - '+.wildriftesports.com'    # E G
   - '+.win7china.com'          # B
   - '+.win8china.com'          # B
   - '+.winegame.net'           # E
@@ -4422,6 +4442,7 @@ payload:
   - '+.qiyukf.net.cn'          # AB
   - '+.qqmusic.qq.com'         # C
   - '+.qqvideo.gtimg.com'      # C
+  - '+.riot-store.co.kr'       # E G
   - '+.riotgames.co.kr'        # E F G
   - '+.riotgames.zendesk.com'  # F
   - '+.roblox-api.arkoselabs.com'  # E G
@@ -5040,6 +5061,7 @@ payload:
   - 'rdelivery.qq.com'         # C
   - 'rfcmedia.streamguys1.com'  # D
   - 'rfimonde-lh.akamaihd.net'  # D
+  - 'riotgamespatcher-a.akamaihd.net'  # E G
   - 'rmlive.lzxrmtzx.com'      # D
   - 'rmtv24hweblive-lh.akamaihd.net'  # D
   - 'rthklive1-lh.akamaihd.net'  # D
