@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-22T02:59:08+00:00
-- generation：`33900610003689fc`
+- 生成时间（UTC）：2026-12-23T01:56:29+00:00
+- generation：`c6a24713f71ac2d1`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -16,114 +16,15 @@
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/AI.yaml` | 1131 → 1132 | 1 | 0 |
-| `clash-domain/ChinaMedia.yaml` | 5534 → 5556 | 22 | 0 |
-| `clash-domain/Direct.yaml` | 1982 → 1989 | 8 | 1 |
-| `clash-domain/Proxy.yaml` | 30003 → 30033 | 30 | 0 |
-
-<details>
-<summary><code>clash-domain/AI.yaml</code></summary>
-
-新增（1）：
-
-```text
-+.kling.ai
-```
-
-</details>
-
-<details>
-<summary><code>clash-domain/ChinaMedia.yaml</code></summary>
-
-新增（22）：
-
-```text
-+.arcane.com
-+.bandletale.com
-+.competetft.com
-+.emea-competitiveops.com
-+.hextechmayhem.com
-+.playriftbound.com
-+.playruneterra.com
-+.rdatasrv.net
-+.rgmerch.io
-+.riot-store.co.kr
-+.riotcdn.com
-+.riotesports.com
-+.riotesportsdata.com
-+.riotgames.io
-+.riotsports.com
-+.songofnunu.com
-+.teamfighttactics.com
-+.tellstones.com
-+.themageseeker.com
-+.valorantesports.com
-+.wildriftesports.com
-riotgamespatcher-a.akamaihd.net
-```
-
-</details>
-
-<details>
-<summary><code>clash-domain/Direct.yaml</code></summary>
-
-新增（8）：
-
-```text
-+.hivoice.cn
-+.marvis.qq.com
-+.mimo.mi.com
-+.mimo.xiaomi.com
-+.stepfun.com
-+.unisound.com
-+.wenxin.baidu.com
-+.yunzhisheng.cn
-```
-
-删除（1）：
-
-```text
-+.yiyan.baidu.com
-```
-
-</details>
+| `clash-domain/Proxy.yaml` | 30033 → 30034 | 1 | 0 |
 
 <details>
 <summary><code>clash-domain/Proxy.yaml</code></summary>
 
-新增（30）：
+新增（1）：
 
 ```text
-+.arcane.com
-+.bandletale.com
-+.beastgames.com
-+.beastphilanthropy.org
-+.competetft.com
-+.emea-competitiveops.com
-+.feastables.com
-+.hextechmayhem.com
-+.kling.ai
-+.lunchly.com
-+.mrbeast.store
-+.mrbeastburger.com
-+.mrbeastjobs.com
-+.playriftbound.com
-+.playruneterra.com
-+.rdatasrv.net
-+.rgmerch.io
-+.riot-store.co.kr
-+.riotcdn.com
-+.riotesports.com
-+.riotesportsdata.com
-+.riotgames.io
-+.riotsports.com
-+.songofnunu.com
-+.teamfighttactics.com
-+.tellstones.com
-+.themageseeker.com
-+.themostdangerousgames.com
-+.valorantesports.com
-+.wildriftesports.com
++.volna.top
 ```
 
 </details>
@@ -151,7 +52,7 @@ riotgamespatcher-a.akamaihd.net
 | OneDrive | 911 | 514 | 359 | 35 | 6 |
 | Microsoft | 1511 | 770 | 611 | 123 | 14 |
 | Media | 13904 | 12601 | 1004 | 262 | 55 |
-| Proxy | 69119 | 30191 | 32787 | 6038 | 104 |
+| Proxy | 69120 | 30192 | 32787 | 6038 | 104 |
 | China | 502623 | 123419 | 337589 | 72 | 41544 |
 
 ## 会触发 DNS 解析的手写内联规则

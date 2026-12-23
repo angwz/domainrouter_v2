@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-22 10:59:08 (UTC+8)
+# UPDATED: 2026-12-23 09:56:29 (UTC+8)
 # TYPE: domain
-# TOTAL: 30033
+# TOTAL: 30034
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -24853,6 +24853,7 @@ payload:
   - '+.voicettank.org'       # A B C
   - '+.vokevr.com'           # B C
   - '+.vol.moe'              # B C
+  - '+.volna.top'            # B
   - '+.volvo-truck.nl'       # B C
   - '+.volvo.ca'             # B C
   - '+.volvo.com'            # B C

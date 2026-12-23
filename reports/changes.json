@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:59:08+00:00",
-  "generation": "33900610003689fc6e6e0ed45f360b2e711710c0d6d7a117300a24f2763e0c52",
+  "generated_at": "2026-12-23T01:56:29+00:00",
+  "generation": "c6a24713f71ac2d10654381c3173633f40cafa9883869e2826278480b4f445f5",
   "changed": true,
   "files": [
     {
@@ -153,11 +153,9 @@
     },
     {
       "path": "clash-domain/AI.yaml",
-      "before": 1131,
+      "before": 1132,
       "after": 1132,
-      "added": [
-        "+.kling.ai"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -190,51 +188,17 @@
     },
     {
       "path": "clash-domain/ChinaMedia.yaml",
-      "before": 5534,
+      "before": 5556,
       "after": 5556,
-      "added": [
-        "+.arcane.com",
-        "+.bandletale.com",
-        "+.competetft.com",
-        "+.emea-competitiveops.com",
-        "+.hextechmayhem.com",
-        "+.playriftbound.com",
-        "+.playruneterra.com",
-        "+.rdatasrv.net",
-        "+.rgmerch.io",
-        "+.riot-store.co.kr",
-        "+.riotcdn.com",
-        "+.riotesports.com",
-        "+.riotesportsdata.com",
-        "+.riotgames.io",
-        "+.riotsports.com",
-        "+.songofnunu.com",
-        "+.teamfighttactics.com",
-        "+.tellstones.com",
-        "+.themageseeker.com",
-        "+.valorantesports.com",
-        "+.wildriftesports.com",
-        "riotgamespatcher-a.akamaihd.net"
-      ],
+      "added": [],
       "removed": []
     },
     {
       "path": "clash-domain/Direct.yaml",
-      "before": 1982,
+      "before": 1989,
       "after": 1989,
-      "added": [
-        "+.hivoice.cn",
-        "+.marvis.qq.com",
-        "+.mimo.mi.com",
-        "+.mimo.xiaomi.com",
-        "+.stepfun.com",
-        "+.unisound.com",
-        "+.wenxin.baidu.com",
-        "+.yunzhisheng.cn"
-      ],
-      "removed": [
-        "+.yiyan.baidu.com"
-      ]
+      "added": [],
+      "removed": []
     },
     {
       "path": "clash-domain/Google.yaml",
@@ -294,39 +258,10 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 30003,
-      "after": 30033,
+      "before": 30033,
+      "after": 30034,
       "added": [
-        "+.arcane.com",
-        "+.bandletale.com",
-        "+.beastgames.com",
-        "+.beastphilanthropy.org",
-        "+.competetft.com",
-        "+.emea-competitiveops.com",
-        "+.feastables.com",
-        "+.hextechmayhem.com",
-        "+.kling.ai",
-        "+.lunchly.com",
-        "+.mrbeast.store",
-        "+.mrbeastburger.com",
-        "+.mrbeastjobs.com",
-        "+.playriftbound.com",
-        "+.playruneterra.com",
-        "+.rdatasrv.net",
-        "+.rgmerch.io",
-        "+.riot-store.co.kr",
-        "+.riotcdn.com",
-        "+.riotesports.com",
-        "+.riotesportsdata.com",
-        "+.riotgames.io",
-        "+.riotsports.com",
-        "+.songofnunu.com",
-        "+.teamfighttactics.com",
-        "+.tellstones.com",
-        "+.themageseeker.com",
-        "+.themostdangerousgames.com",
-        "+.valorantesports.com",
-        "+.wildriftesports.com"
+        "+.volna.top"
       ],
       "removed": []
     },
@@ -770,7 +705,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 26854,
+      "entries": 26855,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2324,8 +2259,8 @@
     },
     {
       "collections": "Proxy",
-      "input": 69119,
-      "output": 30191,
+      "input": 69120,
+      "output": 30192,
       "duplicates": 32787,
       "covered": 6038,
       "merged": 104
