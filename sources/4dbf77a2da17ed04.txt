@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26854, "fetched_at": "2026-12-22T02:58:25+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7d02d884421b47115c9bba454aabd116f3b69da0120f52071aafebd7af3d13fe", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26855, "fetched_at": "2026-12-23T01:55:35+00:00", "format": "auto", "invalid": 0, "raw_sha256": "2819d11e8d48f868dd36d4e3c1958289bad63a79ec9cdbaed26b2f8106bbb359", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -24154,6 +24154,7 @@ d +.vodafoneziggo.nl
 d +.voicettank.org
 d +.vokevr.com
 d +.vol.moe
+d +.volna.top
 d +.volvo
 d +.volvo-truck.nl
 d +.volvo.ca
