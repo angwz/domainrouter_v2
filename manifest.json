@@ -228,7 +228,7 @@
       "entries": 1132,
       "format": "yaml",
       "path": "clash-domain/AI.yaml",
-      "sha256": "78a9b287aa4c6da6969c65f24cd95d99e6969a8f928ad6602214a5746f13a866"
+      "sha256": "354ca2feaac9cceeb6abe749d68e1db91c70d97039de6a38cd0a20e8a02e17f6"
     },
     {
       "behavior": "domain",
@@ -956,7 +956,7 @@
     "reports/broad-rules.md": "a654c7c5a145148aa817fd88e40c584e247e57bdfdca7da3fcf228440f9e6035"
   },
   "engine": "9feac1bb2da74cc90b5d702b80962993e21b86b3f565ceb8ac4d95579cc5f30e",
-  "generation": "c6a24713f71ac2d10654381c3173633f40cafa9883869e2826278480b4f445f5",
+  "generation": "6ac314a6a071c989821734f0704a3124c1da9e251a87a6f250886cd8038a995b",
   "generator": "domainrouter_v2 2.0.0",
   "groups": {
     "sha256": "d5325d990ea2be5ff13bd4113e7f8a4338c599fca67254233bab10cb3aa2b69e"
@@ -1059,7 +1059,7 @@
       "5f5be8bce7a29288": "6ca4d113427d977b0d2559167ab5fe499742563b9530f7976311c7b5e9ca28a9",
       "5f95920ff233467f": "41091193ee23f3d8ac72beaef1869eb9ab637b77d6e179e3bb406bb14f5aa0d9",
       "5fc15e29b57ff61a": "304fb4f9198fcaaed3d2b3d75d9156ddc69829d71d5b93644727e787305a65ba",
-      "615fb90377b98820": "210beb08924b373bf056a7e0270718f62a22f8da7c2d4f9f4fb8fb80bc75e221",
+      "615fb90377b98820": "d2b9f57b0ec8abbcc1e3ee440045053b03791e4ee2cd3f8deee09bc02513aabf",
       "63e66076e11c9e3b": "ba630cc657fdefec32a9504cfa30ba51863074a77df80a1c1187d5d7f76a6c4d",
       "66e239cd2b2d84f1": "1dc5665d6b5a65f743c751c4f7f0d6d18c95ab15c84e99dac02fdddb9909e2d0",
       "6abcb8e76bb3e712": "eca853dc29652a945aa826eaa5853bc0893dc5e2a3ca792c8db1db631843b9d7",

@@ -1,7 +1,7 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-22 10:59:08 (UTC+8)
+# UPDATED: 2026-12-24 10:11:37 (UTC+8)
 # TYPE: domain
 # TOTAL: 1132
 # SOURCE A: my.wei
@@ -1146,7 +1146,7 @@ payload:
   - 'gateway.bingviz.microsoft.net'  # K
   - 'gateway.bingviz.microsoftapp.net'  # K
   - 'geminiweb-pa.clients.google.com'  # L M R
-  - 'geminiweb-pa.clients6.google.com'  # L M R
+  - 'geminiweb-pa.clients6.google.com'  # L M N R
   - 'odc.officeapps.live.com'    # K
   - 'openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net'  # A L M T U
   - 'ppl-ai-file-upload.s3.amazonaws.com'  # L M

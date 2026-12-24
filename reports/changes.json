@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:56:29+00:00",
-  "generation": "c6a24713f71ac2d10654381c3173633f40cafa9883869e2826278480b4f445f5",
+  "generated_at": "2026-12-24T02:11:37+00:00",
+  "generation": "6ac314a6a071c989821734f0704a3124c1da9e251a87a6f250886cd8038a995b",
   "changed": true,
   "files": [
     {
@@ -258,11 +258,9 @@
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 30033,
+      "before": 30034,
       "after": 30034,
-      "added": [
-        "+.volna.top"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -1145,7 +1143,7 @@
     {
       "url": "https://ruleset.skk.moe/Clash/non_ip/ai.txt",
       "format": "auto",
-      "entries": 59,
+      "entries": 60,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2123,9 +2121,9 @@
     },
     {
       "collections": "AI",
-      "input": 3072,
+      "input": 3073,
       "output": 1311,
-      "duplicates": 1701,
+      "duplicates": 1702,
       "covered": 30,
       "merged": 47
     },
