@@ -1,4 +1,4 @@
-# {"detected_format": "auto→surge", "entries": 59, "fetched_at": "2026-12-18T01:09:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "9709ac80a9d44ca5d91fca8aa988977d8c166f4cc8f817f14a3545b6a78ea8b6", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/ai.txt", "version": 1}
+# {"detected_format": "auto→surge", "entries": 60, "fetched_at": "2026-12-24T02:09:47+00:00", "format": "auto", "invalid": 0, "raw_sha256": "64a1356790593ecf469be1fb18a0b27afa83811a38ca4613e76f4ee00ddd53d6", "skipped": 0, "url": "https://ruleset.skk.moe/Clash/non_ip/ai.txt", "version": 1}
 c DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 c DOMAIN-KEYWORD,openai
 d +.ai.com
@@ -53,6 +53,7 @@ d cloud.zed.dev
 d daily-cloudcode-pa.googleapis.com
 d daily-cloudcode-pa.sandbox.googleapis.com
 d gateway.ai.cloudflare.com
+d geminiweb-pa.clients6.google.com
 d jules.google.com
 d openrouter.ai
 d robinfrontend-pa.googleapis.com
