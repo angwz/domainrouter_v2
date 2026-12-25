@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1675, "fetched_at": "2026-12-19T00:58:59+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ba17f445de0217decb77f342129fd4c13298d1abe832be7771a4be3a528a2cea", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1668, "fetched_at": "2026-12-25T02:03:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "512abbd43774a8a964a59cb86007b3a05096456c9f5f699f4dcfb66daa8da6be", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml", "version": 1}
 d +.100beatscheap.com
 d +.12diasdepresentesdeitunes.com
 d +.12diasderegalosdeitunes.cl
@@ -1443,7 +1443,6 @@ d api-edge.apps.apple.com
 d app-site-association.cdn-apple.com
 d appldnld.apple.com
 d appldnld.g.aaplimg.com
-d apple-tv-plus-press.apple.com
 d appleid.cdn-apple.com
 d appleworldwidedeveloper.hb-api.omtrdc.net
 d appleworldwidedeveloper.sc.omtrdc.net
@@ -1530,8 +1529,6 @@ d gspe85-cn-ssl.ls.apple.com
 d guzzoni-apple-com.v.aaplimg.com
 d guzzoni.apple.com
 d guzzoni.smoot.apple.com
-d hls-amt.itunes.apple.com
-d hls.itunes.apple.com
 d images.apple.com.edgekey.net.globalredir.akadns.net
 d inappcheck-cn.itunes-apple.com.akadns.net
 d inappcheck-lb.itunes-apple.com.akadns.net
@@ -1654,13 +1651,11 @@ d tf-feedback.itunes.apple.com
 d tj-pod1-smp-device.apple.com
 d tj-pod2-smp-device.apple.com
 d tj-pod3-smp-device.apple.com
-d tv.applemusic.com
 d universal-activity-service.itunes.apple.com
 d updates-http.cdn-apple.com
 d updates-http.cdn-apple.com.akadns.net
 d updates.cdn-apple.com
 d upp.itunes.apple.com
-d uts-api.itunes.apple.com
 d valid.apple.com
 d valid.origin-apple.com.akadns.net
 d weather-data.apple.com

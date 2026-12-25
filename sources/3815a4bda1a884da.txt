@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 906, "fetched_at": "2026-12-22T02:58:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "76de181291615b78361578c8bd95db671bf86d6b6f5f00be209e3551a1ebbfc3", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 904, "fetched_at": "2026-12-25T02:03:31+00:00", "format": "auto", "invalid": 0, "raw_sha256": "facb644aee02fbf3c1cbdc74f0d3654d252c7364bc2bee49be6351cd1e57498e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
 d +.100classicbooks.com
 d +.2k.com
 d +.2kcoretech.online
@@ -855,10 +855,8 @@ d riotgamespatcher-a.akamaihd.net
 d roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 d roblox-poc.global.ssl.fastly.net
 d robloxcorp.s.llnwi.net
-d rtm.tnt-ea.com
 d sentry.ppy.sh
 d spectator.ppy.sh
-d ssl-lvlt.cdn.ea.com
 d steambroadcast.akamaized.net
 d steamcdn-a.akamaihd.net
 d steamcloudsweden.blob.core.windows.net

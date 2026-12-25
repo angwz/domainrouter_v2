@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26855, "fetched_at": "2026-12-23T01:55:35+00:00", "format": "auto", "invalid": 0, "raw_sha256": "2819d11e8d48f868dd36d4e3c1958289bad63a79ec9cdbaed26b2f8106bbb359", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26942, "fetched_at": "2026-12-25T02:03:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "86fa36f1cff7665a8289f74526fc9c8a0f6ba25e9e2073be24e49362eb3256cf", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -232,7 +232,6 @@ d +.24hjav.com
 d +.24hrs.ca
 d +.24porn.com
 d +.24porn.pro
-d +.265.com
 d +.265sdwe3.com
 d +.2789av.com
 d +.27mmwmmw.top
@@ -610,6 +609,7 @@ d +.a-hentai.tv
 d +.a-msedge.net
 d +.a-normal-day.com
 d +.a-teenz.com
+d +.a.mts.ru
 d +.a0pple.net
 d +.a1av.xyz
 d +.a2z.com
@@ -746,6 +746,8 @@ d +.activisionblizzardmedia.com
 d +.activpn.com
 d +.actualidad-rt.com
 d +.aculo.us
+d +.ad.games.dmm.com
+d +.ad.mail.ru
 d +.ad69.com
 d +.adam.jp
 d +.adanaatikhaber.com
@@ -766,6 +768,7 @@ d +.addtodropbox.com
 d +.addyoutube.com
 d +.adelaidenow.com.au
 d +.adfox.ru
+d +.adfox.yandex.ru
 d +.adgoogle.net
 d +.adguard-dns.com
 d +.adguard-dns.io
@@ -867,6 +870,7 @@ d +.adidasusnews.com
 d +.adinst.com
 d +.admeld.com
 d +.admetrica.ru
+d +.admin.recaptcha.net
 d +.admob-cn.com
 d +.admob.com
 d +.adobe-aemassets-value.com
@@ -916,12 +920,20 @@ d +.adorevids.com
 d +.adpl.org.hk
 d +.adporn.cc
 d +.adpornu.xyz
+d +.ads-api.duolingo.com
 d +.ads-pixiv.net
 d +.ads-twitter.com
+d +.ads.sber.ru
+d +.ads.viqeo.tv
+d +.ads.yahoo.com
+d +.ads.yandex
+d +.ads.yandex.ru
+d +.ads.youtube.com
 d +.adsadvisor.io
 d +.adsense.com
 d +.adsensecustomsearchads.com
 d +.adsenseformobileapps.com
+d +.adservice.google.com
 d +.adsgram.ai
 d +.adskcloud.com
 d +.adskcloud.net
@@ -932,6 +944,7 @@ d +.adskengpr.net
 d +.adtcc.com
 d +.adtidy.net
 d +.adtidy.org
+d +.adtrafficquality.google
 d +.adult
 d +.adult-doujin-free-information-bureau.officialblog.jp
 d +.adult-h.com
@@ -992,6 +1005,9 @@ d +.adulttoontube.com
 d +.adultvideodump.com
 d +.adultvideotop.com
 d +.adultvirtualworlds.net
+d +.adv.vk.com
+d +.adv.yandex.com
+d +.adv.yandex.ru
 d +.advancediddetection.com
 d +.advanscene.com
 d +.adventofcode.com
@@ -999,6 +1015,8 @@ d +.adventuresbydisney.com
 d +.advertfan.com
 d +.advertisercommunity.com
 d +.advertiserscommunity.com
+d +.advertising.adobe.com
+d +.advertising.apple.com
 d +.adwords-community.com
 d +.adwords.com
 d +.adwordsexpress.com
@@ -1500,6 +1518,7 @@ d +.alpherafs.ie
 d +.alpherafs.in
 d +.alpherafs.my
 d +.alpinelinux.org
+d +.alt-ad.mail.ru
 d +.alt.com
 d +.altera.co.jp
 d +.altera.com
@@ -1690,6 +1709,7 @@ d +.amzndns.com
 d +.amzndns.net
 d +.amzndns.org
 d +.amznl.com
+d +.an.yandex.ru
 d +.anacams.com
 d +.anaconda.cloud
 d +.anaconda.com
@@ -1712,6 +1732,12 @@ d +.analsaga.com
 d +.analscreen.com
 d +.analtime.org
 d +.analvids.com
+d +.analytics-alv.google.com
+d +.analytics.cloud.unity3d.com
+d +.analytics.facebook.com
+d +.analytics.tiktok.com
+d +.analytics.vk.com
+d +.analytics.vpc.duolingo.com
 d +.analytictech.com
 d +.anandtech.com
 d +.anatomy.tv
@@ -1840,11 +1866,15 @@ d +.apartments.com
 d +.apat1989.org
 d +.apexlegends.com
 d +.apexprint.com.hk
+d +.api-adservices.apple.com
 d +.api-extractor.com
+d +.api-secure.recaptcha.net
+d +.api-verify.recaptcha.net
 d +.api.ai
 d +.api.moomoobull.com
 d +.api.news
 d +.api.palworldgame.com
+d +.api.recaptcha.net
 d +.api.shuaiapi.com
 d +.apiary.io
 d +.apiauto.ru
@@ -2219,9 +2249,12 @@ d +.applle.com
 d +.applw.com
 d +.appmedia.jp
 d +.appmediagroup.com
+d +.appmetrica.yandex.com
+d +.appmetrica.yandex.net
+d +.appmetrica.yandex.ru
+d +.appmetrica.yango.com
 d +.approvedusedbmw.com
 d +.apps.evozi.com
-d +.apps5.oingo.com
 d +.appshopper.com
 d +.appsmail.ru
 d +.appsocks.net
@@ -2669,7 +2702,6 @@ d +.av69.us
 d +.av6k.com
 d +.av6k.vip
 d +.avaaz.org
-d +.avail.googleflights.net
 d +.avangard.ru
 d +.avast.com
 d +.avatara.com
@@ -4610,6 +4642,7 @@ d +.bronto.com
 d +.brookings.edu
 d +.brotli.org
 d +.brourou.com
+d +.browser.events.data.msn.com
 d +.browser.kagi.com
 d +.browser.run
 d +.browserleaks.com
@@ -4619,6 +4652,7 @@ d +.brutalfetish.com
 d +.brutaltgp.com
 d +.bs-adreview.com
 d +.bs-awh.ne.jp
+d +.bs.yandex.ru
 d +.bsappapi.cc
 d +.bsappapi.com
 d +.bscdnweb.com
@@ -4842,6 +4876,7 @@ d +.cadduct.com
 d +.cadmep.com
 d +.cadoverlay.com
 d +.cadren.com
+d +.cafe.github.com
 d +.cafr.ca
 d +.cai21.xyz
 d +.caice.com
@@ -5188,6 +5223,7 @@ d +.cdnvideo.ru
 d +.cdnvideohub.com
 d +.cdnxxx-proxy.co
 d +.cdnxxx-proxy.xyz
+d +.cdp.cloud.unity3d.com
 d +.cdp1998.org
 d +.cdp2006.org
 d +.cdpeu.org
@@ -5612,6 +5648,7 @@ d +.claudestudio.com
 d +.claudeusercontent.com
 d +.clawhub.ai
 d +.clck.ru
+d +.clck.yandex.ru
 d +.clco.cc
 d +.cldr.unicode.org
 d +.clearasil.us
@@ -5622,7 +5659,7 @@ d +.clementine-player.org
 d +.click-sec.com
 d +.click-url.com
 d +.clickedu.co.uk
-d +.clickserve.cc-dt.com
+d +.clickstream.sberbank.ru
 d +.climate-server.com
 d +.cline.bot
 d +.clinica-tibet.ru
@@ -5840,6 +5877,8 @@ d +.collateralmurder.org
 d +.collection-3d.com
 d +.collectionofbestporn.com
 d +.collective99.com
+d +.collector.github.com
+d +.collector.xhamster.com
 d +.colleee.net
 d +.collegejournal.com
 d +.collegepornonly.com
@@ -5899,6 +5938,7 @@ d +.comsoc.org
 d +.conair.me
 d +.conan.xxx
 d +.conda.io
+d +.config.uca.cloud.unity3d.com
 d +.connaissancesfinancierespratiques.ca
 d +.connect-in-canada.com
 d +.connectcommerce.hk
@@ -5989,6 +6029,7 @@ d +.cotolia.com
 d +.cotweet.com
 d +.cougarsexmovies.com
 d +.counter.social
+d +.counter.yandex.ru
 d +.coupang.com
 d +.coupangcdn.com
 d +.couplecam.co.uk
@@ -6308,7 +6349,6 @@ d +.darrenliuwei.com
 d +.dart.dev
 d +.dartlang.org
 d +.dartpad.dev
-d +.dartsearch-cn.net
 d +.dartsearch.net
 d +.darwindimensions.com
 d +.darwinsource.com
@@ -6328,6 +6368,7 @@ d +.dat.foundation
 d +.data-tscbank.ru
 d +.data-vocabulary.org
 d +.data.com
+d +.data.microsoft.com
 d +.data18.com
 d +.databank.ru
 d +.datacloudmy.com
@@ -7475,6 +7516,7 @@ d +.e-info.org.tw
 d +.e-szigno.hu
 d +.e-tugra.com
 d +.e-zone.com.hk
+d +.e.mindbox.ru
 d +.e123.hk
 d +.e5.sk
 d +.e53w.com
@@ -8751,6 +8793,7 @@ d +.fce.gg
 d +.fcebook.com
 d +.fcebookk.com
 d +.fcfacebook.com
+d +.fcmatch.google.com
 d +.fcw.xxx
 d +.fcww0.com
 d +.fdacebook.info
@@ -9646,6 +9689,7 @@ d +.g-xxxhub.com
 d +.g.ai
 d +.g.co
 d +.g.dev
+d +.g.mindbox.ru
 d +.g.page
 d +.g0v.social
 d +.g1.com.br
@@ -9853,6 +9897,7 @@ d +.gelbooru.wjcodes.com
 d +.gemfire.net
 d +.gemfury.com
 d +.gemini.com
+d +.gemini.yahoo.com
 d +.gemma.ai
 d +.gen.lib.rus.ec
 d +.genbank.ru
@@ -10252,7 +10297,6 @@ d +.golosameriki.com
 d +.gongkou-cc.sbs
 d +.gonglchuangl.net
 d +.gongm.in
-d +.gongyichuangyi.net
 d +.gonike.com
 d +.gonzo-movies.com
 d +.gonzo.com
@@ -10490,14 +10534,13 @@ d +.google.vu
 d +.google.ws
 d +.googleacquisitionmigration.com
 d +.googleadapis.com
+d +.googleadapis.l.google.com
 d +.googleads-cn.com
 d +.googleads.com
 d +.googleadservices-cn.com
 d +.googleadservices.com
 d +.googleanalytics.com
-d +.googleapis-cn.com
 d +.googleapis.com
-d +.googleapps-cn.com
 d +.googleapps.com
 d +.googlearth.com
 d +.googleartproject.com
@@ -10518,7 +10561,6 @@ d +.googleearth.com
 d +.googlefiber.com
 d +.googlefiber.net
 d +.googlefinland.com
-d +.googleflights-cn.net
 d +.googlegroups.com
 d +.googlehosted.com
 d +.googleideas.com
@@ -10626,6 +10668,8 @@ d +.grannylovesbbc.com
 d +.grannylovesyoungcock.com
 d +.grannytube.net
 d +.granulate.io
+d +.graph-fallback.instagram.com
+d +.graph.instagram.com
 d +.graph.org
 d +.grapheneos.app
 d +.grapheneos.ca
@@ -10694,11 +10738,9 @@ d +.gshow.com
 d +.gshow.com.br
 d +.gslink.us
 d +.gsrc.io
-d +.gstatic-cn.com
 d +.gstatic.com
 d +.gsuite.com
 d +.gt536.top
-d +.gtm.oasisfeng.com
 d +.gtricks.com
 d +.gtv.org
 d +.gtv1.org
@@ -10737,9 +10779,7 @@ d +.gv.com
 d +.gvlib.com
 d +.gvm.com.tw
 d +.gvt0.com
-d +.gvt1-cn.com
 d +.gvt1.com
-d +.gvt2-cn.com
 d +.gvt2.com
 d +.gvt3.com
 d +.gvt5.com
@@ -11277,7 +11317,6 @@ d +.hivepress.io
 d +.hjb246.top
 d +.hjb7e9.top
 d +.hk-pub.com
-d +.hk.chinamobile.com
 d +.hk.gradconnection.com
 d +.hk.jiepang.com
 d +.hk01.com
@@ -11890,6 +11929,9 @@ d +.i69.com.tw
 d +.i818hk.com
 d +.i91dz.com
 d +.iaablog.com
+d +.iad.apple.com
+d +.iads.unity3d.com
+d +.iadsdk.apple.com
 d +.iafd.com
 d +.iam.soy
 d +.iamakamai.com
@@ -12344,6 +12386,7 @@ d +.imtagram.com
 d +.imtintl.com
 d +.imzog.com
 d +.in-bank.ru
+d +.in.applicationinsights.azure.com
 d +.inaporn.com
 d +.inasian.club
 d +.inbox.ru
@@ -12448,6 +12491,7 @@ d +.insiderdevtour.com
 d +.insiderintelligence.com
 d +.insidevoa.com
 d +.insight.tech
+d +.insights-collector.gog.com
 d +.instaadder.com
 d +.instabang.com
 d +.instachecker.com
@@ -14274,6 +14318,8 @@ d +.localpresshk.com
 d +.localxlist.org
 d +.lockestek.com
 d +.lockobank.ru
+d +.log-upload-os.hoyoverse.com
+d +.log.dzen.ru
 d +.log.rw
 d +.logi.com
 d +.logicool.co.jp
@@ -14550,6 +14596,7 @@ d +.magnific.com
 d +.mahajantech.com
 d +.mahjongsoul.com
 d +.maidonanews.jp
+d +.mail-ads.google.com
 d +.mail-carrotquest.io
 d +.mail.com
 d +.mail.ru
@@ -14662,6 +14709,7 @@ d +.marketexecutive.net
 d +.marketing-cloud.com
 d +.marketing-nirvana.com
 d +.marketingcloud.com
+d +.marketingplatform.google.com
 d +.marketo.co.uk
 d +.marketo.com
 d +.marketo.net
@@ -14870,6 +14918,7 @@ d +.mayavisualization.com
 d +.mayijiejie.com
 d +.maying.co
 d +.mbeats-tech.com
+d +.mc.yandex.ru
 d +.mcadforums.com
 d +.mcaf.ee
 d +.mcafee.com
@@ -15067,6 +15116,11 @@ d +.metcams.com
 d +.meteorshowersonline.com
 d +.meteum.ai
 d +.metib.ru
+d +.metrics.duolingo.com
+d +.metrics.viqeo.tv
+d +.metrika.yandex.com
+d +.metrika.yandex.net
+d +.metrika.yandex.ru
 d +.metro.co.uk
 d +.metro.taipei
 d +.metrolife.ca
@@ -15660,6 +15714,7 @@ d +.mobatek.net
 d +.mobile-icq.com
 d +.mobile.de
 d +.mobile01.com
+d +.mobileads.google.com
 d +.mobilefacebook.com
 d +.mobileicq.com
 d +.mobileid.ru
@@ -15980,6 +16035,9 @@ d +.mrssiren.com
 d +.mrtweet.com
 d +.mrvideosdesexo.xxx
 d +.ms-studiosmedia.com
+d +.ms.dzen.ru
+d +.ms.vk.com
+d +.ms.vk.ru
 d +.ms365surfaceoffer.com
 d +.ms4dre.com
 d +.msa-it.org
@@ -17303,6 +17361,7 @@ d +.oath.cloud
 d +.oath.com
 d +.oauthz.com
 d +.objectarx.com
+d +.obs.mts.ru
 d +.observable.net
 d +.obsrvbl.com
 d +.obutsumania.com
@@ -17782,6 +17841,7 @@ d +.pacopacomama.com
 d +.paerosnen.club
 d +.page.link
 d +.page3.com
+d +.pagead.l.google.com
 d +.pagecdn.com
 d +.pagecdn.io
 d +.pages.dev
@@ -17849,6 +17909,7 @@ d +.parstream.com
 d +.parstream.net
 d +.parstream.org
 d +.partmaker.com
+d +.partnerad.l.google.com
 d +.partnerstack.xyz
 d +.partylikeits1986.org
 d +.pascherbeatsmonster.com
@@ -18153,6 +18214,8 @@ d +.peopledreamfunding.com
 d +.peoplenews.tw
 d +.peopo.org
 d +.pepabo.com
+d +.perf-events.cloud.unity3d.com
+d +.perf.cloud.unity3d.com
 d +.perfect-privacy.com
 d +.perfectgirls.net
 d +.perfectgonzo.com
@@ -18331,6 +18394,7 @@ d +.pixanalytics.com
 d +.pixapp.net
 d +.pixar.com
 d +.pixate.com
+d +.pixel.facebook.com
 d +.pixeldrain.com
 d +.pixelqi.com
 d +.pixfs.net
@@ -18934,6 +18998,7 @@ d +.prastitutki.ru
 d +.prayforchina.net
 d +.prcleader.org
 d +.prcm.jp
+d +.prd-lender.cdp.internal.unity3d.com
 d +.pre-bmwgroup.jobs
 d +.predb.me
 d +.predictivetechnologies.com
@@ -19210,7 +19275,6 @@ d +.qianglie.com
 d +.qiangwaikan.com
 d +.qiangyou.org
 d +.qianmo.tw
-d +.qiao-cn.com
 d +.qinav.com
 d +.qingse.one
 d +.qise100.com
@@ -19234,7 +19298,6 @@ d +.qoos.com
 d +.qorno.com
 d +.qporno.xxx
 d +.qprize.com
-d +.qpx.googleflights.net
 d +.qq.co.za
 d +.qq33qq.com
 d +.qqbs.asia
@@ -19327,6 +19390,7 @@ d +.qz.com
 d +.qzav.tv
 d +.r-pool.net
 d +.r-project.org
+d +.r.mail.ru
 d +.r0.ru
 d +.r01.ru
 d +.r10s.com
@@ -19345,6 +19409,7 @@ d +.rabbitscams.sex
 d +.rabbitsreviews.com
 d +.rabota.by
 d +.racked.com
+d +.radar.imgsmail.ru
 d +.radeon.com
 d +.radgametools.com
 d +.radian6.com
@@ -19554,8 +19619,6 @@ d +.reaxys.com
 d +.rebates.jp
 d +.rebirth-fy.com
 d +.rebrandly.com
-d +.recaptcha-cn.net
-d +.recaptcha.net
 d +.recelebrity.com
 d +.reckitt.net
 d +.reckittbenckiser.com
@@ -19627,6 +19690,7 @@ d +.regiongold.com
 d +.registerhulu.com
 d +.registeridm.com
 d +.reiporno.com
+d +.relap.mail.ru
 d +.relateiq.com
 d +.religionnews.com
 d +.remirepo.net
@@ -20012,6 +20076,7 @@ d +.s-msn.com
 d +.s-nbcnews.com
 d +.s-rewards.hk
 d +.s-xoom.com
+d +.s.mindbox.ru
 d +.s.team
 d +.s1s1s1.com
 d +.s2csntp.miz.nao.ac.jp
@@ -21759,7 +21824,6 @@ d +.superpapermario.com
 d +.supersexeamateur.com
 d +.supersrv.de
 d +.superstation.com.tw
-d +.supertop.co
 d +.superuser.com
 d +.supervpn.net
 d +.superzooi.com
@@ -22004,6 +22068,8 @@ d +.tarantoolplus.ru
 d +.tardigrade.io
 d +.target
 d +.target.com
+d +.target.my.com
+d +.target.vk.ru
 d +.targetimg1.com
 d +.tarkov.com
 d +.tarr.uspto.gov
@@ -22128,6 +22194,7 @@ d +.telegram.space
 d +.telegramdownload.com
 d +.telekom.com
 d +.telekom.de
+d +.telemetry.microsoft.com
 d +.telemundo.com
 d +.telerik.com
 d +.telesco.pe
@@ -22521,7 +22588,10 @@ d +.tiktok-row.net
 d +.tiktok.com
 d +.tiktokcdn-eu.com
 d +.tiktokcdn-us.com
+d +.tiktokcdn-us.com.edgesuite.net
 d +.tiktokcdn.com
+d +.tiktokcdn.com.akamaized.net
+d +.tiktokcdn.com.edgesuite.net
 d +.tiktokd.net
 d +.tiktokd.org
 d +.tiktokeu-cdn.com
@@ -22531,6 +22601,8 @@ d +.tiktokrow-cdn.com
 d +.tiktokshop.com
 d +.tiktokstaticb.com
 d +.tiktokv.com
+d +.tiktokv.com.edgekey.net
+d +.tiktokv.com.edgesuite.net
 d +.tiktokv.eu
 d +.tiktokv.us
 d +.tiktokvapp.com
@@ -22659,6 +22731,7 @@ d +.toolmaking-cadcam.com
 d +.toomadporn.pro
 d +.toon-3d.com
 d +.toonsexblog.com
+d +.top-fwz1.mail.ru
 d +.top.tv
 d +.top100nl.net
 d +.top100sexgames.com
@@ -22757,7 +22830,9 @@ d +.tpornstars.com
 d +.tr.com
 d +.trace-flow.ru
 d +.tracfone.com
+d +.tracker-api.my.com
 d +.tracker.gg
+d +.tracker.my.com
 d +.tracker.network
 d +.tracking-location.com
 d +.tradeup.com
@@ -23298,6 +23373,7 @@ d +.uniswap.org
 d +.united.ru
 d +.unity.com
 d +.unity3d.com
+d +.unityads.unity3d.com
 d +.universalbeijingresort.com
 d +.universalhorrorunleashed.com
 d +.universalkidsresort.com
@@ -25082,7 +25158,6 @@ d +.www.ajsands.com
 d +.www.antd.org
 d +.www.aolnews.com
 d +.www.cmoinc.org
-d +.www.destinationurl.com
 d +.www.eastturkistan.net
 d +.www.gmiddle.com
 d +.www.gmiddle.net
@@ -25093,7 +25168,6 @@ d +.www.monlamit.org
 d +.www.moztw.org
 d +.www.oxid.it
 d +.www.powerpointninja.com
-d +.www.pxcc.com
 d +.www.s4miniarchive.com
 d +.www.sb
 d +.www.tablesgenerator.com
@@ -26340,6 +26414,7 @@ d +.ypncdn.com
 d +.ysav184.xyz
 d +.ysg-link.sbs
 d +.yskg-ber.buzz
+d +.ysm.yahoo.com
 d +.ysporn.com
 d +.ysx-mm.com
 d +.yt.be
@@ -26802,7 +26877,6 @@ d rsshub.umzzz.com
 d rsshub.woodland.cafe
 d rsshub2.asailor.org
 d rt.services.visualstudio.com
-d sa78gs.wpc.edgecastcdn.net
 d sentry-ng.g.smailru.net
 d sentry.dev-my.com
 d sentry.dev-my.games
@@ -26815,7 +26889,6 @@ d sentry.ppy.sh
 d sentry.rustore.ru
 d sentry.viqeo.tv
 d sentry.wb.ru
-d sni1dcb6gl.wpc.edgecastcdn.net
 d srch-telemeter10.g.smailru.net
 d stacks.vk-portal.net
 d stats.avito.ru

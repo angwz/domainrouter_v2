@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 66, "fetched_at": "2026-11-08T23:58:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d13336c90dca1e73ab42da19c865e2e7f116d5288d061bc1bf9597fbc411d623", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 64, "fetched_at": "2026-12-25T02:03:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f842211843700bfd85267c916de1585bfc6a98c045da01d3493163a7d5fc9f81", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.yaml", "version": 1}
 d +.atom.io
 d +.cafe.github.com
 d +.collector.github.com
@@ -32,10 +32,8 @@ d +.octocaptcha.com
 d +.opensource.guide
 d +.repo.new
 d +.thegithubshop.com
-d copilot-proxy.githubusercontent.com
 d copilot-telemetry-service.githubusercontent.com
 d copilot-telemetry.githubusercontent.com
-d copilot-workspace.githubnext.com
 d copilotprodattachments.blob.core.windows.net
 d github-api.arkoselabs.com
 d github-cloud.s3.amazonaws.com

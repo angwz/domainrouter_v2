@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 262, "fetched_at": "2026-11-29T06:50:20+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c34c3236bc99ecee0a2f9bbaebdcf184824c443e4b194eabdd268df2835f3026", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-public-tracker.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 269, "fetched_at": "2026-12-25T02:03:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d644b6bf443afe92a67b7f1b470d342ea31f7c74e533c0538a2f04f960061a66", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-public-tracker.yaml", "version": 1}
 d +.004430.xyz
 d +.0123456789nonexistent.com
 d +.213891.xyz
@@ -93,6 +93,10 @@ d bttracker.debian.org
 d chihaya.toss.li
 d data-bg.net
 d dht.bt251.com
+d dht.ftorrent.com
+d dht.libtorrent.org
+d dht.transmissionbt.com
+d dht.wifi.pps.univ-paris-diderot.fr
 d evan.im
 d exodus.desync.com
 d glotorrents.pw
@@ -131,6 +135,9 @@ d retracker.spark-rostov.ru
 d retracker.telecom.by
 d retracker.x2k.ru
 d retracker01-msk-virt.corbina.net
+d router.bittorrent.com
+d router.bt.ouinet.work
+d router.utorrent.com
 d seedpeer.net
 d share.hkg-fansub.info
 d su-data.com

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 224, "fetched_at": "2026-11-08T23:58:20+00:00", "format": "auto", "invalid": 0, "raw_sha256": "8931d356f6fdd841a74cbc0bd19f32c1b8a2e97f27ab0e5dc2116b84d9c519d2", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/disney.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 222, "fetched_at": "2026-12-25T02:03:31+00:00", "format": "auto", "invalid": 0, "raw_sha256": "059c3fdb0f4ff92b55e97debe4df911759cca712d014d408d0b35855fd17f672", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/disney.yaml", "version": 1}
 d +.112263.com
 d +.20thcenturystudios.com
 d +.20thcenturystudios.com.au
@@ -219,7 +219,5 @@ d +.watchespn.com
 d +.wwwhuluplus.com
 d disney.my.sentry.io
 d disneyplus.com.ssl.sc.omtrdc.net
-d espn.api.edge.bamgrid.com
 d espn.hb.omtrdc.net
 d espndotcom.tt.omtrdc.net
-d hulu.playback.edge.bamgrid.com

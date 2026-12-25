@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 557, "fetched_at": "2026-12-03T21:17:53+00:00", "format": "auto", "invalid": 0, "raw_sha256": "195773a64b1346f1e46afcd15521ce21154909cf998121d1b016daf2c04ec027", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 556, "fetched_at": "2026-12-25T02:03:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f31cf7ea6fc4b8062ec7207943d29eb7c8e73952d87578c880eec4a36b743c3b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.yaml", "version": 1}
 d +.aboutfacebook.com
 d +.accessfacebookfromschool.com
 d +.accountkit.com
@@ -554,5 +554,4 @@ d +.wwwmfacebook.com
 d +.yogalayout.com
 d +.zuckerberg.com
 d +.zuckerberg.net
-d developers.facebook.com
 d fbcdn-a.akamaihd.net

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 468, "fetched_at": "2026-12-02T15:09:19+00:00", "format": "auto", "invalid": 0, "raw_sha256": "16f53a2de6aa39475626c36ec6440d723aa0e31ab3710e507ecb24f78f74cbbf", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 467, "fetched_at": "2026-12-25T02:03:32+00:00", "format": "auto", "invalid": 0, "raw_sha256": "bdccc3279594d9a38c88a050d23c8e7291d54d92914f0a13f1bdb709d0870121", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml", "version": 1}
 d +.11222.cn
 d +.1688.com
 d +.25pp.com
@@ -466,4 +466,3 @@ d account-cn.alibabacloud.com
 d api.alibabacloud.com
 d cn.alibabacloud.com
 d status.alibabacloud.com
-d ykimg.alicdn.com

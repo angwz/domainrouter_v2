@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 738, "fetched_at": "2026-12-20T12:49:50+00:00", "format": "auto", "invalid": 0, "raw_sha256": "a57f43ae661e0454961ed6724149b66ed61a81de4814512e922a8dcc36cab29d", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 733, "fetched_at": "2026-12-25T02:03:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0eaad591239b2be113084b468e039325defd8a1916b24a00cdabe752a5a01c5b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
 d +.01.org
 d +.accountkit.com
 d +.acpica.com
@@ -631,7 +631,6 @@ d +.xposed.info
 d +.yarnpkg.com
 d +.yogalayout.com
 d +.youtrack.cloud
-d +.zed.dev
 d +.zeit-world.co.uk
 d +.zeit-world.com
 d +.zeit-world.net
@@ -659,10 +658,8 @@ d cdn1.apple-mapkit.com
 d cdn2.apple-mapkit.com
 d cdn3.apple-mapkit.com
 d cdn4.apple-mapkit.com
-d copilot-proxy.githubusercontent.com
 d copilot-telemetry-service.githubusercontent.com
 d copilot-telemetry.githubusercontent.com
-d copilot-workspace.githubnext.com
 d copilotprodattachments.blob.core.windows.net
 d crashlyticsreports-pa.googleapis.com
 d d29vzk4ow07wi7.cloudfront.net
@@ -697,8 +694,6 @@ d github-production-repository-image-32fea6.s3.amazonaws.com
 d github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 d github-production-user-asset-6210df.s3.amazonaws.com
 d gitlab-assets.oss-cn-hongkong.aliyuncs.com
-d homebrew.bintray.com
-d nix-community.github.io
 d notary-submissions-prod.s3-accelerate.amazonaws.com
 d notary-submissions-prod.s3.us-west-2.amazonaws.com
 d p-events-delivery.akamaized.net

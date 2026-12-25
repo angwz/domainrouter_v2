@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 466, "fetched_at": "2026-11-08T23:58:10+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0ad288b453703097b76a4de611a0ae8526936825730c7024126895f01a151f8b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 465, "fetched_at": "2026-12-25T02:03:29+00:00", "format": "auto", "invalid": 0, "raw_sha256": "fb056fe542cfb7eec3aa4f3ea184ea81ea847be951c776daba49c1325a337d8e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-!cn.yaml", "version": 1}
 d +.1lib.cloud
 d +.1lib.cz
 d +.1lib.domains
@@ -463,5 +463,4 @@ d scholar.googleusercontent.com
 d scholar.l.google.com
 d t21.nikkei.co.jp
 d t21ipau.nikkei.co.jp
-d ulrichsweb.serialssolutions.com
 d wrds-www.wharton.upenn.edu

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 165, "fetched_at": "2026-11-08T23:58:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b3c1045eecd4af7f09b39f6b8a9c5cdcf5d936fa225fa9b03179ae79c97dbb45", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ea.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 163, "fetched_at": "2026-12-25T02:03:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "bb4e99f8c1e8604405f7cd0007e431b859630f8c36b5ad302d3ff7d1280a834f", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ea.yaml", "version": 1}
 d +.anthemgame.com
 d +.anthemthegame.com
 d +.apexlegends.com
@@ -162,5 +162,3 @@ d cloudsync-prod.s3.amazonaws.com
 d ea.tt.omtrdc.net
 d eaassets-a.akamaihd.net
 d origin-a.akamaihd.net
-d rtm.tnt-ea.com
-d ssl-lvlt.cdn.ea.com

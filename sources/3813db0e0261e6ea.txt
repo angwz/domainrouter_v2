@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 961, "fetched_at": "2026-11-08T23:58:19+00:00", "format": "auto", "invalid": 0, "raw_sha256": "75093023b7a3b48d9316d6c5033b34c88c3af0eb8c87aa3096bdc9c0d108cd25", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 949, "fetched_at": "2026-12-25T02:03:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "80ac7b08c2c99df83c8a7ea24080f4ff1b62ec2ff544cd4154c2c15709f71ce8", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml", "version": 1}
 d +.365yg.com
 d +.99uri.cn
 d +.99uri.com
@@ -936,22 +936,10 @@ d log3-applog-hl.fqnovel.com
 d log3-applog.fqnovel.com
 d log5-applog-hl.fqnovel.com
 d log5-applog.fqnovel.com
-d p1-juejin.byteimg.com
-d p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 d p16-tiktokcdn-com.akamaized.net
-d p2-juejin.byteimg.com
 d p3-ad-sign.byteimg.com
-d p3-juejin.byteimg.com
-d p3-novel.byteimg.com
-d p4-juejin.byteimg.com
-d p5-juejin.byteimg.com
 d p6-ad-sign.byteimg.com
-d p6-juejin.byteimg.com
-d p6-novel.byteimg.com
-d p7-juejin.byteimg.com
-d p8-juejin.byteimg.com
 d p9-ad-sign.byteimg.com
-d p9-juejin.byteimg.com
 d roovza-launches.appsflyersdk.com
 d roovza.inapps.appsflyersdk.com
 d roovza.launches.appsflyersdk.com
