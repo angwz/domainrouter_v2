@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-23 09:56:29 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
-# TOTAL: 30034
+# TOTAL: 30031
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -33,7 +33,7 @@ payload:
   - '+.gmo'                  # B
   - '+.godaddy'              # B
   - '+.goog'                 # B  覆盖 +.pki.goog A C, +.telephony.goog C 等 6 条
-  - '+.google'               # B
+  - '+.google'               # B  覆盖 +.adtrafficquality.google B
   - '+.gucci'                # B
   - '+.guge'                 # B
   - '+.hangout'              # B
@@ -78,7 +78,7 @@ payload:
   - '+.xn--qcka1pmc'         # B
   - '+.yahoo'                # B
   - '+.yamaxun'              # B
-  - '+.yandex'               # B
+  - '+.yandex'               # B  覆盖 +.ads.yandex B
   - '+.youtube'              # B
   - '+.zappos'               # B
   - '+.000webhost.com'       # A B C
@@ -337,7 +337,6 @@ payload:
   - '+.24smile.org'          # A C
   - '+.258porn.com'          # C
   - '+.25u.com'              # A C
-  - '+.265.com'              # B
   - '+.265sdwe3.com'         # B C
   - '+.2789av.com'           # B C
   - '+.27mmwmmw.top'         # B C
@@ -1004,7 +1003,7 @@ payload:
   - '+.adobe-aemassets-value.com'  # B C
   - '+.adobe-audience-finder.com'  # B C
   - '+.adobe-video-partner-finder.com'  # B C
-  - '+.adobe.com'            # A B C
+  - '+.adobe.com'            # A B C  覆盖 +.advertising.adobe.com B
   - '+.adobe.io'             # B C
   - '+.adobe.ly'             # B C
   - '+.adobeaemcloud.com'    # B C
@@ -1382,7 +1381,7 @@ payload:
   - '+.akamaitechnologies.com'  # B C
   - '+.akamaitechnologies.net'  # B C
   - '+.akamaized-staging.net'  # B C
-  - '+.akamaized.net'        # B C  覆盖 assets-priconne-redive-us.akamaized.net A, p16-tiktokcdn-com.akamaized.net B
+  - '+.akamaized.net'        # B C  覆盖 +.tiktokcdn.com.akamaized.net B, assets-priconne-redive-us.akamaized.net A 等 3 条
   - '+.akamaizercentral.com'  # B C
   - '+.akamak.com'           # B C
   - '+.akamam.com'           # B C
@@ -2026,7 +2025,7 @@ payload:
   - '+.apple.cl'             # B C
   - '+.apple.cm'             # B C
   - '+.apple.co'             # B C
-  - '+.apple.com'            # B C  覆盖 +.blobstore.apple.com A, developer.apple.com A 等 3 条
+  - '+.apple.com'            # B C  覆盖 +.advertising.apple.com B, +.api-adservices.apple.com B 等 7 条
   - '+.apple.cz'             # B C
   - '+.apple.de'             # B C
   - '+.apple.dk'             # B C
@@ -2857,7 +2856,7 @@ payload:
   - '+.azure-mobile.net'     # B C
   - '+.azure-sphere.com'     # B C
   - '+.azure-test.net'       # B C
-  - '+.azure.com'            # A B C  覆盖 dc.applicationinsights.azure.com B, live.applicationinsights.azure.com B
+  - '+.azure.com'            # A B C  覆盖 +.in.applicationinsights.azure.com B, dc.applicationinsights.azure.com B 等 3 条
   - '+.azure.net'            # B C
   - '+.azurecomcdn.net'      # B C
   - '+.azurecomm.net'        # B C
@@ -6397,7 +6396,7 @@ payload:
   - '+.dart.dev'             # B C
   - '+.dartlang.org'         # A B C
   - '+.dartpad.dev'          # B C
-  - '+.dartsearch-cn.net'    # B C
+  - '+.dartsearch-cn.net'    # C
   - '+.dartsearch.net'       # B C
   - '+.darwindimensions.com'  # B C
   - '+.darwinsource.com'     # B C
@@ -7045,7 +7044,7 @@ payload:
   - '+.dmit.sh'              # B C
   - '+.dml-lang.org'         # B C
   - '+.dmm-extension.com'    # B C
-  - '+.dmm.com'              # A B C
+  - '+.dmm.com'              # A B C  覆盖 +.ad.games.dmm.com B
   - '+.dmmapis.com'          # B C
   - '+.dmmrex.com'           # B C
   - '+.dmthin.com'           # C
@@ -7423,7 +7422,7 @@ payload:
   - '+.dunyabulteni.net'     # A C
   - '+.duolaapian126.xyz'    # B C
   - '+.duolaapian127.xyz'    # B C
-  - '+.duolingo.com'         # B C
+  - '+.duolingo.com'         # B C  覆盖 +.ads-api.duolingo.com B, +.metrics.duolingo.com B 等 3 条
   - '+.duoweitimes.com'      # A C
   - '+.duoweiweek.com'       # B C
   - '+.duping.net'           # A C
@@ -7520,7 +7519,7 @@ payload:
   - '+.dyttapi.com'          # C
   - '+.dyttapis.com'         # C
   - '+.dzcdn.net'            # B C
-  - '+.dzen.ru'              # B C
+  - '+.dzen.ru'              # B C  覆盖 +.log.dzen.ru B, +.ms.dzen.ru B
   - '+.dzeninfra.ru'         # B C
   - '+.dzze.com'             # A C
   - '+.e-bay.com'            # B C
@@ -7799,12 +7798,12 @@ payload:
   - '+.edcity.hk'            # B C
   - '+.edditstatic.com'      # C
   - '+.edengay.net'          # B C
-  - '+.edgecastcdn.net'      # A B C  覆盖 sa78gs.wpc.edgecastcdn.net B, sni1dcb6gl.wpc.edgecastcdn.net B
+  - '+.edgecastcdn.net'      # A B C
   - '+.edgedatg.com'         # B C
   - '+.edgefonts.net'        # B C
-  - '+.edgekey.net'          # A B C
+  - '+.edgekey.net'          # A B C  覆盖 +.tiktokv.com.edgekey.net B
   - '+.edgemeplease.com'     # B C
-  - '+.edgesuite.net'        # A B C
+  - '+.edgesuite.net'        # A B C  覆盖 +.tiktokcdn-us.com.edgesuite.net B, +.tiktokcdn.com.edgesuite.net B 等 3 条
   - '+.edicypages.com'       # A C
   - '+.edigest.hk'           # A B C
   - '+.edisebay.com'         # B C
@@ -8422,7 +8421,7 @@ payload:
   - '+.facebook.br'          # B C
   - '+.facebook.ca'          # B C
   - '+.facebook.cc'          # B C
-  - '+.facebook.com'         # B C
+  - '+.facebook.com'         # B C  覆盖 +.analytics.facebook.com B, +.pixel.facebook.com B
   - '+.facebook.de'          # B C
   - '+.facebook.design'      # B C
   - '+.facebook.hu'          # B C
@@ -10280,7 +10279,7 @@ payload:
   - '+.github.ai'            # B C
   - '+.github.blog'          # B C
   - '+.github.career'        # B C
-  - '+.github.com'           # B C
+  - '+.github.com'           # B C  覆盖 +.cafe.github.com B, +.collector.github.com B
   - '+.github.community'     # B C
   - '+.github.dev'           # B C
   - '+.github.io'            # B C
@@ -10442,7 +10441,7 @@ payload:
   - '+.gofundme.com'         # A B C
   - '+.gog-services.com'     # B C
   - '+.gog-statics.com'      # B C
-  - '+.gog.com'              # B C
+  - '+.gog.com'              # B C  覆盖 +.insights-collector.gog.com B
   - '+.gogalaxy.com'         # B C
   - '+.gogettaxi.org'        # B C
   - '+.gogle.com'            # B C
@@ -10484,7 +10483,7 @@ payload:
   - '+.gongmeng.info'        # A C
   - '+.gongminliliang.com'   # A C
   - '+.gongwt.com'           # A C
-  - '+.gongyichuangyi.net'   # B C
+  - '+.gongyichuangyi.net'   # C
   - '+.gonike.com'           # B C
   - '+.gonzo-movies.com'     # B C
   - '+.gonzo.com'            # B C
@@ -10543,7 +10542,7 @@ payload:
   - '+.google.cl'            # B C
   - '+.google.cm'            # B C
   - '+.google.co'            # B C
-  - '+.google.com'           # B C  覆盖 alt1-mtalk.google.com B, alt2-mtalk.google.com B 等 8 条
+  - '+.google.com'           # B C  覆盖 +.adservice.google.com B, +.analytics-alv.google.com B 等 17 条
   - '+.google.cv'            # B C
   - '+.google.cz'            # B C
   - '+.google.de'            # B C
@@ -10644,9 +10643,9 @@ payload:
   - '+.googleadservices-cn.com'  # B C
   - '+.googleadservices.com'  # B C
   - '+.googleanalytics.com'  # B C
-  - '+.googleapis-cn.com'    # B C
+  - '+.googleapis-cn.com'    # C
   - '+.googleapis.com'       # B C  覆盖 firebaselogging-pa.googleapis.com B, firebaselogging.googleapis.com B
-  - '+.googleapps-cn.com'    # B C
+  - '+.googleapps-cn.com'    # C
   - '+.googleapps.com'       # B C
   - '+.googlearth.com'       # B C
   - '+.googleartproject.com'  # B C
@@ -10666,7 +10665,7 @@ payload:
   - '+.googlefiber.com'      # B C
   - '+.googlefiber.net'      # B C
   - '+.googlefinland.com'    # B C
-  - '+.googleflights-cn.net'  # B C
+  - '+.googleflights-cn.net'  # C
   - '+.googlegroups.com'     # B C
   - '+.googlehosted.com'     # B C
   - '+.googleideas.com'      # B C
@@ -10857,7 +10856,7 @@ payload:
   - '+.gshow.com'            # B C
   - '+.gslink.us'            # B C
   - '+.gsrc.io'              # B C
-  - '+.gstatic-cn.com'       # B C
+  - '+.gstatic-cn.com'       # C
   - '+.gstatic.com'          # A B C
   - '+.gsuite.com'           # B C
   - '+.gt536.top'            # B C
@@ -10901,9 +10900,8 @@ payload:
   - '+.gv.com'               # B C
   - '+.gvlib.com'            # A B C
   - '+.gvt0.com'             # A B C
-  - '+.gvt1-cn.com'          # B C
+  - '+.gvt1-cn.com'          # C
   - '+.gvt1.com'             # A B C
-  - '+.gvt2-cn.com'          # B
   - '+.gvt2.com'             # B C
   - '+.gvt3.com'             # A B C
   - '+.gvt5.com'             # B C
@@ -11757,7 +11755,7 @@ payload:
   - '+.hoy.tv'               # A B C
   - '+.hoyo.link'            # B
   - '+.hoyolab.com'          # A B C
-  - '+.hoyoverse.com'        # B C
+  - '+.hoyoverse.com'        # B C  覆盖 +.log-upload-os.hoyoverse.com B
   - '+.hp-imagine.com'       # B C
   - '+.hp-infolab.com'       # B C
   - '+.hp-invent.com'        # B C
@@ -12540,7 +12538,7 @@ payload:
   - '+.imgix.net'            # B C
   - '+.imgmega.com'          # A C
   - '+.imgschan.xyz'         # B C
-  - '+.imgsmail.ru'          # B C
+  - '+.imgsmail.ru'          # B C  覆盖 +.radar.imgsmail.ru B
   - '+.imgur.com'            # A B C
   - '+.imgur.io'             # B C
   - '+.imgurinc.com'         # B C
@@ -12700,7 +12698,7 @@ payload:
   - '+.instagram-help.com'   # B C
   - '+.instagram-press.com'  # B C
   - '+.instagram-press.net'  # B C
-  - '+.instagram.com'        # B C
+  - '+.instagram.com'        # B C  覆盖 +.graph-fallback.instagram.com B, +.graph.instagram.com B
   - '+.instagramci.com'      # B C
   - '+.instagramcn.com'      # B C
   - '+.instagramdi.com'      # B C
@@ -14900,7 +14898,7 @@ payload:
   - '+.mail-archive.com'     # A C
   - '+.mail-carrotquest.io'  # B C
   - '+.mail.com'             # B C
-  - '+.mail.ru'              # A B C  覆盖 1l-hit.mail.ru B, ad4.mail.ru B 等 13 条
+  - '+.mail.ru'              # A B C  覆盖 +.ad.mail.ru B, +.alt-ad.mail.ru B 等 18 条
   - '+.mailchimp.com'        # A B C
   - '+.maildns.xyz'          # A C
   - '+.maileoch.com'         # B C
@@ -15455,7 +15453,7 @@ payload:
   - '+.microsoft.cat'        # B C
   - '+.microsoft.ch'         # B C
   - '+.microsoft.cl'         # B C
-  - '+.microsoft.com'        # A B C
+  - '+.microsoft.com'        # A B C  覆盖 +.data.microsoft.com B, +.telemetry.microsoft.com B
   - '+.microsoft.cz'         # B C
   - '+.microsoft.de'         # B C
   - '+.microsoft.dk'         # B C
@@ -15613,7 +15611,7 @@ payload:
   - '+.mindbox-notifications.ru'  # B C
   - '+.mindbox.cloud'        # B C  覆盖 api-ru.mindbox.cloud B, api.mindbox.cloud B
   - '+.mindbox.group'        # B C
-  - '+.mindbox.ru'           # B C  覆盖 api-js.mindbox.ru B, api-staging.mindbox.ru B 等 4 条
+  - '+.mindbox.ru'           # B C  覆盖 +.e.mindbox.ru B, +.g.mindbox.ru B 等 7 条
   - '+.mindbox.site'         # B C
   - '+.mindbox.so'           # B C
   - '+.mindgeek.com'         # B C
@@ -16306,7 +16304,7 @@ payload:
   - '+.msi.com'              # B C
   - '+.msidentity.com'       # B C
   - '+.msinnovationchallenge.com'  # B C
-  - '+.msn.com'              # A B C
+  - '+.msn.com'              # A B C  覆盖 +.browser.events.data.msn.com B
   - '+.msn.net'              # B C
   - '+.msnbc.com'            # C
   - '+.msnewskids.com'       # B C
@@ -16331,7 +16329,7 @@ payload:
   - '+.mthruf.com'           # A B C
   - '+.mts-link.ru'          # B C
   - '+.mts-ws.net'           # B C
-  - '+.mts.ru'               # B C
+  - '+.mts.ru'               # B C  覆盖 +.a.mts.ru B, +.obs.mts.ru B
   - '+.mtsbank.ru'           # B C
   - '+.mtsdengi.ru'          # B C
   - '+.mtsmedia.ru'          # B C
@@ -16418,7 +16416,7 @@ payload:
   - '+.my-manager-account.com'  # B C
   - '+.my-proxy.com'         # A C
   - '+.my-tbank.ru'          # B C
-  - '+.my.com'               # B C  覆盖 alt-r.my.com B
+  - '+.my.com'               # B C  覆盖 +.target.my.com B, +.tracker-api.my.com B 等 4 条
   - '+.my.games'             # B C
   - '+.my03.com'             # A C
   - '+.my13la.com'           # B C
@@ -19668,7 +19666,6 @@ payload:
   - '+.qiangwaikan.com'      # A B C
   - '+.qiangyou.org'         # A B C
   - '+.qianmo.tw'            # A B C
-  - '+.qiao-cn.com'          # B
   - '+.qidian.ca'            # A C
   - '+.qienkuen.org'         # A C
   - '+.qinav.com'            # B C
@@ -20021,8 +20018,8 @@ payload:
   - '+.rebatesrule.net'      # A C
   - '+.rebirth-fy.com'       # B C
   - '+.rebrandly.com'        # B C
-  - '+.recaptcha-cn.net'     # B C
-  - '+.recaptcha.net'        # A B C
+  - '+.recaptcha-cn.net'     # C
+  - '+.recaptcha.net'        # A C  覆盖 +.admin.recaptcha.net B, +.api-secure.recaptcha.net B 等 4 条
   - '+.recelebrity.com'      # B C
   - '+.reckitt.net'          # B C
   - '+.reckittbenckiser.com'  # B C
@@ -20653,9 +20650,9 @@ payload:
   - '+.sb24.com'             # B C
   - '+.sbank.ir'             # B C
   - '+.sber-bank.by'         # B C
-  - '+.sber.ru'              # B C
+  - '+.sber.ru'              # B C  覆盖 +.ads.sber.ru B
   - '+.sberbank.com'         # B C
-  - '+.sberbank.ru'          # B C  覆盖 visor.sberbank.ru B
+  - '+.sberbank.ru'          # B C  覆盖 +.clickstream.sberbank.ru B, visor.sberbank.ru B
   - '+.sberspasibo.ru'       # B C
   - '+.sbgkstv.shop'         # B C
   - '+.sbibankllc.ru'        # B C
@@ -22323,7 +22320,7 @@ payload:
   - '+.superpapermario.com'  # B C
   - '+.supersexeamateur.com'  # B C
   - '+.supersrv.de'          # B C
-  - '+.supertop.co'          # B C
+  - '+.supertop.co'          # C
   - '+.superuser.com'        # B C
   - '+.supervpn.net'         # A B C
   - '+.superzooi.com'        # A B C
@@ -23177,7 +23174,7 @@ payload:
   - '+.tik-tokapi.com'       # B C
   - '+.tiktok-minis.com'     # B C
   - '+.tiktok-row.net'       # B C
-  - '+.tiktok.com'           # A B C
+  - '+.tiktok.com'           # A B C  覆盖 +.analytics.tiktok.com B
   - '+.tiktokcdn-eu.com'     # A B C
   - '+.tiktokcdn-us.com'     # A B C
   - '+.tiktokcdn.com'        # A B C
@@ -24056,7 +24053,7 @@ payload:
   - '+.united.ru'            # B C
   - '+.unitedsocialpress.com'  # A C
   - '+.unity.com'            # B C
-  - '+.unity3d.com'          # A B C
+  - '+.unity3d.com'          # A B C  覆盖 +.iads.unity3d.com B, +.unityads.unity3d.com B 等 8 条
   - '+.universalbeijingresort.com'  # B
   - '+.universalhorrorunleashed.com'  # B
   - '+.universalkidsresort.com'  # B
@@ -24593,7 +24590,7 @@ payload:
   - '+.vipoo.es'             # B C
   - '+.vipshoes2.com'        # C
   - '+.vipstudiocali.com'    # B C
-  - '+.viqeo.tv'             # B C  覆盖 sentry.viqeo.tv B
+  - '+.viqeo.tv'             # B C  覆盖 +.ads.viqeo.tv B, +.metrics.viqeo.tv B 等 3 条
   - '+.viqeotv.com'          # B C
   - '+.viralcum.com'         # B C
   - '+.viralporn.com'        # B C
@@ -24720,13 +24717,13 @@ payload:
   - '+.vk-records.ru'        # B C
   - '+.vk-stadium.ru'        # B C
   - '+.vk.cc'                # B C
-  - '+.vk.com'               # A B C  覆盖 adblogger.vk.com B, ads.vk.com B 等 3 条
+  - '+.vk.com'               # A B C  覆盖 +.adv.vk.com B, +.analytics.vk.com B 等 6 条
   - '+.vk.company'           # B C
   - '+.vk.design'            # B C
   - '+.vk.kz'                # B C
   - '+.vk.link'              # B C
   - '+.vk.me'                # B C
-  - '+.vk.ru'                # B C  覆盖 adblogger.vk.ru B, ads.vk.ru B 等 5 条
+  - '+.vk.ru'                # B C  覆盖 +.ms.vk.ru B, +.target.vk.ru B 等 7 条
   - '+.vk.team'              # B C
   - '+.vkcache.com'          # B C
   - '+.vkcdnservice.com'     # B C
@@ -25975,7 +25972,7 @@ payload:
   - '+.xgtdr.buzz'           # B C
   - '+.xh-porn.com'          # B C
   - '+.xh.video'             # B C
-  - '+.xhamster.com'         # A B C
+  - '+.xhamster.com'         # A B C  覆盖 +.collector.xhamster.com B
   - '+.xhamster.desi'        # B C
   - '+.xhamster.xxx'         # B C
   - '+.xhamster18.com'       # B C
@@ -26524,7 +26521,7 @@ payload:
   - '+.yahoo.ch'             # B C
   - '+.yahoo.cl'             # B C
   - '+.yahoo.cm'             # B C
-  - '+.yahoo.com'            # A B C
+  - '+.yahoo.com'            # A B C  覆盖 +.ads.yahoo.com B, +.gemini.yahoo.com B 等 3 条
   - '+.yahoo.cz'             # B C
   - '+.yahoo.de'             # B C
   - '+.yahoo.dj'             # B C
@@ -26615,7 +26612,7 @@ payload:
   - '+.yandex.az'            # B C
   - '+.yandex.by'            # B C
   - '+.yandex.cloud'         # B C
-  - '+.yandex.com'           # A B C  覆盖 ads.yandex.com B, clck.yandex.com B 等 4 条
+  - '+.yandex.com'           # A B C  覆盖 +.adv.yandex.com B, +.appmetrica.yandex.com B 等 7 条
   - '+.yandex.de'            # B C
   - '+.yandex.ee'            # B C
   - '+.yandex.eu'            # B C
@@ -26630,11 +26627,11 @@ payload:
   - '+.yandex.market'        # B C
   - '+.yandex.md'            # B C
   - '+.yandex.mobi'          # B C
-  - '+.yandex.net'           # A B C  覆盖 clck.yandex.net B, mc.yandex.net B 等 3 条
+  - '+.yandex.net'           # A B C  覆盖 +.appmetrica.yandex.net B, +.metrika.yandex.net B 等 5 条
   - '+.yandex.org'           # B C
   - '+.yandex.pl'            # B C
   - '+.yandex.pro'           # B C
-  - '+.yandex.ru'            # A B C  覆盖 adfstat.yandex.ru B, adsdk.yandex.ru B 等 5 条
+  - '+.yandex.ru'            # A B C  覆盖 +.adfox.yandex.ru B, +.ads.yandex.ru B 等 15 条
   - '+.yandex.st'            # B C
   - '+.yandex.sx'            # B C
   - '+.yandex.taxi'          # B C
@@ -26663,7 +26660,7 @@ payload:
   - '+.yango.africa'         # B C
   - '+.yango.ao'             # B C
   - '+.yango.bh'             # B C
-  - '+.yango.com'            # B C  覆盖 ads.yango.com B, clck.yango.com B 等 3 条
+  - '+.yango.com'            # B C  覆盖 +.appmetrica.yango.com B, ads.yango.com B 等 4 条
   - '+.yango.fi'             # B C
   - '+.yango.qa'             # B C
   - '+.yango.taxi'           # B C
@@ -26885,7 +26882,7 @@ payload:
   - '+.youtube.ch'           # B C
   - '+.youtube.cl'           # B C
   - '+.youtube.co'           # B C
-  - '+.youtube.com'          # B C
+  - '+.youtube.com'          # B C  覆盖 +.ads.youtube.com B
   - '+.youtube.cr'           # B C
   - '+.youtube.cz'           # B C
   - '+.youtube.de'           # B C
@@ -27598,7 +27595,6 @@ payload:
   - '+.applestore.com.sn'    # B C
   - '+.applestore.com.tw'    # B C
   - '+.applestore.net.gr'    # B C
-  - '+.apps5.oingo.com'      # B
   - '+.appstore.co.id'       # B C
   - '+.ar.hao123.com'        # C
   - '+.arphic.com.tw'        # B C
@@ -27610,7 +27606,7 @@ payload:
   - '+.assets.nxtrace.org'   # A B C
   - '+.atc.org.au'           # A B C
   - '+.autoesporte.com.br'   # B C
-  - '+.avail.googleflights.net'  # B C
+  - '+.avail.googleflights.net'  # C
   - '+.awabank.co.jp'        # B C
   - '+.awesomeent.co.kr'     # B C
   - '+.axbdoll.com.tw'       # B C
@@ -27850,7 +27846,7 @@ payload:
   - '+.citibank.co.jp'       # B C
   - '+.clb.org.hk'           # A C
   - '+.clickedu.co.uk'       # B C
-  - '+.clickserve.cc-dt.com'  # B C
+  - '+.clickserve.cc-dt.com'  # C
   - '+.clock.isc.org'        # B C
   - '+.cmi.org.tw'           # A B C
   - '+.cmmedia.com.tw'       # B C
@@ -28341,7 +28337,7 @@ payload:
   - '+.greenpeace.com.tw'    # A C
   - '+.group-ib.co.uk'       # B C
   - '+.gshow.com.br'         # B C
-  - '+.gtm.oasisfeng.com'    # B C
+  - '+.gtm.oasisfeng.com'    # C
   - '+.guangming.com.my'     # A B C
   - '+.guardianapps.co.uk'   # B C
   - '+.guim.co.uk'           # B C
@@ -28375,7 +28371,6 @@ payload:
   - '+.higobank.co.jp'       # B C
   - '+.hikosen.co.jp'        # B C
   - '+.hiroshimabank.co.jp'  # B C
-  - '+.hk.chinamobile.com'   # B  覆盖 +.speedtest.hk.chinamobile.com C, +.speedtestbb.hk.chinamobile.com C
   - '+.hk.hao123img.com'     # C
   - '+.hk.weibo.com'         # C
   - '+.hkbn.com.hk'          # B C
@@ -29105,7 +29100,7 @@ payload:
   - '+.qgadmin.qcpp1.net'    # C
   - '+.qgadmin.qpdp1.net'    # C
   - '+.qgirl.com.tw'         # A B C
-  - '+.qpx.googleflights.net'  # B C
+  - '+.qpx.googleflights.net'  # C
   - '+.qq.co.za'             # A B C
   - '+.qualcomm.co.id'       # B C
   - '+.qualcomm.co.in'       # B C
@@ -29686,8 +29681,8 @@ payload:
   - '+.workerdemo.org.hk'    # A C
   - '+.worldcurrencycard.co.za'  # B C
   - '+.wufi.org.tw'          # A B C
-  - '+.www.destinationurl.com'  # B C
-  - '+.www.pxcc.com'         # B C
+  - '+.www.destinationurl.com'  # C
+  - '+.www.pxcc.com'         # C
   - '+.xhpjc6-cdn-settings.appsflyersdk.com'  # B C
   - '+.xinmiao.com.hk'       # A B C
   - '+.xn--qhrx81fxh2a.xn--55qx5d.hk'  # C
@@ -29905,6 +29900,8 @@ payload:
   - '+.sgp.file.myqcloud.com'  # C
   - '+.sgqt0j.launches.appsflyersdk.com'  # A B C
   - '+.shortconn.im.qcloud.com'  # A B C
+  - '+.speedtest.hk.chinamobile.com'  # C
+  - '+.speedtestbb.hk.chinamobile.com'  # C
   - '+.steam.apac.qtlglb.com'  # B
   - '+.steam.cdn.on.net'     # B
   - '+.steam.cdn.webra.ru'   # B

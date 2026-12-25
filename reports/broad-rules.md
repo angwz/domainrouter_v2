@@ -97,7 +97,7 @@
 
 - 子串匹配：`youtube`
 
-## 已发布：整个公共后缀（208）
+## 已发布：整个公共后缀（209）
 
 `clash-domain/AI.yaml` → 🗨️ ChatGPT
 
@@ -126,7 +126,6 @@
 - 覆盖公共后缀 .baidu 下的域名：`+.baidu`
 - 覆盖公共后缀 .citic 下的域名：`+.citic`
 - 手写 · 覆盖公共后缀 .cn 下的域名：`+.cn`
-- 覆盖公共后缀 .full 下的域名：`+.full`
 - 覆盖公共后缀 .icbc 下的域名：`+.icbc`
 - 覆盖公共后缀 .ms 下的域名：`+.ms`
 - 覆盖公共后缀 .shouji 下的域名：`+.shouji`
@@ -180,17 +179,23 @@
 - 覆盖公共后缀 .alipay 下的域名：`+.alipay`
 - 覆盖公共后缀 .baidu 下的域名：`+.baidu`
 - 覆盖公共后缀 .playstation 下的域名：`+.playstation`
+- 覆盖公共后缀 .sina 下的域名：`+.sina`
 - 覆盖公共后缀 .sohu 下的域名：`+.sohu`
 - 覆盖公共后缀 .taobao 下的域名：`+.taobao`
 - 覆盖公共后缀 .tmall 下的域名：`+.tmall`
 - 覆盖公共后缀 .unicom 下的域名：`+.unicom`
+- 覆盖公共后缀 .weibo 下的域名：`+.weibo`
 - 覆盖公共后缀 .xbox 下的域名：`+.xbox`
 - 覆盖公共后缀 .xn--8y0a063a 下的域名：`+.xn--8y0a063a`
+- 覆盖公共后缀 .xn--9krt00a 下的域名：`+.xn--9krt00a`
 
 `clash-domain/Direct.yaml` → DIRECT
 
+- 覆盖公共后缀 .citic 下的域名：`+.citic`
+- 覆盖公共后缀 .icbc 下的域名：`+.icbc`
 - 覆盖公共后缀 .java 下的域名：`+.java`
 - 覆盖公共后缀 .oracle 下的域名：`+.oracle`
+- 覆盖公共后缀 .xn--fiq64b 下的域名：`+.xn--fiq64b`
 - 覆盖公共后缀 .home.arpa 下的域名：`+.home.arpa`
 
 `clash-domain/Google.yaml` → 📩 Google
@@ -248,16 +253,9 @@
 - 覆盖公共后缀 .hotmail 下的域名：`+.hotmail`
 - 覆盖公共后缀 .microsoft 下的域名：`+.microsoft`
 - 覆盖公共后缀 .office 下的域名：`+.office`
-- 覆盖公共后缀 .onedrive 下的域名：`+.onedrive`
-- 覆盖公共后缀 .onedriveupdater 下的域名：`+.onedriveupdater`
 - 覆盖公共后缀 .skype 下的域名：`+.skype`
 - 覆盖公共后缀 .windows 下的域名：`+.windows`
 - 覆盖公共后缀 .xbox 下的域名：`+.xbox`
-
-`clash-domain/OneDrive.yaml` → ⛅ OneDrive
-
-- 覆盖公共后缀 .onedrive 下的域名：`+.onedrive`
-- 覆盖公共后缀 .onedriveupdater 下的域名：`+.onedriveupdater`
 
 `clash-domain/Proxy.yaml` → 🌠 节点选择
 

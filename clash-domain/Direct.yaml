@@ -1,9 +1,9 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-22 10:59:08 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
-# TOTAL: 1989
+# TOTAL: 2082
 # SOURCE A: my.wei
 # SOURCE B: ruleset.skk.moe · non_ip/microsoft_cdn.txt
 # SOURCE C: ruleset.skk.moe · domainset/game-download.txt
@@ -38,18 +38,27 @@
 # SOURCE AF: MetaCubeX · geosite/oracle.yaml
 # SOURCE AG: blackmatrix7 · Oracle/Oracle.list
 payload:
+  - '+.citic'                      # T
+  - '+.icbc'                       # T
   - '+.java'                       # AF AG
   - '+.oracle'                     # AF AG
+  - '+.xn--fiq64b'                 # T
   - '+.12306.cn'                   # Y
   - '+.16q.cn'                     # I
   - '+.3dmjiasu.com'               # N
   - '+.51ccd.com'                  # I
+  - '+.51changxie.com'             # J AA
+  - '+.51jianxie.cn'               # J AA
   - '+.5read.com'                  # I
+  - '+.8008205555.cn'              # T
+  - '+.8008205555.com'             # T
+  - '+.91changxie.com'             # J AA
   - '+.95306.cn'                   # Y
   - '+.95508.com'                  # T
   - '+.95516.com'                  # T
   - '+.95516.net'                  # T
   - '+.95572.com'                  # Y
+  - '+.95588.com'                  # T
   - '+.99jiasu.net'                # N
   - '+.aardio.com'                 # J AA
   - '+.abchina.com'                # T
@@ -108,8 +117,10 @@ payload:
   - '+.baltamatica.cn'             # J AA
   - '+.baltamatica.com'            # J AA
   - '+.baltamatica.net'            # J AA
+  - '+.bank-of-china.com'          # T
   - '+.bankcomm.cn'                # T
   - '+.bankcomm.com'               # T
+  - '+.bankofchina.com'            # T
   - '+.benfuip.com'                # N
   - '+.bigmodel.cn'                # U
   - '+.bisheng.cn'                 # J AA
@@ -119,6 +130,20 @@ payload:
   - '+.blogjava.net'               # J AA
   - '+.bluekai.com'                # AG
   - '+.blyun.com'                  # I
+  - '+.boc.cn'                     # T
+  - '+.bocamchina.com'             # T
+  - '+.bocaviation.com'            # T
+  - '+.boccfc.cc'                  # T
+  - '+.boccfc.cn'                  # T
+  - '+.bocfullertonbank.com'       # T
+  - '+.bocgi.com'                  # T
+  - '+.bocgins.com'                # T
+  - '+.bocichina.cn'               # T
+  - '+.bocichina.com'              # T
+  - '+.bocifunds.cn'               # T
+  - '+.bocifunds.com'              # T
+  - '+.bocigroup.com'              # T
+  - '+.bocim.com'                  # T
   - '+.bohejiasuqi.com'            # N
   - '+.bosc.cn'                    # T
   - '+.bronto.com'                 # AF AG
@@ -127,6 +152,15 @@ payload:
   - '+.butterflyai.cn'             # U
   - '+.cae.cn'                     # I
   - '+.cas.cn'                     # I
+  - '+.ccb.cn'                     # T
+  - '+.ccb.com'                    # T
+  - '+.ccbcos.com'                 # T
+  - '+.ccbfund.cn'                 # T
+  - '+.ccbfund.com'                # T
+  - '+.ccbfutures.cn'              # T
+  - '+.ccbfutures.com'             # T
+  - '+.ccbleasing.com'             # T
+  - '+.ccbxt.com'                  # T
   - '+.ccspeed.cn'                 # N
   - '+.cdrcb.com'                  # T
   - '+.cdrcbank.com'               # T
@@ -136,10 +170,12 @@ payload:
   - '+.cf-ns.net'                  # K
   - '+.cf-ns.site'                 # K
   - '+.cf-ns.tech'                 # K
+  - '+.cfc108.com'                 # T
   - '+.cftest5.cn'                 # K
   - '+.cftest6.cn'                 # K
   - '+.cftest7.com'                # K
   - '+.cftest8.com'                # K
+  - '+.changxie.com'               # J AA
   - '+.chaoxing.cc'                # I
   - '+.chaoxing.com'               # I
   - '+.chaoxingv.com'              # I
@@ -148,13 +184,23 @@ payload:
   - '+.chatterflycdn.com'          # U
   - '+.chaz.fun'                   # W
   - '+.china-ric.com'              # Y
+  - '+.chinaamc.com'               # T
   - '+.chinabooktrading.com'       # I
   - '+.chinapay.com'               # T
   - '+.chinaums.com'               # T
   - '+.chinaunionpay.com'          # T
   - '+.chinaunionpay.net'          # T
+  - '+.chinauos.com'               # J AA
   - '+.chinaxiv.org'               # I
   - '+.chndoi.org'                 # I
+  - '+.cignacmb-ipmi.com'          # T
+  - '+.cignacmb.com'               # T
+  - '+.cignacmbamc.com'            # T
+  - '+.citicbank.com'              # T
+  - '+.citiccapital.com'           # T
+  - '+.citiciam.com'               # T
+  - '+.citicifh.com'               # T
+  - '+.citicsf.com'                # T
   - '+.clawhub-mirror.com'         # U
   - '+.cldisk.com'                 # I
   - '+.cloudflare-cn.com'          # K
@@ -170,6 +216,20 @@ payload:
   - '+.cloudfront-cn.net'          # M
   - '+.cloudfront-test.cn'         # L M S
   - '+.cloudfront.cn'              # L M S
+  - '+.clsa.com'                   # T
+  - '+.cmb-leasing.com'            # T
+  - '+.cmbchina.biz'               # T
+  - '+.cmbchina.cn'                # T
+  - '+.cmbchina.com'               # T
+  - '+.cmbimg.cn'                  # T
+  - '+.cmbimg.com'                 # T
+  - '+.cmbt.cn'                    # T
+  - '+.cmbuat.com'                 # T
+  - '+.cmburl.cn'                  # T
+  - '+.cmf.biz'                    # T
+  - '+.cmf.ltd'                    # T
+  - '+.cmfchina.com'               # T
+  - '+.cmfunds.cn'                 # T
   - '+.cnb.cool'                   # J AA
   - '+.cnb.space'                  # J AA
   - '+.cnbksy.com'                 # I
@@ -208,6 +268,7 @@ payload:
   - '+.cre.cn'                     # Y
   - '+.creip.cn'                   # Y
   - '+.crggcn.com'                 # I
+  - '+.csc108.com'                 # T
   - '+.csdn.com'                   # J AA
   - '+.csdn.net'                   # J AA
   - '+.csdnimg.cn'                 # J AA
@@ -221,6 +282,8 @@ payload:
   - '+.datasea.cn'                 # J AA
   - '+.dayainfo.com'               # I
   - '+.dbbuilding.fun'             # U
+  - '+.deepin.cn'                  # J AA
+  - '+.deepin.com'                 # J AA
   - '+.deepseek.com'               # U
   - '+.deepseeksvc.com'            # U
   - '+.dengguobi.com'              # J AA
@@ -237,6 +300,7 @@ payload:
   - '+.duiopen.com'                # U
   - '+.dumate.cn'                  # U
   - '+.duxiu.com'                  # I
+  - '+.ecitic.com'                 # T
   - '+.ejoy.com'                   # J AA
   - '+.eloqua.com'                 # AG
   - '+.eloquaeditors.com'          # AG
@@ -309,6 +373,11 @@ payload:
   - '+.hytung.cn'                  # I
   - '+.ibangbank.com'              # T
   - '+.ibcet.org'                  # I
+  - '+.icbcina.com'                # T
+  - '+.icbcstandard.com'           # T
+  - '+.icbcstandardbank.com'       # T
+  - '+.icbcstandardresources.com'  # T
+  - '+.icbcstandardsecurities.com'  # T
   - '+.ifconfig.me'                # A
   - '+.incopat.com'                # I
   - '+.infini-cloud.net'           # A
@@ -319,6 +388,7 @@ payload:
   - '+.java.net'                   # AF AG
   - '+.jinglingbiaozhu.com'        # J AA
   - '+.jinrishici.com'             # J AA
+  - '+.joying.com'                 # T
   - '+.juejin.cn'                  # J AA
   - '+.juejin.im'                  # J AA
   - '+.kaifayun.com'               # J AA
@@ -344,6 +414,7 @@ payload:
   - '+.liblib.tv'                  # U
   - '+.libvideo.com'               # I
   - '+.lightlayer.net'             # A
+  - '+.linglong.space'             # J AA
   - '+.linka2a.net'                # U
   - '+.liuxing.com'                # N
   - '+.lnlib.net'                  # I
@@ -471,6 +542,7 @@ payload:
   - '+.sifou.com'                  # J AA
   - '+.skillhub.cn'                # U
   - '+.sleeplesshorizon.cn'        # U
+  - '+.sndu.cn'                    # J AA
   - '+.sslawy.com'                 # I
   - '+.sslibrary.com'              # I
   - '+.ssreader.cn'                # I
@@ -479,8 +551,8 @@ payload:
   - '+.steamchina.com'             # G H  覆盖 cdn-ali.content.steamchina.com F AC, cdn-qc.content.steamchina.com F AC 等 3 条
   - '+.steamcontent.com'           # C E H  覆盖 alibaba.cdn.steampipe.steamcontent.com G AC
   - '+.steampp.net'                # N
-  - '+.steamserver.net'            # G H
-  - '+.steamusercontent.com'       # G H
+  - '+.steamserver.net'            # H
+  - '+.steamusercontent.com'       # H
   - '+.stepfun.com'                # U
   - '+.sun.com'                    # AF AG
   - '+.suningbank.com'             # T
@@ -506,6 +578,7 @@ payload:
   - '+.tencentcloud.com'           # J AA
   - '+.tendawifi.com'              # D
   - '+.teracloud.jp'               # A
+  - '+.test-cignacmb.com'          # T
   - '+.tiangong.cn'                # U
   - '+.tidb.ai'                    # J AA
   - '+.tidb.net'                   # J AA
@@ -532,6 +605,8 @@ payload:
   - '+.unionpayintl.cn'            # T
   - '+.unionpayintl.com'           # T
   - '+.unionpaysecure.com'         # T
+  - '+.uniontech.cn'               # J AA
+  - '+.uniontech.com'              # J AA
   - '+.unisound.com'               # U
   - '+.unity.cn'                   # J AA  覆盖 +.unityads.unity.cn J AA, +.splash-ads.cdn.unity.cn J AA
   - '+.unity3dcloud.cn'            # J AA
@@ -597,6 +672,7 @@ payload:
   - '+.zuidaima.com'               # J AA
   - '+.10.in-addr.arpa'            # D
   - '+.127.in-addr.arpa'           # D
+  - '+.95588.com.cn'               # T
   - '+.a2z.org.cn'                 # L M S
   - '+.alexafund.com.cn'           # L M S
   - '+.amazonaws.com.cn'           # L M S
@@ -615,7 +691,15 @@ payload:
   - '+.baltamatica.org.cn'         # J AA
   - '+.bankofbeijing.com.cn'       # T
   - '+.bocd.com.cn'                # T
+  - '+.bocichina.com.cn'           # T
+  - '+.bocifunds.com.cn'           # T
+  - '+.bocservices.com.cn'         # T
   - '+.bsb.com.cn'                 # T
+  - '+.ccb-life.com.cn'            # T
+  - '+.ccb.com.cn'                 # T
+  - '+.ccbfund.com.cn'             # T
+  - '+.ccblife-test.com.cn'        # T
+  - '+.ccbtrust.com.cn'            # T
   - '+.ccf.org.cn'                 # I
   - '+.cdn.blizzard.com'           # C  覆盖 eu.cdn.blizzard.com E, kr.cdn.blizzard.com E 等 3 条
   - '+.cdn.ea.com'                 # C  覆盖 ssl-lvlt.cdn.ea.com E
@@ -629,6 +713,8 @@ payload:
   - '+.cib.com.cn'                 # T
   - '+.cidp.com.cn'                # I
   - '+.citibank.com.cn'            # T
+  - '+.citic-prudential.com.cn'    # T
+  - '+.citicprufunds.com.cn'       # T
   - '+.client-update.queniuqe.com'  # G
   - '+.cm.steampowered.com'        # H
   - '+.cmbc.com.cn'                # T
@@ -643,6 +729,8 @@ payload:
   - '+.ctldl.windowsupdate.com'    # B
   - '+.cup.com.cn'                 # T
   - '+.data.pharmacodia.com'       # I
+  - '+.dccnet.com.cn'              # T
+  - '+.deepin.org.cn'              # J AA
   - '+.dl.playstation.net'         # C  覆盖 +.ares.dl.playstation.net A, +.zeus.dl.playstation.net A 等 7 条
   - '+.dns.alidns.com'             # X
   - '+.doh.360.cn'                 # X
@@ -662,12 +750,17 @@ payload:
   - '+.hsbcqh.com.cn'              # T
   - '+.hunyuan.tencent.com'        # U
   - '+.hxb.com.cn'                 # T
+  - '+.icbc.com.cn'                # T
+  - '+.icbccs.com.cn'              # T
+  - '+.icbccstz.com.cn'            # T
+  - '+.icbcmanila.com.cn'          # T
   - '+.iscas.ac.cn'                # I
   - '+.jetbrains.com.cn'           # AB
   - '+.jiasu.bohe.com'             # N
   - '+.kindleoasis.com.cn'         # L M S
   - '+.kiwivm.64clouds.com'        # A
   - '+.las.ac.cn'                  # I
+  - '+.linyaps.org.cn'             # J AA
   - '+.marscode.com.cn'            # U
   - '+.marvis.qq.com'              # U
   - '+.microsoftreactor.com.cn'    # AB

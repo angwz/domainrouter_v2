@@ -1,9 +1,9 @@
 # NAME: OneDrive
 # GROUP: ⛅ OneDrive
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-29 14:51:07 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
-# TOTAL: 502
+# TOTAL: 520
 # SOURCE A: MetaCubeX · geosite/onedrive.yaml
 # SOURCE B: blackmatrix7 · OneDrive/OneDrive.list
 # SOURCE C: MetaCubeX · geosite/category-pt.yaml
@@ -11,167 +11,168 @@
 # SOURCE E: MetaCubeX · geosite/tracker.yaml
 # SOURCE F: blackmatrix7 · PrivateTracker/PrivateTracker.list
 payload:
-  - '+.onedrive'               # A
-  - '+.onedriveupdater'        # A
-  - '+.004430.xyz'             # D  合并 004430.xyz E F  覆盖 tracker.004430.xyz E F
+  - '+.004430.xyz'             # D E  合并 004430.xyz F  覆盖 tracker.004430.xyz F
   - '+.0123456789nonexistent.com'  # D
   - '+.1drv.com'               # A B
+  - '+.1drv.ms'                # A
   - '+.1ptba.com'              # C E F
-  - '+.213891.xyz'             # D  覆盖 t.213891.xyz E F
-  - '+.2xfree.org'             # E F
-  - '+.52dic.vip'              # C
+  - '+.213891.xyz'             # D  覆盖 +.t.213891.xyz E, t.213891.xyz F
+  - '+.2xfree.org'             # F
+  - '+.52dic.vip'              # C E
   - '+.52pt.site'              # C E F
   - '+.adgk.net'               # D
-  - '+.aidoru-online.me'       # E F
+  - '+.aidoru-online.me'       # F
   - '+.all4nothin.net'         # D
-  - '+.alpharatio.cc'          # E F
+  - '+.alpharatio.cc'          # F
   - '+.animebytes.tv'          # C E F
-  - '+.animetorrents.me'       # E F
+  - '+.animetorrents.me'       # F
   - '+.anirena.com'            # D
-  - '+.anthelion.me'           # E F
+  - '+.anthelion.me'           # F
   - '+.arabp2p.net'            # D
-  - '+.asiancinema.me'         # E F
+  - '+.asiancinema.me'         # F
   - '+.audiences.me'           # C E F
-  - '+.augrains.com'           # D
-  - '+.avgv.cc'                # E F
+  - '+.augrains.com'           # D  覆盖 +.announce.augrains.com E, +.tracker.augrains.com E
+  - '+.avgv.cc'                # F
   - '+.avistaz.to'             # C E F
-  - '+.awesome-hd.me'          # E F
+  - '+.awesome-hd.me'          # F
   - '+.beitai.pt'              # C E F
   - '+.beyond-hd.me'           # C E F
   - '+.bibliotik.me'           # C E F
   - '+.bit-hdtv.com'           # D
-  - '+.bitpt.cn'               # C
+  - '+.bitpt.cn'               # C E
   - '+.bitseduce.com'          # D
-  - '+.bittorrent.com'         # E F
+  - '+.bittorrent.com'         # F  覆盖 router.bittorrent.com D
   - '+.biztorrents.com'        # D
   - '+.blackcats-games.net'    # D
   - '+.blutopia.cc'            # C E F
   - '+.broadcasthe.net'        # C E F
   - '+.btracker.top'           # D
-  - '+.btschool.club'          # E F  覆盖 +.pt.btschool.club C
+  - '+.btschool.club'          # F  覆盖 +.pt.btschool.club C E
   - '+.buny.uk'                # D
-  - '+.bwtorrents.tv'          # E F
+  - '+.bwtorrents.tv'          # F
   - '+.byr.pt'                 # C E F
-  - '+.carpt.net'              # C
+  - '+.carpt.net'              # C E
   - '+.ccfbits.org'            # C E F
-  - '+.cgpeers.com'            # E F
+  - '+.cgpeers.com'            # F
   - '+.chdbits.co'             # C E F
-  - '+.chdbits.xyz'            # C
-  - '+.chddiy.xyz'             # C
+  - '+.chdbits.xyz'            # C E
+  - '+.chddiy.xyz'             # C E
   - '+.chouchou.club'          # D
-  - '+.cinefiles.info'         # C
-  - '+.cinemageddon.net'       # E F
-  - '+.cinematik.net'          # E F
+  - '+.cinefiles.info'         # C E
+  - '+.cinemageddon.net'       # F
+  - '+.cinematik.net'          # F
   - '+.cinemaz.to'             # C E F
-  - '+.concertos.live'         # E F
-  - '+.creditracker.net'       # E F
-  - '+.cyanbug.net'            # C
-  - '+.demonii.com'            # D  覆盖 open.demonii.com E F
+  - '+.concertos.live'         # F
+  - '+.creditracker.net'       # F
+  - '+.cyanbug.net'            # C E
+  - '+.demonii.com'            # D  覆盖 +.open.demonii.com E, open.demonii.com F
   - '+.demonii.si'             # D
-  - '+.dgj055.icu'             # D  覆盖 tracker.zhuqiy.dgj055.icu E F
-  - '+.dicmusic.club'          # E F
-  - '+.dicmusic.com'           # C
-  - '+.digitalcore.club'       # C
-  - '+.discfan.net'            # E F
-  - '+.dler.com'               # D  覆盖 tracker.dler.com E F
-  - '+.dler.org'               # D  覆盖 tracker.dler.org E F, tracker2.dler.org E F
-  - '+.dmhy.best'              # C
-  - '+.dmhy.org'               # C  覆盖 +.u2.dmhy.org E F
-  - '+.dxdhd.com'              # E F
+  - '+.dgj055.icu'             # D  覆盖 +.tracker.zhuqiy.dgj055.icu E, tracker.zhuqiy.dgj055.icu F
+  - '+.dicmusic.club'          # F
+  - '+.dicmusic.com'           # C E
+  - '+.digitalcore.club'       # C E
+  - '+.discfan.net'            # F
+  - '+.dler.com'               # D  覆盖 +.tracker.dler.com E, tracker.dler.com F
+  - '+.dler.org'               # D  覆盖 +.tracker.dler.org E, +.tracker2.dler.org E 等 4 条
+  - '+.dmhy.best'              # C E
+  - '+.dmhy.org'               # C E  覆盖 +.u2.dmhy.org F
+  - '+.dxdhd.com'              # F
   - '+.eastgame.org'           # C E F
   - '+.ehtracker.org'          # D
-  - '+.empornium.me'           # E F
+  - '+.empornium.me'           # F
   - '+.et8.org'                # C E F
+  - '+.evan.im'                # E  合并 evan.im D F
   - '+.exoticaz.to'            # C E F
-  - '+.explodie.org'           # D
-  - '+.extremlymtorrents.ws'   # E F
+  - '+.explodie.org'           # D E
+  - '+.extremlymtorrents.ws'   # F
   - '+.filelist.io'            # C E F
   - '+.freerainbowtables.com'  # D
   - '+.funfile.org'            # D
-  - '+.gainbound.net'          # E F
+  - '+.gainbound.net'          # F
   - '+.gazellegames.net'       # C E F
-  - '+.gbitt.info'             # D  覆盖 tracker-udp.gbitt.info E F
+  - '+.gbitt.info'             # D  覆盖 +.tracker-udp.gbitt.info E, tracker-udp.gbitt.info F
   - '+.genesis-sp.org'         # D
-  - '+.gfxpeers.net'           # E F
-  - '+.greatposterwall.com'    # C
-  - '+.haidan.video'           # C
-  - '+.hd-space.org'           # E F
-  - '+.hd-torrents.org'        # E F
-  - '+.hd4.xyz'                # E F
-  - '+.hd4fans.org'            # E F  覆盖 +.pt.hd4fans.org C
-  - '+.hdarea.club'            # C  覆盖 tracker.hdarea.club D
-  - '+.hdarea.co'              # E F
+  - '+.gfxpeers.net'           # F
+  - '+.greatposterwall.com'    # C E
+  - '+.haidan.video'           # C E
+  - '+.hd-space.org'           # F
+  - '+.hd-torrents.org'        # F
+  - '+.hd4.xyz'                # F
+  - '+.hd4fans.org'            # F  覆盖 +.pt.hd4fans.org C E
+  - '+.hdarea.club'            # C E  覆盖 tracker.hdarea.club D
+  - '+.hdarea.co'              # F
   - '+.hdatmos.club'           # C E F
-  - '+.hdbd.us'                # E F
+  - '+.hdbd.us'                # F
   - '+.hdbits.org'             # C E F
   - '+.hdchina.org'            # C E F
   - '+.hdcity.city'            # C E F
-  - '+.hdcmct.org'             # C
+  - '+.hdcmct.org'             # C E
   - '+.hddolby.com'            # C E F
   - '+.hdfans.org'             # C E F
   - '+.hdhome.org'             # C E F
-  - '+.hdkyl.in'               # C
-  - '+.hdkylin.top'            # C
-  - '+.hdkylin.work'           # C
-  - '+.hdmayi.com'             # C
-  - '+.hdpost.top'             # E F
-  - '+.hdpt.xyz'               # C
-  - '+.hdroute.org'            # E F
+  - '+.hdkyl.in'               # C E
+  - '+.hdkylin.top'            # C E
+  - '+.hdkylin.work'           # C E
+  - '+.hdmayi.com'             # C E
+  - '+.hdpost.top'             # F
+  - '+.hdpt.xyz'               # C E
+  - '+.hdroute.org'            # F
   - '+.hdsky.me'               # C E F
-  - '+.hdstreet.club'          # E F
+  - '+.hdstreet.club'          # F
   - '+.hdtime.org'             # C E F
-  - '+.hdupt.com'              # E F  覆盖 +.pt.hdupt.com C
-  - '+.hdvideo.one'            # C
+  - '+.hdupt.com'              # F  覆盖 +.pt.hdupt.com C E
+  - '+.hdvideo.one'            # C E
   - '+.hdzone.me'              # C E F
-  - '+.hhan.club'              # C
-  - '+.hhanclub.net'           # C
+  - '+.hhan.club'              # C E
+  - '+.hhanclub.net'           # C E
   - '+.hhanclub.top'           # C E F
   - '+.hitpt.com'              # C E F
-  - '+.hitpt.org'              # E F
-  - '+.ianon.app'              # C
-  - '+.icc2022.com'            # C
-  - '+.icetorrent.org'         # E F
-  - '+.ilovelemonhd.me'        # C
+  - '+.hitpt.org'              # F
+  - '+.ianon.app'              # C E
+  - '+.icc2022.com'            # C E
+  - '+.icetorrent.org'         # F
+  - '+.ilovelemonhd.me'        # C E
   - '+.iptorrents.com'         # C E F
-  - '+.itrus.su'               # D
-  - '+.itzmx.com'              # D  覆盖 tracker1.itzmx.com E F, tracker2.itzmx.com E F 等 4 条
-  - '+.j99.info'               # E F
-  - '+.joyhd.net'              # E F
+  - '+.itrus.su'               # D  覆盖 +.t1.itrus.su E, +.t2.itrus.su E
+  - '+.itzmx.com'              # D  覆盖 +.tracker1.itzmx.com E, +.tracker2.itzmx.com E 等 8 条
+  - '+.j99.info'               # F
+  - '+.joyhd.net'              # F
   - '+.jpopsuki.eu'            # C E F
-  - '+.jptv.club'              # C
-  - '+.kamept.com'             # E F
-  - '+.karagarga.in'           # E F
+  - '+.jptv.club'              # C E
+  - '+.kamept.com'             # F
+  - '+.karagarga.in'           # F
   - '+.keepfrds.com'           # C E F  覆盖 tracker.keepfrds.com D
-  - '+.kufei.com'              # C
-  - '+.kufei.org'              # C
-  - '+.lain.moscow'            # D
-  - '+.landof.tv'              # E F
-  - '+.leaguehd.com'           # E F
+  - '+.kufei.com'              # C E
+  - '+.kufei.org'              # C E
+  - '+.lain.moscow'            # D  覆盖 +.opentracker.lain.moscow E, +.opentracker2.lain.moscow E
+  - '+.landof.tv'              # F
+  - '+.leaguehd.com'           # F
   - '+.learnbits.me'           # D
-  - '+.leaves.red'             # C
-  - '+.leet-tracker.moe'       # D  合并 leet-tracker.moe E F
+  - '+.leaves.red'             # C E
+  - '+.leet-tracker.moe'       # D  合并 leet-tracker.moe F
   - '+.legittorrents.info'     # D
-  - '+.lemonhd.club'           # C
-  - '+.lemonhd.net'            # C
+  - '+.lemonhd.club'           # C E
+  - '+.lemonhd.net'            # C E
   - '+.lemonhd.org'            # C E F
   - '+.livefilestore.com'      # A B
-  - '+.lztr.me'                # E F
+  - '+.lztr.me'                # F
   - '+.m-team.cc'              # C E F
-  - '+.m-team.io'              # C
-  - '+.madsrevolution.net'     # E F
-  - '+.microsoftpersonalcontent.com'  # A B
-  - '+.moecat.best'            # E F
-  - '+.morethan.tv'            # E F
-  - '+.morethantv.me'          # C
-  - '+.msg.vg'                 # E F
-  - '+.mt.cc'                  # C
+  - '+.m-team.io'              # C E
+  - '+.madsrevolution.net'     # F
+  - '+.martin-gebhardt.eu'     # E  合并 martin-gebhardt.eu D F
+  - '+.microsoftpersonalcontent.com'  # B
+  - '+.moecat.best'            # F
+  - '+.morethan.tv'            # F
+  - '+.morethantv.me'          # C E
+  - '+.msg.vg'                 # F
+  - '+.mt.cc'                  # C E
   - '+.mvgroup.org'            # D
   - '+.myanonamouse.net'       # C E F
-  - '+.mywaifu.best'           # D  覆盖 tracker.mywaifu.best E F
+  - '+.mywaifu.best'           # D  覆盖 +.tracker.mywaifu.best E, tracker.mywaifu.best F
   - '+.nanyangpt.com'          # C E F
-  - '+.ncore.cc'               # E F
+  - '+.ncore.cc'               # F
   - '+.nebulance.io'           # C E F
-  - '+.nexushd.org'            # C
+  - '+.nexushd.org'            # C E
   - '+.nicept.net'             # C E F
   - '+.nnm-club.cc'            # D
   - '+.nnm-club.info'          # D
@@ -179,176 +180,242 @@ payload:
   - '+.nyaatracker.com'        # D
   - '+.ohys.net'               # D
   - '+.ololosh.space'          # D
+  - '+.onedrive.co'            # A
   - '+.onedrive.com'           # A B
+  - '+.onedrive.eu'            # A
+  - '+.onedrive.net'           # A
+  - '+.onedrive.org'           # A
   - '+.open.cd'                # C E F
+  - '+.opentor.org'            # E  合并 opentor.org F
   - '+.opentracker.xyz'        # D
-  - '+.opentrackr.org'         # D  覆盖 tracker.opentrackr.org E F
-  - '+.oppaiti.me'             # E F
+  - '+.opentrackr.org'         # D  覆盖 +.tracker.opentrackr.org E, tracker.opentrackr.org F
+  - '+.oppaiti.me'             # F
   - '+.orpheus.network'        # C E F
   - '+.ourbits.club'           # C E F
-  - '+.pandapt.net'            # C
+  - '+.pandapt.net'            # C E
   - '+.passthepopcorn.me'      # C E F
   - '+.peckservers.com'        # D
-  - '+.peerfect.org'           # D
-  - '+.piggo.me'               # C  覆盖 tracker.piggo.me D
-  - '+.pornbits.net'           # E F
+  - '+.peerfect.org'           # D  覆盖 +.tracker.peerfect.org E
+  - '+.piggo.me'               # C E  覆盖 tracker.piggo.me D
+  - '+.pornbits.net'           # F
   - '+.pow7.com'               # D
   - '+.privatehd.to'           # C E F
-  - '+.projectk.org'           # D  覆盖 udp.tracker.projectk.org E F
-  - '+.ptcafe.club'            # C
-  - '+.ptchdbits.co'           # C
-  - '+.ptchina.org'            # C
+  - '+.projectk.org'           # D  覆盖 udp.tracker.projectk.org F
+  - '+.ptcafe.club'            # C E
+  - '+.ptchdbits.co'           # C E
+  - '+.ptchina.org'            # C E
   - '+.pterclub.com'           # C E F
-  - '+.pterclub.net'           # C
+  - '+.pterclub.net'           # C E
   - '+.pthome.net'             # C E F
   - '+.ptsbao.club'            # C E F
   - '+.pttime.org'             # C E F
-  - '+.pttime.top'             # C
-  - '+.pussytorrents.org'      # E F  覆盖 tracker.pussytorrents.org D
-  - '+.qingwa.pro'             # E F
-  - '+.rainbowisland.co'       # C
-  - '+.redacted.ch'            # E F
-  - '+.redacted.sh'            # C
-  - '+.rousi.zip'              # C
-  - '+.sdbits.org'             # E F
+  - '+.pttime.top'             # C E
+  - '+.pussytorrents.org'      # F  覆盖 tracker.pussytorrents.org D
+  - '+.qingwa.pro'             # F
+  - '+.rainbowisland.co'       # C E
+  - '+.redacted.ch'            # F
+  - '+.redacted.sh'            # C E
+  - '+.rousi.zip'              # C E
+  - '+.sdbits.org'             # F
   - '+.searchtor.to'           # D
   - '+.seeders-paradise.org'   # D
-  - '+.sharepoint.cn'          # A
-  - '+.sharepoint.com'         # A B
-  - '+.sharepointonline.com'   # A B
+  - '+.seedpeer.net'           # E  合并 seedpeer.net D F
+  - '+.sharepoint.com'         # B
+  - '+.sharepointonline.com'   # B
   - '+.sharkpt.net'            # C E F
   - '+.shnflac.net'            # D
   - '+.shubt.net'              # D
   - '+.siambt.com'             # D
-  - '+.sktorrent.eu'           # D  覆盖 ipv4announce.sktorrent.eu E F
+  - '+.sktorrent.eu'           # D  覆盖 +.ipv4announce.sktorrent.eu E, ipv4announce.sktorrent.eu F
   - '+.skyey2.com'             # C E F
-  - '+.skyeysnow.com'          # C
-  - '+.soulvoice.club'         # E F  覆盖 +.pt.soulvoice.club C
-  - '+.sportscult.org'         # C
+  - '+.skyeysnow.com'          # C E
+  - '+.soulvoice.club'         # F  覆盖 +.pt.soulvoice.club C E
+  - '+.sportscult.org'         # C E
   - '+.springsunday.net'       # C E F
-  - '+.superbits.org'          # C
+  - '+.stairs.lat'             # E
+  - '+.su-data.com'            # E  合并 su-data.com D  覆盖 tracker.su-data.com D
+  - '+.superbits.org'          # C E
   - '+.t-ru.org'               # D
   - '+.theplace.bz'            # D
-  - '+.therarbg.to'            # D
+  - '+.therarbg.to'            # D  覆盖 +.ht.therarbg.to E
   - '+.thetradersden.org'      # D
   - '+.tju.pt'                 # C E F
   - '+.tjupt.org'              # C E F
-  - '+.torrentday.com'         # E F
-  - '+.torrentleech.cc'        # C
+  - '+.torrentday.com'         # F
+  - '+.torrentleech.cc'        # C E
   - '+.torrentleech.org'       # C E F  覆盖 tracker.torrentleech.org D
-  - '+.torrentonline.cc'       # D  覆盖 archive.torrentonline.cc E F, coeus.torrentonline.cc E F 等 4 条
-  - '+.torrentseeds.org'       # E F
+  - '+.torrentonline.cc'       # D  覆盖 +.archive.torrentonline.cc E, +.whybother.torrentonline.cc E 等 6 条
+  - '+.torrentseeds.org'       # F
+  - '+.torrentsmd.com'         # E  合并 torrentsmd.com F
   - '+.torrentsmd.me'          # D
   - '+.torrentsnipe.info'      # D
   - '+.totheglory.im'          # C E F
+  - '+.track3r.site'           # E  合并 track3r.site D
   - '+.tracker.bz'             # D
   - '+.tracker810.xyz'         # D
   - '+.tracktor.in'            # D
   - '+.tribalmixes.com'        # D
-  - '+.trontv.com'             # E F
+  - '+.trontv.com'             # F
   - '+.tvnihon.com'            # D
-  - '+.ubits.club'             # C
+  - '+.ubits.club'             # C E
   - '+.uhdbits.org'            # C E F
-  - '+.ultrahd.net'            # C
-  - '+.wintersakura.net'       # C
+  - '+.ultrahd.net'            # C E
+  - '+.wintersakura.net'       # C E
   - '+.worldboxingvideoarchive.com'  # D
   - '+.xwt-classics.net'       # D
-  - '+.zer0day.ch'             # D  合并 zer0day.ch E F
-  - '+.zhuqiy.com'             # D  覆盖 tracker.zhuqiy.com E F
-  - '+.zhuque.in'              # C
-  - '+.zmpt.cc'                # C
+  - '+.zer0day.ch'             # D  合并 zer0day.ch F
+  - '+.zhuqiy.com'             # D  覆盖 +.tracker.zhuqiy.com E, tracker.zhuqiy.com F
+  - '+.zhuque.in'              # C E
+  - '+.zmpt.cc'                # C E
   - '+.zone-torrent.net'       # D
+  - '+.1337.abcvg.info'        # E  合并 1337.abcvg.info D F
+  - '+.admin.52ywp.com'        # E  合并 admin.52ywp.com D F
+  - '+.bittorrent-tracker.e-n-c-r-y-p-t.net'  # E  合并 bittorrent-tracker.e-n-c-r-y-p-t.net D F
   - '+.bt.byr.cn'              # C E F
-  - '+.classix-unlimited.co.uk'  # E F
-  - '+.neu6.edu.cn'            # C  覆盖 +.bt.neu6.edu.cn E F
-  - '+.nwsuaf6.edu.cn'         # E F  覆盖 +.pt.nwsuaf6.edu.cn C
-  - '+.oneclient.sfx.ms'       # A B
+  - '+.bt1.archive.org'        # E  合并 bt1.archive.org D F
+  - '+.bt2.archive.org'        # E  合并 bt2.archive.org D F
+  - '+.classix-unlimited.co.uk'  # F
+  - '+.discover.curiousfacts.blog'  # E
+  - '+.edgev.duckdns.org'      # E
+  - '+.exodus.desync.com'      # E  合并 exodus.desync.com D F
+  - '+.mail.segso.net'         # E  合并 mail.segso.net D
+  - '+.neu6.edu.cn'            # C E  覆盖 +.bt.neu6.edu.cn F
+  - '+.ns575949.ip-51-222-82.net'  # E  合并 ns575949.ip-51-222-82.net D F
+  - '+.nwsuaf6.edu.cn'         # F  覆盖 +.pt.nwsuaf6.edu.cn C E
+  - '+.nyaa.tracker.wf'        # E  合并 nyaa.tracker.wf F
+  - '+.oneclient.sfx.ms'       # B
+  - '+.onedrive.co.uk'         # A
   - '+.onedrive.live.com'      # A B
-  - '+.photos.live.com'        # A B
-  - '+.pt.0ff.cc'              # C
-  - '+.pt.upxin.net'           # C
-  - '+.share.ilolicon.com'     # C
-  - '+.sjtu.edu.cn'            # E F  覆盖 +.pt.sjtu.edu.cn C
-  - '+.spoprod-a.akamaihd.net'  # A B
+  - '+.open.ftorrent.com'      # E  合并 open.ftorrent.com D F
+  - '+.open.stealth.si'        # E  合并 open.stealth.si D F
+  - '+.open.tracker.cl'        # E  合并 open.tracker.cl D
+  - '+.open.tracker.ink'       # E  合并 open.tracker.ink F
+  - '+.p4p.arenabg.com'        # E  合并 p4p.arenabg.com F
+  - '+.photos.live.com'        # B
+  - '+.pt.0ff.cc'              # C E
+  - '+.pt.upxin.net'           # C E
+  - '+.retracker.hotplug.ru'   # E  合并 retracker.hotplug.ru D F
+  - '+.retracker01-msk-virt.corbina.net'  # E  合并 retracker01-msk-virt.corbina.net D
+  - '+.share.ilolicon.com'     # C E
+  - '+.sjtu.edu.cn'            # F  覆盖 +.pt.sjtu.edu.cn C E
+  - '+.spoprod-a.akamaihd.net'  # B
+  - '+.static.nyap2p.com'      # E
   - '+.storage.live.com'       # A B
-  - '+.storage.msn.com'        # A B
-  - '+.torrent.eu.org'         # D  覆盖 tracker.torrent.eu.org E F
-  - '+.tracker.eu.org'         # D
-  - '+.tracker.nyaa.net'       # D
-  - '+.tracker.okade.pro'      # D
-  - '+.xauat6.edu.cn'          # E F
+  - '+.storage.msn.com'        # B
+  - '+.t.overflow.biz'         # E  合并 t.overflow.biz D F
+  - '+.t1.hloli.org'           # E  合并 t1.hloli.org D
+  - '+.t1.torrentstream.org'   # E
+  - '+.torrent.eu.org'         # D  覆盖 +.tracker.torrent.eu.org E, tracker.torrent.eu.org F
+  - '+.tr.abiir.top'           # E  合并 tr.abiir.top F
+  - '+.tr.nyacat.pw'           # E  合并 tr.nyacat.pw D F
+  - '+.tr3.ysagin.top'         # E  合并 tr3.ysagin.top D
+  - '+.tr4ck3r.duckdns.org'    # E  合并 tr4ck3r.duckdns.org D F
+  - '+.tracker.23794.top'      # E  合并 tracker.23794.top D
+  - '+.tracker.7471.top'       # E  合并 tracker.7471.top D F
+  - '+.tracker.aburaya.live'   # E  合并 tracker.aburaya.live D
+  - '+.tracker.bittor.pw'      # E  合并 tracker.bittor.pw D F
+  - '+.tracker.bluefrog.pw'    # E  合并 tracker.bluefrog.pw F
+  - '+.tracker.bunk.im'        # E  合并 tracker.bunk.im D
+  - '+.tracker.corpscorp.online'  # E  合并 tracker.corpscorp.online D F
+  - '+.tracker.dhitechnical.com'  # E  合并 tracker.dhitechnical.com D F
+  - '+.tracker.ducks.party'    # E  合并 tracker.ducks.party D F
+  - '+.tracker.edkj.club'      # E  合并 tracker.edkj.club D
+  - '+.tracker.eu.org'         # D  覆盖 +.1.tracker.eu.org E
+  - '+.tracker.evergarden.uk'  # E  合并 tracker.evergarden.uk D
+  - '+.tracker.fastpeer.top'   # E
+  - '+.tracker.filemail.com'   # E  合并 tracker.filemail.com D F
+  - '+.tracker.flatuslifir.is'  # E  合并 tracker.flatuslifir.is F
+  - '+.tracker.fnix.net'       # E  合并 tracker.fnix.net F
+  - '+.tracker.foreverpirates.co'  # E  合并 tracker.foreverpirates.co D
+  - '+.tracker.gcrenwp.top'    # E  合并 tracker.gcrenwp.top F
+  - '+.tracker.gmi.gd'         # E  合并 tracker.gmi.gd D F
+  - '+.tracker.ilibr.org'      # E  合并 tracker.ilibr.org D
+  - '+.tracker.internetwarriors.net'  # E  合并 tracker.internetwarriors.net D
+  - '+.tracker.ixuexi.click'   # E  合并 tracker.ixuexi.click D
+  - '+.tracker.jdx3.org'       # E
+  - '+.tracker.kuroy.me'       # E  合并 tracker.kuroy.me F
+  - '+.tracker.nyaa.net'       # D E
+  - '+.tracker.nyaa.vc'        # E  合并 tracker.nyaa.vc D F
+  - '+.tracker.okade.pro'      # D E
+  - '+.tracker.openface.co'    # E
+  - '+.tracker.opentrackr.com'  # E  合并 tracker.opentrackr.com D
+  - '+.tracker.openwebtorrent.com'  # E  合并 tracker.openwebtorrent.com D F
+  - '+.tracker.playground.ru'  # E  合并 tracker.playground.ru D F
+  - '+.tracker.pmman.tech'     # E  合并 tracker.pmman.tech D F
+  - '+.tracker.qingwapt.org'   # E  合并 tracker.qingwapt.org D F
+  - '+.tracker.qu.ax'          # E  合并 tracker.qu.ax D F
+  - '+.tracker.renfei.net'     # E  合并 tracker.renfei.net D F
+  - '+.tracker.skynetcloud.site'  # E  合并 tracker.skynetcloud.site D
+  - '+.tracker.skyts.net'      # E  合并 tracker.skyts.net F
+  - '+.tracker.startwork.cv'   # E  合并 tracker.startwork.cv D F
+  - '+.tracker.t-rb.org'       # E  合并 tracker.t-rb.org D
+  - '+.tracker.theoks.net'     # E  合并 tracker.theoks.net D F
+  - '+.tracker.torrents.observer'  # E  合并 tracker.torrents.observer D
+  - '+.tracker.transfur.org'   # E  合并 tracker.transfur.org D
+  - '+.tracker.tryhackx.org'   # E  合并 tracker.tryhackx.org D F
+  - '+.tracker.vectahosting.eu'  # E
+  - '+.tracker.wildkat.net'    # E  合并 tracker.wildkat.net D F
+  - '+.tracker.willy.pro'      # E
+  - '+.tracker.yume-hatsuyuki.moe'  # E  合并 tracker.yume-hatsuyuki.moe D F
+  - '+.tracker1.520.jp'        # E  合并 tracker1.520.jp F
+  - '+.www.wareztorrent.com'   # E  合并 www.wareztorrent.com F
+  - '+.xauat6.edu.cn'          # F
   - '+.hudbt.hust.edu.cn'      # C E F
-  - '+.pt.xauat.edu.cn'        # C
-  - '+.skydrive.wns.windows.com'  # A B
-  - '021912.xyz'               # E F
+  - '+.kolankoalastree.newtrackon.co.nz'  # E  合并 kolankoalastree.newtrackon.co.nz D
+  - '+.pt.xauat.edu.cn'        # C E
+  - '+.skydrive.wns.windows.com'  # B
+  - '+.torrent.tracker.durukanbal.com'  # E  合并 torrent.tracker.durukanbal.com D F
+  - '+.tracker.cn.nyaa.net'    # E  合并 tracker.cn.nyaa.net D
+  - '021912.xyz'               # F
   - '60-fps.org'               # D
-  - '6ahddutb1ucc3cp.ru'       # D E F
-  - 'aboutbeautifulgallopinghorsesinthegreenpasture.online'  # E F
+  - '6ahddutb1ucc3cp.ru'       # D F
+  - 'aboutbeautifulgallopinghorsesinthegreenpasture.online'  # F
   - 'alltorrents.net'          # D
   - 'bluebird-hd.org'          # D
   - 'data-bg.net'              # D
-  - 'evan.im'                  # D E F
   - 'glotorrents.pw'           # D
-  - 'martin-gebhardt.eu'       # D E F
-  - 'opentor.org'              # E F
   - 'opentracker.cc'           # D
-  - 'orgtgju.org'              # E F
+  - 'orgtgju.org'              # F
   - 'retracker.local'          # D
-  - 'seedpeer.net'             # D E F
-  - 'shahidrazi.online'        # E F
-  - 'su-data.com'              # D
+  - 'shahidrazi.online'        # F
   - 'tehconnection.eu'         # D
-  - 'torrentclub.online'       # E F
+  - 'torrentclub.online'       # F
   - 'torrentclub.space'        # D
   - 'torrentclub.tech'         # D
-  - 'torrentsmd.com'           # E F
-  - 'track3r.site'             # D
-  - 'uabits.today'             # E F
+  - 'uabits.today'             # F
   - 'xtremewrestlingtorrents.net'  # D
   - '0d.kebhana.mx'            # D
-  - '1337.abcvg.info'          # D E F
-  - 'admin.52ywp.com'          # D E F
-  - 'banananetwork.qzz.io'     # E F
-  - 'bittorrent-tracker.e-n-c-r-y-p-t.net'  # D E F
+  - 'banananetwork.qzz.io'     # F
   - 'bittorrent.kali.org'      # D
   - 'bt.beatrice-raws.org'     # D
   - 'bt.edwardk.info'          # D
-  - 'bt.okmp3.ru'              # E F
+  - 'bt.okmp3.ru'              # F
   - 'bt.poletracker.org'       # D
   - 'bt.svao-ix.ru'            # D
   - 'bt.zlofenix.org'          # D
-  - 'bt1.archive.org'          # D E F
   - 'bt1.xxxxbt.cc'            # D
-  - 'bt2.archive.org'          # D E F
   - 'bt2.edwardk.info'         # D
   - 'bttracker.debian.org'     # D
-  - 'bvarf.tracker.sh'         # E F
+  - 'bvarf.tracker.sh'         # F
   - 'chihaya.toss.li'          # D
   - 'dht.bt251.com'            # D
-  - 'exodus.desync.com'        # D E F
+  - 'dht.ftorrent.com'         # D
+  - 'dht.libtorrent.org'       # D
+  - 'dht.transmissionbt.com'   # D
   - 'home.yxgz.club'           # D
   - 'irrenhaus.dyndns.dk'      # D
   - 'isk.richardsw.club'       # D
-  - 'mail.segso.net'           # D
-  - 'ns575949.ip-51-222-82.net'  # D E F
-  - 'nyaa.tracker.wf'          # E F
-  - 'open.demonoid.ch'         # E F
+  - 'open.demonoid.ch'         # F
   - 'open.free-tracker.ga'     # D
-  - 'open.ftorrent.com'        # D E F
-  - 'open.stealth.si'          # D E F
   - 'open.touki.ru'            # D
-  - 'open.tracker.cl'          # D
-  - 'open.tracker.ink'         # E F
   - 'open.trackerlist.xyz'     # D
-  - 'p4p.arenabg.com'          # E F
   - 'prx.concen.org'           # D
-  - 'pybittrack.retiolus.net'  # E F
-  - 'rekcart.duckdns.org'      # E F
+  - 'pybittrack.retiolus.net'  # F
+  - 'rekcart.duckdns.org'      # F
   - 'retracker.211.ru'         # D
   - 'retracker.akado-ural.ru'  # D
   - 'retracker.baikal-telecom.net'  # D
   - 'retracker.gorcomnet.ru'   # D
-  - 'retracker.hotplug.ru'     # D E F
   - 'retracker.joxnet.ru'      # D
   - 'retracker.lanta-net.ru'   # D
   - 'retracker.lanta.me'       # D
@@ -359,11 +426,9 @@ payload:
   - 'retracker.spark-rostov.ru'  # D
   - 'retracker.telecom.by'     # D
   - 'retracker.x2k.ru'         # D
-  - 'retracker01-msk-virt.corbina.net'  # D
+  - 'router.utorrent.com'      # D
   - 'share.hkg-fansub.info'    # D
   - 't.btcland.xyz'            # D
-  - 't.overflow.biz'           # D E F
-  - 't1.hloli.org'             # D
   - 'tc.animereactor.ru'       # D
   - 'tk.mabo.ltd'              # D
   - 'torrent.arjlover.net'     # D
@@ -373,143 +438,96 @@ payload:
   - 'torrent.opiums.eu'        # D
   - 'torrent.ubuntu.com'       # D
   - 'torrents.artixlinux.org'  # D
-  - 'torrents.tmtime.dev'      # E F
-  - 'tr.abiir.top'             # E F
+  - 'torrents.tmtime.dev'      # F
   - 'tr.abir.ga'               # D
   - 'tr.doogh.club'            # D
-  - 'tr.highstar.shop'         # D E F
-  - 'tr.kxmp.cf'               # E F
-  - 'tr.nyacat.pw'             # D E F
+  - 'tr.highstar.shop'         # D F
+  - 'tr.kxmp.cf'               # F
   - 'tr.qfruiti.in'            # D
   - 'tr.torland.ga'            # D
-  - 'tr.zukizuki.org'          # E F
-  - 'tr3.ysagin.top'           # D
-  - 'tr4ck3r.duckdns.org'      # D E F
-  - 'tracker.1h.is'            # E F
-  - 'tracker.23794.top'        # D
+  - 'tr.zukizuki.org'          # F
+  - 'tracker.1h.is'            # F
   - 'tracker.6ahddutb1ucc3cp.ru'  # D
-  - 'tracker.7471.top'         # D E F
-  - 'tracker.aburaya.live'     # D
   - 'tracker.ali213.net'       # D
   - 'tracker.alt.cx'           # D
   - 'tracker.anibt.net'        # D
   - 'tracker.anonwebz.xyz'     # D
-  - 'tracker.aruku.ovh'        # E F
-  - 'tracker.auctor.tv'        # D E F
-  - 'tracker.bittor.pw'        # D E F
+  - 'tracker.aruku.ovh'        # F
+  - 'tracker.auctor.tv'        # D F
   - 'tracker.blazing.de'       # D
-  - 'tracker.bluefrog.pw'      # E F
-  - 'tracker.breizh.pm'        # D E F
+  - 'tracker.breizh.pm'        # D F
   - 'tracker.bt-hash.com'      # D
-  - 'tracker.bt4g.com'         # E F
+  - 'tracker.bt4g.com'         # F
   - 'tracker.btzoo.eu'         # D
-  - 'tracker.bunk.im'          # D
   - 'tracker.chaoz.li'         # D
-  - 'tracker.corpscorp.online'  # D E F
-  - 'tracker.ddunlimited.net'  # E F
-  - 'tracker.dhitechnical.com'  # D E F
+  - 'tracker.ddunlimited.net'  # F
   - 'tracker.dix.tf'           # D
   - 'tracker.dmcomic.org'      # D
   - 'tracker.doko.moe'         # D
-  - 'tracker.ducks.party'      # D E F
   - 'tracker.dump.cl'          # D
-  - 'tracker.edkj.club'        # D
-  - 'tracker.evergarden.uk'    # D
   - 'tracker.fansub.id'        # D
   - 'tracker.fatkhoala.org'    # D
-  - 'tracker.filemail.com'     # D E F
-  - 'tracker.flatuslifir.is'   # E F
-  - 'tracker.fnix.net'         # E F
-  - 'tracker.foreverpirates.co'  # D
-  - 'tracker.gcrenwp.top'      # E F
   - 'tracker.gcrreen.xyz'      # D
   - 'tracker.gcvchp.com'       # D
   - 'tracker.gigatorrents.ws'  # D
-  - 'tracker.gmi.gd'           # D E F
   - 'tracker.halfchub.club'    # D
-  - 'tracker.hismz.cn'         # D E F
-  - 'tracker.ilibr.org'        # D
-  - 'tracker.internetwarriors.net'  # D
-  - 'tracker.iperson.xyz'      # E F
+  - 'tracker.hismz.cn'         # D F
+  - 'tracker.iperson.xyz'      # F
   - 'tracker.ipfsscan.io'      # D
   - 'tracker.ipv6tracker.org'  # D
   - 'tracker.iro.moe'          # D
-  - 'tracker.ixuexi.click'     # D
   - 'tracker.kali.org'         # D
   - 'tracker.kitaujisub.site'  # D
-  - 'tracker.kuroy.me'         # E F
-  - 'tracker.leechshield.link'  # E F
+  - 'tracker.leechshield.link'  # F
   - 'tracker.linkomanija.org'  # D
   - 'tracker.lintk.me'         # D
   - 'tracker.minglong.org'     # D
   - 'tracker.monikadesign.uk'  # D
   - 'tracker.moviesdb.top'     # D
   - 'tracker.moxing.party'     # D
-  - 'tracker.nekomi.cn'        # D E F
+  - 'tracker.nekomi.cn'        # D F
   - 'tracker.nucozer-tracker.ml'  # D
-  - 'tracker.nyaa.vc'          # D E F
-  - 'tracker.opentorrent.top'  # E F
+  - 'tracker.opentorrent.top'  # F
   - 'tracker.opentracker.se'   # D
-  - 'tracker.opentrackr.com'   # D
-  - 'tracker.openwebtorrent.com'  # D E F
   - 'tracker.openzim.org'      # D
   - 'tracker.orsvarn.com'      # D
   - 'tracker.picotorrent.one'  # D
-  - 'tracker.playground.ru'    # D E F
-  - 'tracker.plx.im'           # E F
-  - 'tracker.pmman.tech'       # D E F
-  - 'tracker.privateseedbox.xyz'  # D E F
-  - 'tracker.publictracker.xyz'  # E F
-  - 'tracker.qingwapt.org'     # D E F
-  - 'tracker.qu.ax'            # D E F
-  - 'tracker.renfei.net'       # D E F
+  - 'tracker.plx.im'           # F
+  - 'tracker.privateseedbox.xyz'  # D F
+  - 'tracker.publictracker.xyz'  # F
   - 'tracker.sbsub.com'        # D
   - 'tracker.segso.net'        # D
-  - 'tracker.sharebro.in'      # E F
+  - 'tracker.sharebro.in'      # F
   - 'tracker.shittyurl.org'    # D
   - 'tracker.sigterm.xyz'      # D
-  - 'tracker.skynetcloud.site'  # D
-  - 'tracker.skyts.net'        # E F
-  - 'tracker.startwork.cv'     # D E F
-  - 'tracker.su-data.com'      # D
-  - 'tracker.t-1.org'          # E F
-  - 'tracker.t-rb.org'         # D
+  - 'tracker.t-1.org'          # F
   - 'tracker.tallpenguin.org'  # D
-  - 'tracker.theoks.net'       # D E F
   - 'tracker.thinelephant.org'  # D
   - 'tracker.torrentbytes.net'  # D
-  - 'tracker.torrents.observer'  # D
   - 'tracker.trancetraffic.com'  # D
-  - 'tracker.transfur.org'     # D
-  - 'tracker.tritan.gg'        # E F
-  - 'tracker.tryhackx.org'     # D E F
+  - 'tracker.tritan.gg'        # F
   - 'tracker.tvgc.win'         # D
   - 'tracker.vanitycore.co'    # D
-  - 'tracker.waaa.moe'         # D E F
+  - 'tracker.waaa.moe'         # D F
   - 'tracker.webtorrent.dev'   # D
-  - 'tracker.wildkat.net'      # D E F
   - 'tracker.x4w.co'           # D
   - 'tracker.xdvdz.com'        # D
   - 'tracker.xiaoduola.xyz'    # D
-  - 'tracker.xn--djrq4gl4hvoi.top'  # D E F
-  - 'tracker.yemekyedim.com'   # E F
-  - 'tracker.yume-hatsuyuki.moe'  # D E F
+  - 'tracker.xn--djrq4gl4hvoi.top'  # D F
+  - 'tracker.yemekyedim.com'   # F
   - 'tracker.zond.org'         # D
   - 'tracker.zum.bi'           # D
-  - 'tracker1.520.jp'          # E F
   - 'ttk2.nbaonlineservice.com'  # D
   - 'udp-tracker.shittyurl.org'  # D
-  - 'v6.vito-tracker.space'    # E F
-  - 'www.wareztorrent.com'     # E F
-  - 'yuptracker-eu.gaijinent.com'  # E F
-  - 'anime-tracker.aruku.kro.kr'  # E F
-  - 'cerf.cs.umd.edu'          # E F
+  - 'v6.vito-tracker.space'    # F
+  - 'yuptracker-eu.gaijinent.com'  # F
+  - 'anime-tracker.aruku.kro.kr'  # F
+  - 'cerf.cs.umd.edu'          # F
   - 'h4.trakx.nibba.trade'     # D
-  - 'kolankoalastree.newtrackon.co.nz'  # D
   - 'retracker.hq.ertelecom.ru'  # D
   - 'retracker.ip.ncnet.ru'    # D
-  - 'torrent.tracker.durukanbal.com'  # D E F
-  - 'tracker.cn.nyaa.net'      # D
-  - 'tracker.manager.itislove.cz'  # E F
-  - 'tracker.manager.v6.navy'  # E F
+  - 'router.bt.ouinet.work'    # D
+  - 'tracker.manager.itislove.cz'  # F
+  - 'tracker.manager.v6.navy'  # F
   - 'tracker.novaopcj.eu.org'  # D
+  - 'dht.wifi.pps.univ-paris-diderot.fr'  # D

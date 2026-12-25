@@ -1,7 +1,7 @@
 # NAME: Google
 # GROUP: 📩 Google
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-16 17:42:05 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
 # TOTAL: 883
 # SOURCE A: MetaCubeX · geosite/google.yaml
@@ -13,7 +13,7 @@ payload:
   - '+.gbiz'                # A
   - '+.gle'                 # A  覆盖 +.c.gle B, +.chat.gle B 等 4 条
   - '+.gmail'               # A
-  - '+.goog'                # A  覆盖 +.pki.goog B, +.prod-controlbe.floonet.goog B 等 21 条
+  - '+.goog'                # A  覆盖 +.pki.goog B, +.prod-controlbe.floonet.goog B 等 20 条
   - '+.google'              # A  覆盖 +.adtrafficquality.google A, +.blog.google B 等 3 条
   - '+.guge'                # A
   - '+.hangout'             # A
@@ -259,74 +259,74 @@ payload:
   - '+.google-analytics.com'  # A B  合并 google-analytics.com A
   - '+.google-syndication.com'  # A B
   - '+.google.ad'           # A B
-  - '+.google.ae'           # A B  覆盖 scholar.google.ae A
+  - '+.google.ae'           # A B
   - '+.google.al'           # A B
   - '+.google.am'           # A B
   - '+.google.as'           # A B
-  - '+.google.at'           # A B  覆盖 scholar.google.at A
+  - '+.google.at'           # A B
   - '+.google.az'           # A B
   - '+.google.ba'           # A B
-  - '+.google.be'           # A B  覆盖 scholar.google.be A
+  - '+.google.be'           # A B
   - '+.google.berlin'       # A B
   - '+.google.bf'           # A B
-  - '+.google.bg'           # A B  覆盖 scholar.google.bg A
+  - '+.google.bg'           # A B
   - '+.google.bi'           # A B
   - '+.google.bj'           # A B
   - '+.google.bs'           # A B
   - '+.google.bt'           # A B
   - '+.google.by'           # A B
-  - '+.google.ca'           # A B  覆盖 scholar.google.ca A
-  - '+.google.cat'          # A B  覆盖 scholar.google.cat A
+  - '+.google.ca'           # A B
+  - '+.google.cat'          # A B
   - '+.google.cd'           # A B
   - '+.google.cf'           # A B
   - '+.google.cg'           # A B
-  - '+.google.ch'           # A B  覆盖 scholar.google.ch A
+  - '+.google.ch'           # A B
   - '+.google.ci'           # A B
-  - '+.google.cl'           # A B  覆盖 scholar.google.cl A
+  - '+.google.cl'           # A B
   - '+.google.cm'           # A B
-  - '+.google.cn'           # A B  覆盖 scholar.google.cn A
+  - '+.google.cn'           # A B
   - '+.google.co'           # A
-  - '+.google.com'          # A B  覆盖 +.adservice.google.com A, +.analytics-alv.google.com A 等 59 条
+  - '+.google.com'          # A B  覆盖 +.adservice.google.com A, +.analytics-alv.google.com A 等 38 条
   - '+.google.cv'           # A B
-  - '+.google.cz'           # A B  覆盖 scholar.google.cz A
-  - '+.google.de'           # A B  覆盖 scholar.google.de A
-  - '+.google.dev'          # A B  覆盖 ai.google.dev A
+  - '+.google.cz'           # A B
+  - '+.google.de'           # A B
+  - '+.google.dev'          # A B
   - '+.google.dj'           # A B
-  - '+.google.dk'           # A B  覆盖 scholar.google.dk A
+  - '+.google.dk'           # A B
   - '+.google.dm'           # A B
   - '+.google.dz'           # A B
   - '+.google.ee'           # A B
-  - '+.google.es'           # A B  覆盖 scholar.google.es A
-  - '+.google.fi'           # A B  覆盖 scholar.google.fi A
+  - '+.google.es'           # A B
+  - '+.google.fi'           # A B
   - '+.google.fm'           # A B
-  - '+.google.fr'           # A B  覆盖 scholar.google.fr A
+  - '+.google.fr'           # A B
   - '+.google.ga'           # A B
   - '+.google.ge'           # A B
   - '+.google.gg'           # A B
   - '+.google.gl'           # A B
   - '+.google.gm'           # A B
-  - '+.google.gr'           # A B  覆盖 scholar.google.gr A
+  - '+.google.gr'           # A B
   - '+.google.gy'           # A B
-  - '+.google.hn'           # A B  覆盖 scholar.google.hn A
-  - '+.google.hr'           # A B  覆盖 scholar.google.hr A
+  - '+.google.hn'           # A B
+  - '+.google.hr'           # A B
   - '+.google.ht'           # A B
-  - '+.google.hu'           # A B  覆盖 scholar.google.hu A
+  - '+.google.hu'           # A B
   - '+.google.ie'           # A B
   - '+.google.im'           # A B
   - '+.google.iq'           # A B
-  - '+.google.is'           # A B  覆盖 scholar.google.is A
-  - '+.google.it'           # A B  覆盖 scholar.google.it A
+  - '+.google.is'           # A B
+  - '+.google.it'           # A B
   - '+.google.je'           # A B
   - '+.google.jo'           # A B
   - '+.google.kg'           # A B
   - '+.google.ki'           # A B
   - '+.google.kz'           # A B
   - '+.google.la'           # A B
-  - '+.google.li'           # A B  覆盖 scholar.google.li A
+  - '+.google.li'           # A B
   - '+.google.lk'           # A B
-  - '+.google.lt'           # A B  覆盖 scholar.google.lt A
-  - '+.google.lu'           # A B  覆盖 scholar.google.lu A
-  - '+.google.lv'           # A B  覆盖 scholar.google.lv A
+  - '+.google.lt'           # A B
+  - '+.google.lu'           # A B
+  - '+.google.lv'           # A B
   - '+.google.md'           # A B
   - '+.google.me'           # A B
   - '+.google.mg'           # A B
@@ -339,24 +339,24 @@ payload:
   - '+.google.mw'           # A B
   - '+.google.ne'           # A B
   - '+.google.net'          # A B
-  - '+.google.nl'           # A B  覆盖 scholar.google.nl A
-  - '+.google.no'           # A B  覆盖 scholar.google.no A
+  - '+.google.nl'           # A B
+  - '+.google.no'           # A B
   - '+.google.nr'           # A B
   - '+.google.nu'           # A B
   - '+.google.org'          # A B
-  - '+.google.pl'           # A B  覆盖 scholar.google.pl A
+  - '+.google.pl'           # A B
   - '+.google.pn'           # A B
   - '+.google.ps'           # A B
-  - '+.google.pt'           # A B  覆盖 scholar.google.pt A
-  - '+.google.ro'           # A B  覆盖 scholar.google.ro A
+  - '+.google.pt'           # A B
+  - '+.google.ro'           # A B
   - '+.google.rs'           # A B
-  - '+.google.ru'           # A B  覆盖 scholar.google.ru A
+  - '+.google.ru'           # A B
   - '+.google.rw'           # A B
   - '+.google.sc'           # A B
-  - '+.google.se'           # A B  覆盖 scholar.google.se A
+  - '+.google.se'           # A B
   - '+.google.sh'           # A B
-  - '+.google.si'           # A B  覆盖 scholar.google.si A
-  - '+.google.sk'           # A B  覆盖 scholar.google.sk A
+  - '+.google.si'           # A B
+  - '+.google.sk'           # A B
   - '+.google.sm'           # A B
   - '+.google.sn'           # A B
   - '+.google.so'           # A B
@@ -383,7 +383,7 @@ payload:
   - '+.googleanalytics.com'  # A B  合并 googleanalytics.com A
   - '+.googleapis-cn.com'   # B  合并 googleapis-cn.com A
   - '+.googleapis.cn'       # A B
-  - '+.googleapis.com'      # A B  覆盖 antigravity-pa.googleapis.com A, antigravity.googleapis.com A 等 33 条
+  - '+.googleapis.com'      # A B  覆盖 clientservices.googleapis.com A, crashlyticsreports-pa.googleapis.com A 等 12 条
   - '+.googleapps-cn.com'   # B  合并 googleapps-cn.com A
   - '+.googleapps.com'      # A B
   - '+.googlearth.com'      # A B
@@ -413,7 +413,7 @@ payload:
   - '+.googleplay.com'      # A B
   - '+.googleplus.com'      # A B
   - '+.googlescholar.com'   # B
-  - '+.googlesource.com'    # A B  覆盖 android.googlesource.com A
+  - '+.googlesource.com'    # A B
   - '+.googlestore.com'     # A B
   - '+.googlesverige.com'   # A B
   - '+.googlesyndication-cn.com'  # A B  合并 googlesyndication-cn.com A
@@ -424,7 +424,7 @@ payload:
   - '+.googletagservices.com'  # A B  合并 googletagservices.com A
   - '+.googletraveladservices-cn.com'  # A B  合并 googletraveladservices-cn.com A
   - '+.googletraveladservices.com'  # A B  合并 googletraveladservices.com A
-  - '+.googleusercontent.com'  # A B  覆盖 scholar.googleusercontent.com A, yt3.googleusercontent.com A
+  - '+.googleusercontent.com'  # A B
   - '+.googlevads-cn.com'   # A B  合并 googlevads-cn.com A
   - '+.googleventures.com'  # A B
   - '+.googlevideo.com'     # A
@@ -732,84 +732,84 @@ payload:
   - '+.google.co.ao'        # A B
   - '+.google.co.bw'        # A B
   - '+.google.co.ck'        # A B
-  - '+.google.co.cr'        # A B  覆盖 scholar.google.co.cr A
-  - '+.google.co.id'        # A B  覆盖 scholar.google.co.id A
-  - '+.google.co.il'        # A B  覆盖 scholar.google.co.il A
-  - '+.google.co.in'        # A B  覆盖 scholar.google.co.in A
-  - '+.google.co.jp'        # A B  覆盖 scholar.google.co.jp A
+  - '+.google.co.cr'        # A B
+  - '+.google.co.id'        # A B
+  - '+.google.co.il'        # A B
+  - '+.google.co.in'        # A B
+  - '+.google.co.jp'        # A B
   - '+.google.co.ke'        # A B
-  - '+.google.co.kr'        # A B  覆盖 scholar.google.co.kr A
+  - '+.google.co.kr'        # A B
   - '+.google.co.ls'        # A B
   - '+.google.co.ma'        # A B
   - '+.google.co.mz'        # A B
-  - '+.google.co.nz'        # A B  覆盖 scholar.google.co.nz A
-  - '+.google.co.th'        # A B  覆盖 scholar.google.co.th A
+  - '+.google.co.nz'        # A B
+  - '+.google.co.th'        # A B
   - '+.google.co.tz'        # A B
   - '+.google.co.ug'        # A B
-  - '+.google.co.uk'        # A B  覆盖 scholar.google.co.uk A
+  - '+.google.co.uk'        # A B
   - '+.google.co.uz'        # A B
-  - '+.google.co.ve'        # A B  覆盖 scholar.google.co.ve A
+  - '+.google.co.ve'        # A B
   - '+.google.co.vi'        # A B
-  - '+.google.co.za'        # A B  覆盖 scholar.google.co.za A
+  - '+.google.co.za'        # A B
   - '+.google.co.zm'        # A B
   - '+.google.co.zw'        # A B
   - '+.google.com.af'       # A B
   - '+.google.com.ag'       # A B
   - '+.google.com.ai'       # A B
-  - '+.google.com.ar'       # A B  覆盖 scholar.google.com.ar A
-  - '+.google.com.au'       # A B  覆盖 scholar.google.com.au A
+  - '+.google.com.ar'       # A B
+  - '+.google.com.au'       # A B
   - '+.google.com.bd'       # A B
   - '+.google.com.bh'       # A B
   - '+.google.com.bn'       # A B
-  - '+.google.com.bo'       # A B  覆盖 scholar.google.com.bo A
-  - '+.google.com.br'       # A B  覆盖 scholar.google.com.br A
+  - '+.google.com.bo'       # A B
+  - '+.google.com.br'       # A B
   - '+.google.com.bz'       # A B
-  - '+.google.com.co'       # A B  覆盖 scholar.google.com.co A
-  - '+.google.com.cu'       # A B  覆盖 scholar.google.com.cu A
+  - '+.google.com.co'       # A B
+  - '+.google.com.cu'       # A B
   - '+.google.com.cy'       # A B
-  - '+.google.com.do'       # A B  覆盖 scholar.google.com.do A
-  - '+.google.com.ec'       # A B  覆盖 scholar.google.com.ec A
-  - '+.google.com.eg'       # A B  覆盖 scholar.google.com.eg A
+  - '+.google.com.do'       # A B
+  - '+.google.com.ec'       # A B
+  - '+.google.com.eg'       # A B
   - '+.google.com.et'       # A B
   - '+.google.com.fj'       # A B
   - '+.google.com.gh'       # A B
   - '+.google.com.gi'       # A B
-  - '+.google.com.gt'       # A B  覆盖 scholar.google.com.gt A
-  - '+.google.com.hk'       # A B  覆盖 scholar.google.com.hk A
+  - '+.google.com.gt'       # A B
+  - '+.google.com.hk'       # A B
   - '+.google.com.jm'       # A B
   - '+.google.com.kh'       # A B
   - '+.google.com.kw'       # A B
   - '+.google.com.lb'       # A B
-  - '+.google.com.ly'       # A B  覆盖 scholar.google.com.ly A
+  - '+.google.com.ly'       # A B
   - '+.google.com.mm'       # A B
   - '+.google.com.mt'       # A B
-  - '+.google.com.mx'       # A B  覆盖 scholar.google.com.mx A
-  - '+.google.com.my'       # A B  覆盖 scholar.google.com.my A
+  - '+.google.com.mx'       # A B
+  - '+.google.com.my'       # A B
   - '+.google.com.na'       # A B
   - '+.google.com.ng'       # A B
-  - '+.google.com.ni'       # A B  覆盖 scholar.google.com.ni A
+  - '+.google.com.ni'       # A B
   - '+.google.com.np'       # A B
   - '+.google.com.om'       # A B
-  - '+.google.com.pa'       # A B  覆盖 scholar.google.com.pa A
-  - '+.google.com.pe'       # A B  覆盖 scholar.google.com.pe A
+  - '+.google.com.pa'       # A B
+  - '+.google.com.pe'       # A B
   - '+.google.com.pg'       # A B
-  - '+.google.com.ph'       # A B  覆盖 scholar.google.com.ph A
-  - '+.google.com.pk'       # A B  覆盖 scholar.google.com.pk A
-  - '+.google.com.pr'       # A B  覆盖 scholar.google.com.pr A
-  - '+.google.com.py'       # A B  覆盖 scholar.google.com.py A
+  - '+.google.com.ph'       # A B
+  - '+.google.com.pk'       # A B
+  - '+.google.com.pr'       # A B
+  - '+.google.com.py'       # A B
   - '+.google.com.qa'       # A B
   - '+.google.com.sa'       # A B
   - '+.google.com.sb'       # A B
-  - '+.google.com.sg'       # A B  覆盖 scholar.google.com.sg A
+  - '+.google.com.sg'       # A B
   - '+.google.com.sl'       # A B
-  - '+.google.com.sv'       # A B  覆盖 scholar.google.com.sv A
+  - '+.google.com.sv'       # A B
   - '+.google.com.tj'       # A B
-  - '+.google.com.tr'       # A B  覆盖 scholar.google.com.tr A
-  - '+.google.com.tw'       # A B  覆盖 scholar.google.com.tw A
-  - '+.google.com.ua'       # A B  覆盖 scholar.google.com.ua A
-  - '+.google.com.uy'       # A B  覆盖 scholar.google.com.uy A
+  - '+.google.com.tr'       # A B
+  - '+.google.com.tw'       # A B
+  - '+.google.com.ua'       # A B
+  - '+.google.com.uy'       # A B
   - '+.google.com.vc'       # A B
-  - '+.google.com.vn'       # A B  覆盖 scholar.google.com.vn A
+  - '+.google.com.vn'       # A B
   - '+.googlecompare.co.uk'  # A B
   - '+.howtogetmo.co.uk'    # A B
   - '+.qpx.googleflights.net'  # B  合并 qpx.googleflights.net A

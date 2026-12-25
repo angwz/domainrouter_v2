@@ -1,7 +1,7 @@
 # NAME: Japan
 # GROUP: 🌺 日本专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-23 10:09:04 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
 # TOTAL: 285
 # SOURCE A: my.wei
@@ -170,7 +170,7 @@ payload:
   - '+.cloudfront-test.cn'     # B
   - '+.cloudfront.cn'          # B
   - '+.cloudfront.com'         # B
-  - '+.cloudfront.net'         # B C  覆盖 d1v5ir2lpwr8os.cloudfront.net B, d22qjgkvxw22r6.cloudfront.net B 等 5 条
+  - '+.cloudfront.net'         # B C
   - '+.containersonaws.com'    # B C
   - '+.cosmiccute.com'         # E
   - '+.createspace.com'        # B C
@@ -226,7 +226,7 @@ payload:
   - '+.scdn.co'                # G
   - '+.seattlespheres.com'     # B C
   - '+.serving-sys.com'        # B
-  - '+.siege-amazon.com'       # B C  覆盖 static.siege-amazon.com B
+  - '+.siege-amazon.com'       # B C
   - '+.socdm.com'              # D I
   - '+.spoti.fi'               # G
   - '+.spotify-everywhere.com'  # G
@@ -240,7 +240,7 @@ payload:
   - '+.spotifyjobs.com'        # G
   - '+.spotilocal.com'         # G
   - '+.ss2.us'                 # B
-  - '+.ssl-images-amazon.com'  # B C  覆盖 images-cn-8.ssl-images-amazon.com B, images-cn.ssl-images-amazon.com B 等 5 条
+  - '+.ssl-images-amazon.com'  # B C  覆盖 images-cn-8.ssl-images-amazon.com B, images-cn.ssl-images-amazon.com B
   - '+.tenco.cc'               # E
   - '+.thinkboxsoftware.com'   # B C
   - '+.tospotify.com'          # G
@@ -259,7 +259,7 @@ payload:
   - '+.aboutamazon.co.uk'      # B C
   - '+.aboutamazon.com.au'     # B C
   - '+.alexafund.com.cn'       # B C
-  - '+.amazon.co.uk'           # B C  覆盖 msh.amazon.co.uk B
+  - '+.amazon.co.uk'           # B C
   - '+.amazon.co.za'           # B
   - '+.amazon.com.au'          # B C
   - '+.amazon.com.be'          # B

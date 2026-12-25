@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-22 10:59:08 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
-# TOTAL: 5556
+# TOTAL: 5707
 # SOURCE A: MetaCubeX · geosite/category-social-media-cn.yaml
 # SOURCE B: MetaCubeX · geosite/category-media-cn.yaml
 # SOURCE C: blackmatrix7 · ChinaMedia/ChinaMedia.list
@@ -38,12 +38,15 @@ payload:
   - '+.alipay'                 # L
   - '+.baidu'                  # R
   - '+.playstation'            # E G
+  - '+.sina'                   # A
   - '+.sohu'                   # B
   - '+.taobao'                 # L M
   - '+.tmall'                  # L M
   - '+.unicom'                 # W
+  - '+.weibo'                  # A
   - '+.xbox'                   # E G
   - '+.xn--8y0a063a'           # W
+  - '+.xn--9krt00a'            # A
   - '+.0033.cn'                # B
   - '+.01058511989.com'        # AA
   - '+.0co3geye.cn'            # C
@@ -97,6 +100,7 @@ payload:
   - '+.17173.com'              # B E
   - '+.17173cdn.com'           # B E
   - '+.17lai.org'              # M
+  - '+.17roco.com'             # E
   - '+.17swan.com'             # S
   - '+.17wo.cn'                # Z
   - '+.188.com'                # AB AC
@@ -228,6 +232,7 @@ payload:
   - '+.91.com'                 # R S
   - '+.911dns.cn'              # S
   - '+.95095.com'              # L M
+  - '+.97973.com'              # A
   - '+.9coof.cn'               # N
   - '+.9game.cn'               # E L M
   - '+.9xgame.com'             # E
@@ -286,6 +291,8 @@ payload:
   - '+.airstarfinance.net'     # P Q
   - '+.aixifan.com'            # C
   - '+.ajhimalayanqf.com'      # M
+  - '+.aki-game.com'           # E
+  - '+.aki-game2.com'          # E
   - '+.aleenote.cn'            # Q
   - '+.aleenote.com'           # Q
   - '+.ali-expo.com'           # M
@@ -323,7 +330,7 @@ payload:
   - '+.alibabawood.com'        # M
   - '+.alibench.com'           # M
   - '+.alibiji.cn'             # Q
-  - '+.alicdn.com'             # L M  覆盖 +.alimama.alicdn.com L, +.atanx.alicdn.com L 等 8 条
+  - '+.alicdn.com'             # L M  覆盖 +.alimama.alicdn.com L, +.atanx.alicdn.com L 等 7 条
   - '+.alicdn.net'             # M
   - '+.alicloud.com'           # L M
   - '+.alicloudapi-inner.com'  # M
@@ -543,6 +550,7 @@ payload:
   - '+.antgroup.com'           # L M
   - '+.anthemgame.com'         # E F G
   - '+.anthemthegame.com'      # E F G
+  - '+.anticheatexpert.com'    # E
   - '+.antpcdn.com'            # R
   - '+.anzhuo.cn'              # B
   - '+.apass.com'              # M
@@ -557,6 +565,7 @@ payload:
   - '+.arcaea.cn'              # E
   - '+.arcane.com'             # E G
   - '+.arcraiders.com'         # E G
+  - '+.arknights.com'          # E
   - '+.arma3.com'              # E G
   - '+.armaplatform.com'       # E G
   - '+.artstation.com'         # E G
@@ -567,6 +576,7 @@ payload:
   - '+.asdlkjf.com'            # M
   - '+.ashgdf.com'             # M
   - '+.askci.com'              # B
+  - '+.askdiandian.com'        # A
   - '+.asmlink.cn'             # L M
   - '+.astral-vector.com'      # E
   - '+.atatech.org'            # L M
@@ -651,6 +661,7 @@ payload:
   - '+.baobaoaichi.cn'         # T
   - '+.battle.net'             # E F G
   - '+.battlebreakers.com'     # E F G
+  - '+.battlecare.net'         # E
   - '+.battlefield.com'        # E F G
   - '+.battlefield1943.com'    # E F G
   - '+.battlefield3.com'       # E F G
@@ -681,6 +692,7 @@ payload:
   - '+.bcelive.com'            # R S  覆盖 hgwfkx5eb6j8bf3pd0c.exp.bcelive.com D
   - '+.bcevod.com'             # S
   - '+.bcewaf.com'             # S
+  - '+.bcfmglobal.com'         # E
   - '+.bchdemo.site'           # S
   - '+.bcvbw.com'              # L M
   - '+.bdbae.com'              # S
@@ -782,6 +794,7 @@ payload:
   - '+.boombeach.com'          # E G
   - '+.bowangcaijing.cn'       # B
   - '+.bowsersinsidestory.com'  # E F G
+  - '+.brawlstars.cn'          # E
   - '+.brawlstars.com'         # E F G
   - '+.brawlstarsgame.com'     # E F G
   - '+.btime.com'              # B
@@ -1114,6 +1127,7 @@ payload:
   - '+.cnwest.com'             # B
   - '+.cnzz.com'               # L M  覆盖 +.w.cnzz.com L, +.z.gds.cnzz.com L
   - '+.cnzz.net'               # M
+  - '+.codm.com'               # E
   - '+.combofin.com'           # R
   - '+.commandandconquer.com'  # E F G
   - '+.competetft.com'         # E G
@@ -1262,6 +1276,7 @@ payload:
   - '+.diabloimmortal.com'     # E F G
   - '+.dialga.com'             # E F G
   - '+.diandianchong.com'      # M
+  - '+.diandianlife.top'       # A
   - '+.dianping.com'           # T U
   - '+.dianwoda.cn'            # L
   - '+.dianwoda.com'           # L
@@ -1372,7 +1387,7 @@ payload:
   - '+.dzwww.com'              # B
   - '+.e22a.com'               # M
   - '+.ea-anz-press.com'       # E F G
-  - '+.ea.com'                 # E F G  覆盖 ssl-lvlt.cdn.ea.com E G
+  - '+.ea.com'                 # E F G
   - '+.eaaccess.com'           # E F G
   - '+.eablackbox.com'         # E F G
   - '+.eac-cdn.com'            # E F G
@@ -1471,6 +1486,7 @@ payload:
   - '+.fetion-portal.com'      # V Y
   - '+.fetionpic.com'          # V Y
   - '+.feucnp.com'             # M
+  - '+.ffbuddy.com'            # E
   - '+.fhldns.cn'              # S
   - '+.fhldns.com'             # S
   - '+.fhldns.net'             # S
@@ -1518,7 +1534,10 @@ payload:
   - '+.game-repack.site'       # E G
   - '+.gameabc.com'            # E
   - '+.gamebanana.com'         # E G
+  - '+.gamebonfire.com'        # E
   - '+.gamehaopu.com'          # AC
+  - '+.gameitop.com'           # E
+  - '+.gameloop.com'           # E
   - '+.gamemei.com'            # E
   - '+.gamenow.club'           # C
   - '+.gamepass.com'           # E F G
@@ -1537,6 +1556,12 @@ payload:
   - '+.garena.tw'              # E F G
   - '+.garena.vn'              # E F G
   - '+.garenanow.com'          # E F G
+  - '+.gcloudcs.com'           # E
+  - '+.gcloudcstest.com'       # E
+  - '+.gcloudcstestonly.com'   # E
+  - '+.gclouddolphin.com'      # E
+  - '+.gcloudsdk.com'          # E
+  - '+.gcloudsvcs.com'         # E
   - '+.gctianshanxh.com'       # M
   - '+.gctwds.com'             # M
   - '+.gd10010.cn'             # Z
@@ -1957,9 +1982,14 @@ payload:
   - '+.goodq.top'              # B
   - '+.goofish.com'            # L
   - '+.goselling.com'          # H I
+  - '+.goto-game.com'          # E
+  - '+.goto-game.mobi'         # E
+  - '+.goto-game.org'          # E
+  - '+.gotolink.net'           # E
   - '+.gpstatic.com'           # E G
   - '+.gracg.com'              # A
   - '+.greencompute.org'       # M
+  - '+.gtgres.com'             # E
   - '+.gtm-a1b2.com'           # M
   - '+.gtm-a1b3.com'           # M
   - '+.gtm-a1b4.com'           # M
@@ -2030,15 +2060,18 @@ payload:
   - '+.haowenti.net'           # B
   - '+.haowu.link'             # AB AC
   - '+.happyelements.com'      # E
+  - '+.happyhlddz.com'         # E
   - '+.harmonyos.com'          # N O
   - '+.hayday.com'             # E G
   - '+.haydaygame.com'         # E G
+  - '+.haydaypop.cn'           # E
   - '+.hc-cdn.cn'              # N O
   - '+.hc-cdn.com'             # N O
   - '+.hc-sre.com'             # N
   - '+.hdslb.com'              # C
   - '+.hdslb.net'              # C
   - '+.hdslb.org'              # C
+  - '+.hdyxgame.com'           # E
   - '+.healthjd.com'           # H
   - '+.heavenlywind.cc'        # E
   - '+.hebnews.cn'             # B
@@ -2059,6 +2092,7 @@ payload:
   - '+.hexun.com'              # B
   - '+.hfx.net'                # V
   - '+.hgfdrf.com'             # M
+  - '+.hgto.cc'                # E
   - '+.hiapk.com'              # S
   - '+.hiascend.cn'            # N O
   - '+.hiascend.com'           # N O
@@ -2081,6 +2115,7 @@ payload:
   - '+.historyofdota.org'      # E F G
   - '+.hitv.com'               # C
   - '+.hiu58.cn'               # N
+  - '+.hkgcloudcs.com'         # E
   - '+.hmxs.cn'                # L
   - '+.hndt.com'               # B  覆盖 stream.hndt.com D, stream2.hndt.com D 等 3 条
   - '+.hnol.net'               # B
@@ -2209,6 +2244,11 @@ payload:
   - '+.hwtelcloud.com'         # O
   - '+.hwtrip.com'             # N O
   - '+.hxnews.com'             # B
+  - '+.hycdn.cn'               # E
+  - '+.hycdn.com'              # E
+  - '+.hypergryph.cn'          # E
+  - '+.hypergryph.com'         # E
+  - '+.hypergryph.net'         # E
   - '+.hyprsense.com'          # E G
   - '+.hzchengdun.com'         # L M
   - '+.hzchengdun.net'         # L M
@@ -2244,6 +2284,8 @@ payload:
   - '+.ifengimg.com'           # B
   - '+.ifengweekly.com'        # B
   - '+.igao7.com'              # B
+  - '+.ihappystudio.cn'        # E
+  - '+.ihappystudio.com'       # E
   - '+.iheima.com'             # B
   - '+.ihykb.com'              # E
   - '+.ikanchai.com'           # B
@@ -2536,6 +2578,7 @@ payload:
   - '+.koowo.com'              # C
   - '+.koubei.com'             # L M
   - '+.kraftonde.com'          # E G
+  - '+.krcom.cn'               # A
   - '+.ku25.com'               # E
   - '+.kuaizhan.com'           # B
   - '+.kugou.com'              # C  覆盖 tx.liveplay.live.kugou.com D
@@ -2564,11 +2607,17 @@ payload:
   - '+.kunlunta.com'           # L M
   - '+.kunlunvi.com'           # L M
   - '+.kunlunwe.com'           # L M
+  - '+.kurobbs.com'            # E
+  - '+.kurogame.com'           # E
+  - '+.kurogame.xyz'           # E
+  - '+.kurogames-ads.com'      # E
+  - '+.kurogames.com'          # E
   - '+.kuwo.cn'                # C
   - '+.kuxiaomiao.cn'          # C
   - '+.kuxiaomiao.com'         # C
   - '+.kuxiaomiao.net'         # C
   - '+.kyurem.com'             # E F G
+  - '+.labycore.cn'            # E
   - '+.lahuashanbx.com'        # M
   - '+.laiqukankan.com'        # AC
   - '+.laiwang.com'            # L M
@@ -2668,6 +2717,8 @@ payload:
   - '+.lovev.com'              # Y
   - '+.lowiro.com'             # E G
   - '+.lu1da.cn'               # N
+  - '+.ludosuperstar.cn'       # E
+  - '+.ludoworld.net'          # E
   - '+.lwjhql.com'             # M
   - '+.lwurl.to'               # L M
   - '+.lx.pub'                 # J K
@@ -2687,6 +2738,10 @@ payload:
   - '+.maddenseason.net'       # E F G
   - '+.maddenseason.org'       # E F G
   - '+.magicw3.com'            # M
+  - '+.mahjongai.net'          # E
+  - '+.mahjongcup.cn'          # E
+  - '+.mahjongcup.com'         # E
+  - '+.mahjongcup.net'         # E
   - '+.mail4399.com'           # E
   - '+.maimai.cn'              # A
   - '+.maindown4399.com'       # E
@@ -2722,6 +2777,7 @@ payload:
   - '+.meipian.me'             # A
   - '+.meituan.com'            # T U
   - '+.meituan.net'            # T U
+  - '+.metalrevolution.com'    # E
   - '+.mftianshanam.com'       # M
   - '+.mgslb.cn'               # Q
   - '+.mgslb.com'              # P Q
@@ -2756,6 +2812,7 @@ payload:
   - '+.micode.cn'              # Q
   - '+.micode.net'             # Q
   - '+.micro-game-client.com'  # S
+  - '+.midasbuy.com'           # E
   - '+.mieco.net'              # P Q
   - '+.miercn.com'             # B
   - '+.mifenglife.cn'          # M
@@ -2857,6 +2914,9 @@ payload:
   - '+.msg5.cn'                # O
   - '+.msgamestudios.com'      # F
   - '+.mshare.cc'              # L M
+  - '+.mszdld.cn'              # E
+  - '+.mszdld.com'             # E
+  - '+.mszdld.net'             # E
   - '+.mt3.com'                # M
   - '+.mtmyg.com'              # M
   - '+.mtyun.com'              # T U
@@ -2897,6 +2957,7 @@ payload:
   - '+.myzaker.com'            # B
   - '+.mznznj.com'             # M
   - '+.n0vadesktop.com'        # E G
+  - '+.nagcloudcs.com'         # E
   - '+.nalrer.cn'              # E
   - '+.namemc.com'             # E G
   - '+.nanyuenews.com'         # B
@@ -2941,6 +3002,8 @@ payload:
   - '+.nexon.com'              # E G
   - '+.nexon.io'               # E G
   - '+.nexon.net'              # E G
+  - '+.nextstudios.com'        # E
+  - '+.nextworkshop.net'       # E
   - '+.nexus-cdn.com'          # E G
   - '+.nexusmods.com'          # E G
   - '+.nfpeople.com'           # B
@@ -3009,6 +3072,7 @@ payload:
   - '+.nzsiteres.com'          # E
   - '+.o7mu8.cn'               # N
   - '+.oasesalliance.com'      # S
+  - '+.octavedge.com'          # E
   - '+.ocwms.com'              # H I
   - '+.oeeee.com'              # B
   - '+.offworldindustries.com'  # E G
@@ -3073,6 +3137,7 @@ payload:
   - '+.phpwind.com'            # L M
   - '+.phpwind.net'            # L M
   - '+.pickpikka.com'          # M
+  - '+.picself.cn'             # A
   - '+.pingwest.com'           # B
   - '+.pinkcore.com'           # E G
   - '+.pinkcore.net'           # E G
@@ -3147,10 +3212,14 @@ payload:
   - '+.projectapex.com'        # E F G
   - '+.projectmoon.studio'     # E G
   - '+.protondb.com'           # E G
+  - '+.proximabeta.com'        # E
   - '+.przwt.com'              # B
   - '+.puata.info'             # L  覆盖 +.ex.puata.info M
   - '+.pubbcsapp.com'          # S
   - '+.pubg.com'               # E G
+  - '+.pubghelper.com'         # E
+  - '+.pubgno1.cn'             # E
+  - '+.pubgtool.com'           # E
   - '+.pvp.net'                # E F G
   - '+.pvp.tv'                 # E F G
   - '+.pvzgw2.com'             # E F G
@@ -3183,6 +3252,7 @@ payload:
   - '+.qmhimalayanpz.com'      # M
   - '+.qq163.com'              # E
   - '+.qq163.net'              # E
+  - '+.qqgameapp.com'          # E
   - '+.qqrer.com'              # M
   - '+.qqwewew.com'            # M
   - '+.qstheory.cn'            # B
@@ -3217,7 +3287,9 @@ payload:
   - '+.rdatasrv.net'           # E G
   - '+.rdcnzz.com'             # M
   - '+.reachthefinals.com'     # E G
+  - '+.realcybertron.com'      # E
   - '+.realityscan.com'        # E G
+  - '+.redelight.cn'           # A
   - '+.rednet.cn'              # B  覆盖 liveplay.rednet.cn D
   - '+.renovacionxboxlive.com'  # E F G
   - '+.rergdfh.com'            # M
@@ -3243,12 +3315,16 @@ payload:
   - '+.riotpin.com'            # E F G
   - '+.riotpoints.com'         # E F G
   - '+.riotsports.com'         # E G
+  - '+.rmwxgame.com'           # E
+  - '+.rnote.com'              # A
   - '+.ro-blox.com'            # E G
+  - '+.ro.com'                 # E
   - '+.roadblocks.com'         # E G
   - '+.roblocks.com'           # E G
   - '+.roblox.ca'              # E G
   - '+.roblox.cc'              # E G
   - '+.roblox.cl'              # E G
+  - '+.roblox.cn'              # E
   - '+.roblox.com'             # E G
   - '+.roblox.de'              # E G
   - '+.roblox.dk'              # E G
@@ -3268,6 +3344,7 @@ payload:
   - '+.roblox.uk'              # E G
   - '+.roblox.us'              # E G
   - '+.roblox.vn'              # E G
+  - '+.robloxdev.cn'           # E
   - '+.robloxlabs.com'         # E G
   - '+.roborecall.com'         # E F G
   - '+.rocketmq.cloud'         # M
@@ -3294,6 +3371,8 @@ payload:
   - '+.sanguows.com'           # S
   - '+.sankuai.com'            # T U
   - '+.sbhimalayanml.com'      # M
+  - '+.sccreator.cn'           # E
+  - '+.sccreators.cn'          # E
   - '+.scdaily.cn'             # B
   - '+.scdn0077.com'           # M
   - '+.scdn08xd.com'           # M
@@ -3395,10 +3474,13 @@ payload:
   - '+.scdnydiw.com'           # M
   - '+.scdnywwp.com'           # M
   - '+.scdnzrch.com'           # M
+  - '+.scescdn.cn'             # E
   - '+.scgchc.com'             # B
   - '+.schimalayanuz.com'      # M
+  - '+.scid.cn'                # E
   - '+.sciencenet.cn'          # B
   - '+.scpublic.cn'            # B
+  - '+.scsentry.cn'            # E
   - '+.scsjb.cn'               # B
   - '+.sctv-tf.com'            # B
   - '+.sctv.com'               # B  覆盖 scgctvshow.sctv.com D
@@ -3451,12 +3533,24 @@ payload:
   - '+.silicagame.com'         # E G
   - '+.simcity-buildit.com'    # E F G
   - '+.simcity.com'            # E F G
+  - '+.sina.cn'                # A  覆盖 +.log.sina.cn A, +.log2.sina.cn A 等 10 条
+  - '+.sina.com'               # A  覆盖 +.ads.sina.com A
+  - '+.sina.net'               # A
+  - '+.sinaapp.com'            # A
+  - '+.sinaedge.com'           # A
+  - '+.sinaimg.cn'             # A  覆盖 +.ad.us.sinaimg.cn A
+  - '+.sinaimg.com'            # A
+  - '+.sinajs.cn'              # A  覆盖 +.rs.sinajs.cn A
+  - '+.sinajs.com'             # A
   - '+.siteapp-static.com'     # S
   - '+.sjtm.me'                # M
   - '+.sk2cdsnw.cn'            # C
   - '+.skate2.com'             # E F G
   - '+.sketchfab.com'          # E G
   - '+.skinswap.com'           # E G
+  - '+.skland.com'             # E
+  - '+.skland.net'             # E
+  - '+.skydweller.cn'          # E
   - '+.skylanders.com'         # E G
   - '+.sl916.com'              # E
   - '+.sledgehammergames.com'  # E G
@@ -3543,10 +3637,12 @@ payload:
   - '+.suopingbao.com'         # M
   - '+.supercell.com'          # E G
   - '+.supercell.net'          # E G
+  - '+.supercellcommunity.cn'  # E
   - '+.supercellcreators.com'  # E G
   - '+.supercellgames.com'     # E G
   - '+.supercellid.com'        # E G
   - '+.supercellstore.com'     # E G
+  - '+.supercellsupport.cn'    # E
   - '+.supermario.com'         # E F G
   - '+.supermario3dworld.com'  # E F G
   - '+.supermariogalaxy.com'   # E F G
@@ -3565,11 +3661,13 @@ payload:
   - '+.swtor.net'              # E F G
   - '+.sxhimalayanqd.com'      # M
   - '+.sxtvs.com'              # B
+  - '+.syxlgame.com'           # E
   - '+.szhk.com'               # B
   - '+.sznews.com'             # B  覆盖 lglivepull.sznews.com D
   - '+.szny189.com'            # AA
   - '+.szpgm.com'              # B
   - '+.t-jh.cn'                # M
+  - '+.t.cn'                   # A
   - '+.taeapp.com'             # M
   - '+.taihe.com'              # C S
   - '+.taji-ai.com'            # M
@@ -3598,6 +3696,12 @@ payload:
   - '+.taotv.com'              # M
   - '+.taotv.net'              # M
   - '+.taou.com'               # A
+  - '+.tapapks.com'            # E
+  - '+.tapimg.com'             # E
+  - '+.tapimg.net'             # E
+  - '+.taptap.cn'              # E
+  - '+.taptap.com'             # E
+  - '+.taptapdada.com'         # E
   - '+.tarkov.com'             # E G
   - '+.tazai.com'              # C
   - '+.tb.cn'                  # L M
@@ -3611,6 +3715,7 @@ payload:
   - '+.tbshare123.com'         # M
   - '+.tburl.in'               # L M
   - '+.tc3bl.cn'               # N
+  - '+.tcfmglobal.com'         # E
   - '+.tdd.la'                 # M
   - '+.teambition.com'         # L M
   - '+.teambition.net'         # L M
@@ -3621,8 +3726,13 @@ payload:
   - '+.teleows.com'            # N O
   - '+.tellmewhygame.com'      # E F G
   - '+.tellstones.com'         # E G
+  - '+.tencent-gcloud.com'     # E
   - '+.tencentmusic.com'       # C
+  - '+.tencentstart.com'       # E
   - '+.testplus.cn'            # E
+  - '+.texasholdemcup.cn'      # E
+  - '+.texasholdemcup.com'     # E
+  - '+.texasholdemcup.net'     # E
   - '+.tfcaijing.com'          # B
   - '+.tggypn.com'             # M
   - '+.tgpro.top'              # E
@@ -3660,6 +3770,7 @@ payload:
   - '+.tieba.com'              # A R S
   - '+.tiebaimg.com'           # R S
   - '+.time-weekly.com'        # B
+  - '+.timibase.com'           # E
   - '+.timipc.com'             # Q
   - '+.titanfall.com'          # E F G
   - '+.titianshanfz.com'       # M
@@ -3685,7 +3796,7 @@ payload:
   - '+.tmtsmartlife.com'       # B
   - '+.tmtsmartrun.com'        # B
   - '+.tmxz.me'                # M
-  - '+.tnt-ea.com'             # E F G  覆盖 rtm.tnt-ea.com E G
+  - '+.tnt-ea.com'             # E F G
   - '+.toaobg.com'             # M
   - '+.tonyhawk.com'           # E G
   - '+.tonyhawkthegame.com'    # E G
@@ -3774,6 +3885,8 @@ payload:
   - '+.videomind.cloud'        # S
   - '+.videomind.cn'           # S
   - '+.videomind.net'          # S
+  - '+.videoself.cn'           # A
+  - '+.videoxiaoyouxi.com'     # E
   - '+.vigorgame.com'          # E G
   - '+.vipbaihe.com'           # A
   - '+.vipmro.com'             # H
@@ -3818,12 +3931,22 @@ payload:
   - '+.warthunder.com'         # E G
   - '+.wbagora.com'            # E G
   - '+.wbgames.com'            # E G
+  - '+.wbimg.cn'               # A
+  - '+.wbimg.com'              # A
   - '+.wbinsights.com'         # E G
+  - '+.wcbygame.com'           # E
+  - '+.wcdn.cn'                # A
   - '+.wdfok.com'              # H I
   - '+.wdjimg.com'             # L
   - '+.we4399.com'             # E
   - '+.webgame163.com'         # E
   - '+.webgamehome.com'        # S
+  - '+.wegame.com'             # E
+  - '+.wegameplus.com'         # E
+  - '+.weibo.cn'               # A
+  - '+.weibo.com'              # A  覆盖 +.alitui.weibo.com A, +.biz.weibo.com A 等 4 条
+  - '+.weibocdn.com'           # A
+  - '+.weibopay.com'           # A
   - '+.weiphone.net'           # B
   - '+.weiyang.cn'             # AB
   - '+.wenku.in'               # S
@@ -3880,6 +4003,7 @@ payload:
   - '+.wtmobile.com'           # E G
   - '+.wuliujie.cn'            # H I
   - '+.wuliujie.com'           # H I
+  - '+.wutheringwaves.cn'      # E
   - '+.wuxianhaibao.com'       # M
   - '+.wuyou189.cn'            # AA
   - '+.wuyou189.com'           # AA
@@ -3907,13 +4031,21 @@ payload:
   - '+.xboxservices.com'       # E F G
   - '+.xboxstudios.com'        # E F G
   - '+.xbx.lv'                 # E F G
+  - '+.xd.cn'                  # E
+  - '+.xd.com'                 # E
+  - '+.xdcdn.net'              # E
   - '+.xdrcftv.com'            # M
   - '+.xdrtc.com'              # R
   - '+.xdsummit.com'           # E F G
   - '+.xenoblade.com'          # E F G
   - '+.xevddy.com'             # M
+  - '+.xhaiwai.com'            # A
   - '+.xhby.net'               # B
   - '+.xhlsgs.com'             # E
+  - '+.xhscdn.com'             # A
+  - '+.xhscdn.net'             # A
+  - '+.xhslink.com'            # A
+  - '+.xhsrcdn.com'            # A
   - '+.xiami.com'              # C L M
   - '+.xiami.fm'               # L M
   - '+.xiami.net'              # C L M
@@ -3927,6 +4059,7 @@ payload:
   - '+.xiaodutv.cn'            # S
   - '+.xiaodutv.com'           # R S  覆盖 +.adx.xiaodutv.com R
   - '+.xiaoduzaijia.cn'        # S
+  - '+.xiaohongshu.com'        # A
   - '+.xiaomi.cn'              # P Q
   - '+.xiaomi.com'             # P Q  覆盖 +.ad.xiaomi.com P, +.ad1.xiaomi.com P 等 14 条
   - '+.xiaomi.net'             # P Q  覆盖 +.sentry.d.xiaomi.net P
@@ -3956,6 +4089,7 @@ payload:
   - '+.xiaomiyoupin.com'       # P Q
   - '+.xilu.com'               # B
   - '+.xin.xin'                # L M
+  - '+.xindong.com'            # E
   - '+.xinhuanet.com'          # B
   - '+.xinhuaxmt.com'          # B
   - '+.xinhuazhiyun.com'       # B
@@ -3975,6 +4109,7 @@ payload:
   - '+.xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s'  # B C
   - '+.xn--mts47c3w9b1qr.cn'   # E F G
   - '+.xn--mts47c3w9b1qr.net'  # E F G
+  - '+.xn--owtw8cc49ajfl.cn'   # E
   - '+.xoyo.com'               # E
   - '+.xoyocdn.com'            # E
   - '+.xppgsx.com'             # M
@@ -4132,16 +4267,21 @@ payload:
   - '+.yunxinvideo.com'        # AC
   - '+.yunxiu.com'             # H
   - '+.yushanfang.com'         # L M
+  - '+.yxdmgame.com'           # E
   - '+.yxhapi.com'             # E
   - '+.yxhhdl.com'             # E
   - '+.yxhimg.com'             # E
+  - '+.yximg.cn'               # E
+  - '+.yxwsgame.com'           # E
   - '+.yysls.cn'               # E AB
   - '+.yzlngi.com'             # M
   - '+.yzsnen.com'             # M
   - '+.yzwb.net'               # B
+  - '+.yzyxgame.com'           # E
   - '+.z95rr.cn'               # N
   - '+.zamplus.com'            # C
   - '+.zastatic.com'           # A
+  - '+.zcjbgame.com'           # E
   - '+.zdsdp.com'              # V Y
   - '+.zealer.com'             # B
   - '+.zenlesszonezero.com'    # E G
@@ -4158,6 +4298,7 @@ payload:
   - '+.zhongyouex.com'         # H
   - '+.zhuanzfx.com'           # AB AC
   - '+.zhuoyou.com'            # E
+  - '+.zhuoyuegame.com'        # E
   - '+.zhutidasai.com'         # Q
   - '+.zimgs.cn'               # L M
   - '+.zimuzu.io'              # C
@@ -4225,6 +4366,7 @@ payload:
   - '+.api-mifit.huami.com'    # Q
   - '+.apifabric.com.cn'       # O
   - '+.app-analytics-cn.huami.com'  # Q
+  - '+.arknights.com.cn'       # E
   - '+.avatargarenanow-a.akamaihd.net'  # F  合并 avatargarenanow-a.akamaihd.net E G
   - '+.baidu.com.cn'           # R S
   - '+.baidu.com.hk'           # S
@@ -4328,6 +4470,8 @@ payload:
   - '+.gneec.com.cn'           # N O
   - '+.gnoc.com.cn'            # Z
   - '+.gog.qtlglb.com'         # F  合并 gog.qtlglb.com E G
+  - '+.goto-game.net.cn'       # E
+  - '+.gouhuo.qq.com'          # E
   - '+.growth.ai.srv'          # Q
   - '+.guangzhou.gd.cn'        # AA
   - '+.gw.com.cn'              # B
@@ -4344,6 +4488,7 @@ payload:
   - '+.hwclouds.net.cn'        # O
   - '+.hwclouds.org.cn'        # N O
   - '+.hwitsm.com.cn'          # O
+  - '+.hypergryph.com.cn'      # E
   - '+.i.ipinyou.com'          # M
   - '+.i.qq.com'               # C
   - '+.iceo.com.cn'            # B
@@ -4448,10 +4593,13 @@ payload:
   - '+.roblox-api.arkoselabs.com'  # E G
   - '+.roblox.co.jp'           # E G
   - '+.roblox.co.uk'           # E G
+  - '+.roblox.qq.com'          # E
+  - '+.roco.qq.com'            # E
   - '+.s.zampdsp.com'          # C
   - '+.saee.org.cn'            # L M
   - '+.scol.com.cn'            # B
   - '+.sekai.colorfulpalette.org'  # E G
+  - '+.sina.com.cn'            # A  覆盖 +.ad.sina.com.cn A, +.adbox.sina.com.cn A 等 7 条
   - '+.singapore01.kuaipandata.com'  # Q
   - '+.snk-corp.co.jp'         # E G
   - '+.sohu.com.cn'            # C
@@ -4502,6 +4650,9 @@ payload:
   - '+.video.qq.com'           # C
   - '+.videos-rockstargames-com.akamaized.net'  # F  合并 videos-rockstargames-com.akamaized.net E G
   - '+.voc.com.cn'             # B  覆盖 play-dgv-xhncloud.voc.com.cn D
+  - '+.wegame.com.cn'          # E
+  - '+.weibo.com.cn'           # A
+  - '+.werepository.com.cn'    # E
   - '+.wo.com.cn'              # W Z
   - '+.wocloud.com.cn'         # W
   - '+.woread.com.cn'          # W

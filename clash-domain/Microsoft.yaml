@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # GROUP: 🪟 Microsoft
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-18 09:10:25 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
-# TOTAL: 763
+# TOTAL: 761
 # SOURCE A: MetaCubeX · geosite/microsoft.yaml
 # SOURCE B: blackmatrix7 · Microsoft/Microsoft.list
 # SOURCE C: ruleset.skk.moe · non_ip/microsoft.txt
@@ -13,13 +13,11 @@ payload:
   - '+.hotmail'                  # A B
   - '+.microsoft'                # A B
   - '+.office'                   # A B
-  - '+.onedrive'                 # A
-  - '+.onedriveupdater'          # A
   - '+.skype'                    # A B
   - '+.windows'                  # A B
   - '+.xbox'                     # A
   - '+.1drv.com'                 # A B
-  - '+.1drv.ms'                  # B
+  - '+.1drv.ms'                  # A B
   - '+.21vbc.com'                # A B
   - '+.21vbluecloud.com'         # A B
   - '+.21vbluecloud.net'         # A B
@@ -101,7 +99,7 @@ payload:
   - '+.azure-sphere.com'         # A B
   - '+.azure-test.net'           # A B
   - '+.azure.cn'                 # A B
-  - '+.azure.com'                # A B C  覆盖 +.in.applicationinsights.azure.com A, dc.applicationinsights.azure.com A 等 4 条
+  - '+.azure.com'                # A B C  覆盖 +.in.applicationinsights.azure.com A, dc.applicationinsights.azure.com A 等 3 条
   - '+.azure.net'                # A B C
   - '+.azurecomcdn.net'          # A B
   - '+.azurecomm.net'            # A B
@@ -198,7 +196,7 @@ payload:
   - '+.chinacloudapp.cn'         # A B
   - '+.chinacloudsites.cn'       # A B
   - '+.clarity.ms'               # A C
-  - '+.cloudapp.net'             # A B C  覆盖 dtlgalleryint.cloudapp.net A, poshtestgallery.cloudapp.net A 等 4 条
+  - '+.cloudapp.net'             # A B C
   - '+.cloudappsecurity.com'     # A B C
   - '+.codethemicrobit.com'      # A B
   - '+.copilot-stg.com'          # A
@@ -228,7 +226,7 @@ payload:
   - '+.elderscrolls.com'         # A B
   - '+.engkoo.com'               # A B
   - '+.evoke-windowsservices-tas.msedge'  # B
-  - '+.exp-tas.com'              # A B  覆盖 default.exp-tas.com A
+  - '+.exp-tas.com'              # A B
   - '+.explorebing.com'          # B
   - '+.fabric.io'                # B
   - '+.fasttrackreadysupport.com'  # A B
@@ -264,12 +262,12 @@ payload:
   - '+.githubassets.com'         # A
   - '+.githubcopilot.com'        # A
   - '+.githubhackathon.com'      # A
-  - '+.githubnext.com'           # A  覆盖 copilot-workspace.githubnext.com A
+  - '+.githubnext.com'           # A
   - '+.githubpreview.dev'        # A
   - '+.githubstatus.com'         # A
   - '+.githubsupport.com'        # A
   - '+.githubuniverse.com'       # A
-  - '+.githubusercontent.com'    # A  覆盖 copilot-proxy.githubusercontent.com A, copilot-telemetry-service.githubusercontent.com A 等 3 条
+  - '+.githubusercontent.com'    # A  覆盖 copilot-telemetry-service.githubusercontent.com A, copilot-telemetry.githubusercontent.com A
   - '+.gotcosmos.com'            # A B
   - '+.graphengine.io'           # A B
   - '+.groupme.com'              # B
@@ -346,7 +344,7 @@ payload:
   - '+.microsoft.cat'            # A B
   - '+.microsoft.ch'             # A B
   - '+.microsoft.cl'             # A B
-  - '+.microsoft.com'            # A B  覆盖 +.data.microsoft.com A, +.dcg.microsoft.com A 等 57 条
+  - '+.microsoft.com'            # A B  覆盖 +.data.microsoft.com A, +.dcg.microsoft.com A 等 47 条
   - '+.microsoft.cz'             # A B
   - '+.microsoft.de'             # A B
   - '+.microsoft.dk'             # A B
@@ -474,7 +472,7 @@ payload:
   - '+.mschallenge2018.com'      # A B
   - '+.mschcdn.com'              # A B
   - '+.msdn.com'                 # A B
-  - '+.msecnd.net'               # A B C  覆盖 az764295.vo.msecnd.net A
+  - '+.msecnd.net'               # A B C
   - '+.msedge.net'               # A B C
   - '+.msft.info'                # A B
   - '+.msft.net'                 # A B C
@@ -552,11 +550,11 @@ payload:
   - '+.officeppe.net'            # B C
   - '+.officewebapps.cn'         # A B
   - '+.omniroot.com'             # B C
-  - '+.onedrive.co'              # B
+  - '+.onedrive.co'              # A B
   - '+.onedrive.com'             # A B C
-  - '+.onedrive.eu'              # B
-  - '+.onedrive.net'             # B
-  - '+.onedrive.org'             # B
+  - '+.onedrive.eu'              # A B
+  - '+.onedrive.net'             # A B
+  - '+.onedrive.org'             # A B
   - '+.onenote.com'              # A B C
   - '+.onenote.net'              # A B C
   - '+.onestore.ms'              # A B C
@@ -645,7 +643,7 @@ payload:
   - '+.thegithubshop.com'        # A
   - '+.timelinestoryteller.com'  # A B
   - '+.trafficmanager.cn'        # A B
-  - '+.trafficmanager.net'       # A B C  覆盖 bingsettingssearch.trafficmanager.net A, dotnetcli.trafficmanager.net A 等 5 条
+  - '+.trafficmanager.net'       # A B C
   - '+.translatetheweb.com'      # A B
   - '+.trustcenter.cn'           # A B
   - '+.tryfunctions.com'         # A B
@@ -677,7 +675,7 @@ payload:
   - '+.windows-int.net'          # A B
   - '+.windows-ppe.net'          # B C
   - '+.windows.com'              # A B C
-  - '+.windows.net'              # A B C  覆盖 vscode.search.windows.net A, copilotprodattachments.blob.core.windows.net A 等 24 条
+  - '+.windows.net'              # A B C
   - '+.windows.nl'               # A B
   - '+.windows8.hk'              # A B
   - '+.windowsazure.cn'          # A B
@@ -743,11 +741,11 @@ payload:
   - '+.mwf-service.akamaized.net'  # B  合并 mwf-service.akamaized.net A
   - '+.officecdn-microsoft-com.akamaized.net'  # B  合并 officecdn-microsoft-com.akamaized.net A
   - '+.onecollector.cloudapp.aria'  # B
-  - '+.onedrive.co.uk'           # B
+  - '+.onedrive.co.uk'           # A B
   - '+.ovi.com.cn'               # B
   - '+.prod-video-cms-rt-microsoft-com.akamaized.net'  # B
   - '+.reactorms.com.cn'         # A B
-  - '+.spoprod-a.akamaihd.net'   # A B
+  - '+.spoprod-a.akamaihd.net'   # B
   - '+.statics-marketingsites-eas-ms-com.akamaized.net'  # B  合并 statics-marketingsites-eas-ms-com.akamaized.net A
   - '+.statics-marketingsites-eus-ms-com.akamaized.net'  # B  合并 statics-marketingsites-eus-ms-com.akamaized.net A
   - '+.statics-marketingsites-neu-ms-com.akamaized.net'  # B

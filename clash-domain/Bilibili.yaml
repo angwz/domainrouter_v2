@@ -1,7 +1,7 @@
 # NAME: Bilibili
 # GROUP: 📺 哔哩哔哩
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-09 07:59:16 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
 # TOTAL: 1161
 # SOURCE A: MetaCubeX · geosite/bilibili.yaml
@@ -236,7 +236,7 @@ payload:
   - '+.bytehwm.com'           # E F
   - '+.byteics.com'           # E
   - '+.byteics.net'           # E
-  - '+.byteimg.com'           # E F  覆盖 p1-juejin.byteimg.com E, p2-juejin.byteimg.com E 等 14 条
+  - '+.byteimg.com'           # E F  覆盖 p3-ad-sign.byteimg.com E, p6-ad-sign.byteimg.com E 等 3 条
   - '+.byteimgc.com'          # E
   - '+.byteinspire.cn'        # E
   - '+.byteinspire.com'       # E
@@ -506,7 +506,7 @@ payload:
   - '+.ibdxiguavod.com'       # E
   - '+.ibytedapm.com'         # E F
   - '+.ibytedtos.com'         # E
-  - '+.ibyteimg.com'          # E  覆盖 p16-tiktok-dm-sticker-sign-sg.ibyteimg.com E
+  - '+.ibyteimg.com'          # E
   - '+.ibytepluses-test.com'  # E
   - '+.iccvlog.com'           # E
   - '+.icphoto.cn'            # E F

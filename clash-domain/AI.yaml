@@ -1,7 +1,7 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-24 10:11:37 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
 # TOTAL: 1132
 # SOURCE A: my.wei
@@ -266,7 +266,7 @@ payload:
   - '+.facebook.br'              # D E F
   - '+.facebook.ca'              # D E F
   - '+.facebook.cc'              # D E F
-  - '+.facebook.com'             # D E F  覆盖 +.analytics.facebook.com D F, +.pixel.facebook.com D F 等 3 条
+  - '+.facebook.com'             # D E F  覆盖 +.analytics.facebook.com D F, +.pixel.facebook.com D F
   - '+.facebook.design'          # D E F
   - '+.facebook.hu'              # D E F
   - '+.facebook.in'              # D E F

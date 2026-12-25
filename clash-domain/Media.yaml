@@ -1,7 +1,7 @@
 # NAME: Media
 # GROUP: 🛖 国际流媒体
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-18 09:10:25 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
 # TOTAL: 11120
 # SOURCE A: blackmatrix7 · GlobalMedia/GlobalMedia.list
@@ -936,7 +936,7 @@ payload:
   - '+.ballbustingtube.com'     # E
   - '+.baltnews.com'            # B
   - '+.baltnews.lt'             # B
-  - '+.bamgrid.com'             # A D F G  覆盖 espn.api.edge.bamgrid.com F, hulu.playback.edge.bamgrid.com F
+  - '+.bamgrid.com'             # A D F G
   - '+.bamtech.net'             # F
   - '+.bamtoki.com'             # E
   - '+.banan.tv'                # E

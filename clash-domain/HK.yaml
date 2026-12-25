@@ -1,7 +1,7 @@
 # NAME: HK
 # GROUP: 🛫 香港专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-02 23:10:04 (UTC+8)
+# UPDATED: 2026-12-25 10:04:22 (UTC+8)
 # TYPE: domain
 # TOTAL: 1064
 # SOURCE A: my.wei
@@ -317,7 +317,7 @@ payload:
   - '+.duolingo.cn'                # B C
   - '+.duolingo.com'               # B C  覆盖 +.ads-api.duolingo.com B, +.metrics.duolingo.com B 等 3 条
   - '+.ea-anz-press.com'           # AB AC
-  - '+.ea.com'                     # AB AC  覆盖 ssl-lvlt.cdn.ea.com AB
+  - '+.ea.com'                     # AB AC
   - '+.eaaccess.com'               # AB AC
   - '+.eablackbox.com'             # AB AC
   - '+.eacashcard.com'             # AB AC
@@ -382,12 +382,12 @@ payload:
   - '+.githubassets.com'           # AL AM
   - '+.githubcopilot.com'          # AL AM
   - '+.githubhackathon.com'        # AL AM
-  - '+.githubnext.com'             # AL AM  覆盖 copilot-workspace.githubnext.com AL
+  - '+.githubnext.com'             # AL AM
   - '+.githubpreview.dev'          # AL AM
   - '+.githubstatus.com'           # AL AM
   - '+.githubsupport.com'          # AL
   - '+.githubuniverse.com'         # AL AM
-  - '+.githubusercontent.com'      # AL AM  覆盖 copilot-proxy.githubusercontent.com AL, copilot-telemetry-service.githubusercontent.com AL 等 3 条
+  - '+.githubusercontent.com'      # AL AM  覆盖 copilot-telemetry-service.githubusercontent.com AL, copilot-telemetry.githubusercontent.com AL
   - '+.gloryofheracles.com'        # V W
   - '+.gog-services.com'           # AF
   - '+.gog-statics.com'            # AF AG
@@ -717,7 +717,7 @@ payload:
   - '+.tiburon.com'                # AB AC
   - '+.titanfall.com'              # AB AC
   - '+.tmall.ru'                   # M
-  - '+.tnt-ea.com'                 # AB AC  覆盖 rtm.tnt-ea.com AB
+  - '+.tnt-ea.com'                 # AB AC
   - '+.toolforge.org'              # K L
   - '+.trafficmanager.cn'          # G
   - '+.trafficmanager.net'         # G
