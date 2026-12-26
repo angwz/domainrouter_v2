@@ -60,6 +60,7 @@
 | 41 | 开启 GitHub Pages 部署编辑器，并让 my.wei 改动后立即发布 | 🕓 | 尚未确认，随编辑器一起暂停 |
 | 42 | 可视化编辑器暂停实现，保存必要的状态以便日后继续 | ✅ | 进度记录 |
 | 43 | 不必考虑维护者的 subconverter 是否支持 MRS：MRS 与 YAML 一样提供全套物料（含规则集清单），并在文档中同等说明 | ✅ | `rulesets-mrs.toml`、release 分支 README、[subconverter](../guide/subconverter.md) |
-| 44 | 一套 my.wei 同时供 Clash 与 honk 使用，不分别维护；移除混入云厂商网段的上游列表，Azure 中国版改为直连 | 🔄 | my.wei 已发布，待路由器拉取后实测 |
+| 44 | 一套 my.wei 同时供 Clash 与 honk 使用，不分别维护；移除混入云厂商网段的上游列表，Azure 中国版改为直连 | ✅ | my.wei 已发布；honk 上以真实连接验证各业务组出口 |
 | 45 | 规则行为以 honk 为准，Clash 作为旧方案保持兼容；honk 试用稳定后全面迁移 | 🔄 | 方向已记入 progress；现有验证只覆盖 Mihomo，尚无 honk 的自动验证 |
 | 46 | 法国 OVH 主机的 IPv4 与 IPv6 网段由直连改走香港专线 | ✅ | my.wei 已从 `[Direct]` 移到 `[HK]` 并发布，honk 上真实连接验证通过 |
+| 47 | Clash 中按国家匹配 IP 的规则也要在 honk 上生效 | 🔄 | `geoip.dat` 收录 `geoip-xx` 国家标签（[决定 0004](../decisions/0004-country-tags-in-geoip.md)），待发布后在路由器上实测 |

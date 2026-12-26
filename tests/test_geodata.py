@@ -11,14 +11,16 @@ from pathlib import Path
 
 import pytest
 
-from domainrouter_v2.build import build
-from domainrouter_v2.config import ConfigError, load_config, parse_config
+from domainrouter_v2.build import build, country_sources, unique_sources
+from domainrouter_v2.config import Config, ConfigError, load_config, parse_config
+from domainrouter_v2.diagnostics import Code
 from domainrouter_v2.geodata import (
     GEOIP_PATH,
     GEOIP_SHA_PATH,
     GEOSITE_PATH,
     GEOSITE_SHA_PATH,
     DomainType,
+    compact_country,
     condition_to_v2ray_domain,
     domain_pattern_to_v2ray,
     encode_geoip,
@@ -27,10 +29,13 @@ from domainrouter_v2.geodata import (
     parse_geosite,
 )
 from domainrouter_v2.model.domain import DomainPattern
-from domainrouter_v2.model.ip import parse_network
+from domainrouter_v2.model.ip import Network, merge_networks, parse_network
 from domainrouter_v2.model.rule import Leaf
+from domainrouter_v2.parse.document import parse_profile
 from domainrouter_v2.publish import stage_release
 from domainrouter_v2.report import make_report
+from domainrouter_v2.sources.fetch import fetch_all
+from domainrouter_v2.sources.snapshot import StateStore
 from domainrouter_v2.verify.reference import native_domain_match
 
 EXAMPLE = Path(__file__).parents[1] / "examples" / "minimal"
@@ -126,11 +131,66 @@ def test_protobuf_roundtrip_and_determinism() -> None:
     assert [str(n) for n in parsed_ip["DIRECT"]] == ["0.0.0.0/0", "2001:db8::/32"]
 
 
+def _nets(*texts: str) -> list[Network]:
+    return [parse_network(text).network for text in texts]
+
+
+def test_compact_country_drops_unroutable_fragments_without_expanding() -> None:
+    routable = _nets("1.0.0.0/8", "2.0.1.0/24", "2001:db8:1::/48", "2600::/24")
+    fragments = _nets("3.0.0.0/25", "9.9.9.9/32", "2001:db8:2::/49", "2606:4700:4700::1111/128")
+    kept = compact_country([*fragments, *routable])
+    assert kept == merge_networks(routable)
+    assert compact_country([]) == []
+
+
+def test_compact_country_judges_fragments_after_merging() -> None:
+    # 两个 /25 合并后是可路由的 /24，不能因为上游写得零碎就丢掉
+    assert compact_country(_nets("5.5.5.0/25", "5.5.5.128/25")) == _nets("5.5.5.0/24")
+
+
+def _fetch_countries(config: Config) -> None:
+    """用伪造传输为 ``[Rules]`` 中的 GEOIP 代码写入快照。"""
+
+    def transport(url: str, headers: dict[str, str]) -> tuple[int, dict[str, str], bytes]:
+        assert url.endswith("/geo/geoip/cn.list")
+        return 200, {}, b"1.0.1.0/24\n1.0.2.0/23\n240e::/20\n"
+
+    profile = parse_profile(config.rules.read_text(encoding="utf-8"), "my.wei").profile
+    refs = list(country_sources(profile).values())
+    outcomes = fetch_all(refs, StateStore.open(config.state), config.fetch, transport)
+    assert outcomes and all(o.ok for o in outcomes), [o.message for o in outcomes]
+
+
+def test_country_sources_only_apply_to_geodata() -> None:
+    text = """\
+[A]
+a.com
+
+[Rules]
+A: DIRECT
+GEOIP,JP: Proxy,no-resolve
+GEOIP,jp: Proxy
+GEOIP,LAN: DIRECT
+MATCH: Proxy
+"""
+    profile = parse_profile(text, "my.wei").profile
+    assert list(country_sources(profile)) == ["JP"]
+    assert unique_sources(profile) == []
+    assert [ref.url.rsplit("/", 1)[1] for _, ref in unique_sources(profile, countries=True)] == [
+        "jp.list"
+    ]
+
+
 def test_build_and_publish_geodata_lifecycle(tmp_path: Path) -> None:
     root = tmp_path / "project"
     shutil.copytree(EXAMPLE, root, ignore=shutil.ignore_patterns("dist", ".cache"))
     base_cfg = load_config(root / "config" / "domainrouter_v2.toml")
     geo_cfg = replace(base_cfg, geodata=True)
+
+    # 国家清单和其他来源一样：没有快照就拒绝构建，不会悄悄发布缺少标签的文件
+    missing = build(geo_cfg, write=False)
+    assert Code.SNAPSHOT_MISSING in {d.code for d in missing.diagnostics} and not missing.files
+    _fetch_countries(geo_cfg)
 
     first = build(geo_cfg, write=False)
     second = build(geo_cfg, write=False)
@@ -154,6 +214,8 @@ def test_build_and_publish_geodata_lifecycle(tmp_path: Path) -> None:
     assert "192.0.2.0/24" in {str(n) for n in ips["STREAMING"]}
     assert "10.0.0.0/8" in {str(n) for n in ips["PRIVATE"]}
     assert "fc00::/7" in {str(n) for n in ips["PRIVATE"]}
+    assert [str(n) for n in ips["GEOIP-CN"]] == ["1.0.1.0/24", "1.0.2.0/23", "240e::/20"]
+    assert "`geoip-cn`" in first.files["README.md"].decode("utf-8")
 
     # 发布、无变化跳过、关闭 geodata 后清理旧文件
     release = tmp_path / "release"

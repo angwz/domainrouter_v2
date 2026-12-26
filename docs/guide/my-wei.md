@@ -96,7 +96,7 @@ MATCH: 🐳 漏网の鱼
 ```
 
 - **合集引用**：`合集名: 策略组`，不接受附加参数。同一合集可以引用多次。
-- **内联规则**：`类型,值: 策略组[,no-resolve|src]`，参数按你写的原样保留。值中含逗号的规则（`DOMAIN-REGEX`、`AND`/`OR`/`NOT`）不能内联：subconverter 会重排含逗号的内联规则导致损坏，请放进合集。
+- **内联规则**：`类型,值: 策略组[,no-resolve|src]`，参数按你写的原样保留。值中含逗号的规则（`DOMAIN-REGEX`、`AND`/`OR`/`NOT`）不能内联：subconverter 会重排含逗号的内联规则导致损坏，请放进合集。`GEOIP,XX` 在发布 geodata 时另生成 `geoip-xx` 标签，供 honk 使用。
 - **MATCH**（或 `FINAL`）必须有且只有一条，并且位于最后。
 - 目标必须是 `groups.toml` 中的组，或内置的 `DIRECT`、`REJECT` 等。
 - 相邻且目标相同的合集引用会合并成一组文件，命中结果不变（见[决定 0001](../decisions/0001-deviations-from-spec-1.5.md)）。

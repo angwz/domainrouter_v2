@@ -24,9 +24,11 @@ from domainrouter_v2.catalog import release_readme
 from domainrouter_v2.config import Config
 from domainrouter_v2.diagnostics import Code, Diagnostic, error, has_errors, warning
 from domainrouter_v2.emit import render_outputs, sha256
+from domainrouter_v2.geodata import country_url
 from domainrouter_v2.groups import is_known_target, validate_groups
+from domainrouter_v2.model.ip import Network
 from domainrouter_v2.model.profile import LocalMember, Profile, RouteKind, SourceRef
-from domainrouter_v2.model.rule import Member, render_member
+from domainrouter_v2.model.rule import Leaf, Member, render_member
 from domainrouter_v2.mrs import MrsError, compile_mrs, mihomo_executable
 from domainrouter_v2.parse.document import parse_profile
 from domainrouter_v2.planner import PARTITIONS, Plan, build_plan
@@ -94,18 +96,32 @@ def load_inputs(config: Config, result: BuildResult) -> tuple[bytes, bytes] | No
     return rules_bytes, groups_bytes
 
 
-def unique_sources(profile: Profile) -> list[tuple[str, SourceRef]]:
+def country_sources(profile: Profile) -> dict[str, SourceRef]:
+    """``[Rules]`` 中 ``GEOIP,<代码>`` 所需的国家网段清单；私网由内置的 PRIVATE 覆盖。"""
+    refs: dict[str, SourceRef] = {}
+    for route in profile.routes:
+        if isinstance(route.condition, Leaf) and route.condition.type == "GEOIP":
+            code = route.condition.payload.upper()
+            if code not in {"LAN", "PRIVATE"}:
+                refs.setdefault(code, SourceRef(country_url(code), "auto", route.span))
+    return refs
+
+
+def unique_sources(profile: Profile, *, countries: bool = False) -> list[tuple[str, SourceRef]]:
+    """去重后的全部来源；发布 geodata 时另含国家网段清单。"""
+    refs = [ref for collection in profile.collections.values() for ref in collection.sources]
+    if countries:
+        refs.extend(country_sources(profile).values())
     seen: dict[str, SourceRef] = {}
-    for collection in profile.collections.values():
-        for ref in collection.sources:
-            seen.setdefault(source_id(ref.url, ref.format, ref.exclude_types), ref)
+    for ref in refs:
+        seen.setdefault(source_id(ref.url, ref.format, ref.exclude_types), ref)
     return list(seen.items())
 
 
 def load_sources(config: Config, result: BuildResult, *, required: bool) -> None:
     assert result.profile is not None
     store = StateStore.open(config.state)
-    for sid, ref in unique_sources(result.profile):
+    for sid, ref in unique_sources(result.profile, countries=config.geodata):
         status = store.statuses.get(sid)
         snapshot = store.load(sid)
         state = SourceState(
@@ -198,6 +214,18 @@ def collect_members(result: BuildResult) -> Classifier:
     return classify
 
 
+def country_networks(result: BuildResult) -> dict[str, list[Network]]:
+    """从快照取出每个 ``GEOIP`` 代码的网段；缺少快照时 ``load_sources`` 已经报错。"""
+    assert result.profile is not None
+    snapshots = {s.sid: s.snapshot for s in result.sources}
+    networks: dict[str, list[Network]] = {}
+    for code, ref in country_sources(result.profile).items():
+        snapshot = snapshots.get(source_id(ref.url, ref.format, ref.exclude_types))
+        if snapshot is not None:
+            networks[code] = [m for m in snapshot.members() if isinstance(m, Network)]
+    return networks
+
+
 def trace_plan(result: BuildResult) -> None:
     """为每个规则块计算合并溯源；找不到代表的输入说明合并算法有误，给出警告。"""
     assert result.plan is not None and result.profile is not None
@@ -271,6 +299,7 @@ def build(config: Config, *, write: bool = True) -> BuildResult:
     }
     result.broad = broad_listing(result, classify)
     trace_plan(result)
+    countries = country_networks(result) if config.geodata else {}
     compiler = None
     if config.mrs:
         try:
@@ -294,6 +323,7 @@ def build(config: Config, *, write: bool = True) -> BuildResult:
                     config.resource_url,
                     mrs=config.mrs,
                     geodata=config.geodata,
+                    countries=sorted(countries),
                 ),
             },
             inputs={
@@ -311,6 +341,7 @@ def build(config: Config, *, write: bool = True) -> BuildResult:
             traces=result.traces,
             compile_binary=compiler,
             geodata=config.geodata,
+            countries=countries,
         )
     except MrsError as exc:
         result.diagnostics.append(error(Code.MRS_COMPILE, str(exc)))

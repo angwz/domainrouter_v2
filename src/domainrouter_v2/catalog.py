@@ -9,10 +9,10 @@
 
 from __future__ import annotations
 
-from collections.abc import Callable
+from collections.abc import Callable, Sequence
 from urllib.parse import urlsplit
 
-from domainrouter_v2.geodata import GEOIP_PATH, GEOSITE_PATH
+from domainrouter_v2.geodata import GEOIP_PATH, GEOSITE_PATH, country_tag
 from domainrouter_v2.planner import CLASSICAL, DOMAIN, IPCIDR, Artifact, Partition, Plan
 
 # 与 .github/workflows/daily-rules.yml 的 cron 保持一致（UTC 22:00）。
@@ -30,6 +30,7 @@ def release_readme(
     *,
     mrs: bool,
     geodata: bool = False,
+    countries: Sequence[str] = (),
 ) -> bytes:
     artifacts = [a for a in plan.artifacts.values() if a.partitions()]
     lines = [
@@ -58,7 +59,7 @@ def release_readme(
         *_collector_usage(resource_url, artifacts, mrs=mrs),
         "",
         *_subconverter_usage(resource_url, mrs=mrs),
-        *(["", *_geodata_usage(resource_url)] if geodata else []),
+        *(["", *_geodata_usage(resource_url, countries)] if geodata else []),
     ]
     return ("\n".join(lines) + "\n").encode("utf-8")
 
@@ -256,7 +257,8 @@ def _subconverter_usage(resource_url: Callable[[str], str], *, mrs: bool) -> lis
     return lines
 
 
-def _geodata_usage(resource_url: Callable[[str], str]) -> list[str]:
+def _geodata_usage(resource_url: Callable[[str], str], countries: Sequence[str]) -> list[str]:
+    tags = "、".join(f"`{country_tag(code).lower()}`" for code in countries)
     geosite_url = resource_url(GEOSITE_PATH)
     geoip_url = resource_url(GEOIP_PATH)
     return [
@@ -267,6 +269,15 @@ def _geodata_usage(resource_url: Callable[[str], str]) -> list[str]:
         "",
         f"- `geosite.dat`：`{geosite_url}`",
         f"- `geoip.dat`：`{geoip_url}`",
+        *(
+            [
+                "",
+                f"`geoip.dat` 另含国家标签：{tags}，对应分流规则中的 `GEOIP,XX`。标签只收录"
+                "IPv4 /24、IPv6 /48 及更大的网段（公网可路由的最小单位），更零碎的交给后续规则。",
+            ]
+            if countries
+            else []
+        ),
         "",
         "```dae",
         "assets {",

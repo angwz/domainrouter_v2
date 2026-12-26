@@ -30,7 +30,7 @@
 
 ## 规则数据
 
-本项目不内置第三方规则列表。`my.wei` 引用的上游（例如 blackmatrix7/ios_rule_script、MetaCubeX/meta-rules-dat、ruleset.skk.moe）在运行时下载，各自适用其作者的许可与使用条款。`release` 分支发布的规则文件由这些数据转换、合并而来，再分发时请遵守相应上游的条款。
+本项目不内置第三方规则列表。`my.wei` 引用的上游（例如 blackmatrix7/ios_rule_script、MetaCubeX/meta-rules-dat、ruleset.skk.moe）在运行时下载，各自适用其作者的许可与使用条款。`geoip.dat` 的国家标签取自 MetaCubeX/meta-rules-dat 的 `geo/geoip` 清单，同样适用。`release` 分支发布的规则文件由这些数据转换、合并而来，再分发时请遵守相应上游的条款。
 
 `state` 分支保存的是规范化后的成员，不是上游原文，但仍源自上游数据，同样适用上述说明。
 

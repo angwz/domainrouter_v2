@@ -20,6 +20,7 @@
 | 来源标注与合并溯源 | `provenance.py`、`annotate.py` | ✓ | 单元与属性测试；真实数据 0 条输入无法溯源 |
 | MRS 发布 | `mrs.py` | ✓ | 内核层对照 YAML 与 MRS：0 不一致，38 个文件条目数一致；两次编译逐字节相同 |
 | release 分支取用指引 | `catalog.py` | ✓ | 端到端测试；发布的 YAML 可被本项目作为上游读回；subconverter 实际取用正常 |
+| V2Ray geodata（含国家标签） | `geodata.py` | ✓ | 往返与生命周期测试；honk beta.8 实际加载，与 Clash 规则逐条比对 |
 | my.wei 无损编辑 | `edit.py` | ✓ | 案例与属性测试；真实 my.wei 上增删改、重排只触及目标行，空操作逐字节往返 |
 | 来源获取、快照、Happy Eyeballs | `sources/` | ✓ | 伪造传输测试；真实网络 |
 | 构建、输出、更新说明、发布暂存 | `build.py`、`emit.py`、`report.py`、`publish.py` | ✓ | 端到端测试；两次构建逐字节一致 |
@@ -29,6 +30,12 @@
 | 文档、开源资料、安装包 | `README.md`、`docs/` 等 | ✓ | 链接检查；wheel 在仓库外安装运行 |
 
 ## 最近一次验证
+
+2026-12-27
+
+- `geoip.dat` 新增国家标签 `geoip-{cloudflare,jp,ca,us,hk,cn}`，约 18 万条，文件由 0.3 MB 增至 2.9 MB；原有 17 个标签逐条未变。
+- `fetch` 215 个来源 0 失败；`build` 0 错误 0 警告；离线测试 486 通过；`ruff`、`mypy --strict` 通过；内核层 50,004 个请求 0 不一致。
+- honk beta.8（模拟数据面）：18 个国家样本全部命中预期策略组，进程内存由 87 MB 增至 95 MB。
 
 2026-12-26（已推送并发布：`main` `ba4106e` → `release` `ab519ed`）
 

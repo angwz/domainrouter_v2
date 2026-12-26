@@ -16,6 +16,7 @@ directory = "dist"
 base_url = "https://raw.githubusercontent.com/<owner>/domainrouter_v2/release"
 interval_seconds = 21600           # 写入 rulesets.toml 的更新间隔
 mrs = false                        # 同时发布 domain/ipcidr 的 MRS
+geodata = false                    # 同时发布 V2Ray geosite.dat / geoip.dat
 
 [policy]
 allow_empty_collections = []       # 允许为空的合集名
@@ -44,6 +45,7 @@ stale_warning_days = 7             # 连续失败超过该天数时在更新说�
 | `output.base_url` | 必填 | 规则文件的发布地址前缀，写进 `rulesets.toml`。不能含账号、查询参数或片段 |
 | `output.interval_seconds` | `21600` | provider 的更新间隔（秒） |
 | `output.mrs` | `false` | 为每个 domain、ipcidr 文件再发布同名 `.mrs`，并生成引用它们的 `rulesets-mrs.toml`（[决定 0003](../decisions/0003-publish-mrs.md)）。开启后构建需要先运行 `tools prepare` |
+| `output.geodata` | `false` | 同时发布 `v2ray/geosite.dat`、`v2ray/geoip.dat` 及其 `.sha256sum`，供 honk、dae、Xray 使用。合集名即标签；`[Rules]` 中的 `GEOIP,XX` 另发布为 `geoip-xx` 标签（[决定 0004](../decisions/0004-country-tags-in-geoip.md)） |
 | `policy.allow_empty_collections` | `[]` | 被引用但可以为空的合集 |
 | `fetch.*` | 见上 | 下载并发、重试、超时、大小上限与健康检查阈值 |
 

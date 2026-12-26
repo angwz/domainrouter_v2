@@ -165,7 +165,7 @@ def _fetch(config: Config, args: argparse.Namespace) -> int:
     if load_inputs(config, result) is None or result.profile is None:
         _print_diagnostics(result.diagnostics, args.verbose)
         return EXIT_INPUT
-    refs = [ref for _, ref in unique_sources(result.profile)]
+    refs = [ref for _, ref in unique_sources(result.profile, countries=config.geodata)]
     store = StateStore.open(config.state)
     outcomes = fetch_all(refs, store, config.fetch)
     failed = 0

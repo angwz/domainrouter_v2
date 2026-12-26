@@ -15,7 +15,7 @@ import hashlib
 import json
 import unicodedata
 from collections import Counter
-from collections.abc import Callable, Iterable
+from collections.abc import Callable, Iterable, Mapping
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -221,6 +221,7 @@ def render_outputs(
     traces: dict[tuple[str, ...], ArtifactTrace],
     compile_binary: Callable[[dict[str, bytes]], dict[str, bytes]] | None = None,
     geodata: bool = False,
+    countries: Mapping[str, list[Network]] | None = None,
 ) -> dict[str, bytes]:
     """返回 {发布相对路径: 字节}。manifest 描述其余全部文件。
 
@@ -260,7 +261,7 @@ def render_outputs(
             artifacts.append({**source, "path": path, "format": "mrs", "sha256": sha256(data)})
     geodata_files: dict[str, bytes] = {}
     if geodata:
-        geodata_files = build_geodata(plan)
+        geodata_files = build_geodata(plan, countries)
         files.update(geodata_files)
     files[RULESETS] = rulesets_toml(plan)
     if compile_binary is not None:

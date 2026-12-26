@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+from collections.abc import Iterable, Mapping
 from enum import IntEnum
 
 from domainrouter_v2.model.domain import DomainPattern
@@ -30,6 +31,13 @@ GEOSITE_SHA_PATH = f"{GEODATA_DIR}/geosite.dat.sha256sum"
 GEOIP_PATH = f"{GEODATA_DIR}/geoip.dat"
 GEOIP_SHA_PATH = f"{GEODATA_DIR}/geoip.dat.sha256sum"
 GEODATA_FILES = (GEOSITE_PATH, GEOSITE_SHA_PATH, GEOIP_PATH, GEOIP_SHA_PATH)
+
+# 国家标签：``[Rules]`` 中的 ``GEOIP,JP`` 发布为 ``GEOIP-JP``，前缀用来避免与同名合集（如 HK）冲突。
+# 清单与 Mihomo 默认的 GeoIP 数据库出自同一上游，两端的国家判定一致。
+_COUNTRY_SOURCE = (
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/"
+)
+_COUNTRY_MAX_PREFIX = {4: 24, 6: 48}
 
 # 内置 RFC/IANA 私网与本地域名集合：仅当用户未自定义同名 [Private] 合集时自动注入，
 # 供 honk / dae 的 ``dip(geoip: private)`` 与 ``domain(geosite: private)`` 规则开箱即用。
@@ -219,8 +227,37 @@ def _sha256sum_line(filename: str, data: bytes) -> bytes:
     return f"{digest}  {filename}\n".encode()
 
 
-def build_geodata(plan: Plan) -> dict[str, bytes]:
-    """把已优化的 ``Plan`` 编成 ``v2ray/geosite.dat``、``v2ray/geoip.dat`` 及其校验文件。"""
+def country_url(code: str) -> str:
+    """国家（或 ``CLOUDFLARE`` 等组织）代码对应的上游网段清单。"""
+    return f"{_COUNTRY_SOURCE}{code.lower()}.list"
+
+
+def country_tag(code: str) -> str:
+    return f"GEOIP-{code.upper()}"
+
+
+def compact_country(networks: Iterable[Network]) -> list[Network]:
+    """去掉比公网最小可路由单位（IPv4 /24、IPv6 /48）更零碎的网段。
+
+    全量美国清单约 25 万条，近半是地理数据库对同一路由段的细分，会让路由器的内核表与下载体积
+    成倍增大。舍弃只缩小、不扩大匹配范围：这些地址由后续规则处理，不会被归入别的国家。
+    用固定上限而不用「覆盖率达标即止」：后者的门槛会随每日数据跳变，且 IPv6 的地址数被少数
+    超大块主导，不反映实际使用的网段。
+    """
+    return [
+        net
+        for net in merge_networks(list(networks))
+        if net.prefix <= _COUNTRY_MAX_PREFIX[net.version]
+    ]
+
+
+def build_geodata(
+    plan: Plan, countries: Mapping[str, Iterable[Network]] | None = None
+) -> dict[str, bytes]:
+    """把已优化的 ``Plan`` 编成 ``v2ray/geosite.dat``、``v2ray/geoip.dat`` 及其校验文件。
+
+    countries：``[Rules]`` 中 ``GEOIP`` 代码 → 该国家的全部网段。
+    """
     geosite_entries: dict[str, list[tuple[DomainType, str]]] = {}
     geoip_entries: dict[str, list[Network]] = {}
 
@@ -235,6 +272,8 @@ def build_geodata(plan: Plan) -> dict[str, bytes]:
             geosite_entries.setdefault(tag, []).extend(domains)
         if artifact.networks:
             geoip_entries.setdefault(tag, []).extend(artifact.networks)
+    for code, networks in (countries or {}).items():
+        geoip_entries.setdefault(country_tag(code), []).extend(compact_country(networks))
 
     if "PRIVATE" not in geosite_entries:
         geosite_entries["PRIVATE"] = [
