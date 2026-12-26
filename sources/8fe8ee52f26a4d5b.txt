@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 247, "fetched_at": "2026-12-06T02:55:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "b98fb88f66603ee98212b93eed5078d442f3a59a84eaf9f7a33ac1649dfabc8e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 248, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "acb82bc2cabe6ec11fe10b0a2af226e2ee5c52a4be374bdfb893e4a6d1a9aa1c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.yaml", "version": 1}
 d +.1inch.io
 d +.aave.com
 d +.asproex.com
@@ -20,6 +20,7 @@ d +.binance.us
 d +.binance.vision
 d +.binanceapi.com
 d +.binancecnt.com
+d +.binancefuture.com
 d +.binanceru.net
 d +.binancezh.be
 d +.binancezh.biz

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26942, "fetched_at": "2026-12-25T02:03:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "86fa36f1cff7665a8289f74526fc9c8a0f6ba25e9e2073be24e49362eb3256cf", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26948, "fetched_at": "2026-12-26T10:25:07+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0c2c8d809813cc59e9e1700a5ae27c88db307883fb7b191199d9114e00ae283b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -3675,6 +3675,7 @@ d +.binance.us
 d +.binance.vision
 d +.binanceapi.com
 d +.binancecnt.com
+d +.binancefuture.com
 d +.binanceru.net
 d +.binancezh.be
 d +.binancezh.biz
@@ -6642,6 +6643,7 @@ d +.delltechcenter.com
 d +.delltechnologies.com
 d +.delltechnologiescapital.com
 d +.delltechnologiesworld.com
+d +.delta-dubbing.online
 d +.deltacredit.ru
 d +.deluxe.com.hk
 d +.delvenetworks.com
@@ -19648,6 +19650,7 @@ d +.redditmedia.com
 d +.redditspace.com
 d +.redditstatic.com
 d +.redditstatus.com
+d +.reddituploads.com
 d +.redfaptube.com
 d +.redgifs.com
 d +.redhat.com
@@ -23696,6 +23699,7 @@ d +.ventureswell.com
 d +.veporn.com
 d +.vepornhd.club
 d +.veporno.net
+d +.vercel-analytics.com
 d +.vercel-dns.com
 d +.vercel-insights.com
 d +.vercel-status.com
@@ -23705,6 +23709,7 @@ d +.vercel.blog
 d +.vercel.com
 d +.vercel.dev
 d +.vercel.events
+d +.vercel.link
 d +.vercel.live
 d +.vercel.pub
 d +.vercel.sh
@@ -24741,6 +24746,7 @@ d +.welcomix.com
 d +.weldberies.ru
 d +.weldberres.ru
 d +.weldberric.ru
+d +.welib.gl
 d +.wellberes.ru
 d +.wellberies.ru
 d +.wellfuckedwife.com

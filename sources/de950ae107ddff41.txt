@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 968, "fetched_at": "2026-12-25T02:03:31+00:00", "format": "auto", "invalid": 0, "raw_sha256": "34b7f8ba66cb9cb67a474042b694d26451c741d9c7eb26c6c7fd6b3c6a718f58", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 969, "fetched_at": "2026-12-26T10:25:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "85e08b84d8ef82162517b459a383dc2c6bb51fff39a66fbe3cd6d9f5872041d5", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
 d +.0emm.com
 d +.1e100.net
 d +.1ucrs.com
@@ -22,6 +22,7 @@ d +.advertiserscommunity.com
 d +.adwords-community.com
 d +.adwords.com
 d +.adwordsexpress.com
+d +.ai.dev
 d +.ai.studio
 d +.analytics-alv.google.com
 d +.android

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 45, "fetched_at": "2026-11-08T23:58:12+00:00", "format": "auto", "invalid": 0, "raw_sha256": "633f22b6b9a0544ed64865ed0707c18127b175a175590fd93acb5a0bbd3581c3", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/binance.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 46, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "12c621e1d0ca88b03e99f062d913600d1ffd9f2fa0bd2c2190cb614929c82093", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/binance.yaml", "version": 1}
 d +.binance.cc
 d +.binance.charity
 d +.binance.cloud
@@ -12,6 +12,7 @@ d +.binance.us
 d +.binance.vision
 d +.binanceapi.com
 d +.binancecnt.com
+d +.binancefuture.com
 d +.binanceru.net
 d +.binancezh.be
 d +.binancezh.biz

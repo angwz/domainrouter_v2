@@ -1,11 +1,10 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 250, "fetched_at": "2026-12-22T02:58:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ff6d4184cff547dba51f8ceed490d01678b29efc05bd3813060b407f0a153efd", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 253, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "116030fe94122f3ffd95cf64b0c0f83e28890cd235c978832067d58b03b40b05", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
+d +.ai.dev
+d +.ai.google.dev
 d +.ai.meta.com
 d +.ai.studio
-d +.aicode.googleapis.com
-d +.aida.googleapis.com
 d +.aidemos.meta.com
-d +.aisandbox-pa.googleapis.com
 d +.aistudio.google.com
 d +.ant.dev
 d +.anthropic.com
@@ -89,13 +88,11 @@ d +.flow.google
 d +.flow.google.com
 d +.g.ai
 d +.gateway.ai.cloudflare.com
-d +.geller-pa.googleapis.com
 d +.gemini.google
 d +.gemini.google.com
 d +.gemini.gstatic.com
 d +.gemma.ai
 d +.generativeai.google
-d +.generativelanguage.googleapis.com
 d +.githubcopilot.com
 d +.grazie.ai
 d +.grazie.aws.intellij.net
@@ -118,7 +115,6 @@ d +.kiro.dev
 d +.kling.ai
 d +.labs.google
 d +.labs.google.com
-d +.labstailwind.pa.googleapis.com
 d +.langchain.com
 d +.liveperson.net
 d +.llama.com
@@ -172,12 +168,10 @@ d +.plannotator.ai
 d +.poe.com
 d +.poecdn.net
 d +.pplx.ai
-d +.proactivebackend-pa.googleapis.com
 d +.qoder.com
 d +.qwen.ai
 d +.qwen.com
 d +.qwenlm.ai
-d +.robinfrontend-pa.googleapis.com
 d +.searchgpt.com
 d +.sider.ai
 d +.sora.com
@@ -204,13 +198,17 @@ d +.x.ai
 d +.youmind.ai
 d +.youmind.com
 d +.youmind.site
-d ai.google.dev
 d aicode.clients.google.com
 d aicode.clients6.google.com
+d aicode.googleapis.com
+d aida.googleapis.com
+d aisandbox-pa.googleapis.com
 d alkalicore-pa.clients.google.com
 d alkalicore-pa.clients6.google.com
 d alkalimakersuite-pa.clients.google.com
 d alkalimakersuite-pa.clients6.google.com
+d alkalimakersuiteapplets.pa.clients.google.com
+d alkalimakersuiteapplets.pa.clients6.google.com
 d antigravity-pa.googleapis.com
 d antigravity.googleapis.com
 d antigravity.static.usercontent.goog
@@ -226,9 +224,12 @@ d copilot-telemetry.githubusercontent.com
 d copilot-workspace.githubnext.com
 d copilotprodattachments.blob.core.windows.net
 d daily-cloudcode-pa.googleapis.com
+d geller-pa.googleapis.com
 d geminiweb-pa.clients.google.com
 d geminiweb-pa.clients6.google.com
+d generativelanguage.googleapis.com
 d http-intake.logs.us5.datadoghq.com
+d labstailwind.pa.googleapis.com
 d notebooklm-pa.googleapis.com
 d notebooklm.googleapis.com
 d o1158394.ingest.us.sentry.io
@@ -244,8 +245,10 @@ d openaicom.imgix.net
 d openaicomproductionae4b.blob.core.windows.net
 d ppl-ai-file-upload.s3.amazonaws.com
 d pplx-res.cloudinary.com
+d proactivebackend-pa.googleapis.com
 d production-copilot-host-westus.webpubsub.azure.com
 d production-openaicom-storage.azureedge.net
+d robinfrontend-pa.googleapis.com
 d servd-anthropic-website.b-cdn.net
 d webchannel-alkalimakersuite-pa.clients.google.com
 d webchannel-alkalimakersuite-pa.clients6.google.com

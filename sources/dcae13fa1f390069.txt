@@ -1,8 +1,7 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 58, "fetched_at": "2026-12-16T09:41:13+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e6704007ca4e867797f5059789633461867a4dacbee02044976a5695d9108eed", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 61, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "742a1428a532e7ba45876ea7d1e6b21dbd1752853a19caba59ccce300eafc863", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml", "version": 1}
+d +.ai.dev
+d +.ai.google.dev
 d +.ai.studio
-d +.aicode.googleapis.com
-d +.aida.googleapis.com
-d +.aisandbox-pa.googleapis.com
 d +.aistudio.google.com
 d +.antigravity-unleash.goog
 d +.antigravity.google
@@ -13,18 +12,15 @@ d +.deepmind.google
 d +.flow.google
 d +.flow.google.com
 d +.g.ai
-d +.geller-pa.googleapis.com
 d +.gemini.google
 d +.gemini.google.com
 d +.gemini.gstatic.com
 d +.gemma.ai
 d +.generativeai.google
-d +.generativelanguage.googleapis.com
 d +.jules.google
 d +.jules.google.com
 d +.labs.google
 d +.labs.google.com
-d +.labstailwind.pa.googleapis.com
 d +.makersuite.google.com
 d +.notebook.google
 d +.notebook.google.com
@@ -32,16 +28,18 @@ d +.notebooklm.google
 d +.notebooklm.google.com
 d +.opal.google
 d +.opal.google.com
-d +.proactivebackend-pa.googleapis.com
-d +.robinfrontend-pa.googleapis.com
 d +.stitch.withgoogle.com
-d ai.google.dev
 d aicode.clients.google.com
 d aicode.clients6.google.com
+d aicode.googleapis.com
+d aida.googleapis.com
+d aisandbox-pa.googleapis.com
 d alkalicore-pa.clients.google.com
 d alkalicore-pa.clients6.google.com
 d alkalimakersuite-pa.clients.google.com
 d alkalimakersuite-pa.clients6.google.com
+d alkalimakersuiteapplets.pa.clients.google.com
+d alkalimakersuiteapplets.pa.clients6.google.com
 d antigravity-pa.googleapis.com
 d antigravity.googleapis.com
 d antigravity.static.usercontent.goog
@@ -51,9 +49,14 @@ d appsgenaiserver-pa.googleapis.com
 d cloudaicompanion.googleapis.com
 d cloudcode-pa.googleapis.com
 d daily-cloudcode-pa.googleapis.com
+d geller-pa.googleapis.com
 d geminiweb-pa.clients.google.com
 d geminiweb-pa.clients6.google.com
+d generativelanguage.googleapis.com
+d labstailwind.pa.googleapis.com
 d notebooklm-pa.googleapis.com
 d notebooklm.googleapis.com
+d proactivebackend-pa.googleapis.com
+d robinfrontend-pa.googleapis.com
 d webchannel-alkalimakersuite-pa.clients.google.com
 d webchannel-alkalimakersuite-pa.clients6.google.com

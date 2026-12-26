@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 733, "fetched_at": "2026-12-25T02:03:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0eaad591239b2be113084b468e039325defd8a1916b24a00cdabe752a5a01c5b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 735, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "dfd160601d288927c68d52bdd6b4fb826634a6824d397641da1d9b4faeae9d4f", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
 d +.01.org
 d +.accountkit.com
 d +.acpica.com
@@ -562,6 +562,7 @@ d +.v8project.org
 d +.vagrantcloud.com
 d +.vagrantup.com
 d +.vaultproject.io
+d +.vercel-analytics.com
 d +.vercel-dns.com
 d +.vercel-insights.com
 d +.vercel-status.com
@@ -571,6 +572,7 @@ d +.vercel.blog
 d +.vercel.com
 d +.vercel.dev
 d +.vercel.events
+d +.vercel.link
 d +.vercel.live
 d +.vercel.pub
 d +.vercel.sh
