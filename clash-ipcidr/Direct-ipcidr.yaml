@@ -1,10 +1,10 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-27 01:49:58 (UTC+8)
+# UPDATED: 2026-12-27 02:23:27 (UTC+8)
 # TYPE: ipcidr
-# TOTAL: 538
-# IP-CIDR: 515
+# TOTAL: 537
+# IP-CIDR: 514
 # IP-CIDR6: 23
 # SOURCE A: my.wei
 # SOURCE B: ruleset.skk.moe · ip/download.txt
@@ -393,7 +393,6 @@ payload:
   - '185.206.24.0/22'     # B
   - '185.228.135.48/32'   # D
   - '186.155.200.118/32'  # D
-  - '189.24.108.0/24'     # A
   - '192.0.0.0/24'        # C
   - '192.0.2.0/24'        # C
   - '192.88.99.0/24'      # C
