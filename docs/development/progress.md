@@ -30,6 +30,13 @@
 
 ## 最近一次验证
 
+2026-12-26（本地 devbox，已提交、尚未推送与发布）
+
+- my.wei：移除 blackmatrix7 的 `Cloudflare.list`、`CloudGlobal.list`、`Netflix.list`，Direct 加入 `azure@cn`。原因：honk 使用的 `geoip.dat` 无法携带 `no-resolve`，这些列表中的云厂商网段会先于后面的域名规则命中。
+- `fetch` 209 个来源 0 失败；`build` 0 错误 0 警告；`pytest -m "not kernel"` 483 通过；`ruff`、`mypy --strict` 通过。
+- `verify`：语义层 21 个合集 0 不一致；内核层（Mihomo v1.19.33）50,004 个请求 0 不一致，57 个 provider 条目数一致。首次因可用内存不足（系统可见 781 MB）在链接 `kernel-adapter` 时失败，内存增至约 1.8 GB 后通过。
+- 按 honk 的匹配方式模拟（域名在法国解析，策略组取默认首选）：新加坡出口不符 116/178 → 3/178，美国 73/194 → 9/194。尚未用真实连接验证。
+
 2026-11-18
 
 - subconverter 实际部署：改用 `release` 分支的 `rulesets.toml` 与 `groups.toml` 后，订阅正常工作（维护者确认）。
@@ -46,9 +53,12 @@
 - subconverter 行为依据 fork 源码（`a33d49e`）模拟；实际部署已可用，但部署版本与该提交是否一致未核对。
 - 宽泛关键词表需随使用补充；DOMAIN-REGEX 是否匹配一切用 Python `re` 近似判断。
 - 演练脚本曾有一次在场景 4 中途退出且无输出，之后未能复现；脚本已改为失败时打印日志末尾。
-- `rulesets.toml` 66 条，超过 subconverter 外部配置的 64 条上限；不影响现有接入方式，保留提示。
+- `rulesets.toml` 本地构建为 64 条，正好达到 subconverter 外部配置的 64 条上限，再增加合集或分区会超出。
+- 上游 `blackmatrix7/ios_rule_script` 已于 2026-10-27 后归档停更，my.wei 仍引用其中 96 个列表，需逐步替换。
 
 ## 下一步
 
+0. 发布本次 my.wei 改动，并先在 honk、再在 Clash 上实测 OKX、GitLab、Netflix 的出口。
+   - 方向：以 honk 的匹配行为为准，Clash 保持兼容。现有内核层验证只覆盖 Mihomo，后续需评估增加 honk 语义的验证（IP 规则没有 `no-resolve`）。
 1. 可视化编辑器第 2 阶段：网页最小版本与 GitHub Pages 部署；my.wei 改动后立即触发发布。
 2. 之后：设计私有输入；AI 建议。
