@@ -5,7 +5,8 @@
   + repeated ``Domain``（字段 2）；
   ``Domain``：``type``（0=Plain/keyword、1=Regex、2=RootDomain/suffix、3=Full，字段 1）
   + ``value``（字段 2）。
-- ``GeoIPList`` → repeated ``GeoIP``（字段 1）→ ``country_code``（大写，字段 1）+ repeated ``CIDR``（字段 2）；
+- ``GeoIPList`` → repeated ``GeoIP``（字段 1）→ ``country_code``（大写，字段 1）
+  + repeated ``CIDR``（字段 2）；
   ``CIDR``：``ip``（4 或 16 字节大端序，字段 1）+ ``prefix``（varint，字段 2）。
 
 不引入任何第三方 protobuf 依赖；同一 Plan 两次编码逐字节相同，并同步写出供 honk 校验的
@@ -215,7 +216,7 @@ def encode_geoip(entries: dict[str, list[Network]]) -> bytes:
 
 def _sha256sum_line(filename: str, data: bytes) -> bytes:
     digest = hashlib.sha256(data).hexdigest()
-    return f"{digest}  {filename}\n".encode("utf-8")
+    return f"{digest}  {filename}\n".encode()
 
 
 def build_geodata(plan: Plan) -> dict[str, bytes]:
