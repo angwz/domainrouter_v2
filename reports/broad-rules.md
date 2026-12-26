@@ -11,7 +11,7 @@
 
 没有。
 
-## 已发布：DOMAIN-KEYWORD（177）
+## 已发布：DOMAIN-KEYWORD（173）
 
 `clash-classic/AI-classic.yaml` → 🗨️ ChatGPT
 
@@ -64,10 +64,6 @@
 `clash-classic/NS-classic.yaml` → 🏖️ Community
 
 - 手写 · 子串匹配：`nodeseek`
-
-`clash-classic/Netflix-classic.yaml` → 🎬 Netflix
-
-- 子串匹配：`apiproxy-device-prod-nlb-` `dualstack.apiproxy-` `dualstack.ichnaea-web-` `netflixdnstest`
 
 `clash-classic/OneDrive-classic.yaml` → ⛅ OneDrive
 
@@ -387,7 +383,7 @@
 
 - 手写 · 整个国家/地区或站点分类：`GEOSITE,geolocation-!cn` `GEOSITE,geolocation-cn@!cn`
 
-## 已发布：进程与用户（156）
+## 已发布：进程与用户（155）
 
 `clash-classic/America-classic.yaml` → ⛳ 美国专线
 
@@ -428,10 +424,6 @@
 `clash-classic/Microsoft-classic.yaml` → 🪟 Microsoft
 
 - 该程序的全部流量：`PROCESS-NAME,OneDrive` `PROCESS-NAME,OneDriveUpdater`
-
-`clash-classic/Netflix-classic.yaml` → 🎬 Netflix
-
-- 该程序的全部流量：`PROCESS-NAME,com.netflix.mediaclient`
 
 `clash-classic/OneDrive-classic.yaml` → ⛅ OneDrive
 

@@ -133,16 +133,6 @@
     {
       "behavior": "classical",
       "collections": [
-        "Netflix"
-      ],
-      "entries": 5,
-      "format": "yaml",
-      "path": "clash-classic/Netflix-classic.yaml",
-      "sha256": "3d2cc09af11721805112ec54239ba0a471f48274f63223af6670e29e18205e91"
-    },
-    {
-      "behavior": "classical",
-      "collections": [
         "OneDrive"
       ],
       "entries": 9,
@@ -335,20 +325,20 @@
       "collections": [
         "Direct"
       ],
-      "entries": 2082,
+      "entries": 2171,
       "format": "mrs",
       "path": "clash-domain/Direct.mrs",
-      "sha256": "3cb4410f7439a61962e0bd0670242316e8dd9ed956238b65c309bfebb4d6493a"
+      "sha256": "4bfc24c518947ac2d17ca1a00baca58f181967be40424a5cf87f25bf346ad5dc"
     },
     {
       "behavior": "domain",
       "collections": [
         "Direct"
       ],
-      "entries": 2082,
+      "entries": 2171,
       "format": "yaml",
       "path": "clash-domain/Direct.yaml",
-      "sha256": "6124ddebef9aa2f019c301d82fa602909e84e9009360530892dd6c663373d84f"
+      "sha256": "a1b3c3394a4c676b80b0be9021eed36740945f4cca512034226431a34b7dad79"
     },
     {
       "behavior": "domain",
@@ -375,20 +365,20 @@
       "collections": [
         "HK"
       ],
-      "entries": 1064,
+      "entries": 1045,
       "format": "mrs",
       "path": "clash-domain/HK.mrs",
-      "sha256": "aaf7409362e0bab2dad653cda6037cb462d3c9f71a85255069ef7204db570856"
+      "sha256": "854c371de8892cd36e5981d90910a8a14513d7e376fa7b3d16a22e9e7388e490"
     },
     {
       "behavior": "domain",
       "collections": [
         "HK"
       ],
-      "entries": 1064,
+      "entries": 1045,
       "format": "yaml",
       "path": "clash-domain/HK.yaml",
-      "sha256": "2152e3a6a6e88f8f08a4a9f2b46f97ad0647f3fb5fba03569178334f098888c4"
+      "sha256": "c421bf5830cda3780e3752090fc363c541c48985c58a15acb0eb31381626595a"
     },
     {
       "behavior": "domain",
@@ -475,20 +465,20 @@
       "collections": [
         "Netflix"
       ],
-      "entries": 32,
+      "entries": 24,
       "format": "mrs",
       "path": "clash-domain/Netflix.mrs",
-      "sha256": "efc62ed23cfada512cb5e9a4c645dc04d2bbdcbee2e3fd28e9f23ea916c245e0"
+      "sha256": "daecea060b67af1c82fe9624e7a164f59d16be6ee4d61257526e0be0e9a5b57c"
     },
     {
       "behavior": "domain",
       "collections": [
         "Netflix"
       ],
-      "entries": 32,
+      "entries": 24,
       "format": "yaml",
       "path": "clash-domain/Netflix.yaml",
-      "sha256": "8c145f4f8d1cf9cd66379ca803df8af3f4b70e784a2abfeffa7a962d5d5a50b5"
+      "sha256": "64fdc428a0944a64e8a32d67a2769c2fefabf164cd37ae4731c2fdf4df6a754a"
     },
     {
       "behavior": "domain",
@@ -735,20 +725,20 @@
       "collections": [
         "Direct"
       ],
-      "entries": 539,
+      "entries": 537,
       "format": "mrs",
       "path": "clash-ipcidr/Direct-ipcidr.mrs",
-      "sha256": "2d43a235512d48ff341fd3addce1f04ec9b19d1996adb94d9faae85af6441227"
+      "sha256": "41e9e174dfbe49f255e1903438776851620b73de5db404bbe57ac038409721f5"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "Direct"
       ],
-      "entries": 539,
+      "entries": 537,
       "format": "yaml",
       "path": "clash-ipcidr/Direct-ipcidr.yaml",
-      "sha256": "d2e8864cd9ecac48dc0778b8790576981ebb780d988926c2ee073bfb72e8a244"
+      "sha256": "1d3344587e416bc89323edaa9bda7ae264230cf1889e3c28bfc674893c05010e"
     },
     {
       "behavior": "ipcidr",
@@ -775,20 +765,20 @@
       "collections": [
         "HK"
       ],
-      "entries": 2710,
+      "entries": 66,
       "format": "mrs",
       "path": "clash-ipcidr/HK-ipcidr.mrs",
-      "sha256": "76983583ad44e52cf89b10a76822dc7b804b9982a83252d2ee9e4bcebd4c2b4d"
+      "sha256": "f0aca38a3035048046b446523db6544c28917d4bdf3f75bc04e6a9ba35280c05"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "HK"
       ],
-      "entries": 2710,
+      "entries": 66,
       "format": "yaml",
       "path": "clash-ipcidr/HK-ipcidr.yaml",
-      "sha256": "c40e82463905b9e663a53fbde77dcea145a89f9b9638e8c03574094863b894f4"
+      "sha256": "bbf40e617a06f8b05a0a2f405ad7258fe821a8b76640c4b3be7c54ca60ac67ad"
     },
     {
       "behavior": "ipcidr",
@@ -835,20 +825,20 @@
       "collections": [
         "Netflix"
       ],
-      "entries": 1121,
+      "entries": 122,
       "format": "mrs",
       "path": "clash-ipcidr/Netflix-ipcidr.mrs",
-      "sha256": "64008d918a92a7d1439c5f2092a16ac72657f1254b21f89eec45e0bc3c9a1f3b"
+      "sha256": "3fba174fdae1efe489d9b489126fa48e8a340f6d1f96b1478afad0c43781c14a"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "Netflix"
       ],
-      "entries": 1121,
+      "entries": 122,
       "format": "yaml",
       "path": "clash-ipcidr/Netflix-ipcidr.yaml",
-      "sha256": "28d13187739080ea5cebfccbc1cbe871d5104180899874086aa68b6b876c5fd4"
+      "sha256": "ee1b4f627aeaa53847f96704c387fdb4937e82198cd95d1b3a9f63d75c457aa6"
     },
     {
       "behavior": "ipcidr",
@@ -952,24 +942,24 @@
     }
   ],
   "documents": {
-    "README.md": "2a53d527fac59d90b3c165c2e6affc3f816f292203a41384ca82d90550191204",
-    "reports/broad-rules.md": "8450dfff1948d31150afc39d7b855ab501a5918f7d3aef5d06f26961e4ba809c"
+    "README.md": "df1b58052b3e1f30d9804daec74928a4de03cf50a020dc8ad62889873896d02c",
+    "reports/broad-rules.md": "9fe5026c8473b2c120b48c62ed8ce31140c1c9db4c272c6e2f0551107bf6e468"
   },
-  "engine": "3e7e65387d606ba40e3c87c5fc992088000f7a565230a31e88bba689e546648c",
-  "generation": "f42dbafb88d346babe0c118296c300bd6d6e9d13a77bc7dd99407af781ca225f",
+  "engine": "9339f80be1d9e67c3c8b2c475a6f663091869e8f6479e5b8c23882fb071a8aad",
+  "generation": "fcd809215b59e68052f95979fa85d90b0a855d52b8377da86d4a33ccb115155f",
   "generator": "domainrouter_v2 2.0.0",
   "geodata": {
     "v2ray/geoip.dat": {
-      "sha256": "d50232f8848310130c7678f7a045c044af39dc7266dc32025ee703681d4afe6f"
+      "sha256": "c78e50916b8e7d040d9d41d872c7445272e32b8e7d20db0fc88c39b67ee33b91"
     },
     "v2ray/geoip.dat.sha256sum": {
-      "sha256": "a98dff10b0b704d6c0bebf28ed3c8ccf5f5903111ff5ede7d19e229380e2e091"
+      "sha256": "9d3976fb6cbe3312ee0c95f3432f93f5228ba00175cfaff0b1ce49d4c846ef86"
     },
     "v2ray/geosite.dat": {
-      "sha256": "53d28dda40f37f925a4f88ceea370336c0f5012b6b92c9f21784dba4eed3ebbd"
+      "sha256": "a5858ccd76c035240af7d1b3f69df14f70016c9d1d2e4a205b59a3edc7084417"
     },
     "v2ray/geosite.dat.sha256sum": {
-      "sha256": "4a82b41d0be45344bda7a48ce133198606fd9157b0abdc76bf66e94fa77e3119"
+      "sha256": "c08dec27138c493ec14295a05d89332ef551575466e011f5ffb4711e6745412c"
     }
   },
   "groups": {
@@ -977,7 +967,7 @@
   },
   "inputs": {
     "groups": "d5325d990ea2be5ff13bd4113e7f8a4338c599fca67254233bab10cb3aa2b69e",
-    "rules": "7db6299fff0588bdeb289f1d5ea67ec6814b7188269191201476b1819c03e6fa",
+    "rules": "583afdc009ab54bfbb9721632a874949f25be5ecb0f1e9e46b4d42bf2d6e9b1e",
     "sources": {
       "002e649058dcadcf": "47cbef120375369cc598bde820ca051fa22aadd0c3f6ba0a5ecdcac7012b8895",
       "008b3ec0423aef73": "aeab215b54dbef79fde0cc21a554e10bed27c5e1303b856c5f15e3f893e016f8",
@@ -1009,7 +999,6 @@
       "1b340780562b2088": "bb8789b726e8b690a88af7ee4137b3274835b4bae5e0e4ff9c1f11b7f0d67367",
       "1be7fd22752ae1b3": "4ed55288e681af3798fc1a8bf9307c689f986d25b0f13d14f289b2ba08029069",
       "1c4f75a4a2f565d2": "d71211f283c2604a7c0427ab744f5e0365798c28b92077bdc42d38f6812cfc15",
-      "1ce0cb25605b070e": "661ae23a78ffa34c0211ce16d30963d4eee2b9bcc27eaeae41224633db95bf5e",
       "1df48e2113a591dd": "0356f6d775ec135120853c4584b9b3cc8390bab683ab63d2b5ec2d0cfc436e1a",
       "1ec8aaf3bb05ff93": "b9d54b5271610289d2be6cc2d8774354e9c8f561ec6e6be0fc6d0f0f77efd67d",
       "1fc192c6d8e3ff4a": "2c0f4105e197b66aeae013477e61604b288fb006afee921d28782aba62ee8d47",
@@ -1120,13 +1109,13 @@
       "934ac3bb32f468ae": "15fde1cf5f118d69a0fbdbe98de6b15155dbc6478698ce321fc84828d1f55465",
       "9497d167676ce0dc": "52d745db0aac7986f5f805ff090914e35205c581d76ae135af8106fdda9a289b",
       "970022d58484531a": "35fcec182c82a2d3cf6a04e5953fccaeaf92dba0d2f971a397683d1b045ce284",
+      "9b4caf8d0ab3973d": "dd0510e214682e847aea53c27eccddb9ea02f0ae4db2e25515d0d5f4c7234382",
       "9d836ada24cc56f0": "2cbbebe860a57a92180a6548d6c10d8651f9469cdef0d5ed32736340b86b4eb5",
       "a17f1e343aa79fb1": "ca4d74223cfc4f7264cb7f4d59b5b8d990d8c5dec8006bc7177bb9a87a7f73e6",
       "a59868913c63275c": "aa9b9bacfb4d6e8149abcc9319fa2b0ba3edb335896707588536d0e36c8091da",
       "a7d45f4027076d61": "cfe6579ec05c1e7348283f61840575fa768db7e14c4d08460434b8540bdf5f9f",
       "a908a38ac1bdde31": "fb338f95ff0383a50373db0336f2d9ae2bef60dc7144a934b970bbf61b718c97",
       "aacfb7a050d0b4d7": "17be1423f06d245bd29995b1bcf776c735dcca64cf0c097b907b7aafd24a8815",
-      "aba8209d9b3ace3c": "3a4926e1e445c4b9f4daa016a7d40ba89f80fa1fcc8097df5451ab9ed837ccc1",
       "ac13f6b81d16a3e8": "a09f2e0b65d0ba4f25b291f453550069bda45f321d7dd3a4827879828c0ec31d",
       "ade39587595d076b": "ae3a23b1b5ea7c05ee6be86a9d867f36f2e193dfda03f756b0021a296631c90b",
       "af1863730f120403": "9c018e1bcac31313ef5c8476d23e3bf882a3527e79aba5910ccb49821765e5a4",
@@ -1188,18 +1177,17 @@
       "f960d4f9ac71e7be": "b6c4a9ed52e40389238fcfae28b2b21cb97561c97c8c859b6023c57e0faa38e2",
       "fb602fa1f905165c": "f25e60df602a47d9d8271dfa008d4102250c3c1a61b62c309679ae86ae68f264",
       "fc179e1d6331d819": "c38071db1b489e18648fa9d4201b31ad59d6d7e3ef8b698abfd2dfb43acbb727",
-      "fe478933d63b4ceb": "58c1b44413a3daee0dfe3418f74f0cf0bc3c3303f010503e3104b6d3af747fe1",
-      "fe47f4449473a770": "f79a536d82dac5ff7319eda27ed8423bb7689339d41a02467b99db4897ac329e"
+      "fe478933d63b4ceb": "58c1b44413a3daee0dfe3418f74f0cf0bc3c3303f010503e3104b6d3af747fe1"
     }
   },
   "rulesets": {
     "rulesets-mrs.toml": {
-      "entries": 65,
-      "sha256": "cb56aa4bdb2a8ad032d48f2a39be6e996e8697b53b5ad2ca6aafe408456ba76b"
+      "entries": 64,
+      "sha256": "97bb177f818a2277f88b7493264e1e9e23632226c7764e3fb16424cec39269c8"
     },
     "rulesets.toml": {
-      "entries": 65,
-      "sha256": "734b7c6ef72cb32d8c7dcc4f8fb8d958c043c4a13b5f932e9637b93aadbc7497"
+      "entries": 64,
+      "sha256": "057a4097f0cf0c69979b58bfa26c606af0fd2898e1fd5639be71e2b749455b02"
     }
   },
   "schema_version": 1,

@@ -107,12 +107,6 @@ type = "clash-ipcidr"
 interval = 21600
 
 [[rulesets]]
-group = "🎬 Netflix"
-ruleset = "https://raw.githubusercontent.com/angwz/domainrouter_v2/release/clash-classic/Netflix-classic.yaml"
-type = "clash-classic"
-interval = 21600
-
-[[rulesets]]
 group = "💻 YouTube"
 ruleset = "https://raw.githubusercontent.com/angwz/domainrouter_v2/release/clash-domain/YouTube.yaml"
 type = "clash-domain"

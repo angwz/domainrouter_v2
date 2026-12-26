@@ -11,8 +11,8 @@
 
 | 规则集 | behavior | 条目 | 维护者的用法 | 下载 |
 | --- | --- | ---: | --- | --- |
-| Direct | `domain` | 2,082 | DIRECT | [YAML](clash-domain/Direct.yaml) · [MRS](clash-domain/Direct.mrs) |
-| Direct | `ipcidr` | 539 | DIRECT | [YAML](clash-ipcidr/Direct-ipcidr.yaml) · [MRS](clash-ipcidr/Direct-ipcidr.mrs) |
+| Direct | `domain` | 2,171 | DIRECT | [YAML](clash-domain/Direct.yaml) · [MRS](clash-domain/Direct.mrs) |
+| Direct | `ipcidr` | 537 | DIRECT | [YAML](clash-ipcidr/Direct-ipcidr.yaml) · [MRS](clash-ipcidr/Direct-ipcidr.mrs) |
 | Direct | `classical` | 53 | DIRECT | [YAML](clash-classic/Direct-classic.yaml) |
 | NS | `domain` | 7 | 🏖️ Community | [YAML](clash-domain/NS.yaml) · [MRS](clash-domain/NS.mrs) |
 | NS | `classical` | 1 | 🏖️ Community | [YAML](clash-classic/NS-classic.yaml) |
@@ -27,9 +27,8 @@
 | Tencent | `domain` | 2,597 | DIRECT | [YAML](clash-domain/Tencent.yaml) · [MRS](clash-domain/Tencent.mrs) |
 | Tencent | `ipcidr` | 52 | DIRECT | [YAML](clash-ipcidr/Tencent-ipcidr.yaml) · [MRS](clash-ipcidr/Tencent-ipcidr.mrs) |
 | Tencent | `classical` | 1 | DIRECT | [YAML](clash-classic/Tencent-classic.yaml) |
-| Netflix | `domain` | 32 | 🎬 Netflix | [YAML](clash-domain/Netflix.yaml) · [MRS](clash-domain/Netflix.mrs) |
-| Netflix | `ipcidr` | 1,121 | 🎬 Netflix | [YAML](clash-ipcidr/Netflix-ipcidr.yaml) · [MRS](clash-ipcidr/Netflix-ipcidr.mrs) |
-| Netflix | `classical` | 5 | 🎬 Netflix | [YAML](clash-classic/Netflix-classic.yaml) |
+| Netflix | `domain` | 24 | 🎬 Netflix | [YAML](clash-domain/Netflix.yaml) · [MRS](clash-domain/Netflix.mrs) |
+| Netflix | `ipcidr` | 122 | 🎬 Netflix | [YAML](clash-ipcidr/Netflix-ipcidr.yaml) · [MRS](clash-ipcidr/Netflix-ipcidr.mrs) |
 | YouTube | `domain` | 185 | 💻 YouTube | [YAML](clash-domain/YouTube.yaml) · [MRS](clash-domain/YouTube.mrs) |
 | YouTube | `ipcidr` | 3 | 💻 YouTube | [YAML](clash-ipcidr/YouTube-ipcidr.yaml) · [MRS](clash-ipcidr/YouTube-ipcidr.mrs) |
 | YouTube | `classical` | 2 | 💻 YouTube | [YAML](clash-classic/YouTube-classic.yaml) |
@@ -42,8 +41,8 @@
 | Japan | `domain` | 285 | 🌺 日本专线 | [YAML](clash-domain/Japan.yaml) · [MRS](clash-domain/Japan.mrs) |
 | Japan | `ipcidr` | 19 | 🌺 日本专线 | [YAML](clash-ipcidr/Japan-ipcidr.yaml) · [MRS](clash-ipcidr/Japan-ipcidr.mrs) |
 | Japan | `classical` | 4 | 🌺 日本专线 | [YAML](clash-classic/Japan-classic.yaml) |
-| HK | `domain` | 1,064 | 🛫 香港专线 | [YAML](clash-domain/HK.yaml) · [MRS](clash-domain/HK.mrs) |
-| HK | `ipcidr` | 2,710 | 🛫 香港专线 | [YAML](clash-ipcidr/HK-ipcidr.yaml) · [MRS](clash-ipcidr/HK-ipcidr.mrs) |
+| HK | `domain` | 1,045 | 🛫 香港专线 | [YAML](clash-domain/HK.yaml) · [MRS](clash-domain/HK.mrs) |
+| HK | `ipcidr` | 66 | 🛫 香港专线 | [YAML](clash-ipcidr/HK-ipcidr.yaml) · [MRS](clash-ipcidr/HK-ipcidr.mrs) |
 | HK | `classical` | 5 | 🛫 香港专线 | [YAML](clash-classic/HK-classic.yaml) |
 | Apple | `domain` | 1,558 | 🍎 Apple | [YAML](clash-domain/Apple.yaml) · [MRS](clash-domain/Apple.mrs) |
 | Apple | `ipcidr` | 13 | 🍎 Apple | [YAML](clash-ipcidr/Apple-ipcidr.yaml) · [MRS](clash-ipcidr/Apple-ipcidr.mrs) |

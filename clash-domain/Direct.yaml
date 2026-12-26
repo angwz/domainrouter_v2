@@ -1,2122 +1,2212 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-26 22:30:41 (UTC+8)
 # TYPE: domain
-# TOTAL: 2082
+# TOTAL: 2171
 # SOURCE A: my.wei
-# SOURCE B: ruleset.skk.moe · non_ip/microsoft_cdn.txt
-# SOURCE C: ruleset.skk.moe · domainset/game-download.txt
-# SOURCE D: blackmatrix7 · Lan/Lan.list
-# SOURCE E: blackmatrix7 · GameDownload/GameDownload.list
-# SOURCE F: blackmatrix7 · GameDownloadCN/GameDownloadCN.list
-# SOURCE G: MetaCubeX · geosite/steam%40cn.yaml
-# SOURCE H: blackmatrix7 · SteamCN/SteamCN.list
-# SOURCE I: MetaCubeX · geosite/category-scholar-cn.yaml
-# SOURCE J: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml
-# SOURCE K: MetaCubeX · geosite/cloudflare-cn.yaml
-# SOURCE L: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonCN/AmazonCN.list
-# SOURCE M: MetaCubeX · geosite/amazon%40cn.yaml
-# SOURCE N: MetaCubeX · geosite/category-game-accelerator-cn.yaml
-# SOURCE O: MetaCubeX · geosite/category-remote-control.yaml
-# SOURCE P: blackmatrix7 · Download/Download.list
-# SOURCE Q: blackmatrix7 · NTPService/NTPService.list
-# SOURCE R: blackmatrix7 · IPTVMainland/IPTVMainland.list
-# SOURCE S: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/AmazonCN/AmazonCN.list
-# SOURCE T: MetaCubeX · geosite/category-bank-cn.yaml
-# SOURCE U: MetaCubeX · geosite/category-ai-cn.yaml
-# SOURCE V: MetaCubeX · geosite/gog%40cn.yaml
-# SOURCE W: MetaCubeX · geosite/category-wiki-cn.yaml
-# SOURCE X: blackmatrix7 · ChinaDNS/ChinaDNS.list
-# SOURCE Y: blackmatrix7 · 12306/12306.list
-# SOURCE Z: MetaCubeX · geosite/category-cryptocurrency%40cn.yaml
-# SOURCE AA: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev-cn.yaml
-# SOURCE AB: MetaCubeX · geosite/category-dev%40cn.yaml
-# SOURCE AC: MetaCubeX · geosite/category-game-platforms-download%40cn.yaml
-# SOURCE AD: MetaCubeX · geosite/intel%40cn.yaml
-# SOURCE AE: MetaCubeX · geosite/nvidia%40cn.yaml
-# SOURCE AF: MetaCubeX · geosite/oracle.yaml
-# SOURCE AG: blackmatrix7 · Oracle/Oracle.list
+# SOURCE B: MetaCubeX · geosite/azure%40cn.yaml
+# SOURCE C: ruleset.skk.moe · non_ip/microsoft_cdn.txt
+# SOURCE D: ruleset.skk.moe · domainset/game-download.txt
+# SOURCE E: blackmatrix7 · Lan/Lan.list
+# SOURCE F: blackmatrix7 · GameDownload/GameDownload.list
+# SOURCE G: blackmatrix7 · GameDownloadCN/GameDownloadCN.list
+# SOURCE H: MetaCubeX · geosite/steam%40cn.yaml
+# SOURCE I: blackmatrix7 · SteamCN/SteamCN.list
+# SOURCE J: MetaCubeX · geosite/category-scholar-cn.yaml
+# SOURCE K: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml
+# SOURCE L: MetaCubeX · geosite/cloudflare-cn.yaml
+# SOURCE M: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonCN/AmazonCN.list
+# SOURCE N: MetaCubeX · geosite/amazon%40cn.yaml
+# SOURCE O: MetaCubeX · geosite/category-game-accelerator-cn.yaml
+# SOURCE P: MetaCubeX · geosite/category-remote-control.yaml
+# SOURCE Q: blackmatrix7 · Download/Download.list
+# SOURCE R: blackmatrix7 · NTPService/NTPService.list
+# SOURCE S: blackmatrix7 · IPTVMainland/IPTVMainland.list
+# SOURCE T: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/AmazonCN/AmazonCN.list
+# SOURCE U: MetaCubeX · geosite/category-bank-cn.yaml
+# SOURCE V: MetaCubeX · geosite/category-ai-cn.yaml
+# SOURCE W: MetaCubeX · geosite/gog%40cn.yaml
+# SOURCE X: MetaCubeX · geosite/category-wiki-cn.yaml
+# SOURCE Y: blackmatrix7 · ChinaDNS/ChinaDNS.list
+# SOURCE Z: blackmatrix7 · 12306/12306.list
+# SOURCE AA: MetaCubeX · geosite/category-cryptocurrency%40cn.yaml
+# SOURCE AB: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev-cn.yaml
+# SOURCE AC: MetaCubeX · geosite/category-dev%40cn.yaml
+# SOURCE AD: MetaCubeX · geosite/category-game-platforms-download%40cn.yaml
+# SOURCE AE: MetaCubeX · geosite/intel%40cn.yaml
+# SOURCE AF: MetaCubeX · geosite/nvidia%40cn.yaml
+# SOURCE AG: MetaCubeX · geosite/oracle.yaml
+# SOURCE AH: blackmatrix7 · Oracle/Oracle.list
 payload:
-  - '+.citic'                      # T
-  - '+.icbc'                       # T
-  - '+.java'                       # AF AG
-  - '+.oracle'                     # AF AG
-  - '+.xn--fiq64b'                 # T
-  - '+.12306.cn'                   # Y
-  - '+.16q.cn'                     # I
-  - '+.3dmjiasu.com'               # N
-  - '+.51ccd.com'                  # I
-  - '+.51changxie.com'             # J AA
-  - '+.51jianxie.cn'               # J AA
-  - '+.5read.com'                  # I
-  - '+.8008205555.cn'              # T
-  - '+.8008205555.com'             # T
-  - '+.91changxie.com'             # J AA
-  - '+.95306.cn'                   # Y
-  - '+.95508.com'                  # T
-  - '+.95516.com'                  # T
-  - '+.95516.net'                  # T
-  - '+.95572.com'                  # Y
-  - '+.95588.com'                  # T
-  - '+.99jiasu.net'                # N
-  - '+.aardio.com'                 # J AA
-  - '+.abchina.com'                # T
-  - '+.aboutamazon.cn'             # L M S
-  - '+.acl4.ssr'                   # D
-  - '+.addthis.com'                # AF AG
-  - '+.addthiscdn.com'             # AF AG
-  - '+.addthisedge.com'            # AF AG
-  - '+.ai-indeed.com'              # U
+  - '+.citic'                      # U
+  - '+.icbc'                       # U
+  - '+.java'                       # AG AH
+  - '+.oracle'                     # AG AH
+  - '+.xn--fiq64b'                 # U
+  - '+.12306.cn'                   # Z
+  - '+.16q.cn'                     # J
+  - '+.21vbc.com'                  # B
+  - '+.21vbluecloud.com'           # B
+  - '+.21vbluecloud.net'           # B
+  - '+.3dmjiasu.com'               # O
+  - '+.51ccd.com'                  # J
+  - '+.51changxie.com'             # K AB
+  - '+.51jianxie.cn'               # K AB
+  - '+.5read.com'                  # J
+  - '+.8008205555.cn'              # U
+  - '+.8008205555.com'             # U
+  - '+.91changxie.com'             # K AB
+  - '+.95306.cn'                   # Z
+  - '+.95508.com'                  # U
+  - '+.95516.com'                  # U
+  - '+.95516.net'                  # U
+  - '+.95572.com'                  # Z
+  - '+.95588.com'                  # U
+  - '+.99jiasu.net'                # O
+  - '+.aadrm.cn'                   # B
+  - '+.aardio.com'                 # K AB
+  - '+.abchina.com'                # U
+  - '+.aboutamazon.cn'             # M N T
+  - '+.acl4.ssr'                   # E
+  - '+.addthis.com'                # AG AH
+  - '+.addthiscdn.com'             # AG AH
+  - '+.addthisedge.com'            # AG AH
+  - '+.aggresmart.com'             # B
+  - '+.ai-indeed.com'              # V
   - '+.ai-yyds.com'                # A
-  - '+.aichaoxing.com'             # I
-  - '+.airitilibrary.cn'           # I
-  - '+.aispeech.com'               # U
-  - '+.aixcoder.com'               # J AA
-  - '+.akspeedy.com'               # N
-  - '+.alexafund.cn'               # L M S
-  - '+.allhistory.com'             # W
-  - '+.amazon.cn'                  # L M S
-  - '+.amazonaws.cn'               # L M S
-  - '+.amazonbusiness.cn'          # L M S
-  - '+.amazonchoice.cn'            # L M S
-  - '+.amazonchoices.cn'           # L M S
-  - '+.amazoninspire.cn'           # L M S
-  - '+.amazonlaunchpad.cn'         # L M S
-  - '+.amazonnow.cn'               # L M S
-  - '+.amazonprimevideo.cn'        # L M S
-  - '+.amazonwebservices.cn'       # M
-  - '+.amazonworkdocs.cn'          # L M S
-  - '+.amzndns-cn.biz'             # M
-  - '+.amzndns-cn.cn'              # M
-  - '+.amzndns-cn.com'             # M
-  - '+.amzndns-cn.net'             # M
-  - '+.ancientbooks.cn'            # I
-  - '+.antafu.com'                 # U
-  - '+.antaq.com'                  # U
-  - '+.anydesk.com'                # O
-  - '+.aorizon.cn'                 # U
-  - '+.apabi.com'                  # I
-  - '+.api-building.fun'           # U
-  - '+.apifox.cn'                  # J AA
-  - '+.apifox.com'                 # J AA
-  - '+.apipost.cn'                 # J AA
-  - '+.apipost.net'                # J AA
-  - '+.appmiaoda.com'              # U
-  - '+.askdiandian.com'            # U
-  - '+.asktug.com'                 # J AA
-  - '+.assoc-amazon.cn'            # L M S
-  - '+.ateam-oracle.com'           # AF AG
-  - '+.atomgit.com'                # J AA
-  - '+.aws-border.cn'              # L M S
-  - '+.aws-icp-domain-manager.cn'  # L M S
-  - '+.awsapps.cn'                 # L M S
-  - '+.awsstatic.cn'               # L M S
+  - '+.aichaoxing.com'             # J
+  - '+.airitilibrary.cn'           # J
+  - '+.aispeech.com'               # V
+  - '+.aixcoder.com'               # K AB
+  - '+.akspeedy.com'               # O
+  - '+.alexafund.cn'               # M N T
+  - '+.allhistory.com'             # X
+  - '+.amazon.cn'                  # M N T
+  - '+.amazonaws.cn'               # M N T
+  - '+.amazonbusiness.cn'          # M N T
+  - '+.amazonchoice.cn'            # M N T
+  - '+.amazonchoices.cn'           # M N T
+  - '+.amazoninspire.cn'           # M N T
+  - '+.amazonlaunchpad.cn'         # M N T
+  - '+.amazonnow.cn'               # M N T
+  - '+.amazonprimevideo.cn'        # M N T
+  - '+.amazonwebservices.cn'       # N
+  - '+.amazonworkdocs.cn'          # M N T
+  - '+.amzndns-cn.biz'             # N
+  - '+.amzndns-cn.cn'              # N
+  - '+.amzndns-cn.com'             # N
+  - '+.amzndns-cn.net'             # N
+  - '+.ancientbooks.cn'            # J
+  - '+.antafu.com'                 # V
+  - '+.antaq.com'                  # V
+  - '+.anydesk.com'                # P
+  - '+.aorizon.cn'                 # V
+  - '+.apabi.com'                  # J
+  - '+.api-building.fun'           # V
+  - '+.apifox.cn'                  # K AB
+  - '+.apifox.com'                 # K AB
+  - '+.apihub-internal.cn'         # B
+  - '+.apipost.cn'                 # K AB
+  - '+.apipost.net'                # K AB
+  - '+.appmiaoda.com'              # V
+  - '+.appserviceenvironment.cn'   # B
+  - '+.askdiandian.com'            # V
+  - '+.asktug.com'                 # K AB
+  - '+.assoc-amazon.cn'            # M N T
+  - '+.ateam-oracle.com'           # AG AH
+  - '+.atomgit.com'                # K AB
+  - '+.aws-border.cn'              # M N T
+  - '+.aws-icp-domain-manager.cn'  # M N T
+  - '+.awsapps.cn'                 # M N T
+  - '+.awsstatic.cn'               # M N T
+  - '+.azchcdna.com'               # B
+  - '+.azchcdnb.com'               # B
+  - '+.azchcdnc.com'               # B
+  - '+.azchcdnd.com'               # B
+  - '+.azchcdne.com'               # B
+  - '+.azchcdnf.com'               # B
+  - '+.azchcdng.com'               # B
+  - '+.azchcdnh.com'               # B
+  - '+.azchcdni.com'               # B
+  - '+.azchcdnj.com'               # B
+  - '+.azchcdnk.com'               # B
+  - '+.azchcdnl.com'               # B
+  - '+.azchcdnm.com'               # B
+  - '+.azchcdnn.com'               # B
+  - '+.azchcdno.com'               # B
+  - '+.azchcdnp.com'               # B
+  - '+.azchcdnq.com'               # B
+  - '+.azchcdnr.com'               # B
+  - '+.azchcdns.com'               # B
+  - '+.azcrmc-test.cn'             # B
+  - '+.azcrmc.cn'                  # B
+  - '+.azk8s.cn'                   # B
+  - '+.aznbcontent.cn'             # B
+  - '+.aztask.cn'                  # B
+  - '+.azure-api.cn'               # B
+  - '+.azure-apihub.cn'            # B
+  - '+.azure-automation.cn'        # B
+  - '+.azure-connectedvehicles-stage.cn'  # B
+  - '+.azure-connectedvehicles.cn'  # B
+  - '+.azure-devices-provisioning.cn'  # B
+  - '+.azure-devices.cn'           # B
+  - '+.azure-dns-1.cn'             # B
+  - '+.azure-dns-10.cn'            # B
+  - '+.azure-dns-2.cn'             # B
+  - '+.azure-dns-3.cn'             # B
+  - '+.azure-dns-4.cn'             # B
+  - '+.azure-dns-5.cn'             # B
+  - '+.azure-dns-6.cn'             # B
+  - '+.azure-dns-7.cn'             # B
+  - '+.azure-dns-8.cn'             # B
+  - '+.azure-dns-9.cn'             # B
+  - '+.azure-dns.cn'               # B
+  - '+.azure-mobile.cn'            # B
+  - '+.azure.cn'                   # B
+  - '+.azurecr-test.cn'            # B
+  - '+.azurecr.cn'                 # B
+  - '+.azurehdinsight.cn'          # B
+  - '+.azureiotsuite.cn'           # B
+  - '+.azuremresolver.cn'          # B
+  - '+.azureprivatedns.cn'         # B
+  - '+.azurerms.cn'                # B
+  - '+.azuresandbox.cn'            # B
+  - '+.b2clogin.cn'                # B
+  - '+.b3itech.cn'                 # B
   - '+.bagevm.com'                 # A
-  - '+.baichuan-ai.com'            # U
-  - '+.baltamatica.cn'             # J AA
-  - '+.baltamatica.com'            # J AA
-  - '+.baltamatica.net'            # J AA
-  - '+.bank-of-china.com'          # T
-  - '+.bankcomm.cn'                # T
-  - '+.bankcomm.com'               # T
-  - '+.bankofchina.com'            # T
-  - '+.benfuip.com'                # N
-  - '+.bigmodel.cn'                # U
-  - '+.bisheng.cn'                 # J AA
-  - '+.bishengcompiler.cn'         # J AA
-  - '+.biubiu001.com'              # N
-  - '+.bjinfobank.com'             # I
-  - '+.blogjava.net'               # J AA
-  - '+.bluekai.com'                # AG
-  - '+.blyun.com'                  # I
-  - '+.boc.cn'                     # T
-  - '+.bocamchina.com'             # T
-  - '+.bocaviation.com'            # T
-  - '+.boccfc.cc'                  # T
-  - '+.boccfc.cn'                  # T
-  - '+.bocfullertonbank.com'       # T
-  - '+.bocgi.com'                  # T
-  - '+.bocgins.com'                # T
-  - '+.bocichina.cn'               # T
-  - '+.bocichina.com'              # T
-  - '+.bocifunds.cn'               # T
-  - '+.bocifunds.com'              # T
-  - '+.bocigroup.com'              # T
-  - '+.bocim.com'                  # T
-  - '+.bohejiasuqi.com'            # N
-  - '+.bosc.cn'                    # T
-  - '+.bronto.com'                 # AF AG
-  - '+.building.fun'               # U
-  - '+.butterfly-static.cn'        # U
-  - '+.butterflyai.cn'             # U
-  - '+.cae.cn'                     # I
-  - '+.cas.cn'                     # I
-  - '+.ccb.cn'                     # T
-  - '+.ccb.com'                    # T
-  - '+.ccbcos.com'                 # T
-  - '+.ccbfund.cn'                 # T
-  - '+.ccbfund.com'                # T
-  - '+.ccbfutures.cn'              # T
-  - '+.ccbfutures.com'             # T
-  - '+.ccbleasing.com'             # T
-  - '+.ccbxt.com'                  # T
-  - '+.ccspeed.cn'                 # N
-  - '+.cdrcb.com'                  # T
-  - '+.cdrcbank.com'               # T
-  - '+.cebbank.com'                # T
-  - '+.cf-china.info'              # K
-  - '+.cf-ns.com'                  # K
-  - '+.cf-ns.net'                  # K
-  - '+.cf-ns.site'                 # K
-  - '+.cf-ns.tech'                 # K
-  - '+.cfc108.com'                 # T
-  - '+.cftest5.cn'                 # K
-  - '+.cftest6.cn'                 # K
-  - '+.cftest7.com'                # K
-  - '+.cftest8.com'                # K
-  - '+.changxie.com'               # J AA
-  - '+.chaoxing.cc'                # I
-  - '+.chaoxing.com'               # I
-  - '+.chaoxingv.com'              # I
-  - '+.chatglm.cn'                 # U
-  - '+.chatterfly.cn'              # U
-  - '+.chatterflycdn.com'          # U
-  - '+.chaz.fun'                   # W
-  - '+.china-ric.com'              # Y
-  - '+.chinaamc.com'               # T
-  - '+.chinabooktrading.com'       # I
-  - '+.chinapay.com'               # T
-  - '+.chinaums.com'               # T
-  - '+.chinaunionpay.com'          # T
-  - '+.chinaunionpay.net'          # T
-  - '+.chinauos.com'               # J AA
-  - '+.chinaxiv.org'               # I
-  - '+.chndoi.org'                 # I
-  - '+.cignacmb-ipmi.com'          # T
-  - '+.cignacmb.com'               # T
-  - '+.cignacmbamc.com'            # T
-  - '+.citicbank.com'              # T
-  - '+.citiccapital.com'           # T
-  - '+.citiciam.com'               # T
-  - '+.citicifh.com'               # T
-  - '+.citicsf.com'                # T
-  - '+.clawhub-mirror.com'         # U
-  - '+.cldisk.com'                 # I
-  - '+.cloudflare-cn.com'          # K
-  - '+.cloudflareanycast.net'      # K
-  - '+.cloudflarechina.cn'         # K
-  - '+.cloudflarecn.net'           # K
-  - '+.cloudflareglobal.net'       # K
-  - '+.cloudflareinsights-cn.com'  # K
-  - '+.cloudflareperf.com'         # K
-  - '+.cloudflareprod.com'         # K
-  - '+.cloudflarestaging.com'      # K
-  - '+.cloudflarestoragegw.com'    # K
-  - '+.cloudfront-cn.net'          # M
-  - '+.cloudfront-test.cn'         # L M S
-  - '+.cloudfront.cn'              # L M S
-  - '+.clsa.com'                   # T
-  - '+.cmb-leasing.com'            # T
-  - '+.cmbchina.biz'               # T
-  - '+.cmbchina.cn'                # T
-  - '+.cmbchina.com'               # T
-  - '+.cmbimg.cn'                  # T
-  - '+.cmbimg.com'                 # T
-  - '+.cmbt.cn'                    # T
-  - '+.cmbuat.com'                 # T
-  - '+.cmburl.cn'                  # T
-  - '+.cmf.biz'                    # T
-  - '+.cmf.ltd'                    # T
-  - '+.cmfchina.com'               # T
-  - '+.cmfunds.cn'                 # T
-  - '+.cnb.cool'                   # J AA
-  - '+.cnb.space'                  # J AA
-  - '+.cnbksy.com'                 # I
-  - '+.cnblogs.com'                # J AA
-  - '+.cnblogs.vip'                # J AA
-  - '+.cnitblog.com'               # J AA
-  - '+.cnki.net'                   # I
-  - '+.cnsciedu.com'               # I
-  - '+.cnthinkers.com'             # I
-  - '+.cnweblog.com'               # J AA
-  - '+.cocos.com'                  # J AA
-  - '+.codebuddy.cn'               # U
-  - '+.codechina.net'              # J AA
-  - '+.coding.me'                  # J AA
-  - '+.coding.net'                 # J AA
-  - '+.covid19-rx.org'             # AF AG
-  - '+.covid19rx.org'              # AF AG
-  - '+.coze-dns-01.com'            # U
-  - '+.coze.cn'                    # U
-  - '+.coze.email'                 # U
-  - '+.coze.site'                  # U
-  - '+.cozeapp.net'                # U
-  - '+.cozebaas.cn'                # U
-  - '+.cozebuild.com'              # U
-  - '+.cozecdn.com'                # U
-  - '+.cozedeploy.com'             # U
-  - '+.cozefn.cn'                  # U
-  - '+.cozeide.cn'                 # U
-  - '+.cozesdk.com'                # U
-  - '+.cozetest.cn'                # U
-  - '+.cozetest2.cn'               # U
-  - '+.cozetest3.cn'               # U
-  - '+.cppblog.com'                # J AA
-  - '+.cqvip.com'                  # I
-  - '+.crct.com'                   # Y
-  - '+.cre.cn'                     # Y
-  - '+.creip.cn'                   # Y
-  - '+.crggcn.com'                 # I
-  - '+.csc108.com'                 # T
-  - '+.csdn.com'                   # J AA
-  - '+.csdn.net'                   # J AA
-  - '+.csdnimg.cn'                 # J AA
-  - '+.cspro.org'                  # I
-  - '+.csto.com'                   # J AA
-  - '+.csxbank.com'                # T
-  - '+.cueme.cn'                   # U
-  - '+.cup62.cn'                   # T
-  - '+.custhelp.com'               # AF
-  - '+.cxbiji.com'                 # I
-  - '+.datasea.cn'                 # J AA
-  - '+.dayainfo.com'               # I
-  - '+.dbbuilding.fun'             # U
-  - '+.deepin.cn'                  # J AA
-  - '+.deepin.com'                 # J AA
-  - '+.deepseek.com'               # U
-  - '+.deepseeksvc.com'            # U
-  - '+.dengguobi.com'              # J AA
-  - '+.devui.design'               # J AA
-  - '+.diandianlife.top'           # U
+  - '+.baichuan-ai.com'            # V
+  - '+.baltamatica.cn'             # K AB
+  - '+.baltamatica.com'            # K AB
+  - '+.baltamatica.net'            # K AB
+  - '+.bank-of-china.com'          # U
+  - '+.bankcomm.cn'                # U
+  - '+.bankcomm.com'               # U
+  - '+.bankofchina.com'            # U
+  - '+.benfuip.com'                # O
+  - '+.bigmodel.cn'                # V
+  - '+.bisheng.cn'                 # K AB
+  - '+.bishengcompiler.cn'         # K AB
+  - '+.biubiu001.com'              # O
+  - '+.bjinfobank.com'             # J
+  - '+.blogjava.net'               # K AB
+  - '+.blueaggrestore.com'         # B
+  - '+.bluecloudprod.com'          # B
+  - '+.bluekai.com'                # AH
+  - '+.blyun.com'                  # J
+  - '+.boc.cn'                     # U
+  - '+.bocamchina.com'             # U
+  - '+.bocaviation.com'            # U
+  - '+.boccfc.cc'                  # U
+  - '+.boccfc.cn'                  # U
+  - '+.bocfullertonbank.com'       # U
+  - '+.bocgi.com'                  # U
+  - '+.bocgins.com'                # U
+  - '+.bocichina.cn'               # U
+  - '+.bocichina.com'              # U
+  - '+.bocifunds.cn'               # U
+  - '+.bocifunds.com'              # U
+  - '+.bocigroup.com'              # U
+  - '+.bocim.com'                  # U
+  - '+.bohejiasuqi.com'            # O
+  - '+.bosc.cn'                    # U
+  - '+.bronto.com'                 # AG AH
+  - '+.building.fun'               # V
+  - '+.butterfly-static.cn'        # V
+  - '+.butterflyai.cn'             # V
+  - '+.cae.cn'                     # J
+  - '+.cas.cn'                     # J
+  - '+.ccb.cn'                     # U
+  - '+.ccb.com'                    # U
+  - '+.ccbcos.com'                 # U
+  - '+.ccbfund.cn'                 # U
+  - '+.ccbfund.com'                # U
+  - '+.ccbfutures.cn'              # U
+  - '+.ccbfutures.com'             # U
+  - '+.ccbleasing.com'             # U
+  - '+.ccbxt.com'                  # U
+  - '+.ccspeed.cn'                 # O
+  - '+.cdrcb.com'                  # U
+  - '+.cdrcbank.com'               # U
+  - '+.cebbank.com'                # U
+  - '+.cegid-cloud.cn'             # B
+  - '+.cf-china.info'              # L
+  - '+.cf-ns.com'                  # L
+  - '+.cf-ns.net'                  # L
+  - '+.cf-ns.site'                 # L
+  - '+.cf-ns.tech'                 # L
+  - '+.cfc108.com'                 # U
+  - '+.cftest5.cn'                 # L
+  - '+.cftest6.cn'                 # L
+  - '+.cftest7.com'                # L
+  - '+.cftest8.com'                # L
+  - '+.changxie.com'               # K AB
+  - '+.chaoxing.cc'                # J
+  - '+.chaoxing.com'               # J
+  - '+.chaoxingv.com'              # J
+  - '+.chatglm.cn'                 # V
+  - '+.chatterfly.cn'              # V
+  - '+.chatterflycdn.com'          # V
+  - '+.chaz.fun'                   # X
+  - '+.china-ric.com'              # Z
+  - '+.chinaamc.com'               # U
+  - '+.chinabooktrading.com'       # J
+  - '+.chinacloud-mobile.cn'       # B
+  - '+.chinacloudapi.cn'           # B
+  - '+.chinacloudapp.cn'           # B
+  - '+.chinacloudsites.cn'         # B
+  - '+.chinapay.com'               # U
+  - '+.chinaums.com'               # U
+  - '+.chinaunionpay.com'          # U
+  - '+.chinaunionpay.net'          # U
+  - '+.chinauos.com'               # K AB
+  - '+.chinaxiv.org'               # J
+  - '+.chndoi.org'                 # J
+  - '+.cignacmb-ipmi.com'          # U
+  - '+.cignacmb.com'               # U
+  - '+.cignacmbamc.com'            # U
+  - '+.citicbank.com'              # U
+  - '+.citiccapital.com'           # U
+  - '+.citiciam.com'               # U
+  - '+.citicifh.com'               # U
+  - '+.citicsf.com'                # U
+  - '+.clawhub-mirror.com'         # V
+  - '+.cldisk.com'                 # J
+  - '+.cloudflare-cn.com'          # L
+  - '+.cloudflareanycast.net'      # L
+  - '+.cloudflarechina.cn'         # L
+  - '+.cloudflarecn.net'           # L
+  - '+.cloudflareglobal.net'       # L
+  - '+.cloudflareinsights-cn.com'  # L
+  - '+.cloudflareperf.com'         # L
+  - '+.cloudflareprod.com'         # L
+  - '+.cloudflarestaging.com'      # L
+  - '+.cloudflarestoragegw.com'    # L
+  - '+.cloudfront-cn.net'          # N
+  - '+.cloudfront-test.cn'         # M N T
+  - '+.cloudfront.cn'              # M N T
+  - '+.clsa.com'                   # U
+  - '+.cmb-leasing.com'            # U
+  - '+.cmbchina.biz'               # U
+  - '+.cmbchina.cn'                # U
+  - '+.cmbchina.com'               # U
+  - '+.cmbimg.cn'                  # U
+  - '+.cmbimg.com'                 # U
+  - '+.cmbt.cn'                    # U
+  - '+.cmbuat.com'                 # U
+  - '+.cmburl.cn'                  # U
+  - '+.cmf.biz'                    # U
+  - '+.cmf.ltd'                    # U
+  - '+.cmfchina.com'               # U
+  - '+.cmfunds.cn'                 # U
+  - '+.cnb.cool'                   # K AB
+  - '+.cnb.space'                  # K AB
+  - '+.cnbksy.com'                 # J
+  - '+.cnblogs.com'                # K AB
+  - '+.cnblogs.vip'                # K AB
+  - '+.cnitblog.com'               # K AB
+  - '+.cnki.net'                   # J
+  - '+.cnsciedu.com'               # J
+  - '+.cnthinkers.com'             # J
+  - '+.cnweblog.com'               # K AB
+  - '+.cocos.com'                  # K AB
+  - '+.codebuddy.cn'               # V
+  - '+.codechina.net'              # K AB
+  - '+.coding.me'                  # K AB
+  - '+.coding.net'                 # K AB
+  - '+.covid19-rx.org'             # AG AH
+  - '+.covid19rx.org'              # AG AH
+  - '+.coze-dns-01.com'            # V
+  - '+.coze.cn'                    # V
+  - '+.coze.email'                 # V
+  - '+.coze.site'                  # V
+  - '+.cozeapp.net'                # V
+  - '+.cozebaas.cn'                # V
+  - '+.cozebuild.com'              # V
+  - '+.cozecdn.com'                # V
+  - '+.cozedeploy.com'             # V
+  - '+.cozefn.cn'                  # V
+  - '+.cozeide.cn'                 # V
+  - '+.cozesdk.com'                # V
+  - '+.cozetest.cn'                # V
+  - '+.cozetest2.cn'               # V
+  - '+.cozetest3.cn'               # V
+  - '+.cppblog.com'                # K AB
+  - '+.cqvip.com'                  # J
+  - '+.crct.com'                   # Z
+  - '+.cre.cn'                     # Z
+  - '+.creip.cn'                   # Z
+  - '+.crggcn.com'                 # J
+  - '+.csc108.com'                 # U
+  - '+.csdn.com'                   # K AB
+  - '+.csdn.net'                   # K AB
+  - '+.csdnimg.cn'                 # K AB
+  - '+.cspro.org'                  # J
+  - '+.csto.com'                   # K AB
+  - '+.csxbank.com'                # U
+  - '+.cueme.cn'                   # V
+  - '+.cup62.cn'                   # U
+  - '+.custhelp.com'               # AG
+  - '+.cxbiji.com'                 # J
+  - '+.datasea.cn'                 # K AB
+  - '+.dayainfo.com'               # J
+  - '+.dbbuilding.fun'             # V
+  - '+.deepin.cn'                  # K AB
+  - '+.deepin.com'                 # K AB
+  - '+.deepseek.com'               # V
+  - '+.deepseeksvc.com'            # V
+  - '+.dengguobi.com'              # K AB
+  - '+.devui.design'               # K AB
+  - '+.diandianlife.top'           # V
   - '+.digitalfyre.com'            # A
-  - '+.doh.pub'                    # X
-  - '+.doubao-dev.com'             # U
-  - '+.doubao.com'                 # U
-  - '+.doubaoapps.com'             # U
-  - '+.doubaocdn.com'              # U
-  - '+.doudou.com'                 # U
-  - '+.dui.ai'                     # U
-  - '+.duiopen.com'                # U
-  - '+.dumate.cn'                  # U
-  - '+.duxiu.com'                  # I
-  - '+.ecitic.com'                 # T
-  - '+.ejoy.com'                   # J AA
-  - '+.eloqua.com'                 # AG
-  - '+.eloquaeditors.com'          # AG
-  - '+.eloquapreview.com'          # AG
-  - '+.en25.com'                   # AG
-  - '+.epicgamescdn.com'           # C
-  - '+.er07.com'                   # I
-  - '+.ersjk.com'                  # I
-  - '+.et-api.com'                 # N
-  - '+.et001.com'                  # N
-  - '+.favonis.cloud'              # U
-  - '+.favonis.com'                # U
-  - '+.favonis.space'              # U
-  - '+.faxingbao.com'              # U
-  - '+.fbank.com'                  # T
-  - '+.fgo.wiki'                   # W
-  - '+.fhyx.com'                   # N
-  - '+.fnjiasu.com'                # N
-  - '+.frontjs.com'                # J AA
-  - '+.funjsq.com'                 # N
-  - '+.gangwan.com'                # N
-  - '+.geforce.cn'                 # AE
-  - '+.ggkuai.com'                 # N
-  - '+.gijsq.com'                  # N
-  - '+.gitbook.cn'                 # J AA
-  - '+.gitchat.cn'                 # J AA
-  - '+.gitcode.com'                # J AA
-  - '+.gitcode.net'                # J AA
-  - '+.gitee.com'                  # J AA
-  - '+.gitee.io'                   # J AA
-  - '+.giteeusercontent.com'       # J AA
-  - '+.gneec.com'                  # J AA
-  - '+.gneec3.com'                 # J AA
-  - '+.gneec4.com'                 # J AA
-  - '+.gneec7.com'                 # J AA
-  - '+.golink.com'                 # N
-  - '+.golinkapi.com'              # N
-  - '+.golinkcn.com'               # N
-  - '+.goproxy.cn'                 # J AA
-  - '+.goproxy.io'                 # J AA
-  - '+.gputechconf.cn'             # AE
+  - '+.doh.pub'                    # Y
+  - '+.doubao-dev.com'             # V
+  - '+.doubao.com'                 # V
+  - '+.doubaoapps.com'             # V
+  - '+.doubaocdn.com'              # V
+  - '+.doudou.com'                 # V
+  - '+.dui.ai'                     # V
+  - '+.duiopen.com'                # V
+  - '+.dumate.cn'                  # V
+  - '+.duxiu.com'                  # J
+  - '+.ecitic.com'                 # U
+  - '+.ejoy.com'                   # K AB
+  - '+.eloqua.com'                 # AH
+  - '+.eloquaeditors.com'          # AH
+  - '+.eloquapreview.com'          # AH
+  - '+.en25.com'                   # AH
+  - '+.epicgamescdn.com'           # D
+  - '+.er07.com'                   # J
+  - '+.ersjk.com'                  # J
+  - '+.et-api.com'                 # O
+  - '+.et001.com'                  # O
+  - '+.favonis.cloud'              # V
+  - '+.favonis.com'                # V
+  - '+.favonis.space'              # V
+  - '+.faxingbao.com'              # V
+  - '+.fbank.com'                  # U
+  - '+.fgo.wiki'                   # X
+  - '+.fhyx.com'                   # O
+  - '+.fnjiasu.com'                # O
+  - '+.frontjs.com'                # K AB
+  - '+.funjsq.com'                 # O
+  - '+.gangwan.com'                # O
+  - '+.geforce.cn'                 # AF
+  - '+.ggkuai.com'                 # O
+  - '+.gijsq.com'                  # O
+  - '+.gitbook.cn'                 # K AB
+  - '+.gitchat.cn'                 # K AB
+  - '+.gitcode.com'                # K AB
+  - '+.gitcode.net'                # K AB
+  - '+.gitee.com'                  # K AB
+  - '+.gitee.io'                   # K AB
+  - '+.giteeusercontent.com'       # K AB
+  - '+.gneec.com'                  # K AB
+  - '+.gneec3.com'                 # K AB
+  - '+.gneec4.com'                 # K AB
+  - '+.gneec7.com'                 # K AB
+  - '+.golink.com'                 # O
+  - '+.golinkapi.com'              # O
+  - '+.golinkcn.com'               # O
+  - '+.goproxy.cn'                 # K AB
+  - '+.goproxy.io'                 # K AB
+  - '+.gputechconf.cn'             # AF
   - '+.green.cloud'                # A
   - '+.greencloudvps.com'          # A
-  - '+.gtarsc.com'                 # I
-  - '+.guaiku.com'                 # N
-  - '+.hailuoai.com'               # U
-  - '+.happyhorse.cn'              # U
-  - '+.happyshrimp.cn'             # U
-  - '+.harmonyos.com'              # J AA
-  - '+.hi-butterfly.cn'            # U
-  - '+.hiascend.cn'                # J AA
-  - '+.hiascend.com'               # J AA
-  - '+.hiclc.com'                  # J AA
-  - '+.hikunpeng.cn'               # J AA
-  - '+.hikunpeng.com'              # J AA
-  - '+.hikunpeng.net'              # J AA
-  - '+.hisilicon.com'              # J AA
-  - '+.hivoice.cn'                 # U
-  - '+.hiwifi.com'                 # D
-  - '+.home.arpa'                  # D
-  - '+.hongbo100.com'              # I
-  - '+.houyicaiji.com'             # J AA
-  - '+.htcases.com'                # I
-  - '+.htjsq.com'                  # N
-  - '+.htjsq.mobi'                 # N
-  - '+.huaweiapaas.com'            # J AA
-  - '+.huijistatic.com'            # W
-  - '+.huijiwiki.com'              # W
-  - '+.hwshu.com'                  # I
-  - '+.hytung.cn'                  # I
-  - '+.ibangbank.com'              # T
-  - '+.ibcet.org'                  # I
-  - '+.icbcina.com'                # T
-  - '+.icbcstandard.com'           # T
-  - '+.icbcstandardbank.com'       # T
-  - '+.icbcstandardresources.com'  # T
-  - '+.icbcstandardsecurities.com'  # T
+  - '+.gtarsc.com'                 # J
+  - '+.guaiku.com'                 # O
+  - '+.hailuoai.com'               # V
+  - '+.happyhorse.cn'              # V
+  - '+.happyshrimp.cn'             # V
+  - '+.harmonyos.com'              # K AB
+  - '+.hdinsightservices.cn'       # B
+  - '+.hi-butterfly.cn'            # V
+  - '+.hiascend.cn'                # K AB
+  - '+.hiascend.com'               # K AB
+  - '+.hiclc.com'                  # K AB
+  - '+.hikunpeng.cn'               # K AB
+  - '+.hikunpeng.com'              # K AB
+  - '+.hikunpeng.net'              # K AB
+  - '+.hisilicon.com'              # K AB
+  - '+.hivoice.cn'                 # V
+  - '+.hiwifi.com'                 # E
+  - '+.home.arpa'                  # E
+  - '+.hongbo100.com'              # J
+  - '+.houyicaiji.com'             # K AB
+  - '+.htcases.com'                # J
+  - '+.htjsq.com'                  # O
+  - '+.htjsq.mobi'                 # O
+  - '+.huaweiapaas.com'            # K AB
+  - '+.huijistatic.com'            # X
+  - '+.huijiwiki.com'              # X
+  - '+.hwshu.com'                  # J
+  - '+.hytung.cn'                  # J
+  - '+.ibangbank.com'              # U
+  - '+.ibcet.org'                  # J
+  - '+.icbcina.com'                # U
+  - '+.icbcstandard.com'           # U
+  - '+.icbcstandardbank.com'       # U
+  - '+.icbcstandardresources.com'  # U
+  - '+.icbcstandardsecurities.com'  # U
   - '+.ifconfig.me'                # A
-  - '+.incopat.com'                # I
+  - '+.incopat.com'                # J
   - '+.infini-cloud.net'           # A
-  - '+.instreet.com'               # U
-  - '+.intel.cn'                   # AD
-  - '+.iteye.com'                  # J AA
-  - '+.java.com'                   # AF AG
-  - '+.java.net'                   # AF AG
-  - '+.jinglingbiaozhu.com'        # J AA
-  - '+.jinrishici.com'             # J AA
-  - '+.joying.com'                 # T
-  - '+.juejin.cn'                  # J AA
-  - '+.juejin.im'                  # J AA
-  - '+.kaifayun.com'               # J AA
-  - '+.kaihong.com'                # J AA
-  - '+.kakaxing.com'               # U
-  - '+.kcbebank.com'               # T
-  - '+.kechuangai.com'             # U
-  - '+.kimi.com'                   # U
-  - '+.kindle.cn'                  # L M S
-  - '+.kindleoasis.cn'             # L M S
-  - '+.kk1.vip'                    # N
-  - '+.kling-ai.com'               # U
-  - '+.klingai.com'                # U
-  - '+.kshbank.cn'                 # T
+  - '+.instreet.com'               # V
+  - '+.intel.cn'                   # AE
+  - '+.iteye.com'                  # K AB
+  - '+.java.com'                   # AG AH
+  - '+.java.net'                   # AG AH
+  - '+.jinglingbiaozhu.com'        # K AB
+  - '+.jinrishici.com'             # K AB
+  - '+.joying.com'                 # U
+  - '+.juejin.cn'                  # K AB
+  - '+.juejin.im'                  # K AB
+  - '+.kaifayun.com'               # K AB
+  - '+.kaihong.com'                # K AB
+  - '+.kakaxing.com'               # V
+  - '+.kcbebank.com'               # U
+  - '+.kechuangai.com'             # V
+  - '+.kimi.com'                   # V
+  - '+.kindle.cn'                  # M N T
+  - '+.kindleoasis.cn'             # M N T
+  - '+.kk1.vip'                    # O
+  - '+.kling-ai.com'               # V
+  - '+.klingai.com'                # V
+  - '+.kshbank.cn'                 # U
   - '+.lala.gg'                    # A
-  - '+.lawyee.org'                 # I
-  - '+.leigod.cn'                  # N
-  - '+.leigod.com'                 # N
-  - '+.leigodjsq.com'              # N
-  - '+.leike.cc'                   # D
-  - '+.liblib.art'                 # U
-  - '+.liblib.cloud'               # U
-  - '+.liblib.tv'                  # U
-  - '+.libvideo.com'               # I
+  - '+.lawyee.org'                 # J
+  - '+.leigod.cn'                  # O
+  - '+.leigod.com'                 # O
+  - '+.leigodjsq.com'              # O
+  - '+.leike.cc'                   # E
+  - '+.liblib.art'                 # V
+  - '+.liblib.cloud'               # V
+  - '+.liblib.tv'                  # V
+  - '+.libvideo.com'               # J
   - '+.lightlayer.net'             # A
-  - '+.linglong.space'             # J AA
-  - '+.linka2a.net'                # U
-  - '+.liuxing.com'                # N
-  - '+.lnlib.net'                  # I
-  - '+.lorhf.com'                  # N
-  - '+.ls66.cn'                    # N
-  - '+.lxjiasu.com'                # N
-  - '+.maoxiangai.com'             # U
-  - '+.marscode.cn'                # U
-  - '+.mbalib.com'                 # W
-  - '+.mcbaas.work'                # U
-  - '+.mcdemo.show'                # U
-  - '+.mchost.guru'                # U
-  - '+.mcmod.cn'                   # W
-  - '+.mcprev.cn'                  # U
-  - '+.mcpworld.com'               # U
-  - '+.medalink.cn'                # I
-  - '+.medicexam.net'              # I
-  - '+.meta.law'                   # U
-  - '+.metaso.cn'                  # U
-  - '+.miaibox.com'                # U
-  - '+.miaoda.cn'                  # U
-  - '+.miaoyanai.com'              # U
-  - '+.microsoftreactor.cn'        # AB
-  - '+.mindspore.cn'               # J AA
-  - '+.minimaxi.com'               # U
-  - '+.mndqlib.net'                # I
-  - '+.moark.com'                  # J AA
-  - '+.moonshot.cn'                # U
-  - '+.ms-bank.cn'                 # T
-  - '+.mti100.com'                 # I
-  - '+.my.router'                  # D
-  - '+.mybank.cn'                  # T
-  - '+.myparallelstory.com'        # U
-  - '+.mysxl.cn'                   # J AA
-  - '+.n.cn'                       # U
-  - '+.namiso.com'                 # U
-  - '+.neohytung.com'              # I
-  - '+.newupbank.com'              # T
-  - '+.nia-teams.com'              # U
-  - '+.nihaoafrica.org'            # I
-  - '+.nihaorwanda.cn'             # I
-  - '+.nmrdata.com'                # I
-  - '+.nn.com'                     # N
-  - '+.nnbooster.com'              # N
-  - '+.nnthink.com'                # J AA
-  - '+.nntlj.com'                  # Y
-  - '+.noi.cn'                     # I
-  - '+.nomachine.com'              # O
-  - '+.nssd.cn'                    # I
-  - '+.nvidia.cn'                  # AE
-  - '+.nwcdcloud.cn'               # L M S
-  - '+.nwcddns.cn'                 # L M S
-  - '+.nwcdinfosec.cn'             # L M S
-  - '+.obriccloud.com'             # U
-  - '+.obricclouddw.com'           # U
-  - '+.oceancloudapi.com'          # U
-  - '+.oend.net'                   # J AA
-  - '+.oklink.com'                 # Z
-  - '+.oojsq.com'                  # N
-  - '+.openkylin.top'              # J AA
-  - '+.openmidas.com'              # J AA
-  - '+.openvela.com'               # J AA
-  - '+.oracle.com'                 # AF AG
-  - '+.oraclecloud.com'            # AF AG
-  - '+.oraclefoundation.org'       # AF AG
-  - '+.oracleimg.com'              # AF AG
-  - '+.oracleinfinity.io'          # AF AG
-  - '+.oschina.net'                # J AA
-  - '+.owsgo.com'                  # J AA
-  - '+.p.to'                       # D
-  - '+.peiluyou.com'               # D
-  - '+.peoplerail.com'             # Y
-  - '+.pgyer.com'                  # J AA
-  - '+.phicomm.me'                 # D
-  - '+.php.cn'                     # J AA
-  - '+.phpweblog.net'              # J AA
-  - '+.picpic-ai.cn'               # U
-  - '+.pingcap.cn'                 # J AA
-  - '+.pingcap.com'                # J AA
-  - '+.pingcode.com'               # J AA
-  - '+.pixeldance.com'             # U
-  - '+.pkulaw.com'                 # I
-  - '+.plex.direct'                # D
-  - '+.primeday.cn'                # L M S
-  - '+.psbc.com'                   # T
-  - '+.pwsannong.com'              # W
-  - '+.qbittorrent.org'            # P
-  - '+.qianwen.com'                # U
-  - '+.qianwenai.com'              # U
-  - '+.qiuwen.wiki'                # W
-  - '+.qiuwenbaike.cn'             # W
-  - '+.qiyou.cn'                   # N
-  - '+.qq.design'                  # J AA
-  - '+.qqgamedesign.com'           # J AA
+  - '+.linglong.space'             # K AB
+  - '+.linka2a.net'                # V
+  - '+.liuxing.com'                # O
+  - '+.lnlib.net'                  # J
+  - '+.lorhf.com'                  # O
+  - '+.ls66.cn'                    # O
+  - '+.lxjiasu.com'                # O
+  - '+.management-azure-devices-provisioning.cn'  # B
+  - '+.management-azure-devices.cn'  # B
+  - '+.maoxiangai.com'             # V
+  - '+.marscode.cn'                # V
+  - '+.mbalib.com'                 # X
+  - '+.mcbaas.work'                # V
+  - '+.mcchcdn.com'                # B
+  - '+.mcdemo.show'                # V
+  - '+.mchost.guru'                # V
+  - '+.mcmod.cn'                   # X
+  - '+.mcprev.cn'                  # V
+  - '+.mcpworld.com'               # V
+  - '+.medalink.cn'                # J
+  - '+.medicexam.net'              # J
+  - '+.meta.law'                   # V
+  - '+.metaso.cn'                  # V
+  - '+.mgmt-azure-api.cn'          # B
+  - '+.miaibox.com'                # V
+  - '+.miaoda.cn'                  # V
+  - '+.miaoyanai.com'              # V
+  - '+.microsoftazurestatus.cn'    # B
+  - '+.microsoftmetrics.cn'        # B
+  - '+.microsoftreactor.cn'        # AC
+  - '+.mindspore.cn'               # K AB
+  - '+.minimaxi.com'               # V
+  - '+.mncmsidlab1.cn'             # B
+  - '+.mndqlib.net'                # J
+  - '+.moark.com'                  # K AB
+  - '+.moonshot.cn'                # V
+  - '+.ms-bank.cn'                 # U
+  - '+.msappproxy.cn'              # B
+  - '+.mschcdn.com'                # B
+  - '+.msftcloudes.cn'             # B
+  - '+.msidentity.cn'              # B
+  - '+.msidlabpbmc.cn'             # B
+  - '+.mti100.com'                 # J
+  - '+.my.router'                  # E
+  - '+.mybank.cn'                  # U
+  - '+.myparallelstory.com'        # V
+  - '+.mysxl.cn'                   # K AB
+  - '+.n.cn'                       # V
+  - '+.namiso.com'                 # V
+  - '+.neohytung.com'              # J
+  - '+.newupbank.com'              # U
+  - '+.nia-teams.com'              # V
+  - '+.nihaoafrica.org'            # J
+  - '+.nihaorwanda.cn'             # J
+  - '+.nmrdata.com'                # J
+  - '+.nn.com'                     # O
+  - '+.nnbooster.com'              # O
+  - '+.nnthink.com'                # K AB
+  - '+.nntlj.com'                  # Z
+  - '+.noi.cn'                     # J
+  - '+.nomachine.com'              # P
+  - '+.nssd.cn'                    # J
+  - '+.nvidia.cn'                  # AF
+  - '+.nwcdcloud.cn'               # M N T
+  - '+.nwcddns.cn'                 # M N T
+  - '+.nwcdinfosec.cn'             # M N T
+  - '+.obriccloud.com'             # V
+  - '+.obricclouddw.com'           # V
+  - '+.oceancloudapi.com'          # V
+  - '+.oend.net'                   # K AB
+  - '+.oklink.com'                 # AA
+  - '+.oojsq.com'                  # O
+  - '+.openkylin.top'              # K AB
+  - '+.openmidas.com'              # K AB
+  - '+.openvela.com'               # K AB
+  - '+.oracle.com'                 # AG AH
+  - '+.oraclecloud.com'            # AG AH
+  - '+.oraclefoundation.org'       # AG AH
+  - '+.oracleimg.com'              # AG AH
+  - '+.oracleinfinity.io'          # AG AH
+  - '+.oschina.net'                # K AB
+  - '+.owsgo.com'                  # K AB
+  - '+.p.to'                       # E
+  - '+.peiluyou.com'               # E
+  - '+.peoplerail.com'             # Z
+  - '+.pgyer.com'                  # K AB
+  - '+.phicomm.me'                 # E
+  - '+.php.cn'                     # K AB
+  - '+.phpweblog.net'              # K AB
+  - '+.picpic-ai.cn'               # V
+  - '+.pingcap.cn'                 # K AB
+  - '+.pingcap.com'                # K AB
+  - '+.pingcode.com'               # K AB
+  - '+.pixeldance.com'             # V
+  - '+.pkulaw.com'                 # J
+  - '+.plex.direct'                # E
+  - '+.primeday.cn'                # M N T
+  - '+.psbc.com'                   # U
+  - '+.pwsannong.com'              # X
+  - '+.qbittorrent.org'            # Q
+  - '+.qianwen.com'                # V
+  - '+.qianwenai.com'              # V
+  - '+.qiuwen.wiki'                # X
+  - '+.qiuwenbaike.cn'             # X
+  - '+.qiyou.cn'                   # O
+  - '+.qq.design'                  # K AB
+  - '+.qqgamedesign.com'           # K AB
   - '+.racknerd.com'               # A
-  - '+.rails.cn'                   # Y
-  - '+.rdfybk.com'                 # I
-  - '+.researchkit.cn'             # AB
-  - '+.responsys.net'              # AG
-  - '+.resset.com'                 # I
-  - '+.rmbgame.net'                # N
-  - '+.route53.cn'                 # L M S
-  - '+.router.ctc'                 # D
-  - '+.routerlogin.com'            # D
-  - '+.ruby-china.org'             # J AA
-  - '+.rubyconfchina.org'          # J AA
-  - '+.rustdesk.com'               # O
-  - '+.rwkv.cn'                    # U
-  - '+.rwkv.com'                   # U
-  - '+.saasops.tech'               # J AA
-  - '+.safeskill.cn'               # U
-  - '+.sbsjk.com'                  # I
-  - '+.sciencechina.cn'            # I
-  - '+.sec-wiki.com'               # W
-  - '+.segmentfault.com'           # J AA
-  - '+.senseaudio.cn'              # U
-  - '+.senseavatar.com'            # U
-  - '+.sensecore.cn'               # U
-  - '+.sensefoundry.cn'            # U
-  - '+.sensenova.cn'               # U
-  - '+.sensetime.com'              # U
-  - '+.shidianbaike.com'           # W
-  - '+.shrbank.com'                # T
-  - '+.shunjing.xin'               # U
-  - '+.sifou.com'                  # J AA
-  - '+.skillhub.cn'                # U
-  - '+.sleeplesshorizon.cn'        # U
-  - '+.sndu.cn'                    # J AA
-  - '+.sslawy.com'                 # I
-  - '+.sslibrary.com'              # I
-  - '+.ssreader.cn'                # I
-  - '+.ssvideo.cn'                 # I
-  - '+.steam302.xyz'               # N
-  - '+.steamchina.com'             # G H  覆盖 cdn-ali.content.steamchina.com F AC, cdn-qc.content.steamchina.com F AC 等 3 条
-  - '+.steamcontent.com'           # C E H  覆盖 alibaba.cdn.steampipe.steamcontent.com G AC
-  - '+.steampp.net'                # N
-  - '+.steamserver.net'            # H
-  - '+.steamusercontent.com'       # H
-  - '+.stepfun.com'                # U
-  - '+.sun.com'                    # AF AG
-  - '+.suningbank.com'             # T
-  - '+.superlib.com'               # I
-  - '+.superlib.net'               # I
-  - '+.swiftui.cn'                 # AB
-  - '+.sxl.cn'                     # J AA
-  - '+.sxlcdn.cn'                  # J AA
-  - '+.sxlcdn.com'                 # J AA
-  - '+.tabbit.com'                 # U
-  - '+.tapnow.top'                 # U
-  - '+.tctpwebankcdn.net'          # T
-  - '+.tcwqqdy.guru'               # U
-  - '+.tdpress.com'                # Y
-  - '+.teachblog.net'              # J AA
-  - '+.teamviewer.cn'              # O
-  - '+.teamviewer.com'             # O
-  - '+.teamviewer.us'              # O
-  - '+.teleows.com'                # J AA
-  - '+.tencent-cloud.cn'           # J AA
-  - '+.tencent-cloud.com'          # J AA
-  - '+.tencent.design'             # J AA
-  - '+.tencentcloud.com'           # J AA
-  - '+.tendawifi.com'              # D
+  - '+.rails.cn'                   # Z
+  - '+.rdfybk.com'                 # J
+  - '+.researchkit.cn'             # AC
+  - '+.responsys.net'              # AH
+  - '+.resset.com'                 # J
+  - '+.rmbgame.net'                # O
+  - '+.route53.cn'                 # M N T
+  - '+.router.ctc'                 # E
+  - '+.routerlogin.com'            # E
+  - '+.ruby-china.org'             # K AB
+  - '+.rubyconfchina.org'          # K AB
+  - '+.rustdesk.com'               # P
+  - '+.rwkv.cn'                    # V
+  - '+.rwkv.com'                   # V
+  - '+.saasops.tech'               # K AB
+  - '+.safeskill.cn'               # V
+  - '+.sbsjk.com'                  # J
+  - '+.sciencechina.cn'            # J
+  - '+.sec-wiki.com'               # X
+  - '+.segmentfault.com'           # K AB
+  - '+.senseaudio.cn'              # V
+  - '+.senseavatar.com'            # V
+  - '+.sensecore.cn'               # V
+  - '+.sensefoundry.cn'            # V
+  - '+.sensenova.cn'               # V
+  - '+.sensetime.com'              # V
+  - '+.shidianbaike.com'           # X
+  - '+.shrbank.com'                # U
+  - '+.shunjing.xin'               # V
+  - '+.sifou.com'                  # K AB
+  - '+.skillhub.cn'                # V
+  - '+.sleeplesshorizon.cn'        # V
+  - '+.sndu.cn'                    # K AB
+  - '+.sovcloud-mx.cn'             # B
+  - '+.sovcloud-static.cn'         # B
+  - '+.sovcloud-usercontent.cn'    # B
+  - '+.sovcloud.cn'                # B
+  - '+.sslawy.com'                 # J
+  - '+.sslibrary.com'              # J
+  - '+.ssreader.cn'                # J
+  - '+.ssvideo.cn'                 # J
+  - '+.steam302.xyz'               # O
+  - '+.steamchina.com'             # H I  覆盖 cdn-ali.content.steamchina.com G AD, cdn-qc.content.steamchina.com G AD 等 3 条
+  - '+.steamcontent.com'           # D F I  覆盖 alibaba.cdn.steampipe.steamcontent.com H AD
+  - '+.steampp.net'                # O
+  - '+.steamserver.net'            # I
+  - '+.steamusercontent.com'       # I
+  - '+.stepfun.com'                # V
+  - '+.sun.com'                    # AG AH
+  - '+.suningbank.com'             # U
+  - '+.superlib.com'               # J
+  - '+.superlib.net'               # J
+  - '+.swiftui.cn'                 # AC
+  - '+.sxl.cn'                     # K AB
+  - '+.sxlcdn.cn'                  # K AB
+  - '+.sxlcdn.com'                 # K AB
+  - '+.tabbit.com'                 # V
+  - '+.tapnow.top'                 # V
+  - '+.tctpwebankcdn.net'          # U
+  - '+.tcwqqdy.guru'               # V
+  - '+.tdpress.com'                # Z
+  - '+.teachblog.net'              # K AB
+  - '+.teamviewer.cn'              # P
+  - '+.teamviewer.com'             # P
+  - '+.teamviewer.us'              # P
+  - '+.teleows.com'                # K AB
+  - '+.tencent-cloud.cn'           # K AB
+  - '+.tencent-cloud.com'          # K AB
+  - '+.tencent.design'             # K AB
+  - '+.tencentcloud.com'           # K AB
+  - '+.tendawifi.com'              # E
   - '+.teracloud.jp'               # A
-  - '+.test-cignacmb.com'          # T
-  - '+.tiangong.cn'                # U
-  - '+.tidb.ai'                    # J AA
-  - '+.tidb.net'                   # J AA
-  - '+.tidbcloud.com'              # J AA
-  - '+.tikv.org'                   # J AA
-  - '+.tipdm.org'                  # J AA
-  - '+.tjstats.com'                # J AA
-  - '+.tmjiasuqi.com'              # N
-  - '+.tokyotrial.cn'              # I
-  - '+.tongxianghuicn.com'         # I
-  - '+.tongyi.com'                 # U
-  - '+.tplinkwifi.net'             # D
-  - '+.tplogin.cn'                 # D
-  - '+.tracup.com'                 # J AA
-  - '+.trae.cn'                    # U
-  - '+.trae.guru'                  # U
-  - '+.ts.net'                     # D
-  - '+.twscholar.com'              # I
-  - '+.u3d.cn'                     # J AA
-  - '+.ubuntukylin.com'            # J AA
-  - '+.umajor.net'                 # I
-  - '+.unionpay.com'               # T
-  - '+.unionpay.net'               # T
-  - '+.unionpayintl.cn'            # T
-  - '+.unionpayintl.com'           # T
-  - '+.unionpaysecure.com'         # T
-  - '+.uniontech.cn'               # J AA
-  - '+.uniontech.com'              # J AA
-  - '+.unisound.com'               # U
-  - '+.unity.cn'                   # J AA  覆盖 +.unityads.unity.cn J AA, +.splash-ads.cdn.unity.cn J AA
-  - '+.unity3dcloud.cn'            # J AA
-  - '+.unitychina.cn'              # J AA  覆盖 +.ads.unitychina.cn J AA, +.splash-ads.unitychina.cn J AA 等 3 条
-  - '+.uonline-sh.com'             # I
-  - '+.uonline-sh.net'             # I
-  - '+.vipexam.org'                # I
-  - '+.virtualbox.org'             # AF
-  - '+.waifushangcheng.com'        # N
-  - '+.wbweilicai.com'             # T
-  - '+.webank.com'                 # T
-  - '+.webankcdn.net'              # T
-  - '+.weboss.hk'                  # J AA
-  - '+.wegamedeveloper.com'        # J AA
-  - '+.wegobank.cn'                # T
-  - '+.weixinbridge.com'           # J AA  覆盖 +.badjs.weixinbridge.com J AA
-  - '+.wenxin-ge.com'              # I
-  - '+.weui.io'                    # J AA
-  - '+.wf.pub'                     # I
-  - '+.whccb.com'                  # T
-  - '+.wifi.cmcc'                  # D
-  - '+.wmsjsteam.com'              # G  合并 wmsjsteam.com H
-  - '+.workbuddy.cn'               # U
-  - '+.workbuddy.host'             # U
-  - '+.wxsbank.com'                # T
-  - '+.xa-bank.com'                # T
-  - '+.xiaoaiassist.com'           # U
-  - '+.xiaohuanxiong.com'          # U
-  - '+.xiaomimimo.com'             # U
-  - '+.xiezuocat.com'              # U
-  - '+.xingyeai.com'               # U
-  - '+.xitu.io'                    # J AA
-  - '+.xuexi365.com'               # I
-  - '+.xuexi365.net'               # I
-  - '+.xuexitong.com'              # I
-  - '+.xunyou.com'                 # N
-  - '+.xunyou.mobi'                # N
-  - '+.xwbank.com'                 # T
-  - '+.xxghh.biz'                  # N
-  - '+.xxtmail.com'                # I
-  - '+.yamaxun.cn'                 # L M S
-  - '+.yebaojiasu.com'             # N
-  - '+.yiigle.com'                 # I
-  - '+.yillionbank.com'            # T
-  - '+.ylike.net'                  # I
-  - '+.ymbank.com'                 # T
-  - '+.yoma.cn'                    # U
-  - '+.yuelun.com'                 # N
-  - '+.yunzhisheng.cn'             # U
-  - '+.yzsgo.com'                  # U
-  - '+.z-bank.com'                 # T
-  - '+.z.ai'                       # U
-  - '+.z.cn'                       # L M S
-  - '+.zaifan.com'                 # I
-  - '+.zdic.net'                   # W
-  - '+.zgcbank.com'                # T
-  - '+.zhiexa.com'                 # U
-  - '+.zhihang100.com'             # I
-  - '+.zhipuai.cn'                 # U
-  - '+.zhipucn.com'                # U
-  - '+.zsyyb.cn'                   # I
-  - '+.zte.home'                   # D
-  - '+.zuidaima.com'               # J AA
-  - '+.10.in-addr.arpa'            # D
-  - '+.127.in-addr.arpa'           # D
-  - '+.95588.com.cn'               # T
-  - '+.a2z.org.cn'                 # L M S
-  - '+.alexafund.com.cn'           # L M S
-  - '+.amazonaws.com.cn'           # L M S
-  - '+.amazonbusiness.com.cn'      # L M S
-  - '+.amazonchoice.com.cn'        # L M S
-  - '+.amazonchoices.com.cn'       # L M S
-  - '+.amazoninspire.com.cn'       # L M S
-  - '+.amazonlaunchpad.com.cn'     # L M S
-  - '+.amazonlending.com.cn'       # L M S
-  - '+.amazonnow.com.cn'           # L M S
-  - '+.amazonprimevideo.com.cn'    # L M S
-  - '+.amazonwebservices.com.cn'   # L M S
-  - '+.amazonworkdocs.com.cn'      # L M S
-  - '+.asfiovnxocqpcry.com.cn'     # L M S
-  - '+.awsapps.com.cn'             # L M S
-  - '+.baltamatica.org.cn'         # J AA
-  - '+.bankofbeijing.com.cn'       # T
-  - '+.bocd.com.cn'                # T
-  - '+.bocichina.com.cn'           # T
-  - '+.bocifunds.com.cn'           # T
-  - '+.bocservices.com.cn'         # T
-  - '+.bsb.com.cn'                 # T
-  - '+.ccb-life.com.cn'            # T
-  - '+.ccb.com.cn'                 # T
-  - '+.ccbfund.com.cn'             # T
-  - '+.ccblife-test.com.cn'        # T
-  - '+.ccbtrust.com.cn'            # T
-  - '+.ccf.org.cn'                 # I
-  - '+.cdn.blizzard.com'           # C  覆盖 eu.cdn.blizzard.com E, kr.cdn.blizzard.com E 等 3 条
-  - '+.cdn.ea.com'                 # C  覆盖 ssl-lvlt.cdn.ea.com E
-  - '+.cdn.jetbrains.com'          # AB
-  - '+.cdn.nintendo.net'           # C
-  - '+.cdn.ubi.com'                # C E
-  - '+.cgbchina.com.cn'            # T
-  - '+.chatterfly.tencent.com'     # U
-  - '+.china-railway.com.cn'       # Y
-  - '+.chinaunionpay.com.cn'       # T
-  - '+.cib.com.cn'                 # T
-  - '+.cidp.com.cn'                # I
-  - '+.citibank.com.cn'            # T
-  - '+.citic-prudential.com.cn'    # T
-  - '+.citicprufunds.com.cn'       # T
-  - '+.client-update.queniuqe.com'  # G
-  - '+.cm.steampowered.com'        # H
-  - '+.cmbc.com.cn'                # T
-  - '+.cnki.com.cn'                # I
-  - '+.content.steampowered.com'   # C
-  - '+.crecc.com.cn'               # Y
-  - '+.crscl.com.cn'               # Y
-  - '+.csdl.ac.cn'                 # I
-  - '+.csdn.net.cn'                # J AA
-  - '+.csgo.com.cn'                # G
-  - '+.csgo.wmsj.cn'               # G  合并 csgo.wmsj.cn H
-  - '+.ctldl.windowsupdate.com'    # B
-  - '+.cup.com.cn'                 # T
-  - '+.data.pharmacodia.com'       # I
-  - '+.dccnet.com.cn'              # T
-  - '+.deepin.org.cn'              # J AA
-  - '+.dl.playstation.net'         # C  覆盖 +.ares.dl.playstation.net A, +.zeus.dl.playstation.net A 等 7 条
-  - '+.dns.alidns.com'             # X
-  - '+.doh.360.cn'                 # X
-  - '+.dota2.com.cn'               # G
-  - '+.dota2.wmsj.cn'              # G  合并 dota2.wmsj.cn H
-  - '+.download.epicgames.com'     # C  合并 download.epicgames.com E
-  - '+.download.windowsupdate.com'  # B
-  - '+.drcnet.com.cn'              # I
-  - '+.dyn.riotcdn.net'            # C E
-  - '+.egdownload.fastly-edge.com'  # C
-  - '+.gneec.com.cn'               # J AA
-  - '+.gzrailway.com.cn'           # Y
-  - '+.hikunpeng.com.cn'           # J AA
-  - '+.hisilicon.com.cn'           # J AA
-  - '+.hsbc.com.cn'                # T
-  - '+.hsbcinsurance.com.cn'       # T
-  - '+.hsbcqh.com.cn'              # T
-  - '+.hunyuan.tencent.com'        # U
-  - '+.hxb.com.cn'                 # T
-  - '+.icbc.com.cn'                # T
-  - '+.icbccs.com.cn'              # T
-  - '+.icbccstz.com.cn'            # T
-  - '+.icbcmanila.com.cn'          # T
-  - '+.iscas.ac.cn'                # I
-  - '+.jetbrains.com.cn'           # AB
-  - '+.jiasu.bohe.com'             # N
-  - '+.kindleoasis.com.cn'         # L M S
+  - '+.test-cignacmb.com'          # U
+  - '+.tiangong.cn'                # V
+  - '+.tidb.ai'                    # K AB
+  - '+.tidb.net'                   # K AB
+  - '+.tidbcloud.com'              # K AB
+  - '+.tikv.org'                   # K AB
+  - '+.tipdm.org'                  # K AB
+  - '+.tjstats.com'                # K AB
+  - '+.tmjiasuqi.com'              # O
+  - '+.tokyotrial.cn'              # J
+  - '+.tongxianghuicn.com'         # J
+  - '+.tongyi.com'                 # V
+  - '+.tplinkwifi.net'             # E
+  - '+.tplogin.cn'                 # E
+  - '+.tracup.com'                 # K AB
+  - '+.trae.cn'                    # V
+  - '+.trae.guru'                  # V
+  - '+.trafficmanager.cn'          # B
+  - '+.trustcenter.cn'             # B
+  - '+.ts.net'                     # E
+  - '+.twscholar.com'              # J
+  - '+.u3d.cn'                     # K AB
+  - '+.ubuntukylin.com'            # K AB
+  - '+.umajor.net'                 # J
+  - '+.unionpay.com'               # U
+  - '+.unionpay.net'               # U
+  - '+.unionpayintl.cn'            # U
+  - '+.unionpayintl.com'           # U
+  - '+.unionpaysecure.com'         # U
+  - '+.uniontech.cn'               # K AB
+  - '+.uniontech.com'              # K AB
+  - '+.unisound.com'               # V
+  - '+.unity.cn'                   # K AB  覆盖 +.unityads.unity.cn K AB, +.splash-ads.cdn.unity.cn K AB
+  - '+.unity3dcloud.cn'            # K AB
+  - '+.unitychina.cn'              # K AB  覆盖 +.ads.unitychina.cn K AB, +.splash-ads.unitychina.cn K AB 等 3 条
+  - '+.uonline-sh.com'             # J
+  - '+.uonline-sh.net'             # J
+  - '+.vipexam.org'                # J
+  - '+.virtualbox.org'             # AG
+  - '+.waifushangcheng.com'        # O
+  - '+.wbweilicai.com'             # U
+  - '+.webank.com'                 # U
+  - '+.webankcdn.net'              # U
+  - '+.weboss.hk'                  # K AB
+  - '+.wegamedeveloper.com'        # K AB
+  - '+.wegobank.cn'                # U
+  - '+.weixinbridge.com'           # K AB  覆盖 +.badjs.weixinbridge.com K AB
+  - '+.wenxin-ge.com'              # J
+  - '+.weui.io'                    # K AB
+  - '+.wf.pub'                     # J
+  - '+.whccb.com'                  # U
+  - '+.wifi.cmcc'                  # E
+  - '+.windowsazure.cn'            # B
+  - '+.windowsazurestatus.cn'      # B
+  - '+.wmsjsteam.com'              # H  合并 wmsjsteam.com I
+  - '+.workbuddy.cn'               # V
+  - '+.workbuddy.host'             # V
+  - '+.wxsbank.com'                # U
+  - '+.xa-bank.com'                # U
+  - '+.xiaoaiassist.com'           # V
+  - '+.xiaohuanxiong.com'          # V
+  - '+.xiaomimimo.com'             # V
+  - '+.xiezuocat.com'              # V
+  - '+.xingyeai.com'               # V
+  - '+.xitu.io'                    # K AB
+  - '+.xuexi365.com'               # J
+  - '+.xuexi365.net'               # J
+  - '+.xuexitong.com'              # J
+  - '+.xunyou.com'                 # O
+  - '+.xunyou.mobi'                # O
+  - '+.xwbank.com'                 # U
+  - '+.xxghh.biz'                  # O
+  - '+.xxtmail.com'                # J
+  - '+.yamaxun.cn'                 # M N T
+  - '+.yebaojiasu.com'             # O
+  - '+.yiigle.com'                 # J
+  - '+.yillionbank.com'            # U
+  - '+.ylike.net'                  # J
+  - '+.ymbank.com'                 # U
+  - '+.yoma.cn'                    # V
+  - '+.yuelun.com'                 # O
+  - '+.yunzhisheng.cn'             # V
+  - '+.yzsgo.com'                  # V
+  - '+.z-bank.com'                 # U
+  - '+.z.ai'                       # V
+  - '+.z.cn'                       # M N T
+  - '+.zaifan.com'                 # J
+  - '+.zdic.net'                   # X
+  - '+.zgcbank.com'                # U
+  - '+.zhiexa.com'                 # V
+  - '+.zhihang100.com'             # J
+  - '+.zhipuai.cn'                 # V
+  - '+.zhipucn.com'                # V
+  - '+.zsyyb.cn'                   # J
+  - '+.zte.home'                   # E
+  - '+.zuidaima.com'               # K AB
+  - '+.10.in-addr.arpa'            # E
+  - '+.127.in-addr.arpa'           # E
+  - '+.95588.com.cn'               # U
+  - '+.a2z.org.cn'                 # M N T
+  - '+.alexafund.com.cn'           # M N T
+  - '+.amazonaws.com.cn'           # M N T
+  - '+.amazonbusiness.com.cn'      # M N T
+  - '+.amazonchoice.com.cn'        # M N T
+  - '+.amazonchoices.com.cn'       # M N T
+  - '+.amazoninspire.com.cn'       # M N T
+  - '+.amazonlaunchpad.com.cn'     # M N T
+  - '+.amazonlending.com.cn'       # M N T
+  - '+.amazonnow.com.cn'           # M N T
+  - '+.amazonprimevideo.com.cn'    # M N T
+  - '+.amazonwebservices.com.cn'   # M N T
+  - '+.amazonworkdocs.com.cn'      # M N T
+  - '+.asfiovnxocqpcry.com.cn'     # M N T
+  - '+.awsapps.com.cn'             # M N T
+  - '+.baltamatica.org.cn'         # K AB
+  - '+.bankofbeijing.com.cn'       # U
+  - '+.bocd.com.cn'                # U
+  - '+.bocichina.com.cn'           # U
+  - '+.bocifunds.com.cn'           # U
+  - '+.bocservices.com.cn'         # U
+  - '+.bsb.com.cn'                 # U
+  - '+.ccb-life.com.cn'            # U
+  - '+.ccb.com.cn'                 # U
+  - '+.ccbfund.com.cn'             # U
+  - '+.ccblife-test.com.cn'        # U
+  - '+.ccbtrust.com.cn'            # U
+  - '+.ccf.org.cn'                 # J
+  - '+.cdn.blizzard.com'           # D  覆盖 eu.cdn.blizzard.com F, kr.cdn.blizzard.com F 等 3 条
+  - '+.cdn.ea.com'                 # D  覆盖 ssl-lvlt.cdn.ea.com F
+  - '+.cdn.jetbrains.com'          # AC
+  - '+.cdn.nintendo.net'           # D
+  - '+.cdn.ubi.com'                # D F
+  - '+.cgbchina.com.cn'            # U
+  - '+.chatterfly.tencent.com'     # V
+  - '+.china-railway.com.cn'       # Z
+  - '+.chinaunionpay.com.cn'       # U
+  - '+.cib.com.cn'                 # U
+  - '+.cidp.com.cn'                # J
+  - '+.citibank.com.cn'            # U
+  - '+.citic-prudential.com.cn'    # U
+  - '+.citicprufunds.com.cn'       # U
+  - '+.client-update.queniuqe.com'  # H
+  - '+.cm.steampowered.com'        # I
+  - '+.cmbc.com.cn'                # U
+  - '+.cnki.com.cn'                # J
+  - '+.content.steampowered.com'   # D
+  - '+.crecc.com.cn'               # Z
+  - '+.crscl.com.cn'               # Z
+  - '+.csdl.ac.cn'                 # J
+  - '+.csdn.net.cn'                # K AB
+  - '+.csgo.com.cn'                # H
+  - '+.csgo.wmsj.cn'               # H  合并 csgo.wmsj.cn I
+  - '+.ctldl.windowsupdate.com'    # C
+  - '+.cup.com.cn'                 # U
+  - '+.data.pharmacodia.com'       # J
+  - '+.dccnet.com.cn'              # U
+  - '+.deepin.org.cn'              # K AB
+  - '+.dl.playstation.net'         # D  覆盖 +.ares.dl.playstation.net A, +.zeus.dl.playstation.net A 等 7 条
+  - '+.dns.alidns.com'             # Y
+  - '+.doh.360.cn'                 # Y
+  - '+.dota2.com.cn'               # H
+  - '+.dota2.wmsj.cn'              # H  合并 dota2.wmsj.cn I
+  - '+.download.epicgames.com'     # D  合并 download.epicgames.com F
+  - '+.download.windowsupdate.com'  # C
+  - '+.drcnet.com.cn'              # J
+  - '+.dyn.riotcdn.net'            # D F
+  - '+.egdownload.fastly-edge.com'  # D
+  - '+.gneec.com.cn'               # K AB
+  - '+.gzrailway.com.cn'           # Z
+  - '+.hikunpeng.com.cn'           # K AB
+  - '+.hisilicon.com.cn'           # K AB
+  - '+.hsbc.com.cn'                # U
+  - '+.hsbcinsurance.com.cn'       # U
+  - '+.hsbcqh.com.cn'              # U
+  - '+.hunyuan.tencent.com'        # V
+  - '+.hxb.com.cn'                 # U
+  - '+.icbc.com.cn'                # U
+  - '+.icbccs.com.cn'              # U
+  - '+.icbccstz.com.cn'            # U
+  - '+.icbcmanila.com.cn'          # U
+  - '+.iscas.ac.cn'                # J
+  - '+.jetbrains.com.cn'           # AC
+  - '+.jiasu.bohe.com'             # O
+  - '+.kindleoasis.com.cn'         # M N T
   - '+.kiwivm.64clouds.com'        # A
-  - '+.las.ac.cn'                  # I
-  - '+.linyaps.org.cn'             # J AA
-  - '+.marscode.com.cn'            # U
-  - '+.marvis.qq.com'              # U
-  - '+.microsoftreactor.com.cn'    # AB
-  - '+.mimo.mi.com'                # U
-  - '+.mimo.xiaomi.com'            # U
-  - '+.njcb.com.cn'                # T
-  - '+.ntp.aliyun.com'             # Q
-  - '+.ntp.tencent.com'            # Q
-  - '+.ntp1.aliyun.com'            # Q
-  - '+.ntp2.aliyun.com'            # Q
-  - '+.ntp3.aliyun.com'            # Q
-  - '+.ntp4.aliyun.com'            # Q
-  - '+.ntp5.aliyun.com'            # Q
-  - '+.ntp6.aliyun.com'            # Q
-  - '+.ntp7.aliyun.com'            # Q
-  - '+.nwcdcloud.com.cn'           # L M S
-  - '+.officecdn.microsoft.com'    # B
-  - '+.onebank.com.cn'             # T
-  - '+.pishu.com.cn'               # I
-  - '+.pool.ntp.org'               # Q
-  - '+.primeday.com.cn'            # L M S
-  - '+.programmer.com.cn'          # J AA
-  - '+.programmer.net.cn'          # J AA
-  - '+.qianwen.aliyun.com'         # U
-  - '+.reactorms.com.cn'           # AB
-  - '+.researchkit.com.cn'         # AB
-  - '+.sagemaker.com.cn'           # L M S
-  - '+.sdx.microsoft.com'          # B
-  - '+.spdb.com.cn'                # T
-  - '+.ssreader.com.cn'            # I
-  - '+.ssvideo.com.cn'             # I
-  - '+.storeedge.microsoft.com'    # B
-  - '+.study360.com.cn'            # I
-  - '+.swiftui.com.cn'             # AB
-  - '+.time.apple.com'             # Q
-  - '+.time.nist.gov'              # Q
-  - '+.time.windows.com'           # Q
-  - '+.time1.aliyun.com'           # Q
-  - '+.time1.apple.com'            # Q
-  - '+.time1.google.com'           # Q
-  - '+.time1.tencentyun.com'       # Q
-  - '+.time2.aliyun.com'           # Q
-  - '+.time2.apple.com'            # Q
-  - '+.time2.google.com'           # Q
-  - '+.time2.tencentyun.com'       # Q
-  - '+.time3.aliyun.com'           # Q
-  - '+.time3.apple.com'            # Q
-  - '+.time3.google.com'           # Q
-  - '+.time3.tencentyun.com'       # Q
-  - '+.time4.aliyun.com'           # Q
-  - '+.time4.apple.com'            # Q
-  - '+.time4.google.com'           # Q
-  - '+.time4.tencentyun.com'       # Q
-  - '+.time5.aliyun.com'           # Q
-  - '+.time5.apple.com'            # Q
-  - '+.time5.tencentyun.com'       # Q
-  - '+.time6.aliyun.com'           # Q
-  - '+.time6.apple.com'            # Q
-  - '+.time7.aliyun.com'           # Q
-  - '+.time7.apple.com'            # Q
-  - '+.tongyi.aliyun.com'          # U
-  - '+.trae.com.cn'                # U
-  - '+.unihan.com.cn'              # I
-  - '+.uu.163.com'                 # N
-  - '+.wanfangdata.com.cn'         # I
-  - '+.wenxin.baidu.com'           # U
-  - '+.wind.com.cn'                # I
-  - '+.xinghuo.xfyun.cn'           # U
-  - '+.xuexi365.com.cn'            # I
-  - '+.yuanbao.tencent.com'        # U
-  - '+.yuanqi.tencent.com'         # U
-  - '+.zaifan.com.cn'              # I
-  - '+.100.100.in-addr.arpa'       # D
-  - '+.101.100.in-addr.arpa'       # D
-  - '+.102.100.in-addr.arpa'       # D
-  - '+.103.100.in-addr.arpa'       # D
-  - '+.104.100.in-addr.arpa'       # D
-  - '+.105.100.in-addr.arpa'       # D
-  - '+.106.100.in-addr.arpa'       # D
-  - '+.107.100.in-addr.arpa'       # D
-  - '+.108.100.in-addr.arpa'       # D
-  - '+.109.100.in-addr.arpa'       # D
-  - '+.110.100.in-addr.arpa'       # D
-  - '+.111.100.in-addr.arpa'       # D
-  - '+.112.100.in-addr.arpa'       # D
-  - '+.113.100.in-addr.arpa'       # D
-  - '+.114.100.in-addr.arpa'       # D
-  - '+.115.100.in-addr.arpa'       # D
-  - '+.116.100.in-addr.arpa'       # D
-  - '+.117.100.in-addr.arpa'       # D
-  - '+.118.100.in-addr.arpa'       # D
-  - '+.119.100.in-addr.arpa'       # D
-  - '+.120.100.in-addr.arpa'       # D
-  - '+.121.100.in-addr.arpa'       # D
-  - '+.122.100.in-addr.arpa'       # D
-  - '+.123.100.in-addr.arpa'       # D
-  - '+.124.100.in-addr.arpa'       # D
-  - '+.125.100.in-addr.arpa'       # D
-  - '+.126.100.in-addr.arpa'       # D
-  - '+.127.100.in-addr.arpa'       # D
-  - '+.16.172.in-addr.arpa'        # D
-  - '+.168.192.in-addr.arpa'       # D
-  - '+.17.172.in-addr.arpa'        # D
-  - '+.18.172.in-addr.arpa'        # D
-  - '+.19.172.in-addr.arpa'        # D
-  - '+.20.172.in-addr.arpa'        # D
-  - '+.21.172.in-addr.arpa'        # D
-  - '+.22.172.in-addr.arpa'        # D
-  - '+.23.172.in-addr.arpa'        # D
-  - '+.24.172.in-addr.arpa'        # D
-  - '+.25.172.in-addr.arpa'        # D
-  - '+.254.169.in-addr.arpa'       # D
-  - '+.26.172.in-addr.arpa'        # D
-  - '+.27.172.in-addr.arpa'        # D
-  - '+.28.172.in-addr.arpa'        # D
-  - '+.29.172.in-addr.arpa'        # D
-  - '+.30.172.in-addr.arpa'        # D
-  - '+.31.172.in-addr.arpa'        # D
-  - '+.64.100.in-addr.arpa'        # D
-  - '+.65.100.in-addr.arpa'        # D
-  - '+.66.100.in-addr.arpa'        # D
-  - '+.67.100.in-addr.arpa'        # D
-  - '+.68.100.in-addr.arpa'        # D
-  - '+.69.100.in-addr.arpa'        # D
-  - '+.70.100.in-addr.arpa'        # D
-  - '+.71.100.in-addr.arpa'        # D
-  - '+.72.100.in-addr.arpa'        # D
-  - '+.73.100.in-addr.arpa'        # D
-  - '+.74.100.in-addr.arpa'        # D
-  - '+.75.100.in-addr.arpa'        # D
-  - '+.76.100.in-addr.arpa'        # D
-  - '+.77.100.in-addr.arpa'        # D
-  - '+.78.100.in-addr.arpa'        # D
-  - '+.79.100.in-addr.arpa'        # D
-  - '+.80.100.in-addr.arpa'        # D
-  - '+.81.100.in-addr.arpa'        # D
-  - '+.82.100.in-addr.arpa'        # D
-  - '+.83.100.in-addr.arpa'        # D
-  - '+.84.100.in-addr.arpa'        # D
-  - '+.85.100.in-addr.arpa'        # D
-  - '+.86.100.in-addr.arpa'        # D
-  - '+.87.100.in-addr.arpa'        # D
-  - '+.88.100.in-addr.arpa'        # D
-  - '+.89.100.in-addr.arpa'        # D
-  - '+.90.100.in-addr.arpa'        # D
-  - '+.91.100.in-addr.arpa'        # D
-  - '+.92.100.in-addr.arpa'        # D
-  - '+.93.100.in-addr.arpa'        # D
-  - '+.94.100.in-addr.arpa'        # D
-  - '+.95.100.in-addr.arpa'        # D
-  - '+.96.100.in-addr.arpa'        # D
-  - '+.97.100.in-addr.arpa'        # D
-  - '+.98.100.in-addr.arpa'        # D
-  - '+.99.100.in-addr.arpa'        # D
-  - '+.addthis.com.edgekey.net'    # AG
-  - '+.cn.ntp.org.cn'              # Q
-  - '+.content.cdp.bethesda.net'   # C  合并 content.cdp.bethesda.net E
-  - '+.d.f.ip6.arpa'               # D
-  - '+.de.ntp.org.cn'              # Q
-  - '+.dl.steam.clngaa.com'        # G  合并 dl.steam.clngaa.com F H AC
-  - '+.download.cdp.bethesda.net'  # C  合并 download.cdp.bethesda.net E
-  - '+.download.dm.origin.com'     # C  合并 download.dm.origin.com E
-  - '+.download.visualstudio.microsoft.com'  # B  合并 download.visualstudio.microsoft.com AB
-  - '+.edu.ntp.org.cn'             # Q
-  - '+.gstore.val.manlaxy.com'     # G
-  - '+.hk.ntp.org.cn'              # Q
-  - '+.ina.ntp.org.cn'             # Q
-  - '+.jp.ntp.org.cn'              # Q
-  - '+.kr.ntp.org.cn'              # Q
-  - '+.localhost.ptlogin2.qq.com'  # D
-  - '+.localhost.sec.qq.com'       # D
-  - '+.ntp.cloud.aliyuncs.com'     # Q
-  - '+.ntp.sjtu.edu.cn'            # Q
-  - '+.ntp1.cloud.aliyuncs.com'    # Q
-  - '+.ntp10.cloud.aliyuncs.com'   # Q
-  - '+.ntp11.cloud.aliyuncs.com'   # Q
-  - '+.ntp12.cloud.aliyuncs.com'   # Q
-  - '+.ntp2.cloud.aliyuncs.com'    # Q
-  - '+.ntp3.cloud.aliyuncs.com'    # Q
-  - '+.ntp4.cloud.aliyuncs.com'    # Q
-  - '+.ntp5.cloud.aliyuncs.com'    # Q
-  - '+.ntp6.cloud.aliyuncs.com'    # Q
-  - '+.ntp7.cloud.aliyuncs.com'    # Q
-  - '+.ntp8.cloud.aliyuncs.com'    # Q
-  - '+.ntp9.cloud.aliyuncs.com'    # Q
-  - '+.s1a.time.edu.cn'            # Q
-  - '+.s1b.time.edu.cn'            # Q
-  - '+.s1c.time.edu.cn'            # Q
-  - '+.s1d.time.edu.cn'            # Q
-  - '+.s1e.time.edu.cn'            # Q
-  - '+.s2a.time.edu.cn'            # Q
-  - '+.s2b.time.edu.cn'            # Q
-  - '+.s2c.time.edu.cn'            # Q
-  - '+.s2d.time.edu.cn'            # Q
-  - '+.s2e.time.edu.cn'            # Q
-  - '+.s2f.time.edu.cn'            # Q
-  - '+.s2g.time.edu.cn'            # Q
-  - '+.s2h.time.edu.cn'            # Q
-  - '+.s2k.time.edu.cn'            # Q
-  - '+.s2m.time.edu.cn'            # Q
-  - '+.sgp.ntp.org.cn'             # Q
-  - '+.st.dl.bscstorage.net'       # G  合并 st.dl.bscstorage.net F H AC
-  - '+.st.dl.eccdnx.com'           # G  合并 st.dl.eccdnx.com F H AC
-  - '+.st.dl.pinyuncloud.com'      # G  合并 st.dl.pinyuncloud.com H
-  - '+.steampowered.com.8686c.com'  # G  合并 steampowered.com.8686c.com H
-  - '+.steamstatic.com.8686c.com'  # G  合并 steamstatic.com.8686c.com H
-  - '+.time.asia.apple.com'        # Q
-  - '+.time.pool.aliyun.com'       # Q
-  - '+.time1.cloud.tencent.com'    # Q
-  - '+.time2.cloud.tencent.com'    # Q
-  - '+.time3.cloud.tencent.com'    # Q
-  - '+.time4.cloud.tencent.com'    # Q
-  - '+.time5.cloud.tencent.com'    # Q
-  - '+.tw.ntp.org.cn'              # Q
-  - '+.us.ntp.org.cn'              # Q
-  - '+.wup.eshop.nintendo.net'     # C
-  - '+.wup.shop.nintendo.net'      # C
-  - '+.100.51.198.in-addr.arpa'    # D
-  - '+.113.0.203.in-addr.arpa'     # D
-  - '+.2.0.192.in-addr.arpa'       # D
-  - '+.8.e.f.ip6.arpa'             # D
-  - '+.9.e.f.ip6.arpa'             # D
-  - '+.a.e.f.ip6.arpa'             # D
-  - '+.a1cbafa5ea9a6480cb8e9ffba46cbad9-466059813.us-west-2.elb.amazonaws.com'  # AG
-  - '+.azuremigrate.download.prss.microsoft.com'  # B
-  - '+.azuremigratetest.download.prss.microsoft.com'  # B
-  - '+.azurestackhub.download.prss.microsoft.com'  # B
-  - '+.azurestackhubuat.download.prss.microsoft.com'  # B
-  - '+.b.e.f.ip6.arpa'             # D
-  - '+.cbdstest.download.prss.microsoft.com'  # B
-  - '+.collaborate.download.prss.microsoft.com'  # B
-  - '+.dl.delivery.mp.microsoft.com'  # B  合并 dl.delivery.mp.microsoft.com F AC  覆盖 tlu.dl.delivery.mp.microsoft.com F AC
-  - '+.dreamspark.download.prss.microsoft.com'  # B
-  - '+.dreamsparkuat.download.prss.microsoft.com'  # B
-  - '+.itacademy.download.prss.microsoft.com'  # B
-  - '+.itacademyuat.download.prss.microsoft.com'  # B
-  - '+.kis.v2.scr.kaspersky-labs.com'  # D
-  - '+.lex.download.prss.microsoft.com'  # B
-  - '+.lexuat.download.prss.microsoft.com'  # B
-  - '+.mbs.download.prss.microsoft.com'  # B
-  - '+.mpnbenefits.download.prss.microsoft.com'  # B
-  - '+.mpnbenefitsrtl.download.prss.microsoft.com'  # B
-  - '+.mpnbenefitsrtluat.download.prss.microsoft.com'  # B
-  - '+.msdprod-ad.download.prss.microsoft.com'  # B
-  - '+.msproduct.download.prss.microsoft.com'  # B
-  - '+.myvs.download.prss.microsoft.com'  # B
-  - '+.oemsoc.download.prss.microsoft.com'  # B
-  - '+.oemsocuat.download.prss.microsoft.com'  # B
-  - '+.officemkt.download.prss.microsoft.com'  # B
-  - '+.officemktuat.download.prss.microsoft.com'  # B
-  - '+.osrelease.download.prss.microsoft.com'  # B
-  - '+.pdl.wow.battlenet.com.cn'   # F
-  - '+.rsm.download.prss.microsoft.com'  # B
-  - '+.software.download.prss.microsoft.com'  # B
-  - '+.storecorefulfillment.download.prss.microsoft.com'  # B
-  - '+.surface.downloads.prss.microsoft.com'  # B
-  - '+.vlportal.download.prss.microsoft.com'  # B
-  - '+.volic.download.prss.microsoft.com'  # B
-  - '+.vscode.download.prss.microsoft.com'  # B  合并 vscode.download.prss.microsoft.com AB
-  - '+.vz.download.prss.microsoft.com'  # B
-  - '+.windbg.download.prss.microsoft.com'  # B
-  - '+.255.255.255.255.in-addr.arpa'  # D
-  - '+.b.c2r.ts.cdn.office.net'    # B
-  - '+.f.c2r.ts.cdn.office.net'    # B
-  - '+.8.b.d.0.1.0.0.2.ip6.arpa'   # D
-  - '+.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa'  # D
-  - 'asusrouter.com'               # D
-  - 'gayotv.net'                   # R
-  - 'nettvpro.live'                # R
-  - 'scdytv.cn'                    # R
-  - 'scdytv.com'                   # R
-  - 'ssdyapp.cn'                   # R
-  - 'ytrmtzx.com'                  # R
-  - '1-fss24-s0.streamhoster.com'  # R
-  - '156zy.suyunbo.tv'             # R
-  - '1b6467f415.iok.la'            # R
-  - '1hdru-hls-otcnet.cdnvideo.ru'  # R
-  - '24tl.qingk.cn'                # R
-  - '3g.dzsm.com'                  # R
-  - '59ec5453559f0.streamlock.net'  # R
-  - '5c3639aa99149.streamlock.net'  # R
-  - 'a.xttv.top'                   # R
-  - 'abclive2-lh.akamaihd.net'     # R
-  - 'agsj.appcoo.com'              # R
-  - 'ahhs.chinashadt.com'          # R
-  - 'ahhsdb.chinashadt.com'        # R
-  - 'ai.zhaomi.cn'                 # U
-  - 'aka-amd-njpwworld-hls-enlive.akamaized.net'  # R
-  - 'amdlive-ch03-ctnd-com.akamaized.net'  # R
-  - 'aplay.gztv.com'               # R
-  - 'app.qatv.cn'                  # R
-  - 'app.xygdcm.com'               # R
-  - 'app.yixianfabu.com'           # R
-  - 'as-hls-ww-live.akamaized.net'  # R
-  - 'assets1.xboxlive.cn'          # F AC
-  - 'assets1.xboxlive.com'         # C E
-  - 'assets2.xboxlive.cn'          # F AC
-  - 'assets2.xboxlive.com'         # C E
-  - 'astro1.rastream.com'          # R
-  - 'audio-live.radio.cn'          # R
-  - 'audiolive.rbc.cn'             # R
-  - 'badong-live21.cjyun.org'      # R
-  - 'bananlive.cbg.cn'             # R
-  - 'bbstv.clouducs.com'           # R
-  - 'bililive.kksmg.com'           # R
-  - 'bktvplay.gdnewmedia.cc'       # R
-  - 'bl.ainaxi.cn'                 # R
-  - 'blzddist1-a.akamaihd.net'     # C E
-  - 'blzddist2-a.akamaihd.net'     # C
-  - 'blzddist3-a.akamaihd.net'     # C
-  - 'blzddistkr1-a.akamaihd.net'   # C E
-  - 'bsyll.qingk.cn'               # R
-  - 'cbsnewshd-lh.akamaihd.net'    # R
-  - 'cclive.aniu.tv'               # R
-  - 'cclive2.aniu.tv'              # R
-  - 'cdn-cn.apple-mapkit.com'      # AB
-  - 'cdn-cn1.apple-mapkit.com'     # AB
-  - 'cdn-cn2.apple-mapkit.com'     # AB
-  - 'cdn-cn3.apple-mapkit.com'     # AB
-  - 'cdn-cn4.apple-mapkit.com'     # AB
-  - 'cdn-patch.swtor.com'          # C
-  - 'cdn-videos.akamaized.net'     # R
-  - 'cdn.ampproject.org'           # AB
-  - 'cdn.apple-mapkit.com'         # AB
-  - 'cdn.hkdtmb.com'               # R
-  - 'cdn1.apple-mapkit.com'        # AB
-  - 'cdn2.apple-mapkit.com'        # AB
-  - 'cdn3.apple-mapkit.com'        # AB
-  - 'cdn4.apple-mapkit.com'        # AB
-  - 'cgntv-glive.ofsdelivery.net'  # R
-  - 'channellive.leshantv.net'     # R
-  - 'chaoan.chaoantv.com'          # R
-  - 'chengkoulive2.cbg.cn'         # R
-  - 'chibi-live21.cjyun.org'       # R
-  - 'chyd-wsvod.wasu.tv'           # R
-  - 'cinb1.peoplevideo.cn'         # R
-  - 'client-teamviewer-com.trafficmanager.net'  # O
-  - 'cnpull.sccnfb.com'            # R
-  - 'content-origin.steampowered.com'  # C
-  - 'crashlyticsreports-pa.googleapis.com'  # AB
-  - 'cueme-api.quark.cn'           # U
-  - 'czlive.czgd.tv'               # R
-  - 'd9af5a60.edmonst.net'         # R
-  - 'dayeyun-live21.cjyun.org'     # R
-  - 'dazulive.cbg.cn'              # R
-  - 'devlivepull.migucloud.com'    # R
-  - 'dianjianglive.cbg.cn'         # R
-  - 'dist.blizzard.com'            # C
-  - 'dlgarenanow-a.akamaihd.net'   # C
-  - 'dlhls-cdn-mp.zhanqi.tv'       # R
-  - 'download.xbox.com'            # C
-  - 'download2.epicgames.com'      # C E
-  - 'download3.epicgames.com'      # C E
-  - 'download4.epicgames.com'      # C E
-  - 'dslive.grtn.cn'               # R
-  - 'dstpush1.retalltech.com'      # R
-  - 'dtrmlive.qhdtrm.cn'           # R
-  - 'dxplay.scwy.cn'               # R
-  - 'dyscdnali1.douyucdn.cn'       # R
-  - 'edge2.yntv.cn'                # R
-  - 'encoder3.ywcity.cn'           # R
-  - 'enshi-live21.cjyun.org'       # R
-  - 'epicgames-download1.akamaized.net'  # C E
-  - 'f24hls-i.akamaihd.net'        # R
-  - 'fash1043.cloudycdn.services'  # R
-  - 'fastly-download.epicgames.com'  # C E
-  - 'file.hhtv.cc'                 # R
-  - 'file.lasatv.cn'               # R
-  - 'file.pebtv.cn'                # R
-  - 'file.qmxrmt.com'              # R
-  - 'file.xsbnrtv.cn'              # R
-  - 'file.yizu.tv'                 # R
-  - 'file.ysxtv.cn'                # R
-  - 'firebase-settings.crashlytics.com'  # AB
-  - 'fjnh.chinashadt.com'          # R
-  - 'fjnhdb.chinashadt.com'        # R
-  - 'fjpc.chinashadt.com'          # R
-  - 'fjsh.chinashadt.com'          # R
-  - 'fm901.cityfm.tw'              # R
-  - 'fm929.cityfm.tw'              # R
-  - 'fm971.cityfm.tw'              # R
-  - 'fm983.cityfm.tw'              # R
-  - 'fmcdn.jin10.com'              # R
-  - 'fms.yyrtv.com'                # R
-  - 'gamedownloads-rockstargames-com.akamaized.net'  # C E
-  - 'gddb.chinashadt.com'          # R
-  - 'gdhj.chinashadt.com'          # R
-  - 'glive.grtn.cn'                # R
-  - 'gog-cdn-fastly-cp77.gog.com'  # C
-  - 'gog-cdn-fastly.gog.com'       # C
-  - 'gog.qtlglb.com'               # V
-  - 'gpb-hls.streamguys1.com'      # R
-  - 'guangshui-live21.cjyun.org'   # R
-  - 'gztr.chinashadt.com'          # R
-  - 'h5.baojinews.com'             # R
-  - 'hb2stream1.baoxinwen.com'     # R
-  - 'hbbz.chinashadt.com'          # R
-  - 'hbca.chinashadt.com'          # R
-  - 'hbcb.chinashadt.com'          # R
-  - 'hbcx.chinashadt.com'          # R
-  - 'hbdg.chinashadt.com'          # R
-  - 'hbfc.chinashadt.com'          # R
-  - 'hbgt.chinashadt.com'          # R
-  - 'hbhh.chinashadt.com'          # R
-  - 'hbjx.chinashadt.com'          # R
-  - 'hblc.chinashadt.com'          # R
-  - 'hblh.chinashadt.com'          # R
-  - 'hblq.chinashadt.com'          # R
-  - 'hblxx.chinashadt.com'         # R
-  - 'hblz.chinashadt.com'          # R
-  - 'hbnq.chinashadt.com'          # R
-  - 'hbpx.chinashadt.com'          # R
-  - 'hbry.chinashadt.com'          # R
-  - 'hbsh.chinashadt.com'          # R
-  - 'hbsx.chinashadt.com'          # R
-  - 'hbsz.chinashadt.com'          # R
-  - 'hbwq.chinashadt.com'          # R
-  - 'hbxx.chinashadt.com'          # R
-  - 'hbyn.chinashadt.com'          # R
-  - 'hbzq.chinashadt.com'          # R
-  - 'hbzqdb.chinashadt.com'        # R
-  - 'hbzx.chinashadt.com'          # R
-  - 'hbzz.chinashadt.com'          # R
-  - 'hebcx.chinashadt.com'         # R
-  - 'henanxx.chinashadt.com'       # R
-  - 'hhab.chinashadt.com'          # R
-  - 'hindiabp-lh.akamaihd.net'     # R
-  - 'hljwc.chinashadt.com'         # R
-  - 'hls-1.wamu.org'               # R
-  - 'hls-ott-zhibo.wasu.tv'        # R
-  - 'hls-video01.cdnvideo.ru'      # R
-  - 'hls.cdn.ua'                   # R
-  - 'hls.dhtv.cn'                  # R
-  - 'hls.hkbtv.cn'                 # R
-  - 'hls.hsrtv.cn'                 # R
-  - 'hls.kqed.org'                 # R
-  - 'hls.mlink.tv'                 # R
-  - 'hls.ningxiahuangheyun.com'    # R
-  - 'hls.nntv.cn'                  # R
-  - 'hls.qguiyang.com'             # R
-  - 'hls.quklive.com'              # R
-  - 'hls.qxtv0763.com'             # R
-  - 'hls.weathertv.cn'             # R
-  - 'hls.wiseqx.com'               # R
-  - 'hls.wlrn.mobi'                # R
-  - 'hlsv2.quklive.com'            # R
-  - 'hndc.chinashadt.com'          # R
-  - 'hnhs.chinashadt.com'          # R
-  - 'hnhx.chinashadt.com'          # R
-  - 'hnmc.chinashadt.com'          # R
-  - 'hnmq.chinashadt.com'          # R
-  - 'hnnz.chinashadt.com'          # R
-  - 'hnqf.chinashadt.com'          # R
-  - 'hnsd.chinashadt.com'          # R
-  - 'hnsf.chinashadt.com'          # R
-  - 'hnsy.chinashadt.com'          # R
-  - 'hntj.chinashadt.com'          # R
-  - 'hntk.chinashadt.com'          # R
-  - 'hntvpull.8686c.com'           # R
-  - 'hnyc.chinashadt.com'          # R
-  - 'hnyx.chinashadt.com'          # R
-  - 'hnyz.chinashadt.com'          # R
-  - 'hongan-live21.cjyun.org'      # R
-  - 'honghu-live21.cjyun.org'      # R
-  - 'hpull.kktv8.com'              # R
-  - 'hslive.hsnewsnet.com'         # R
-  - 'huanggang-live21.cjyun.org'   # R
-  - 'hw-m-l.cztv.com'              # R
-  - 'hw-play.lezhibo.com'          # R
-  - 'hwapi.yunshicloud.com'        # R
-  - 'icecast-ruvr.cdnvideo.ru'     # R
-  - 'ihzlh.linker.cc'              # R
-  - 'images-cn-8.ssl-images-amazon.com'  # M
-  - 'images-cn.ssl-images-amazon.com'  # M
-  - 'instant.arubanetworks.com'    # D
-  - 'iptv.ac.cn'                   # R
-  - 'jc-qlive-play.jingchangkan.cn'  # R
-  - 'jiangjinlive.cbg.cn'          # R
-  - 'jiangling-live21.cjyun.org'   # R
-  - 'jiayu-live21.cjyun.org'       # R
-  - 'jingmen-live21.cjyun.org'     # R
-  - 'jingzhou-live21.cjyun.org'    # R
-  - 'jintan-tv-ori-hls.jstv.com'   # R
-  - 'jpts.sinovision.net'          # R
-  - 'jrlive.jrntv.com'             # R
-  - 'jsbh.chinashadt.com'          # R
-  - 'jsby.chinashadt.com'          # R
-  - 'jssn.chinashadt.com'          # R
-  - 'jsylivealone302.iqilu.com'    # R
-  - 'juyunlive.juyun.tv'           # R
-  - 'jvc.flashapp.cn'              # R
-  - 'jxay.chinashadt.com'          # R
-  - 'jxlive.jxrmtzx.com'           # R
-  - 'jxsg.chinashadt.com'          # R
-  - 'jxwz.chinashadt.com'          # R
-  - 'jxyx.chinashadt.com'          # R
-  - 'jxyz.chinashadt.com'          # R
-  - 'jzdb.jztvnews.com'            # R
-  - 'jzlive.jztvnews.com'          # R
-  - 'kaixianlive.cbg.cn'           # R
-  - 'kcrw.streamguys1.com'         # R
-  - 'kjzz.streamguys1.com'         # R
-  - 'klmyyun.chinavas.com'         # R
-  - 'klmyzb.rcsxzx.com'            # R
-  - 'kpbs-wowza.streamguys1.com'   # R
-  - 'kut-hls.streamguys1.com'      # R
-  - 'kwmu-flash.streamguys1.com'   # R
-  - 'l.cztvcloud.com'              # R
-  - 'l2.weihai.tv'                 # R
-  - 'lb.streaming.sk'              # R
-  - 'lbzb.yd-data.com'             # R
-  - 'level3.blizzard.com'          # C E
-  - 'lglivepull.sznews.com'        # R
-  - 'lichuan-live21.cjyun.org'     # R
-  - 'linxinbf.fst1994.cn'          # R
-  - 'live-350k.streamingfast.net'  # R
-  - 'live-cdn.gxxw.com'            # R
-  - 'live-dft-hls-yf.jstv.com'     # R
-  - 'live-echotv.cdnvideo.ru'      # R
-  - 'live-stream.lsxrmtzx.com'     # R
-  - 'live-wx.wifiwx.com'           # R
-  - 'live.0359tv.com'              # R
-  - 'live.0793.tv'                 # R
-  - 'live.ahsz.tv'                 # R
-  - 'live.appwuhan.com'            # R
-  - 'live.aqbtv.cn'                # R
-  - 'live.bcrmtzx.com'             # R
-  - 'live.bhtv.cc'                 # R
-  - 'live.btgdt.com'               # R
-  - 'live.bygd.cn'                 # R
-  - 'live.cgtn.com'                # R
-  - 'live.china-latv.com'          # R
-  - 'live.cjyun.org'               # R
-  - 'live.czmarathon.net'          # R
-  - 'live.cztv.cc'                 # R
-  - 'live.daningtv.com'            # R
-  - 'live.dxhmt.cn'                # R
-  - 'live.funhillmedia.com'        # R
-  - 'live.funhillrm.com'           # R
-  - 'live.gnrtv.com'               # R
-  - 'live.gprmt.cn'                # R
-  - 'live.gxqztv.com'              # R
-  - 'live.hhtv.cc'                 # R
-  - 'live.hn0746.com'              # R
-  - 'live.hndachao.cn'             # R
-  - 'live.hnxttv.com'              # R
-  - 'live.hnzzzzzdst.com'          # R
-  - 'live.hrtonline.cn'            # R
-  - 'live.huairtv.com'             # R
-  - 'live.hyxrmt.com'              # R
-  - 'live.hznet.tv'                # R
-  - 'live.ilinyi.net'              # R
-  - 'live.iwcmt.cn'                # R
-  - 'live.jiaodong.net'            # R
-  - 'live.jinchuanrmt.com'         # R
-  - 'live.jyrmtzx.com'             # R
-  - 'live.kanwz.net'               # R
-  - 'live.lsrmw.cn'                # R
-  - 'live.lxzc.net'                # R
-  - 'live.lyg1.com'                # R
-  - 'live.massp.cn'                # R
-  - 'live.mudu.tv'                 # R
-  - 'live.nbs.cn'                  # R
-  - 'live.newslqy.com'             # R
-  - 'live.ntdimg.com'              # R
-  - 'live.pybtv.cn'                # R
-  - 'live.qinyangtv.com'           # R
-  - 'live.qxndt.com'               # R
-  - 'live.qztvxwgj.com'            # R
-  - 'live.rdxmt.com'               # R
-  - 'live.scbtv.cn'                # R
-  - 'live.sccxtv.com'              # R
-  - 'live.schdxww.com'             # R
-  - 'live.schstv.com'              # R
-  - 'live.sctvcloud.com'           # R
-  - 'live.sfrmt.com'               # R
-  - 'live.sichuanmianning.com'     # R
-  - 'live.sjsgdzx.com'             # R
-  - 'live.sjsrm.com'               # R
-  - 'live.spccmc.com'              # R
-  - 'live.streamingfast.net'       # R
-  - 'live.strmtzx.cn'              # R
-  - 'live.todaydunhuang.com'       # R
-  - 'live.tongdaotv.com'           # R
-  - 'live.tvbaoji.com'             # R
-  - 'live.txcmapp.com'             # R
-  - 'live.wanyuannews.com'         # R
-  - 'live.wifizs.cn'               # R
-  - 'live.wjyanghu.com'            # R
-  - 'live.xmcdn.com'               # R
-  - 'live.xtgdw.cn'                # R
-  - 'live.xysrmt.cn'               # R
-  - 'live.yantaitv.cn'             # R
-  - 'live.ybtvyun.com'             # R
-  - 'live.yichuntv.com'            # R
-  - 'live.yingxi.tv'               # R
-  - 'live.yjtvw.com'               # R
-  - 'live.ylwltv.com'              # R
-  - 'live.ynbit.com'               # R
-  - 'live.ynurl.com'               # R
-  - 'live.yqrtv.com'               # R
-  - 'live.ysxtv.cn'                # R
-  - 'live.zhihuizq.com'            # R
-  - 'live.zjmc.tv'                 # R
-  - 'live.zmmek.com'               # R
-  - 'live.zohi.tv'                 # R
-  - 'live.zscz0768.com'            # R
-  - 'live.zzbtv.com'               # R
-  - 'live.zzyxxw.com'              # R
-  - 'live02.rfi.fr'                # R
-  - 'live1.fzntv.cn'               # R
-  - 'live1.habctv.com'             # R
-  - 'live1.jcbctv.com'             # R
-  - 'live1.rdxmt.com'              # R
-  - 'live1.scmstv.cn'              # R
-  - 'live1.wuhubtv.com'            # R
-  - 'live2.asbctv.com'             # R
-  - 'live2.hzitv.cn'               # R
-  - 'live2.ntdimg.com'             # R
-  - 'live2.qxndt.com'              # R
-  - 'live2.scmstv.cn'              # R
-  - 'live2018.wuhunews.cn'         # R
-  - 'livealone302.iqilu.com'       # R
-  - 'liveanevia.mncnow.id'         # R
-  - 'livear.cgtn.com'              # R
-  - 'livebroadcast.ccwb.cn'        # R
-  - 'livebroadcastys.ccwb.cn'      # R
-  - 'livecdn.dmqhyadmin.com'       # R
-  - 'livecdn.fptplay.net'          # R
-  - 'livecdnh2.tvanywhere.ae'      # R
-  - 'lived.dmqhyadmin.com'         # R
-  - 'livees.cgtn.com'              # R
-  - 'liveetkqq.sobeycache.com'     # R
-  - 'liveflash.sxrtv.com'          # R
-  - 'livefr.cgtn.com'              # R
-  - 'livehqy.chinamcache.com'      # R
-  - 'livehuiz.sobeycache.com'      # R
-  - 'livejdrmt.chinamcache.com'    # R
-  - 'livejieyang.chinamcache.com'  # R
-  - 'livejnedu.chinamcache.com'    # R
-  - 'liveop.cctv.cn'               # R
-  - 'liveout.xntv.tv'              # R
-  - 'liveout.ycxrmt.cn'            # R
-  - 'livepgc.chinamcache.com'      # R
-  - 'liveplay-kk.rtxapp.com'       # R
-  - 'liveplay.lztvnet.com'         # R
-  - 'liveplay.rednet.cn'           # R
-  - 'lives.jnnews.tv'              # R
-  - 'livesdong.chinamcache.com'    # R
-  - 'liveshowbak2.kan0512.com'     # R
-  - 'livesydst.chinamcache.com'    # R
-  - 'livetongl.chinamcache.com'    # R
-  - 'liveynbsdst.chinamcache.com'  # R
-  - 'livezzutv.chinamcache.com'    # R
-  - 'living.muzhifm.com'           # R
-  - 'lms.csytv.com'                # R
-  - 'lmt.kjzx.net'                 # R
-  - 'lmt.scqstv.com'               # R
-  - 'local.adguard.org'            # D
-  - 'ls.qingting.fm'               # R
-  - 'luzhi.xuyongrongmei.com'      # R
-  - 'lv.queniujq.cn'               # G AC
-  - 'lxfile.lxxcb.cn'              # R
-  - 'lzlive.vojs.cn'               # R
-  - 'm.567it.com'                  # R
-  - 'm3u8channel-bx.wuxianyaan.com'  # R
-  - 'm3u8channel-ms.wuxianyaan.com'  # R
-  - 'm3u8channel-sm.wuxianyaan.com'  # R
-  - 'm3u8channel-yc.wuxianyaan.com'  # R
-  - 'm3u8channel-yj.wuxianyaan.com'  # R
-  - 'm3u8channel.wuxianyaan.com'   # R
-  - 'media.bbrtv.com'              # R
-  - 'media.fantv.hk'               # R
-  - 'media.trrtv.com'              # R
-  - 'media.vtibet.com'             # R
-  - 'mediaprima.rastream.com'      # R
-  - 'mms.ldntv.cn'                 # R
-  - 'mobile.ccdntech.com'          # R
-  - 'movie.mcas.jp'                # R
-  - 'ms3.yichuntv.com'             # R
-  - 'nanchuanlive.cbg.cn'          # R
-  - 'nclive.grtn.cn'               # R
-  - 'newvideo.dangtutv.cn'         # R
-  - 'newvod.ahbbtv.com'            # R
-  - 'ngcdn001.cnr.cn'              # R
-  - 'ngcdn002.cnr.cn'              # R
-  - 'ngcdn003.cnr.cn'              # R
-  - 'ngcdn004.cnr.cn'              # R
-  - 'ngcdn005.cnr.cn'              # R
-  - 'ngcdn006.cnr.cn'              # R
-  - 'ngcdn007.cnr.cn'              # R
-  - 'ngcdn008.cnr.cn'              # R
-  - 'ngcdn009.cnr.cn'              # R
-  - 'ngcdn010.cnr.cn'              # R
-  - 'ngcdn011.cnr.cn'              # R
-  - 'ngcdn012.cnr.cn'              # R
-  - 'ngcdn013.cnr.cn'              # R
-  - 'ngcdn014.cnr.cn'              # R
-  - 'ngcdn016.cnr.cn'              # R
-  - 'ngcdn017.cnr.cn'              # R
-  - 'ngcdn025.cnr.cn'              # R
-  - 'nhkw-zh-hlscomp.akamaized.net'  # R
-  - 'nhkwlive-xjp.akamaized.net'   # R
-  - 'njgdmm-wshls.homecdn.com'     # R
-  - 'njzb.scnj.tv'                 # R
-  - 'nlive.zjkgdcs.com'            # R
-  - 'nprnat-i.akamaihd.net'        # R
-  - 'nsszds.f3322.net'             # R
-  - 'oasisauth.h3c.com'            # D
-  - 'ocj2.kksmg.com'               # R
-  - 'onsitecdn.cbgcloud.com'       # R
-  - 'origin-a.akamaihd.net'        # C E
-  - 'ott-live.olympicchannel.com'  # R
-  - 'ott.mobaibox.com'             # R
-  - 'ott3.ysbn.cn'                 # R
-  - 'p1-juejin.byteimg.com'        # J AA
-  - 'p2-juejin.byteimg.com'        # J AA
-  - 'p2.weizan.cn'                 # R
-  - 'p2bj.weizan.cn'               # R
-  - 'p3-juejin.byteimg.com'        # J AA
-  - 'p4-juejin.byteimg.com'        # J AA
-  - 'p4.weizan.cn'                 # R
-  - 'p5-juejin.byteimg.com'        # J AA
-  - 'p6-juejin.byteimg.com'        # J AA
-  - 'p7-juejin.byteimg.com'        # J AA
-  - 'p8-juejin.byteimg.com'        # J AA
-  - 'p9-juejin.byteimg.com'        # J AA
-  - 'packagespc.xboxlive.com'      # C E
-  - 'palive.patv123.com'           # R
-  - 'pdlive.lyuncloud.com'         # R
-  - 'pengshuilive.cbg.cn'          # R
-  - 'pf-cdn-content-prod.azureedge.net'  # C
-  - 'pili-live-hls-cqgx.tianma3600.com'  # R
-  - 'pili-live-hls-qhnqapp2020.sobeylive.com'  # R
-  - 'pili-live-hls.hebitv.com'     # R
-  - 'pili-live-hls.hfmt.net'       # R
-  - 'pili-live-hls.jnbctv.com'     # R
-  - 'pili-live-hls.js-news.cn'     # R
-  - 'pili-live-hls.lzxrmtzx.com'   # R
-  - 'pili-live-hls.nanxunfb.com'   # R
-  - 'pili-live-hls.panews.cn'      # R
-  - 'pili-live-hls.szttkk.cn'      # R
-  - 'pili-live-hls.ttcmzx.cn'      # R
-  - 'pili-live-hls.wzpy.cn'        # R
-  - 'pili-live-hls.ybcxjd.com'     # R
-  - 'pili-live-rtmp.scmxtv.com'    # R
-  - 'play-live.21cs.cn'            # R
-  - 'play-sh.quklive.com'          # R
-  - 'play.cxsm.com'                # R
-  - 'play.hhnynews.com'            # R
-  - 'play.jinnantv.top'            # R
-  - 'play.kankanlive.com'          # R
-  - 'play.scrstv.com'              # R
-  - 'play.sngdxsn.com'             # R
-  - 'play.wuhunews.cn'             # R
-  - 'player.200877926.top'         # R
-  - 'player.521fanli.cn'           # R
-  - 'player.ioioz.com'             # R
-  - 'player.juyun.tv'              # R
-  - 'player2.juyun.tv'             # R
-  - 'playfmaliyun.3xgd.com'        # R
-  - 'pluslive.jiaxingren.com'      # R
-  - 'pluslive.wrbtv.cn'            # R
-  - 'pluslive.zhxww.net'           # R
-  - 'pluslive1.sjzntv.cn'          # R
-  - 'pull.dayuntongzhou.com'       # R
-  - 'pull.hnedutv.com'             # R
-  - 'pull.hrbtv.net'               # R
-  - 'qdxmtlive.qwmedia.cn'         # R
-  - 'qianjianglive.cbg.cn'         # R
-  - 'qkqxzb.qingk.cn'              # R
-  - 'qqlivepull.seedata.top'       # R
-  - 'quehuamtyoutlive.ijntv.cn'    # R
-  - 'qxlmlive.cbg.cn'              # R
-  - 'qxlmlive9.cbg.cn'             # R
-  - 'radiolive.sxrtv.com'          # R
-  - 'rfcmedia.streamguys1.com'     # R
-  - 'rfimonde-lh.akamaihd.net'     # R
-  - 'rmlive.lzxrmtzx.com'          # R
-  - 'rmtv24hweblive-lh.akamaihd.net'  # R
-  - 'router.asus.com'              # D
-  - 'rthklive1-lh.akamaihd.net'    # R
-  - 'rthklive2-lh.akamaihd.net'    # R
-  - 'rtsp.zmgdcm.cn'               # R
-  - 'rtvcdn.com.au'                # R
-  - 'satellitepull.cnr.cn'         # R
-  - 'scgctvshow.sctv.com'          # R
-  - 'sdbz.chinashadt.com'          # R
-  - 'sddc.chinashadt.com'          # R
-  - 'sdjx.chinashadt.com'          # R
-  - 'sdlq.chinashadt.com'          # R
-  - 'sdlqx.chinashadt.com'         # R
-  - 'sdn-global-live-streaming-packager-cache-3qsdn.akamaized.net'  # R
-  - 'sdpl.chinashadt.com'          # R
-  - 'sdqz.chinashadt.com'          # R
-  - 'sdwd.chinashadt.com'          # R
-  - 'seb.sason.top'                # R
-  - 'setmeup.arubanetworks.com'    # D
-  - 'sfy2011.hj0758.cn'            # R
-  - 'shou.city1000.cn'             # R
-  - 'sj.smarttaixing.com'          # R
-  - 'sk.cri.cn'                    # R
-  - 'slvedio.slradio.cn'           # R
-  - 'snlive.scsntv.com'            # R
-  - 'sobeylingyun02pull.sobeylive.com'  # R
-  - 'sohucao.duapp.com'            # R
-  - 'steampipe-kr.akamaized.net'   # C E
-  - 'steampipe-partner.akamaized.net'  # C E
-  - 'steampipe.akamaized.net'      # C E
-  - 'steamusercontent-a.akamaihd.net'  # E
-  - 'stream.0515yc.cn'             # R
-  - 'stream.0554news.com'          # R
-  - 'stream.ahrtv.cn'              # R
-  - 'stream.ahwanyun.cn'           # R
-  - 'stream.appwuhan.com'          # R
-  - 'stream.baoxinwen.com'         # R
-  - 'stream.bzcm.net'              # R
-  - 'stream.chinactv.com'          # R
-  - 'stream.cqbntv.com'            # R
-  - 'stream.dybtv.com'             # R
-  - 'stream.gsjqtv.com'            # R
-  - 'stream.guihet.com'            # R
-  - 'stream.gxqztv.com'            # R
-  - 'stream.haining.tv'            # R
-  - 'stream.haixitv.cn'            # R
-  - 'stream.hhek.cn'               # R
-  - 'stream.hmgbtv.com'            # R
-  - 'stream.hndt.com'              # R
-  - 'stream.houstonpublicmedia.org'  # R
-  - 'stream.hrbtv.net'             # R
-  - 'stream.hsqtv.cn'              # R
-  - 'stream.icelook.cn'            # R
-  - 'stream.ihytv.com'             # R
-  - 'stream.ijatv.com'             # R
-  - 'stream.jinjiang.tv'           # R
-  - 'stream.jzgbdst.cn'            # R
-  - 'stream.lyxltv.com'            # R
-  - 'stream.mastvnet.com'          # R
-  - 'stream.nbbltv.com'            # R
-  - 'stream.pznews.com'            # R
-  - 'stream.qhbtv.com'             # R
-  - 'stream.smntv.cn'              # R
-  - 'stream.snrtv.com'             # R
-  - 'stream.sxsztv.com'            # R
-  - 'stream.thmz.com'              # R
-  - 'stream.tstv.cn'               # R
-  - 'stream.tstvxmt.com'           # R
-  - 'stream.wbez.org'              # R
-  - 'stream.wfcmw.cn'              # R
-  - 'stream.wifizs.cn'             # R
-  - 'stream.xctv.news'             # R
-  - 'stream.yishuweb.cn'           # R
-  - 'stream.ysbtv.net'             # R
-  - 'stream.zhxwzx.com'            # R
-  - 'stream.zhystv.com'            # R
-  - 'stream.zjjrtv.com'            # R
-  - 'stream.zzgd.tv'               # R
-  - 'stream.zztvzd.com'            # R
-  - 'stream0.tv41.ru'              # R
-  - 'stream01.dqtv123.com'         # R
-  - 'stream1.0763f.com'            # R
-  - 'stream1.ahrtv.cn'             # R
-  - 'stream1.huaihai.tv'           # R
-  - 'stream1.jletv.cn'             # R
-  - 'stream1.jlntv.cn'             # R
-  - 'stream1.shopch.jp'            # R
-  - 'stream10.jlntv.cn'            # R
-  - 'stream11.jlntv.cn'            # R
-  - 'stream2.ahrtv.cn'             # R
-  - 'stream2.cprnetwork.org'       # R
-  - 'stream2.hndt.com'             # R
-  - 'stream2.jlntv.cn'             # R
-  - 'stream2.xiancity.cn'          # R
-  - 'stream3.hljtv.com'            # R
-  - 'stream3.hndt.com'             # R
-  - 'stream3.xiancity.cn'          # R
-  - 'stream4.jlntv.cn'             # R
-  - 'stream5.jlntv.cn'             # R
-  - 'stream8.jlntv.cn'             # R
-  - 'streaming.czgd.cn'            # R
-  - 'streaming.sltv.net'           # R
-  - 'streamipcf.akamaized.net'     # R
-  - 'sxjc.chinashadt.com'          # R
-  - 'sxll.chinashadt.com'          # R
-  - 'sxlx.chinashadt.com'          # R
-  - 'sxty.chinashadt.com'          # R
-  - 'sxws.chinashadt.com'          # R
-  - 'sxxx.chinashadt.com'          # R
-  - 'tl.gscm.tv'                   # R
-  - 'tmpstream.hyrtv.cn'           # R
-  - 'tp01.videocc.net'             # R
-  - 'trtcanlitv-lh.akamaihd.net'   # R
-  - 'trts.baishancdnx.cn'          # F AC
-  - 'ts1.ijntv.cn'                 # R
-  - 'ts2.ijntv.cn'                 # R
-  - 'ts4.ijntv.cn'                 # R
-  - 'tv-hls.juyun.tv'              # R
-  - 'tv-live.ynkmit.com'           # R
-  - 'tv.cctbn.com'                 # R
-  - 'tv.cnbeijing.xyz'             # R
-  - 'tv.dzsm.com'                  # R
-  - 'tv.jrsncn.com'                # R
-  - 'tv.lanjingfm.com'             # R
-  - 'tv.nknews.org'                # R
-  - 'tv.scwlqw.cn'                 # R
-  - 'tv.zkxww.com'                 # R
-  - 'tvfile.lzgbdst.com'           # R
-  - 'tvlive.siqiangame.com'        # R
-  - 'tvlive.zmdtvw.cn'             # R
-  - 'tvpull.dxhmt.cn'              # R
-  - 'tvpull.smartwq.cn'            # R
-  - 'ubisoftconnect.eo-edgefunctions7.com'  # AC
-  - 'uni6rtmp.tulix.tv'            # R
-  - 'update.crashlytics.com'       # AB
-  - 'v.xstv.net'                   # R
-  - 'v1.one-tv.com'                # R
-  - 'vfile.cfrtv.cn'               # R
-  - 'video.dztv.tv'                # R
-  - 'video.xyxrmt.com'             # R
-  - 'vip888.kuyun99.com'           # R
-  - 'visit.jjbctv.com'             # R
-  - 'voa-lh.akamaihd.net'          # R
-  - 'vod.lsiptv.cn'                # R
-  - 'vod.qhdcm.com'                # R
-  - 'vod.scjygd.com'               # R
-  - 'vod.zzlknews.cn'              # R
-  - 'vss.cbnmtv.com'               # R
-  - 'w3.wifijiangyin.com'          # R
-  - 'wanzhoulive.cbg.cn'           # R
-  - 'wcnc-lh.akamaihd.net'         # R
-  - 'weather-lh.akamaihd.net'      # R
-  - 'web-play.pptv.com'            # R
-  - 'weblive.hebtv.com'            # R
-  - 'wosu.streamguys1.com'         # R
-  - 'wowza-stream.wbur.org'        # R
-  - 'wtmtylive.yunshicloud.com'    # R
-  - 'wuqiao.chinashadt.com'        # R
-  - 'wuwm.streamguys1.com'         # R
-  - 'www.asusrouter.com'           # D
-  - 'www.cbsnews.com'              # R
-  - 'www.filmon.com'               # R
-  - 'www.guzhenm.com'              # R
-  - 'www.pxitv.com'                # R
-  - 'www.sgmsw.cn'                 # R
-  - 'www.soundvideostar.com'       # R
-  - 'www.szmgiptv.com'             # R
-  - 'www.wxhcgbds.com'             # R
-  - 'www.ynbit.com'                # R
-  - 'www.zlnews.cn'                # R
-  - 'xhalive.qwmedia.cn'           # R
-  - 'xianfeng-live21.cjyun.org'    # R
-  - 'xiangyang-live21.cjyun.org'   # R
-  - 'xianning-live21.cjyun.org'    # R
-  - 'xiaochang-live21.cjyun.org'   # R
-  - 'xiaogan-live21.cjyun.org'     # R
-  - 'xvcf1.xboxlive.com'           # C E
-  - 'xvcf2.xboxlive.com'           # C E
-  - 'xz.pphimalayanrt.com'         # F G H AC
-  - 'yangxin-live21.cjyun.org'     # R
-  - 'yd-m-l.cztv.com'              # R
-  - 'yf-m-l.cztv.com'              # R
-  - 'yichang-live21.cjyun.org'     # R
-  - 'yidushi-live21.cjyun.org'     # R
-  - 'yixing-tv-ori-hls.jstv.com'   # R
-  - 'youku.cdn2-youku.com'         # R
-  - 'yslk.chinashadt.com'          # R
-  - 'yuanan-live21.cjyun.org'      # R
-  - 'yubeilive.cbg.cn'             # R
-  - 'yunshangdawu-live21.cjyun.org'  # R
-  - 'zb-live.ynurl.com'            # R
-  - 'zb.dehua.tv'                  # R
-  - 'zb.hezegd.com'                # R
-  - 'zb.pzhgd.com'                 # R
-  - 'zbbf2.ahbztv.com'             # R
-  - 'zbxclive.cbg.cn'              # R
-  - 'zhibo.ajbtv.com'              # R
-  - 'zhibo.hkstv.tv'               # R
-  - 'zhjz.chinashadt.com'          # R
-  - 'zhpull.dxhmt.cn'              # R
-  - 'zhxx.chinashadt.com'          # R
-  - 'zhz.gxhzxw.com'               # R
-  - 'zigui-live21.cjyun.org'       # R
-  - 'zjstyhls.tianma3600.com'      # R
-  - 'zqy-live.nanyuecloud.com'     # R
-  - 'zsxj.chinashadt.com'          # R
-  - 'zuikzy.win7i.com'             # R
-  - 'zycfcdn.gdwlcloud.com'        # R
-  - 'zzlive.zzc-media.com'         # R
-  - 'zzq12345.gearhostpreview.com'  # R
-  - '1.cache.applinzi.com'         # R
-  - '12371alic.v.myalicdn.com'     # R
-  - '14033.live.streamtheworld.com'  # R
-  - '19183.live.streamtheworld.com'  # R
-  - '1yp7hc5p.live.sxmty.com'      # R
-  - '20573.hlsplay.aodianyun.com'  # R
-  - '21084.liveplay.myqcloud.com'  # R
-  - '22283.live.streamtheworld.com'  # R
-  - '22393.live.streamtheworld.com'  # R
-  - '3017ugjo.live2.danghongyun.com'  # R
-  - '30515.hlsplay.aodianyun.com'  # R
-  - '30539.hlsplay.aodianyun.com'  # R
-  - '30814.hlsplay.aodianyun.com'  # R
-  - '31022.hlsplay.aodianyun.com'  # R
-  - '31182.hlsplay.aodianyun.com'  # R
-  - '32004.hlsplay.aodianyun.com'  # R
-  - '32553.hlsplay.aodianyun.com'  # R
-  - '33058.hlsplay.aodianyun.com'  # R
-  - '33789.hlsplay.aodianyun.com'  # R
-  - '33809.hlsplay.aodianyun.com'  # R
-  - '34253.hlsplay.aodianyun.com'  # R
-  - '34540.hlsplay.aodianyun.com'  # R
-  - '34766.hlsplay.aodianyun.com'  # R
-  - '34911.hlsplay.aodianyun.com'  # R
-  - '35848.hlsplay.aodianyun.com'  # R
-  - '35908.hlsplay.aodianyun.com'  # R
-  - '36009.hlsplay.aodianyun.com'  # R
-  - '36133.hlsplay.aodianyun.com'  # R
-  - '36221.hlsplay.aodianyun.com'  # R
-  - '36476.hlsplay.aodianyun.com'  # R
-  - '36514.hlsplay.aodianyun.com'  # R
-  - '36526.hlsplay.aodianyun.com'  # R
-  - '36941.hlsplay.aodianyun.com'  # R
-  - '36979.hlsplay.aodianyun.com'  # R
-  - '38472.hlsplay.aodianyun.com'  # R
-  - '3gvod.zjgonline.com.cn'       # R
-  - '4521.hlsplay.aodianyun.com'   # R
-  - '568slnjf.live.sxmty.com'      # R
-  - '7sycrzf7.live.sxmty.com'      # R
-  - '83awgyp5.live.sxmty.com'      # R
-  - 'a.live.hnradio.com'           # R
-  - 'ablive.abatv.com.cn'          # R
-  - 'al.hls.huya.com'              # R
-  - 'aldirect.hls.huya.com'        # R
-  - 'antvlive.ab5c6921.cdnviet.com'  # R
-  - 'aod.xjbs.com.cn'              # R
-  - 'app.moegirl.org.cn'           # W
-  - 'baidu.live.cqccn.com'         # R
-  - 'cast.news98.com.tw'           # R
-  - 'cast.uforadio.com.tw'         # R
-  - 'cctvalih5ca.v.myalicdn.com'   # R
-  - 'cctvtxyh5ca.liveplay.myqcloud.com'  # R
-  - 'cdn-out.iqy.sc96655.com'      # R
-  - 'cdn.gdlive.gdmain.com'        # R
-  - 'cdnpull.0471tv.org.cn'        # R
-  - 'changyang.live.cjyun.org'     # R
-  - 'client.hikarifield.co.jp'     # E
-  - 'cm.wshls.homecdn.com'         # R
-  - 'cn.download.nvidia.com'       # AE
-  - 'cstv.live.wscdns.com'         # R
-  - 'cstvpull.live.wscdns.com'     # R
-  - 'ctt.rgd.com.cn'               # R
-  - 'cztv.wshls.homecdn.com'       # R
-  - 'dafeng-tv-hls.cm.jstv.com'    # R
-  - 'dbiptv.sn.chinamobile.com'    # R
-  - 'devpgclive.cmc.dyrmt.com'     # R
-  - 'dl.steam.ksyna.com'           # H
-  - 'dlhls.cdn.zhanqi.tv'          # R
-  - 'dlhls.live.cnlive.com'        # R
-  - 'donghai-tv-hls.cm.jstv.com'   # R
-  - 'dongtai-tv-hls.cm.jstv.com'   # R
-  - 'download.hikarifield.co.jp'   # C E
-  - 'embl.emsyd.jrem.cn'           # R
-  - 'enshi.live.cjyun.org'         # R
-  - 'epicgames-download1-1251447533.file.myqcloud.com'  # F AC
-  - 'ezhou.live.cjyun.org'         # R
-  - 'file.mb.leshantv.net'         # R
-  - 'file.ncntv.com.cn'            # R
-  - 'fvsln5ps.live.sxmty.com'      # R
-  - 'ganyu-tv-hls.cm.jstv.com'     # R
-  - 'gaoyou-tv-hls.cm.jstv.com'    # R
-  - 'gcalic.v.myalicdn.com'        # R
-  - 'gccncc.v.wscdns.com'          # R
-  - 'gctxyc.liveplay.myqcloud.com'  # R
-  - 'ggpagerl.live.sxmty.com'      # R
-  - 'gog-cdn-lumen.secure2.footprint.net'  # E
-  - 'gslbserv.itv.cmvideo.cn'      # R
-  - 'haian-tv-hls.cm.jstv.com'     # R
-  - 'haiyan.liveyun.hoge.cn'       # R
-  - 'hellotv-iptv.uwp.ac.cn'       # R
-  - 'hgwfkx5eb6j8bf3pd0c.exp.bcelive.com'  # R
-  - 'hls.liveshow.bdstatic.com'    # R
-  - 'hongan.live.cjyun.org'        # R
-  - 'httpdvb.slave.nx96200.cn'     # R
-  - 'httpdvb.slave.ttcatv.tv'      # R
-  - 'httpdvb.slave.yqdtv.com'      # R
-  - 'huaiyin-tv-hls.cm.jstv.com'   # R
-  - 'huanggang.live.cjyun.org'     # R
-  - 'huaweicdn.hb.chinamobile.com'  # R
-  - 'hwottcdn.ln.chinamobile.com'  # R
-  - 'hwrr.jx.chinamobile.com'      # R
-  - 'iptv.pdsu.edu.cn'             # R
-  - 'itv.ahau.edu.cn'              # R
-  - 'ivi.bupt.edu.cn'              # R
-  - 'jiawang-tv-hls.cm.jstv.com'   # R
-  - 'js.hls.huya.com'              # R
-  - 'jwcdnqx.hebyun.com.cn'        # R
-  - 'jwliveqxzb.hebyun.com.cn'     # R
-  - 'jwplay.hebyun.com.cn'         # R
-  - 'kid.hfcatv.com.cn'            # R
-  - 'ksdlive.gwpd.iqilu.com'       # R
-  - 'l2fpdktp.live.sxmty.com'      # R
-  - 'l2yx82zv.live2.danghongyun.com'  # R
-  - 'laifeng.live.cjyun.org'       # R
-  - 'lbyzztfe.live.sxmty.com'      # R
-  - 'lianshui-tv-hls.cm.jstv.com'  # R
-  - 'live-hls.ihzlh.linker.cc'     # R
-  - 'live.aikan.miguvideo.com'     # R
-  - 'live.aiyicheng.com.cn'        # R
-  - 'live.cloud.yanews.cn'         # R
-  - 'live.cms.anhuinews.com'       # R
-  - 'live.erdszs.org.cn'           # R
-  - 'live.g3proxy.lecloud.com'     # R
-  - 'live.gslb.letv.com'           # R
-  - 'live.hannews.com.cn'          # R
-  - 'live.hd.hdbs.cn'              # R
-  - 'live.jinnews.com.cn'          # R
-  - 'live.jmtv.com.cn'             # R
-  - 'live.plus.hugd.com'           # R
-  - 'live.rzw.com.cn'              # R
-  - 'live.sdetv.com.cn'            # R
-  - 'live.shaoxing.com.cn'         # R
-  - 'live.ugratv.cdnvideo.ru'      # R
-  - 'live.wxjy.com.cn'             # R
-  - 'live.xn--kprp9vt3co1csxbnw2bdmep13c3h9a.xn--55qw42g.cn'  # R
-  - 'live.zgthxw.org.cn'           # R
-  - 'live02.jxtvcn.com.cn'         # R
-  - 'live1.cloud.nbtv.cn'          # R
-  - 'live1.fhtv.net.cn'            # R
-  - 'live1.gatv.com.cn'            # R
-  - 'live1.kxm.xmtv.cn'            # R
-  - 'live1.lytv.com.cn'            # R
-  - 'live1.nty.tv189.com'          # R
-  - 'live1.plus.hugd.com'          # R
-  - 'live1.plus.wifizs.cn'         # R
-  - 'live2.gatv.com.cn'            # R
-  - 'live2.lytv.com.cn'            # R
-  - 'live2.plus.hebtv.com'         # R
-  - 'live3.nty.tv189.com'          # R
-  - 'live3.plus.hebtv.com'         # R
-  - 'live5.plus.hebtv.com'         # R
-  - 'live6.plus.hebtv.com'         # R
-  - 'live7.hbtv.com.cn'            # R
-  - 'live7.plus.hebtv.com'         # R
-  - 'livechina.cntv.wscdns.com'    # R
-  - 'livepgc.cmc.ningxiahuangheyun.com'  # R
-  - 'livewai.sdetv.com.cn'         # R
-  - 'liveyc.cmc.yuechirmt.cn'      # R
-  - 'localhost.weixin.qq.com'      # D
-  - 'luotian.live.cjyun.org'       # R
-  - 'm.m3u8.wifiwx.com'            # R
-  - 'm3u8-kd.channel.ganzitv.com'  # R
-  - 'm3u8.channel.dzsm.com'        # R
-  - 'm3u8.channel.ganzitv.com'     # R
-  - 'm3u8.channel.i0834.cn'        # R
-  - 'm3u8.channel.luzhoubs.com'    # R
-  - 'm3u8.channel.yatv.tv'         # R
-  - 'm3u8.channellive.lcbtv.com'   # R
-  - 'm3u8.file.leshantv.net'       # R
-  - 'm3u8.lschannel.yatv.tv'       # R
-  - 'm3u8.mschannel.yatv.tv'       # R
-  - 'm3u8.smchannel.yatv.tv'       # R
-  - 'm3u8.ycchannel.yatv.tv'       # R
-  - 'm3u8.yjchannel.yatv.tv'       # R
-  - 'media.hndyjyfw.gov.cn'        # R
-  - 'media.joycorp.co.kr'          # R
-  - 'mgugaklive.nowcdn.co.kr'      # R
-  - 'muspz2pi.live.sxmty.com'      # R
-  - 'n18.rcs.revma.com'            # R
-  - 'nczbpull.ncntv.com.cn'        # R
-  - 'necgokr2-724.acs.wecandeo.com'  # R
-  - 'nis.stream.publicradio.org'   # R
-  - 'open.live-web.timetv.cn'      # R
-  - 'ott.fj.chinamobile.com'       # R
-  - 'ott.js.chinamobile.com'       # R
-  - 'ottrrs.hl.chinamobile.com'    # R
-  - 'peixian-tv-hls.cm.jstv.com'   # R
-  - 'pili-live-hdl.hsyapp.sobeylingyun.com'  # R
-  - 'pili-live-hdl.zhdd.tianma3600.com'  # R
-  - 'pili-live-hls.140.i2863.com'  # R
-  - 'pili-live-hls.171.i2863.com'  # R
-  - 'pili-live-hls.212.i2863.com'  # R
-  - 'pili-live-hls.217.i2863.com'  # R
-  - 'pili-live-hls.221.i2863.com'  # R
-  - 'pili-live-hls.66.i2863.com'   # R
-  - 'pili-live-hls.ahtc.tianma3600.com'  # R
-  - 'pili-live-hls.blnews.com.cn'  # R
-  - 'pili-live-hls.cyyapp2019.sobeylive.com'  # R
-  - 'pili-live-hls.guangde.ahxmgk.com'  # R
-  - 'pili-live-hls.jhh.ddcpc.cn'   # R
-  - 'pili-live-hls.jrts.tianma3600.com'  # R
-  - 'pili-live-hls.jxxw.com.cn'    # R
-  - 'pili-live-hls.livekpdst.sobeycache.com'  # R
-  - 'pili-live-hls.livelztlj.sobeycache.com'  # R
-  - 'pili-live-hls.livewafangd.sobeycache.com'  # R
-  - 'pili-live-hls.nmgapp12019.sobeylive.com'  # R
-  - 'pili-live-hls.qnlive.appwuhan.com'  # R
-  - 'pili-live-hls.yldst.sobeylive.com'  # R
-  - 'pili-live-rtmp.143.i2863.com'  # R
-  - 'pili-live-rtmp.207.i2863.com'  # R
-  - 'pili-live-rtmp.210.i2863.com'  # R
-  - 'pili-live-rtmp.212.i2863.com'  # R
-  - 'pili-live-rtmp.56.i2863.com'  # R
-  - 'pili-live-rtmp.luan2.hfmt.net'  # R
-  - 'pili-live-rtmp.tvliving.gdmztv.com'  # R
-  - 'pili-publish.living.ksrmtzx.com'  # R
-  - 'pili-publish.yzxw.newaircloud.com'  # R
-  - 'play-dgv-xhncloud.voc.com.cn'  # R
-  - 'play.cec-tv.com.cn'           # R
-  - 'play.cytv01.cygbdst.com'      # R
-  - 'qichun.live.cjyun.org'        # R
-  - 'qmmqvzoz.live.sxmty.com'      # R
-  - 'r.gslb.lecloud.com'           # R
-  - 'res-1.cdn.office.net'         # B
-  - 'res-2.cdn.office.net'         # B
-  - 'res.cdn.office.net'           # B
-  - 'rudong-tv-hls.cm.jstv.com'    # R
-  - 'sc.rrs.169ol.com'             # R
-  - 'shuyang-tv-hls.cm.jstv.com'   # R
-  - 'sihong-tv-hls.cm.jstv.com'    # R
-  - 'siyang-tv-hls.cm.jstv.com'    # R
-  - 'slive.ytn.co.kr'              # R
-  - 'st-bak.viv.wanwang.space'     # AC
-  - 'static.hikarifield.co.jp'     # C
-  - 'steam.apac.qtlglb.com'        # C
-  - 'steam.eca.qtlglb.com'         # C E
-  - 'steam.naeu.qtlglb.com'        # C E
-  - 'steam.ru.qtlglb.com'          # C E
-  - 'steampipe.steamcontent.tnkjmec.com'  # F H
-  - 'storage.moegirl.org.cn'       # W
-  - 'stream.fhtv.net.cn'           # R
-  - 'stream.gsqytv.com.cn'         # R
-  - 'stream.gstv.com.cn'           # R
-  - 'stream.jinhua.com.cn'         # R
-  - 'stream.jmtv.com.cn'           # R
-  - 'stream.lytv.net.cn'           # R
-  - 'stream.rcs.revma.com'         # R
-  - 'stream.rzw.com.cn'            # R
-  - 'stream.slave.jxtvnet.tv'      # R
-  - 'stream.superfm99-1.com.tw'    # R
-  - 'stream.ycgbtv.com.cn'         # R
-  - 'stream2.jinhua.com.cn'        # R
-  - 'stream2.liveyun.hoge.cn'      # R
-  - 'stream4.liveyun.hoge.cn'      # R
-  - 'streamer.ksntv.com.cn'        # R
-  - 'suining-tv-hls.cm.jstv.com'   # R
-  - 'suizhou.source.cjyun.org'     # R
-  - 'taishun.news01.yunshanit.com'  # R
-  - 'test5.btzx.com.cn'            # R
-  - 'traffic.jbh.tjbh.com'         # R
-  - 'tv.drs.dzxw.net'              # R
-  - 'tv.drs.ganzitv.com'           # R
-  - 'tv.drs.hhtv.cc'               # R
-  - 'tv.drs.lzgbdst.com'           # R
-  - 'tv.jlu.edu.cn'                # R
-  - 'tv.pull.hebtv.com'            # R
-  - 'tv.uwp.ac.cn'                 # R
-  - 'tvdrs.wsrtv.com.cn'           # R
-  - 'tvfile.jjrm.org.cn'           # R
-  - 'tvfile.mcrm.org.cn'           # R
-  - 'tx.hls.huya.com'              # R
-  - 'txdirect.hls.huya.com'        # R
-  - 'ucdn.sd.chinamobile.com'      # R
-  - 'v.btzx.com.cn'                # R
-  - 'video.hannews.com.cn'         # R
-  - 'w1.livecdn.yicai.com'         # R
-  - 'womlive.cloud.wo.cn'          # R
-  - 'wowza.montevideo.com.uy'      # R
-  - 'wowza.ner.gov.tw'             # R
-  - 'wpc.124ce.sigmacdn.net'       # R
-  - 'wshls.live.migucloud.com'     # R
-  - 'wuxue.live.cjyun.org'         # R
-  - 'www.nxtv.com.cn'              # R
-  - 'www.thtv.org.cn'              # R
-  - 'www.ycen.com.cn'              # R
-  - 'xiangyang.live.cjyun.org'     # R
-  - 'xianning.live.cjyun.org'      # R
-  - 'xiaochang.live.cjyun.org'     # R
-  - 'xiaogan.live.cjyun.org'       # R
-  - 'xinl.live.maxtv.cn'           # R
-  - 'xjlive.xjsc.gov.cn'           # R
-  - 'xkmspyxn.live.sxmty.com'      # R
-  - 'xuanen.live.cjyun.org'        # R
-  - 'yandu-tv-hls.cm.jstv.com'     # R
-  - 'yangzhong-tv-hls.cm.jstv.com'  # R
-  - 'yiling.live.cjyun.org'        # R
-  - 'yingcheng.live.cjyun.org'     # R
-  - 'yizheng-tv-hls.cm.jstv.com'   # R
-  - 'yunshangyunmeng.live.cjyun.org'  # R
-  - 'ywotttv.bj.chinamobile.com'   # R
-  - 'zhongxiang.live.cjyun.org'    # R
-  - 'zigui.live.cjyun.org'         # R
-  - 'zv.3gv.ifeng.com'             # R
-  - '6.mms.vlog.xuite.net'         # R
-  - 'aljazeera-eng-hd-live.hls.adaptive.level3.net'  # R
-  - 'amdlive-ch01.ctnd.com.edgesuite.net'  # R
-  - 'amdlive-ch03.ctnd.com.edgesuite.net'  # R
-  - 'amdlive.ctnd.com.edgesuite.net'  # R
-  - 'b.ds.ch.dingtoo.com'          # R
-  - 'blizzard.gcdn.cloudn.co.kr'   # C E
-  - 'blzdist-d3.necdn.leihuo.netease.com'  # AC
-  - 'blzdist-di.necdn.leihuo.netease.com'  # AC
-  - 'blzdist-hs.necdn.leihuo.netease.com'  # AC
-  - 'blzdist-ow.necdn.leihuo.netease.com'  # AC
-  - 'blzdist-phx.necdn.leihuo.netease.com'  # AC
-  - 'blzdist-wow.necdn.leihuo.netease.com'  # AC
-  - 'cctv1.vtime.cntv.dnion.com'   # R
-  - 'cctv13.vtime.cntv.dnion.com'  # R
-  - 'dayeyun.live.tempsource.cjyun.org'  # R
-  - 'edge.music-choice-play-chaina1.top.comcast.net'  # R
-  - 'edge.steam-dns.top.comcast.net'  # C E
-  - 'flv.drs.tv.yatv.tv'           # R
-  - 'gcbsc.v.live.baishancdnx.cn'  # R
-  - 'gslbmeiah.cdn.hk.chinamobile.com'  # R
-  - 'guangshui.live.tempsource.cjyun.org'  # R
-  - 'hefeng.live.tempsource.cjyun.org'  # R
-  - 'hms24nc1972679559.live.aikan.miguvideo.com'  # R
-  - 'hms363nc1880172761.live.aikan.miguvideo.com'  # R
-  - 'httpdvb.slave.bfgd.com.cn'    # R
-  - 'httpdvb.slave.homed.hrtn.net'  # R
-  - 'jiayu.live.tempsource.cjyun.org'  # R
-  - 'keonline.shanghai.liveplay.qq.com'  # R
-  - 'lichuan.live.tempsource.cjyun.org'  # R
-  - 'live.plus.jinhua.com.cn'      # R
-  - 'live2.plus.jinhua.com.cn'     # R
-  - 'livecdn.pull.cdbs.com.cn'     # R
-  - 'local.live.jxtvcn.com.cn'     # R
-  - 'localhost.work.weixin.qq.com'  # D
-  - 'm-tvlmedia.public.bcs.ysten.com'  # R
-  - 'm3u8.channel.wsrtv.com.cn'    # R
-  - 'pili-live-hls.lyzx.live.chinacici.cn'  # R
-  - 'pili-live-hls.poyang.jxxw.com.cn'  # R
-  - 'pl1.cloud.dayang.com.cn'      # R
-  - 'res-h3.public.cdn.office.net'  # B
-  - 'shbu.live.bestvcdn.com.cn'    # R
-  - 'statics.teams.cdn.office.net'  # B
-  - 'store.ovp.wsrtv.com.cn'       # R
-  - 'teamviewer.com.cdn.cloudflare.net'  # O
-  - 'tvfile.jy.lsrm.org.cn'        # R
-  - 'tvfile.mb.lsrm.org.cn'        # R
-  - 'tvfile.sw.lsrm.org.cn'        # R
-  - 'tx.liveplay.live.kugou.com'   # R
-  - 'uplaypc-s-ubisoft.cdn.ubionline.com.cn'  # E F AC
-  - 'wshdl.load.cdn.zhanqi.tv'     # R
-  - 'yf.m.l.cztv.com'              # R
-  - 'yunshangdawu.live.tempsource.cjyun.org'  # R
-  - 'bst.broadcast.live.bestvcdn.com.cn'  # R
-  - 'e1.vdowowza.vip.hk1.tvb.com'  # R
-  - 'hwltc.tv.cdn.zj.chinamobile.com'  # R
-  - 'starfish.bj.aliyun.001.qingting.fm'  # R
-  - 'starfish.bj.aliyun.002.qingting.fm'  # R
-  - 'starfish.bj.aliyun.005.qingting.fm'  # R
-  - 'starfish.bj.aliyun.006.qingting.fm'  # R
-  - 'starfish.bj.aliyun.007.qingting.fm'  # R
-  - 'starfish.hz.aliyun.005.qingting.fm'  # R
-  - 'starfish.hz.aliyun.006.qingting.fm'  # R
-  - 'starfish.hz.aliyun.007.qingting.fm'  # R
-  - 'starfish.qd.aliyun.001.qingting.fm'  # R
-  - 'starfish.qd.aliyun.005.qingting.fm'  # R
-  - 'gs.hdp.ds.lunbocl.ott.cibntv.net'  # R
+  - '+.las.ac.cn'                  # J
+  - '+.linyaps.org.cn'             # K AB
+  - '+.marscode.com.cn'            # V
+  - '+.marvis.qq.com'              # V
+  - '+.microsoftreactor.com.cn'    # AC
+  - '+.mimo.mi.com'                # V
+  - '+.mimo.xiaomi.com'            # V
+  - '+.njcb.com.cn'                # U
+  - '+.ntp.aliyun.com'             # R
+  - '+.ntp.tencent.com'            # R
+  - '+.ntp1.aliyun.com'            # R
+  - '+.ntp2.aliyun.com'            # R
+  - '+.ntp3.aliyun.com'            # R
+  - '+.ntp4.aliyun.com'            # R
+  - '+.ntp5.aliyun.com'            # R
+  - '+.ntp6.aliyun.com'            # R
+  - '+.ntp7.aliyun.com'            # R
+  - '+.nwcdcloud.com.cn'           # M N T
+  - '+.officecdn.microsoft.com'    # C
+  - '+.onebank.com.cn'             # U
+  - '+.pishu.com.cn'               # J
+  - '+.pool.ntp.org'               # R
+  - '+.primeday.com.cn'            # M N T
+  - '+.programmer.com.cn'          # K AB
+  - '+.programmer.net.cn'          # K AB
+  - '+.qianwen.aliyun.com'         # V
+  - '+.reactorms.com.cn'           # AC
+  - '+.researchkit.com.cn'         # AC
+  - '+.sagemaker.com.cn'           # M N T
+  - '+.sdx.microsoft.com'          # C
+  - '+.spdb.com.cn'                # U
+  - '+.ssreader.com.cn'            # J
+  - '+.ssvideo.com.cn'             # J
+  - '+.storeedge.microsoft.com'    # C
+  - '+.study360.com.cn'            # J
+  - '+.swiftui.com.cn'             # AC
+  - '+.time.apple.com'             # R
+  - '+.time.nist.gov'              # R
+  - '+.time.windows.com'           # R
+  - '+.time1.aliyun.com'           # R
+  - '+.time1.apple.com'            # R
+  - '+.time1.google.com'           # R
+  - '+.time1.tencentyun.com'       # R
+  - '+.time2.aliyun.com'           # R
+  - '+.time2.apple.com'            # R
+  - '+.time2.google.com'           # R
+  - '+.time2.tencentyun.com'       # R
+  - '+.time3.aliyun.com'           # R
+  - '+.time3.apple.com'            # R
+  - '+.time3.google.com'           # R
+  - '+.time3.tencentyun.com'       # R
+  - '+.time4.aliyun.com'           # R
+  - '+.time4.apple.com'            # R
+  - '+.time4.google.com'           # R
+  - '+.time4.tencentyun.com'       # R
+  - '+.time5.aliyun.com'           # R
+  - '+.time5.apple.com'            # R
+  - '+.time5.tencentyun.com'       # R
+  - '+.time6.aliyun.com'           # R
+  - '+.time6.apple.com'            # R
+  - '+.time7.aliyun.com'           # R
+  - '+.time7.apple.com'            # R
+  - '+.tongyi.aliyun.com'          # V
+  - '+.trae.com.cn'                # V
+  - '+.unihan.com.cn'              # J
+  - '+.uu.163.com'                 # O
+  - '+.wanfangdata.com.cn'         # J
+  - '+.wenxin.baidu.com'           # V
+  - '+.wind.com.cn'                # J
+  - '+.xinghuo.xfyun.cn'           # V
+  - '+.xuexi365.com.cn'            # J
+  - '+.yuanbao.tencent.com'        # V
+  - '+.yuanqi.tencent.com'         # V
+  - '+.zaifan.com.cn'              # J
+  - '+.100.100.in-addr.arpa'       # E
+  - '+.101.100.in-addr.arpa'       # E
+  - '+.102.100.in-addr.arpa'       # E
+  - '+.103.100.in-addr.arpa'       # E
+  - '+.104.100.in-addr.arpa'       # E
+  - '+.105.100.in-addr.arpa'       # E
+  - '+.106.100.in-addr.arpa'       # E
+  - '+.107.100.in-addr.arpa'       # E
+  - '+.108.100.in-addr.arpa'       # E
+  - '+.109.100.in-addr.arpa'       # E
+  - '+.110.100.in-addr.arpa'       # E
+  - '+.111.100.in-addr.arpa'       # E
+  - '+.112.100.in-addr.arpa'       # E
+  - '+.113.100.in-addr.arpa'       # E
+  - '+.114.100.in-addr.arpa'       # E
+  - '+.115.100.in-addr.arpa'       # E
+  - '+.116.100.in-addr.arpa'       # E
+  - '+.117.100.in-addr.arpa'       # E
+  - '+.118.100.in-addr.arpa'       # E
+  - '+.119.100.in-addr.arpa'       # E
+  - '+.120.100.in-addr.arpa'       # E
+  - '+.121.100.in-addr.arpa'       # E
+  - '+.122.100.in-addr.arpa'       # E
+  - '+.123.100.in-addr.arpa'       # E
+  - '+.124.100.in-addr.arpa'       # E
+  - '+.125.100.in-addr.arpa'       # E
+  - '+.126.100.in-addr.arpa'       # E
+  - '+.127.100.in-addr.arpa'       # E
+  - '+.16.172.in-addr.arpa'        # E
+  - '+.168.192.in-addr.arpa'       # E
+  - '+.17.172.in-addr.arpa'        # E
+  - '+.18.172.in-addr.arpa'        # E
+  - '+.19.172.in-addr.arpa'        # E
+  - '+.20.172.in-addr.arpa'        # E
+  - '+.21.172.in-addr.arpa'        # E
+  - '+.22.172.in-addr.arpa'        # E
+  - '+.23.172.in-addr.arpa'        # E
+  - '+.24.172.in-addr.arpa'        # E
+  - '+.25.172.in-addr.arpa'        # E
+  - '+.254.169.in-addr.arpa'       # E
+  - '+.26.172.in-addr.arpa'        # E
+  - '+.27.172.in-addr.arpa'        # E
+  - '+.28.172.in-addr.arpa'        # E
+  - '+.29.172.in-addr.arpa'        # E
+  - '+.30.172.in-addr.arpa'        # E
+  - '+.31.172.in-addr.arpa'        # E
+  - '+.64.100.in-addr.arpa'        # E
+  - '+.65.100.in-addr.arpa'        # E
+  - '+.66.100.in-addr.arpa'        # E
+  - '+.67.100.in-addr.arpa'        # E
+  - '+.68.100.in-addr.arpa'        # E
+  - '+.69.100.in-addr.arpa'        # E
+  - '+.70.100.in-addr.arpa'        # E
+  - '+.71.100.in-addr.arpa'        # E
+  - '+.72.100.in-addr.arpa'        # E
+  - '+.73.100.in-addr.arpa'        # E
+  - '+.74.100.in-addr.arpa'        # E
+  - '+.75.100.in-addr.arpa'        # E
+  - '+.76.100.in-addr.arpa'        # E
+  - '+.77.100.in-addr.arpa'        # E
+  - '+.78.100.in-addr.arpa'        # E
+  - '+.79.100.in-addr.arpa'        # E
+  - '+.80.100.in-addr.arpa'        # E
+  - '+.81.100.in-addr.arpa'        # E
+  - '+.82.100.in-addr.arpa'        # E
+  - '+.83.100.in-addr.arpa'        # E
+  - '+.84.100.in-addr.arpa'        # E
+  - '+.85.100.in-addr.arpa'        # E
+  - '+.86.100.in-addr.arpa'        # E
+  - '+.87.100.in-addr.arpa'        # E
+  - '+.88.100.in-addr.arpa'        # E
+  - '+.89.100.in-addr.arpa'        # E
+  - '+.90.100.in-addr.arpa'        # E
+  - '+.91.100.in-addr.arpa'        # E
+  - '+.92.100.in-addr.arpa'        # E
+  - '+.93.100.in-addr.arpa'        # E
+  - '+.94.100.in-addr.arpa'        # E
+  - '+.95.100.in-addr.arpa'        # E
+  - '+.96.100.in-addr.arpa'        # E
+  - '+.97.100.in-addr.arpa'        # E
+  - '+.98.100.in-addr.arpa'        # E
+  - '+.99.100.in-addr.arpa'        # E
+  - '+.addthis.com.edgekey.net'    # AH
+  - '+.cn.ntp.org.cn'              # R
+  - '+.content.cdp.bethesda.net'   # D  合并 content.cdp.bethesda.net F
+  - '+.d.f.ip6.arpa'               # E
+  - '+.de.ntp.org.cn'              # R
+  - '+.dl.steam.clngaa.com'        # H  合并 dl.steam.clngaa.com G I AD
+  - '+.download.cdp.bethesda.net'  # D  合并 download.cdp.bethesda.net F
+  - '+.download.dm.origin.com'     # D  合并 download.dm.origin.com F
+  - '+.download.visualstudio.microsoft.com'  # C  合并 download.visualstudio.microsoft.com AC
+  - '+.edu.ntp.org.cn'             # R
+  - '+.gstore.val.manlaxy.com'     # H
+  - '+.hk.ntp.org.cn'              # R
+  - '+.ina.ntp.org.cn'             # R
+  - '+.jp.ntp.org.cn'              # R
+  - '+.kr.ntp.org.cn'              # R
+  - '+.localhost.ptlogin2.qq.com'  # E
+  - '+.localhost.sec.qq.com'       # E
+  - '+.ntp.cloud.aliyuncs.com'     # R
+  - '+.ntp.sjtu.edu.cn'            # R
+  - '+.ntp1.cloud.aliyuncs.com'    # R
+  - '+.ntp10.cloud.aliyuncs.com'   # R
+  - '+.ntp11.cloud.aliyuncs.com'   # R
+  - '+.ntp12.cloud.aliyuncs.com'   # R
+  - '+.ntp2.cloud.aliyuncs.com'    # R
+  - '+.ntp3.cloud.aliyuncs.com'    # R
+  - '+.ntp4.cloud.aliyuncs.com'    # R
+  - '+.ntp5.cloud.aliyuncs.com'    # R
+  - '+.ntp6.cloud.aliyuncs.com'    # R
+  - '+.ntp7.cloud.aliyuncs.com'    # R
+  - '+.ntp8.cloud.aliyuncs.com'    # R
+  - '+.ntp9.cloud.aliyuncs.com'    # R
+  - '+.s1a.time.edu.cn'            # R
+  - '+.s1b.time.edu.cn'            # R
+  - '+.s1c.time.edu.cn'            # R
+  - '+.s1d.time.edu.cn'            # R
+  - '+.s1e.time.edu.cn'            # R
+  - '+.s2a.time.edu.cn'            # R
+  - '+.s2b.time.edu.cn'            # R
+  - '+.s2c.time.edu.cn'            # R
+  - '+.s2d.time.edu.cn'            # R
+  - '+.s2e.time.edu.cn'            # R
+  - '+.s2f.time.edu.cn'            # R
+  - '+.s2g.time.edu.cn'            # R
+  - '+.s2h.time.edu.cn'            # R
+  - '+.s2k.time.edu.cn'            # R
+  - '+.s2m.time.edu.cn'            # R
+  - '+.sgp.ntp.org.cn'             # R
+  - '+.st.dl.bscstorage.net'       # H  合并 st.dl.bscstorage.net G I AD
+  - '+.st.dl.eccdnx.com'           # H  合并 st.dl.eccdnx.com G I AD
+  - '+.st.dl.pinyuncloud.com'      # H  合并 st.dl.pinyuncloud.com I
+  - '+.steampowered.com.8686c.com'  # H  合并 steampowered.com.8686c.com I
+  - '+.steamstatic.com.8686c.com'  # H  合并 steamstatic.com.8686c.com I
+  - '+.time.asia.apple.com'        # R
+  - '+.time.pool.aliyun.com'       # R
+  - '+.time1.cloud.tencent.com'    # R
+  - '+.time2.cloud.tencent.com'    # R
+  - '+.time3.cloud.tencent.com'    # R
+  - '+.time4.cloud.tencent.com'    # R
+  - '+.time5.cloud.tencent.com'    # R
+  - '+.tw.ntp.org.cn'              # R
+  - '+.us.ntp.org.cn'              # R
+  - '+.wup.eshop.nintendo.net'     # D
+  - '+.wup.shop.nintendo.net'      # D
+  - '+.100.51.198.in-addr.arpa'    # E
+  - '+.113.0.203.in-addr.arpa'     # E
+  - '+.2.0.192.in-addr.arpa'       # E
+  - '+.8.e.f.ip6.arpa'             # E
+  - '+.9.e.f.ip6.arpa'             # E
+  - '+.a.e.f.ip6.arpa'             # E
+  - '+.a1cbafa5ea9a6480cb8e9ffba46cbad9-466059813.us-west-2.elb.amazonaws.com'  # AH
+  - '+.azuremigrate.download.prss.microsoft.com'  # C
+  - '+.azuremigratetest.download.prss.microsoft.com'  # C
+  - '+.azurestackhub.download.prss.microsoft.com'  # C
+  - '+.azurestackhubuat.download.prss.microsoft.com'  # C
+  - '+.b.e.f.ip6.arpa'             # E
+  - '+.cbdstest.download.prss.microsoft.com'  # C
+  - '+.collaborate.download.prss.microsoft.com'  # C
+  - '+.dl.delivery.mp.microsoft.com'  # C  合并 dl.delivery.mp.microsoft.com G AD  覆盖 tlu.dl.delivery.mp.microsoft.com G AD
+  - '+.dreamspark.download.prss.microsoft.com'  # C
+  - '+.dreamsparkuat.download.prss.microsoft.com'  # C
+  - '+.itacademy.download.prss.microsoft.com'  # C
+  - '+.itacademyuat.download.prss.microsoft.com'  # C
+  - '+.kis.v2.scr.kaspersky-labs.com'  # E
+  - '+.lex.download.prss.microsoft.com'  # C
+  - '+.lexuat.download.prss.microsoft.com'  # C
+  - '+.mbs.download.prss.microsoft.com'  # C
+  - '+.mpnbenefits.download.prss.microsoft.com'  # C
+  - '+.mpnbenefitsrtl.download.prss.microsoft.com'  # C
+  - '+.mpnbenefitsrtluat.download.prss.microsoft.com'  # C
+  - '+.msdprod-ad.download.prss.microsoft.com'  # C
+  - '+.msproduct.download.prss.microsoft.com'  # C
+  - '+.myvs.download.prss.microsoft.com'  # C
+  - '+.oemsoc.download.prss.microsoft.com'  # C
+  - '+.oemsocuat.download.prss.microsoft.com'  # C
+  - '+.officemkt.download.prss.microsoft.com'  # C
+  - '+.officemktuat.download.prss.microsoft.com'  # C
+  - '+.osrelease.download.prss.microsoft.com'  # C
+  - '+.pdl.wow.battlenet.com.cn'   # G
+  - '+.rsm.download.prss.microsoft.com'  # C
+  - '+.software.download.prss.microsoft.com'  # C
+  - '+.storecorefulfillment.download.prss.microsoft.com'  # C
+  - '+.surface.downloads.prss.microsoft.com'  # C
+  - '+.vlportal.download.prss.microsoft.com'  # C
+  - '+.volic.download.prss.microsoft.com'  # C
+  - '+.vscode.download.prss.microsoft.com'  # C  合并 vscode.download.prss.microsoft.com AC
+  - '+.vz.download.prss.microsoft.com'  # C
+  - '+.windbg.download.prss.microsoft.com'  # C
+  - '+.255.255.255.255.in-addr.arpa'  # E
+  - '+.b.c2r.ts.cdn.office.net'    # C
+  - '+.f.c2r.ts.cdn.office.net'    # C
+  - '+.8.b.d.0.1.0.0.2.ip6.arpa'   # E
+  - '+.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa'  # E
+  - 'asusrouter.com'               # E
+  - 'gayotv.net'                   # S
+  - 'nettvpro.live'                # S
+  - 'scdytv.cn'                    # S
+  - 'scdytv.com'                   # S
+  - 'ssdyapp.cn'                   # S
+  - 'ytrmtzx.com'                  # S
+  - '1-fss24-s0.streamhoster.com'  # S
+  - '156zy.suyunbo.tv'             # S
+  - '1b6467f415.iok.la'            # S
+  - '1hdru-hls-otcnet.cdnvideo.ru'  # S
+  - '24tl.qingk.cn'                # S
+  - '3g.dzsm.com'                  # S
+  - '59ec5453559f0.streamlock.net'  # S
+  - '5c3639aa99149.streamlock.net'  # S
+  - 'a.xttv.top'                   # S
+  - 'abclive2-lh.akamaihd.net'     # S
+  - 'agsj.appcoo.com'              # S
+  - 'ahhs.chinashadt.com'          # S
+  - 'ahhsdb.chinashadt.com'        # S
+  - 'ai.zhaomi.cn'                 # V
+  - 'aka-amd-njpwworld-hls-enlive.akamaized.net'  # S
+  - 'amdlive-ch03-ctnd-com.akamaized.net'  # S
+  - 'aplay.gztv.com'               # S
+  - 'app.qatv.cn'                  # S
+  - 'app.xygdcm.com'               # S
+  - 'app.yixianfabu.com'           # S
+  - 'as-hls-ww-live.akamaized.net'  # S
+  - 'assets1.xboxlive.cn'          # G AD
+  - 'assets1.xboxlive.com'         # D F
+  - 'assets2.xboxlive.cn'          # G AD
+  - 'assets2.xboxlive.com'         # D F
+  - 'astro1.rastream.com'          # S
+  - 'audio-live.radio.cn'          # S
+  - 'audiolive.rbc.cn'             # S
+  - 'badong-live21.cjyun.org'      # S
+  - 'bananlive.cbg.cn'             # S
+  - 'bbstv.clouducs.com'           # S
+  - 'bililive.kksmg.com'           # S
+  - 'bktvplay.gdnewmedia.cc'       # S
+  - 'bl.ainaxi.cn'                 # S
+  - 'blzddist1-a.akamaihd.net'     # D F
+  - 'blzddist2-a.akamaihd.net'     # D
+  - 'blzddist3-a.akamaihd.net'     # D
+  - 'blzddistkr1-a.akamaihd.net'   # D F
+  - 'bsyll.qingk.cn'               # S
+  - 'cbsnewshd-lh.akamaihd.net'    # S
+  - 'cclive.aniu.tv'               # S
+  - 'cclive2.aniu.tv'              # S
+  - 'cdn-cn.apple-mapkit.com'      # AC
+  - 'cdn-cn1.apple-mapkit.com'     # AC
+  - 'cdn-cn2.apple-mapkit.com'     # AC
+  - 'cdn-cn3.apple-mapkit.com'     # AC
+  - 'cdn-cn4.apple-mapkit.com'     # AC
+  - 'cdn-patch.swtor.com'          # D
+  - 'cdn-videos.akamaized.net'     # S
+  - 'cdn.ampproject.org'           # AC
+  - 'cdn.apple-mapkit.com'         # AC
+  - 'cdn.hkdtmb.com'               # S
+  - 'cdn1.apple-mapkit.com'        # AC
+  - 'cdn2.apple-mapkit.com'        # AC
+  - 'cdn3.apple-mapkit.com'        # AC
+  - 'cdn4.apple-mapkit.com'        # AC
+  - 'cgntv-glive.ofsdelivery.net'  # S
+  - 'channellive.leshantv.net'     # S
+  - 'chaoan.chaoantv.com'          # S
+  - 'chengkoulive2.cbg.cn'         # S
+  - 'chibi-live21.cjyun.org'       # S
+  - 'chyd-wsvod.wasu.tv'           # S
+  - 'cinb1.peoplevideo.cn'         # S
+  - 'client-teamviewer-com.trafficmanager.net'  # P
+  - 'cnpull.sccnfb.com'            # S
+  - 'content-origin.steampowered.com'  # D
+  - 'crashlyticsreports-pa.googleapis.com'  # AC
+  - 'cueme-api.quark.cn'           # V
+  - 'czlive.czgd.tv'               # S
+  - 'd9af5a60.edmonst.net'         # S
+  - 'dayeyun-live21.cjyun.org'     # S
+  - 'dazulive.cbg.cn'              # S
+  - 'devlivepull.migucloud.com'    # S
+  - 'dianjianglive.cbg.cn'         # S
+  - 'dist.blizzard.com'            # D
+  - 'dlgarenanow-a.akamaihd.net'   # D
+  - 'dlhls-cdn-mp.zhanqi.tv'       # S
+  - 'download.xbox.com'            # D
+  - 'download2.epicgames.com'      # D F
+  - 'download3.epicgames.com'      # D F
+  - 'download4.epicgames.com'      # D F
+  - 'dslive.grtn.cn'               # S
+  - 'dstpush1.retalltech.com'      # S
+  - 'dtrmlive.qhdtrm.cn'           # S
+  - 'dxplay.scwy.cn'               # S
+  - 'dyscdnali1.douyucdn.cn'       # S
+  - 'edge2.yntv.cn'                # S
+  - 'encoder3.ywcity.cn'           # S
+  - 'enshi-live21.cjyun.org'       # S
+  - 'epicgames-download1.akamaized.net'  # D F
+  - 'f24hls-i.akamaihd.net'        # S
+  - 'fash1043.cloudycdn.services'  # S
+  - 'fastly-download.epicgames.com'  # D F
+  - 'file.hhtv.cc'                 # S
+  - 'file.lasatv.cn'               # S
+  - 'file.pebtv.cn'                # S
+  - 'file.qmxrmt.com'              # S
+  - 'file.xsbnrtv.cn'              # S
+  - 'file.yizu.tv'                 # S
+  - 'file.ysxtv.cn'                # S
+  - 'firebase-settings.crashlytics.com'  # AC
+  - 'fjnh.chinashadt.com'          # S
+  - 'fjnhdb.chinashadt.com'        # S
+  - 'fjpc.chinashadt.com'          # S
+  - 'fjsh.chinashadt.com'          # S
+  - 'fm901.cityfm.tw'              # S
+  - 'fm929.cityfm.tw'              # S
+  - 'fm971.cityfm.tw'              # S
+  - 'fm983.cityfm.tw'              # S
+  - 'fmcdn.jin10.com'              # S
+  - 'fms.yyrtv.com'                # S
+  - 'gamedownloads-rockstargames-com.akamaized.net'  # D F
+  - 'gddb.chinashadt.com'          # S
+  - 'gdhj.chinashadt.com'          # S
+  - 'glive.grtn.cn'                # S
+  - 'gog-cdn-fastly-cp77.gog.com'  # D
+  - 'gog-cdn-fastly.gog.com'       # D
+  - 'gog.qtlglb.com'               # W
+  - 'gpb-hls.streamguys1.com'      # S
+  - 'guangshui-live21.cjyun.org'   # S
+  - 'gztr.chinashadt.com'          # S
+  - 'h5.baojinews.com'             # S
+  - 'hb2stream1.baoxinwen.com'     # S
+  - 'hbbz.chinashadt.com'          # S
+  - 'hbca.chinashadt.com'          # S
+  - 'hbcb.chinashadt.com'          # S
+  - 'hbcx.chinashadt.com'          # S
+  - 'hbdg.chinashadt.com'          # S
+  - 'hbfc.chinashadt.com'          # S
+  - 'hbgt.chinashadt.com'          # S
+  - 'hbhh.chinashadt.com'          # S
+  - 'hbjx.chinashadt.com'          # S
+  - 'hblc.chinashadt.com'          # S
+  - 'hblh.chinashadt.com'          # S
+  - 'hblq.chinashadt.com'          # S
+  - 'hblxx.chinashadt.com'         # S
+  - 'hblz.chinashadt.com'          # S
+  - 'hbnq.chinashadt.com'          # S
+  - 'hbpx.chinashadt.com'          # S
+  - 'hbry.chinashadt.com'          # S
+  - 'hbsh.chinashadt.com'          # S
+  - 'hbsx.chinashadt.com'          # S
+  - 'hbsz.chinashadt.com'          # S
+  - 'hbwq.chinashadt.com'          # S
+  - 'hbxx.chinashadt.com'          # S
+  - 'hbyn.chinashadt.com'          # S
+  - 'hbzq.chinashadt.com'          # S
+  - 'hbzqdb.chinashadt.com'        # S
+  - 'hbzx.chinashadt.com'          # S
+  - 'hbzz.chinashadt.com'          # S
+  - 'hebcx.chinashadt.com'         # S
+  - 'henanxx.chinashadt.com'       # S
+  - 'hhab.chinashadt.com'          # S
+  - 'hindiabp-lh.akamaihd.net'     # S
+  - 'hljwc.chinashadt.com'         # S
+  - 'hls-1.wamu.org'               # S
+  - 'hls-ott-zhibo.wasu.tv'        # S
+  - 'hls-video01.cdnvideo.ru'      # S
+  - 'hls.cdn.ua'                   # S
+  - 'hls.dhtv.cn'                  # S
+  - 'hls.hkbtv.cn'                 # S
+  - 'hls.hsrtv.cn'                 # S
+  - 'hls.kqed.org'                 # S
+  - 'hls.mlink.tv'                 # S
+  - 'hls.ningxiahuangheyun.com'    # S
+  - 'hls.nntv.cn'                  # S
+  - 'hls.qguiyang.com'             # S
+  - 'hls.quklive.com'              # S
+  - 'hls.qxtv0763.com'             # S
+  - 'hls.weathertv.cn'             # S
+  - 'hls.wiseqx.com'               # S
+  - 'hls.wlrn.mobi'                # S
+  - 'hlsv2.quklive.com'            # S
+  - 'hndc.chinashadt.com'          # S
+  - 'hnhs.chinashadt.com'          # S
+  - 'hnhx.chinashadt.com'          # S
+  - 'hnmc.chinashadt.com'          # S
+  - 'hnmq.chinashadt.com'          # S
+  - 'hnnz.chinashadt.com'          # S
+  - 'hnqf.chinashadt.com'          # S
+  - 'hnsd.chinashadt.com'          # S
+  - 'hnsf.chinashadt.com'          # S
+  - 'hnsy.chinashadt.com'          # S
+  - 'hntj.chinashadt.com'          # S
+  - 'hntk.chinashadt.com'          # S
+  - 'hntvpull.8686c.com'           # S
+  - 'hnyc.chinashadt.com'          # S
+  - 'hnyx.chinashadt.com'          # S
+  - 'hnyz.chinashadt.com'          # S
+  - 'hongan-live21.cjyun.org'      # S
+  - 'honghu-live21.cjyun.org'      # S
+  - 'hpull.kktv8.com'              # S
+  - 'hslive.hsnewsnet.com'         # S
+  - 'huanggang-live21.cjyun.org'   # S
+  - 'hw-m-l.cztv.com'              # S
+  - 'hw-play.lezhibo.com'          # S
+  - 'hwapi.yunshicloud.com'        # S
+  - 'icecast-ruvr.cdnvideo.ru'     # S
+  - 'ihzlh.linker.cc'              # S
+  - 'images-cn-8.ssl-images-amazon.com'  # N
+  - 'images-cn.ssl-images-amazon.com'  # N
+  - 'instant.arubanetworks.com'    # E
+  - 'iptv.ac.cn'                   # S
+  - 'jc-qlive-play.jingchangkan.cn'  # S
+  - 'jiangjinlive.cbg.cn'          # S
+  - 'jiangling-live21.cjyun.org'   # S
+  - 'jiayu-live21.cjyun.org'       # S
+  - 'jingmen-live21.cjyun.org'     # S
+  - 'jingzhou-live21.cjyun.org'    # S
+  - 'jintan-tv-ori-hls.jstv.com'   # S
+  - 'jpts.sinovision.net'          # S
+  - 'jrlive.jrntv.com'             # S
+  - 'jsbh.chinashadt.com'          # S
+  - 'jsby.chinashadt.com'          # S
+  - 'jssn.chinashadt.com'          # S
+  - 'jsylivealone302.iqilu.com'    # S
+  - 'juyunlive.juyun.tv'           # S
+  - 'jvc.flashapp.cn'              # S
+  - 'jxay.chinashadt.com'          # S
+  - 'jxlive.jxrmtzx.com'           # S
+  - 'jxsg.chinashadt.com'          # S
+  - 'jxwz.chinashadt.com'          # S
+  - 'jxyx.chinashadt.com'          # S
+  - 'jxyz.chinashadt.com'          # S
+  - 'jzdb.jztvnews.com'            # S
+  - 'jzlive.jztvnews.com'          # S
+  - 'kaixianlive.cbg.cn'           # S
+  - 'kcrw.streamguys1.com'         # S
+  - 'kjzz.streamguys1.com'         # S
+  - 'klmyyun.chinavas.com'         # S
+  - 'klmyzb.rcsxzx.com'            # S
+  - 'kpbs-wowza.streamguys1.com'   # S
+  - 'kut-hls.streamguys1.com'      # S
+  - 'kwmu-flash.streamguys1.com'   # S
+  - 'l.cztvcloud.com'              # S
+  - 'l2.weihai.tv'                 # S
+  - 'lb.streaming.sk'              # S
+  - 'lbzb.yd-data.com'             # S
+  - 'level3.blizzard.com'          # D F
+  - 'lglivepull.sznews.com'        # S
+  - 'lichuan-live21.cjyun.org'     # S
+  - 'linxinbf.fst1994.cn'          # S
+  - 'live-350k.streamingfast.net'  # S
+  - 'live-cdn.gxxw.com'            # S
+  - 'live-dft-hls-yf.jstv.com'     # S
+  - 'live-echotv.cdnvideo.ru'      # S
+  - 'live-stream.lsxrmtzx.com'     # S
+  - 'live-wx.wifiwx.com'           # S
+  - 'live.0359tv.com'              # S
+  - 'live.0793.tv'                 # S
+  - 'live.ahsz.tv'                 # S
+  - 'live.appwuhan.com'            # S
+  - 'live.aqbtv.cn'                # S
+  - 'live.bcrmtzx.com'             # S
+  - 'live.bhtv.cc'                 # S
+  - 'live.btgdt.com'               # S
+  - 'live.bygd.cn'                 # S
+  - 'live.cgtn.com'                # S
+  - 'live.china-latv.com'          # S
+  - 'live.cjyun.org'               # S
+  - 'live.czmarathon.net'          # S
+  - 'live.cztv.cc'                 # S
+  - 'live.daningtv.com'            # S
+  - 'live.dxhmt.cn'                # S
+  - 'live.funhillmedia.com'        # S
+  - 'live.funhillrm.com'           # S
+  - 'live.gnrtv.com'               # S
+  - 'live.gprmt.cn'                # S
+  - 'live.gxqztv.com'              # S
+  - 'live.hhtv.cc'                 # S
+  - 'live.hn0746.com'              # S
+  - 'live.hndachao.cn'             # S
+  - 'live.hnxttv.com'              # S
+  - 'live.hnzzzzzdst.com'          # S
+  - 'live.hrtonline.cn'            # S
+  - 'live.huairtv.com'             # S
+  - 'live.hyxrmt.com'              # S
+  - 'live.hznet.tv'                # S
+  - 'live.ilinyi.net'              # S
+  - 'live.iwcmt.cn'                # S
+  - 'live.jiaodong.net'            # S
+  - 'live.jinchuanrmt.com'         # S
+  - 'live.jyrmtzx.com'             # S
+  - 'live.kanwz.net'               # S
+  - 'live.lsrmw.cn'                # S
+  - 'live.lxzc.net'                # S
+  - 'live.lyg1.com'                # S
+  - 'live.massp.cn'                # S
+  - 'live.mudu.tv'                 # S
+  - 'live.nbs.cn'                  # S
+  - 'live.newslqy.com'             # S
+  - 'live.ntdimg.com'              # S
+  - 'live.pybtv.cn'                # S
+  - 'live.qinyangtv.com'           # S
+  - 'live.qxndt.com'               # S
+  - 'live.qztvxwgj.com'            # S
+  - 'live.rdxmt.com'               # S
+  - 'live.scbtv.cn'                # S
+  - 'live.sccxtv.com'              # S
+  - 'live.schdxww.com'             # S
+  - 'live.schstv.com'              # S
+  - 'live.sctvcloud.com'           # S
+  - 'live.sfrmt.com'               # S
+  - 'live.sichuanmianning.com'     # S
+  - 'live.sjsgdzx.com'             # S
+  - 'live.sjsrm.com'               # S
+  - 'live.spccmc.com'              # S
+  - 'live.streamingfast.net'       # S
+  - 'live.strmtzx.cn'              # S
+  - 'live.todaydunhuang.com'       # S
+  - 'live.tongdaotv.com'           # S
+  - 'live.tvbaoji.com'             # S
+  - 'live.txcmapp.com'             # S
+  - 'live.wanyuannews.com'         # S
+  - 'live.wifizs.cn'               # S
+  - 'live.wjyanghu.com'            # S
+  - 'live.xmcdn.com'               # S
+  - 'live.xtgdw.cn'                # S
+  - 'live.xysrmt.cn'               # S
+  - 'live.yantaitv.cn'             # S
+  - 'live.ybtvyun.com'             # S
+  - 'live.yichuntv.com'            # S
+  - 'live.yingxi.tv'               # S
+  - 'live.yjtvw.com'               # S
+  - 'live.ylwltv.com'              # S
+  - 'live.ynbit.com'               # S
+  - 'live.ynurl.com'               # S
+  - 'live.yqrtv.com'               # S
+  - 'live.ysxtv.cn'                # S
+  - 'live.zhihuizq.com'            # S
+  - 'live.zjmc.tv'                 # S
+  - 'live.zmmek.com'               # S
+  - 'live.zohi.tv'                 # S
+  - 'live.zscz0768.com'            # S
+  - 'live.zzbtv.com'               # S
+  - 'live.zzyxxw.com'              # S
+  - 'live02.rfi.fr'                # S
+  - 'live1.fzntv.cn'               # S
+  - 'live1.habctv.com'             # S
+  - 'live1.jcbctv.com'             # S
+  - 'live1.rdxmt.com'              # S
+  - 'live1.scmstv.cn'              # S
+  - 'live1.wuhubtv.com'            # S
+  - 'live2.asbctv.com'             # S
+  - 'live2.hzitv.cn'               # S
+  - 'live2.ntdimg.com'             # S
+  - 'live2.qxndt.com'              # S
+  - 'live2.scmstv.cn'              # S
+  - 'live2018.wuhunews.cn'         # S
+  - 'livealone302.iqilu.com'       # S
+  - 'liveanevia.mncnow.id'         # S
+  - 'livear.cgtn.com'              # S
+  - 'livebroadcast.ccwb.cn'        # S
+  - 'livebroadcastys.ccwb.cn'      # S
+  - 'livecdn.dmqhyadmin.com'       # S
+  - 'livecdn.fptplay.net'          # S
+  - 'livecdnh2.tvanywhere.ae'      # S
+  - 'lived.dmqhyadmin.com'         # S
+  - 'livees.cgtn.com'              # S
+  - 'liveetkqq.sobeycache.com'     # S
+  - 'liveflash.sxrtv.com'          # S
+  - 'livefr.cgtn.com'              # S
+  - 'livehqy.chinamcache.com'      # S
+  - 'livehuiz.sobeycache.com'      # S
+  - 'livejdrmt.chinamcache.com'    # S
+  - 'livejieyang.chinamcache.com'  # S
+  - 'livejnedu.chinamcache.com'    # S
+  - 'liveop.cctv.cn'               # S
+  - 'liveout.xntv.tv'              # S
+  - 'liveout.ycxrmt.cn'            # S
+  - 'livepgc.chinamcache.com'      # S
+  - 'liveplay-kk.rtxapp.com'       # S
+  - 'liveplay.lztvnet.com'         # S
+  - 'liveplay.rednet.cn'           # S
+  - 'lives.jnnews.tv'              # S
+  - 'livesdong.chinamcache.com'    # S
+  - 'liveshowbak2.kan0512.com'     # S
+  - 'livesydst.chinamcache.com'    # S
+  - 'livetongl.chinamcache.com'    # S
+  - 'liveynbsdst.chinamcache.com'  # S
+  - 'livezzutv.chinamcache.com'    # S
+  - 'living.muzhifm.com'           # S
+  - 'lms.csytv.com'                # S
+  - 'lmt.kjzx.net'                 # S
+  - 'lmt.scqstv.com'               # S
+  - 'local.adguard.org'            # E
+  - 'ls.qingting.fm'               # S
+  - 'luzhi.xuyongrongmei.com'      # S
+  - 'lv.queniujq.cn'               # H AD
+  - 'lxfile.lxxcb.cn'              # S
+  - 'lzlive.vojs.cn'               # S
+  - 'm.567it.com'                  # S
+  - 'm3u8channel-bx.wuxianyaan.com'  # S
+  - 'm3u8channel-ms.wuxianyaan.com'  # S
+  - 'm3u8channel-sm.wuxianyaan.com'  # S
+  - 'm3u8channel-yc.wuxianyaan.com'  # S
+  - 'm3u8channel-yj.wuxianyaan.com'  # S
+  - 'm3u8channel.wuxianyaan.com'   # S
+  - 'media.bbrtv.com'              # S
+  - 'media.fantv.hk'               # S
+  - 'media.trrtv.com'              # S
+  - 'media.vtibet.com'             # S
+  - 'mediaprima.rastream.com'      # S
+  - 'mms.ldntv.cn'                 # S
+  - 'mobile.ccdntech.com'          # S
+  - 'movie.mcas.jp'                # S
+  - 'ms3.yichuntv.com'             # S
+  - 'nanchuanlive.cbg.cn'          # S
+  - 'nclive.grtn.cn'               # S
+  - 'newvideo.dangtutv.cn'         # S
+  - 'newvod.ahbbtv.com'            # S
+  - 'ngcdn001.cnr.cn'              # S
+  - 'ngcdn002.cnr.cn'              # S
+  - 'ngcdn003.cnr.cn'              # S
+  - 'ngcdn004.cnr.cn'              # S
+  - 'ngcdn005.cnr.cn'              # S
+  - 'ngcdn006.cnr.cn'              # S
+  - 'ngcdn007.cnr.cn'              # S
+  - 'ngcdn008.cnr.cn'              # S
+  - 'ngcdn009.cnr.cn'              # S
+  - 'ngcdn010.cnr.cn'              # S
+  - 'ngcdn011.cnr.cn'              # S
+  - 'ngcdn012.cnr.cn'              # S
+  - 'ngcdn013.cnr.cn'              # S
+  - 'ngcdn014.cnr.cn'              # S
+  - 'ngcdn016.cnr.cn'              # S
+  - 'ngcdn017.cnr.cn'              # S
+  - 'ngcdn025.cnr.cn'              # S
+  - 'nhkw-zh-hlscomp.akamaized.net'  # S
+  - 'nhkwlive-xjp.akamaized.net'   # S
+  - 'njgdmm-wshls.homecdn.com'     # S
+  - 'njzb.scnj.tv'                 # S
+  - 'nlive.zjkgdcs.com'            # S
+  - 'nprnat-i.akamaihd.net'        # S
+  - 'nsszds.f3322.net'             # S
+  - 'oasisauth.h3c.com'            # E
+  - 'ocj2.kksmg.com'               # S
+  - 'onsitecdn.cbgcloud.com'       # S
+  - 'origin-a.akamaihd.net'        # D F
+  - 'ott-live.olympicchannel.com'  # S
+  - 'ott.mobaibox.com'             # S
+  - 'ott3.ysbn.cn'                 # S
+  - 'p1-juejin.byteimg.com'        # K AB
+  - 'p2-juejin.byteimg.com'        # K AB
+  - 'p2.weizan.cn'                 # S
+  - 'p2bj.weizan.cn'               # S
+  - 'p3-juejin.byteimg.com'        # K AB
+  - 'p4-juejin.byteimg.com'        # K AB
+  - 'p4.weizan.cn'                 # S
+  - 'p5-juejin.byteimg.com'        # K AB
+  - 'p6-juejin.byteimg.com'        # K AB
+  - 'p7-juejin.byteimg.com'        # K AB
+  - 'p8-juejin.byteimg.com'        # K AB
+  - 'p9-juejin.byteimg.com'        # K AB
+  - 'packagespc.xboxlive.com'      # D F
+  - 'palive.patv123.com'           # S
+  - 'pdlive.lyuncloud.com'         # S
+  - 'pengshuilive.cbg.cn'          # S
+  - 'pf-cdn-content-prod.azureedge.net'  # D
+  - 'pili-live-hls-cqgx.tianma3600.com'  # S
+  - 'pili-live-hls-qhnqapp2020.sobeylive.com'  # S
+  - 'pili-live-hls.hebitv.com'     # S
+  - 'pili-live-hls.hfmt.net'       # S
+  - 'pili-live-hls.jnbctv.com'     # S
+  - 'pili-live-hls.js-news.cn'     # S
+  - 'pili-live-hls.lzxrmtzx.com'   # S
+  - 'pili-live-hls.nanxunfb.com'   # S
+  - 'pili-live-hls.panews.cn'      # S
+  - 'pili-live-hls.szttkk.cn'      # S
+  - 'pili-live-hls.ttcmzx.cn'      # S
+  - 'pili-live-hls.wzpy.cn'        # S
+  - 'pili-live-hls.ybcxjd.com'     # S
+  - 'pili-live-rtmp.scmxtv.com'    # S
+  - 'play-live.21cs.cn'            # S
+  - 'play-sh.quklive.com'          # S
+  - 'play.cxsm.com'                # S
+  - 'play.hhnynews.com'            # S
+  - 'play.jinnantv.top'            # S
+  - 'play.kankanlive.com'          # S
+  - 'play.scrstv.com'              # S
+  - 'play.sngdxsn.com'             # S
+  - 'play.wuhunews.cn'             # S
+  - 'player.200877926.top'         # S
+  - 'player.521fanli.cn'           # S
+  - 'player.ioioz.com'             # S
+  - 'player.juyun.tv'              # S
+  - 'player2.juyun.tv'             # S
+  - 'playfmaliyun.3xgd.com'        # S
+  - 'pluslive.jiaxingren.com'      # S
+  - 'pluslive.wrbtv.cn'            # S
+  - 'pluslive.zhxww.net'           # S
+  - 'pluslive1.sjzntv.cn'          # S
+  - 'pull.dayuntongzhou.com'       # S
+  - 'pull.hnedutv.com'             # S
+  - 'pull.hrbtv.net'               # S
+  - 'qdxmtlive.qwmedia.cn'         # S
+  - 'qianjianglive.cbg.cn'         # S
+  - 'qkqxzb.qingk.cn'              # S
+  - 'qqlivepull.seedata.top'       # S
+  - 'quehuamtyoutlive.ijntv.cn'    # S
+  - 'qxlmlive.cbg.cn'              # S
+  - 'qxlmlive9.cbg.cn'             # S
+  - 'radiolive.sxrtv.com'          # S
+  - 'rfcmedia.streamguys1.com'     # S
+  - 'rfimonde-lh.akamaihd.net'     # S
+  - 'rmlive.lzxrmtzx.com'          # S
+  - 'rmtv24hweblive-lh.akamaihd.net'  # S
+  - 'router.asus.com'              # E
+  - 'rthklive1-lh.akamaihd.net'    # S
+  - 'rthklive2-lh.akamaihd.net'    # S
+  - 'rtsp.zmgdcm.cn'               # S
+  - 'rtvcdn.com.au'                # S
+  - 'satellitepull.cnr.cn'         # S
+  - 'scgctvshow.sctv.com'          # S
+  - 'sdbz.chinashadt.com'          # S
+  - 'sddc.chinashadt.com'          # S
+  - 'sdjx.chinashadt.com'          # S
+  - 'sdlq.chinashadt.com'          # S
+  - 'sdlqx.chinashadt.com'         # S
+  - 'sdn-global-live-streaming-packager-cache-3qsdn.akamaized.net'  # S
+  - 'sdpl.chinashadt.com'          # S
+  - 'sdqz.chinashadt.com'          # S
+  - 'sdwd.chinashadt.com'          # S
+  - 'seb.sason.top'                # S
+  - 'setmeup.arubanetworks.com'    # E
+  - 'sfy2011.hj0758.cn'            # S
+  - 'shou.city1000.cn'             # S
+  - 'sj.smarttaixing.com'          # S
+  - 'sk.cri.cn'                    # S
+  - 'slvedio.slradio.cn'           # S
+  - 'snlive.scsntv.com'            # S
+  - 'sobeylingyun02pull.sobeylive.com'  # S
+  - 'sohucao.duapp.com'            # S
+  - 'steampipe-kr.akamaized.net'   # D F
+  - 'steampipe-partner.akamaized.net'  # D F
+  - 'steampipe.akamaized.net'      # D F
+  - 'steamusercontent-a.akamaihd.net'  # F
+  - 'stream.0515yc.cn'             # S
+  - 'stream.0554news.com'          # S
+  - 'stream.ahrtv.cn'              # S
+  - 'stream.ahwanyun.cn'           # S
+  - 'stream.appwuhan.com'          # S
+  - 'stream.baoxinwen.com'         # S
+  - 'stream.bzcm.net'              # S
+  - 'stream.chinactv.com'          # S
+  - 'stream.cqbntv.com'            # S
+  - 'stream.dybtv.com'             # S
+  - 'stream.gsjqtv.com'            # S
+  - 'stream.guihet.com'            # S
+  - 'stream.gxqztv.com'            # S
+  - 'stream.haining.tv'            # S
+  - 'stream.haixitv.cn'            # S
+  - 'stream.hhek.cn'               # S
+  - 'stream.hmgbtv.com'            # S
+  - 'stream.hndt.com'              # S
+  - 'stream.houstonpublicmedia.org'  # S
+  - 'stream.hrbtv.net'             # S
+  - 'stream.hsqtv.cn'              # S
+  - 'stream.icelook.cn'            # S
+  - 'stream.ihytv.com'             # S
+  - 'stream.ijatv.com'             # S
+  - 'stream.jinjiang.tv'           # S
+  - 'stream.jzgbdst.cn'            # S
+  - 'stream.lyxltv.com'            # S
+  - 'stream.mastvnet.com'          # S
+  - 'stream.nbbltv.com'            # S
+  - 'stream.pznews.com'            # S
+  - 'stream.qhbtv.com'             # S
+  - 'stream.smntv.cn'              # S
+  - 'stream.snrtv.com'             # S
+  - 'stream.sxsztv.com'            # S
+  - 'stream.thmz.com'              # S
+  - 'stream.tstv.cn'               # S
+  - 'stream.tstvxmt.com'           # S
+  - 'stream.wbez.org'              # S
+  - 'stream.wfcmw.cn'              # S
+  - 'stream.wifizs.cn'             # S
+  - 'stream.xctv.news'             # S
+  - 'stream.yishuweb.cn'           # S
+  - 'stream.ysbtv.net'             # S
+  - 'stream.zhxwzx.com'            # S
+  - 'stream.zhystv.com'            # S
+  - 'stream.zjjrtv.com'            # S
+  - 'stream.zzgd.tv'               # S
+  - 'stream.zztvzd.com'            # S
+  - 'stream0.tv41.ru'              # S
+  - 'stream01.dqtv123.com'         # S
+  - 'stream1.0763f.com'            # S
+  - 'stream1.ahrtv.cn'             # S
+  - 'stream1.huaihai.tv'           # S
+  - 'stream1.jletv.cn'             # S
+  - 'stream1.jlntv.cn'             # S
+  - 'stream1.shopch.jp'            # S
+  - 'stream10.jlntv.cn'            # S
+  - 'stream11.jlntv.cn'            # S
+  - 'stream2.ahrtv.cn'             # S
+  - 'stream2.cprnetwork.org'       # S
+  - 'stream2.hndt.com'             # S
+  - 'stream2.jlntv.cn'             # S
+  - 'stream2.xiancity.cn'          # S
+  - 'stream3.hljtv.com'            # S
+  - 'stream3.hndt.com'             # S
+  - 'stream3.xiancity.cn'          # S
+  - 'stream4.jlntv.cn'             # S
+  - 'stream5.jlntv.cn'             # S
+  - 'stream8.jlntv.cn'             # S
+  - 'streaming.czgd.cn'            # S
+  - 'streaming.sltv.net'           # S
+  - 'streamipcf.akamaized.net'     # S
+  - 'sxjc.chinashadt.com'          # S
+  - 'sxll.chinashadt.com'          # S
+  - 'sxlx.chinashadt.com'          # S
+  - 'sxty.chinashadt.com'          # S
+  - 'sxws.chinashadt.com'          # S
+  - 'sxxx.chinashadt.com'          # S
+  - 'tl.gscm.tv'                   # S
+  - 'tmpstream.hyrtv.cn'           # S
+  - 'tp01.videocc.net'             # S
+  - 'trtcanlitv-lh.akamaihd.net'   # S
+  - 'trts.baishancdnx.cn'          # G AD
+  - 'ts1.ijntv.cn'                 # S
+  - 'ts2.ijntv.cn'                 # S
+  - 'ts4.ijntv.cn'                 # S
+  - 'tv-hls.juyun.tv'              # S
+  - 'tv-live.ynkmit.com'           # S
+  - 'tv.cctbn.com'                 # S
+  - 'tv.cnbeijing.xyz'             # S
+  - 'tv.dzsm.com'                  # S
+  - 'tv.jrsncn.com'                # S
+  - 'tv.lanjingfm.com'             # S
+  - 'tv.nknews.org'                # S
+  - 'tv.scwlqw.cn'                 # S
+  - 'tv.zkxww.com'                 # S
+  - 'tvfile.lzgbdst.com'           # S
+  - 'tvlive.siqiangame.com'        # S
+  - 'tvlive.zmdtvw.cn'             # S
+  - 'tvpull.dxhmt.cn'              # S
+  - 'tvpull.smartwq.cn'            # S
+  - 'ubisoftconnect.eo-edgefunctions7.com'  # AD
+  - 'uni6rtmp.tulix.tv'            # S
+  - 'update.crashlytics.com'       # AC
+  - 'v.xstv.net'                   # S
+  - 'v1.one-tv.com'                # S
+  - 'vfile.cfrtv.cn'               # S
+  - 'video.dztv.tv'                # S
+  - 'video.xyxrmt.com'             # S
+  - 'vip888.kuyun99.com'           # S
+  - 'visit.jjbctv.com'             # S
+  - 'voa-lh.akamaihd.net'          # S
+  - 'vod.lsiptv.cn'                # S
+  - 'vod.qhdcm.com'                # S
+  - 'vod.scjygd.com'               # S
+  - 'vod.zzlknews.cn'              # S
+  - 'vss.cbnmtv.com'               # S
+  - 'w3.wifijiangyin.com'          # S
+  - 'wanzhoulive.cbg.cn'           # S
+  - 'wcnc-lh.akamaihd.net'         # S
+  - 'weather-lh.akamaihd.net'      # S
+  - 'web-play.pptv.com'            # S
+  - 'weblive.hebtv.com'            # S
+  - 'wosu.streamguys1.com'         # S
+  - 'wowza-stream.wbur.org'        # S
+  - 'wtmtylive.yunshicloud.com'    # S
+  - 'wuqiao.chinashadt.com'        # S
+  - 'wuwm.streamguys1.com'         # S
+  - 'www.asusrouter.com'           # E
+  - 'www.cbsnews.com'              # S
+  - 'www.filmon.com'               # S
+  - 'www.guzhenm.com'              # S
+  - 'www.pxitv.com'                # S
+  - 'www.sgmsw.cn'                 # S
+  - 'www.soundvideostar.com'       # S
+  - 'www.szmgiptv.com'             # S
+  - 'www.wxhcgbds.com'             # S
+  - 'www.ynbit.com'                # S
+  - 'www.zlnews.cn'                # S
+  - 'xhalive.qwmedia.cn'           # S
+  - 'xianfeng-live21.cjyun.org'    # S
+  - 'xiangyang-live21.cjyun.org'   # S
+  - 'xianning-live21.cjyun.org'    # S
+  - 'xiaochang-live21.cjyun.org'   # S
+  - 'xiaogan-live21.cjyun.org'     # S
+  - 'xvcf1.xboxlive.com'           # D F
+  - 'xvcf2.xboxlive.com'           # D F
+  - 'xz.pphimalayanrt.com'         # G H I AD
+  - 'yangxin-live21.cjyun.org'     # S
+  - 'yd-m-l.cztv.com'              # S
+  - 'yf-m-l.cztv.com'              # S
+  - 'yichang-live21.cjyun.org'     # S
+  - 'yidushi-live21.cjyun.org'     # S
+  - 'yixing-tv-ori-hls.jstv.com'   # S
+  - 'youku.cdn2-youku.com'         # S
+  - 'yslk.chinashadt.com'          # S
+  - 'yuanan-live21.cjyun.org'      # S
+  - 'yubeilive.cbg.cn'             # S
+  - 'yunshangdawu-live21.cjyun.org'  # S
+  - 'zb-live.ynurl.com'            # S
+  - 'zb.dehua.tv'                  # S
+  - 'zb.hezegd.com'                # S
+  - 'zb.pzhgd.com'                 # S
+  - 'zbbf2.ahbztv.com'             # S
+  - 'zbxclive.cbg.cn'              # S
+  - 'zhibo.ajbtv.com'              # S
+  - 'zhibo.hkstv.tv'               # S
+  - 'zhjz.chinashadt.com'          # S
+  - 'zhpull.dxhmt.cn'              # S
+  - 'zhxx.chinashadt.com'          # S
+  - 'zhz.gxhzxw.com'               # S
+  - 'zigui-live21.cjyun.org'       # S
+  - 'zjstyhls.tianma3600.com'      # S
+  - 'zqy-live.nanyuecloud.com'     # S
+  - 'zsxj.chinashadt.com'          # S
+  - 'zuikzy.win7i.com'             # S
+  - 'zycfcdn.gdwlcloud.com'        # S
+  - 'zzlive.zzc-media.com'         # S
+  - 'zzq12345.gearhostpreview.com'  # S
+  - '1.cache.applinzi.com'         # S
+  - '12371alic.v.myalicdn.com'     # S
+  - '14033.live.streamtheworld.com'  # S
+  - '19183.live.streamtheworld.com'  # S
+  - '1yp7hc5p.live.sxmty.com'      # S
+  - '20573.hlsplay.aodianyun.com'  # S
+  - '21084.liveplay.myqcloud.com'  # S
+  - '22283.live.streamtheworld.com'  # S
+  - '22393.live.streamtheworld.com'  # S
+  - '3017ugjo.live2.danghongyun.com'  # S
+  - '30515.hlsplay.aodianyun.com'  # S
+  - '30539.hlsplay.aodianyun.com'  # S
+  - '30814.hlsplay.aodianyun.com'  # S
+  - '31022.hlsplay.aodianyun.com'  # S
+  - '31182.hlsplay.aodianyun.com'  # S
+  - '32004.hlsplay.aodianyun.com'  # S
+  - '32553.hlsplay.aodianyun.com'  # S
+  - '33058.hlsplay.aodianyun.com'  # S
+  - '33789.hlsplay.aodianyun.com'  # S
+  - '33809.hlsplay.aodianyun.com'  # S
+  - '34253.hlsplay.aodianyun.com'  # S
+  - '34540.hlsplay.aodianyun.com'  # S
+  - '34766.hlsplay.aodianyun.com'  # S
+  - '34911.hlsplay.aodianyun.com'  # S
+  - '35848.hlsplay.aodianyun.com'  # S
+  - '35908.hlsplay.aodianyun.com'  # S
+  - '36009.hlsplay.aodianyun.com'  # S
+  - '36133.hlsplay.aodianyun.com'  # S
+  - '36221.hlsplay.aodianyun.com'  # S
+  - '36476.hlsplay.aodianyun.com'  # S
+  - '36514.hlsplay.aodianyun.com'  # S
+  - '36526.hlsplay.aodianyun.com'  # S
+  - '36941.hlsplay.aodianyun.com'  # S
+  - '36979.hlsplay.aodianyun.com'  # S
+  - '38472.hlsplay.aodianyun.com'  # S
+  - '3gvod.zjgonline.com.cn'       # S
+  - '4521.hlsplay.aodianyun.com'   # S
+  - '568slnjf.live.sxmty.com'      # S
+  - '7sycrzf7.live.sxmty.com'      # S
+  - '83awgyp5.live.sxmty.com'      # S
+  - 'a.live.hnradio.com'           # S
+  - 'ablive.abatv.com.cn'          # S
+  - 'al.hls.huya.com'              # S
+  - 'aldirect.hls.huya.com'        # S
+  - 'antvlive.ab5c6921.cdnviet.com'  # S
+  - 'aod.xjbs.com.cn'              # S
+  - 'app.moegirl.org.cn'           # X
+  - 'baidu.live.cqccn.com'         # S
+  - 'cast.news98.com.tw'           # S
+  - 'cast.uforadio.com.tw'         # S
+  - 'cctvalih5ca.v.myalicdn.com'   # S
+  - 'cctvtxyh5ca.liveplay.myqcloud.com'  # S
+  - 'cdn-out.iqy.sc96655.com'      # S
+  - 'cdn.gdlive.gdmain.com'        # S
+  - 'cdnpull.0471tv.org.cn'        # S
+  - 'changyang.live.cjyun.org'     # S
+  - 'client.hikarifield.co.jp'     # F
+  - 'cm.wshls.homecdn.com'         # S
+  - 'cn.download.nvidia.com'       # AF
+  - 'cstv.live.wscdns.com'         # S
+  - 'cstvpull.live.wscdns.com'     # S
+  - 'ctt.rgd.com.cn'               # S
+  - 'cztv.wshls.homecdn.com'       # S
+  - 'dafeng-tv-hls.cm.jstv.com'    # S
+  - 'dbiptv.sn.chinamobile.com'    # S
+  - 'devpgclive.cmc.dyrmt.com'     # S
+  - 'dl.steam.ksyna.com'           # I
+  - 'dlhls.cdn.zhanqi.tv'          # S
+  - 'dlhls.live.cnlive.com'        # S
+  - 'donghai-tv-hls.cm.jstv.com'   # S
+  - 'dongtai-tv-hls.cm.jstv.com'   # S
+  - 'download.hikarifield.co.jp'   # D F
+  - 'embl.emsyd.jrem.cn'           # S
+  - 'enshi.live.cjyun.org'         # S
+  - 'epicgames-download1-1251447533.file.myqcloud.com'  # G AD
+  - 'ezhou.live.cjyun.org'         # S
+  - 'file.mb.leshantv.net'         # S
+  - 'file.ncntv.com.cn'            # S
+  - 'fvsln5ps.live.sxmty.com'      # S
+  - 'ganyu-tv-hls.cm.jstv.com'     # S
+  - 'gaoyou-tv-hls.cm.jstv.com'    # S
+  - 'gcalic.v.myalicdn.com'        # S
+  - 'gccncc.v.wscdns.com'          # S
+  - 'gctxyc.liveplay.myqcloud.com'  # S
+  - 'ggpagerl.live.sxmty.com'      # S
+  - 'gog-cdn-lumen.secure2.footprint.net'  # F
+  - 'gslbserv.itv.cmvideo.cn'      # S
+  - 'haian-tv-hls.cm.jstv.com'     # S
+  - 'haiyan.liveyun.hoge.cn'       # S
+  - 'hellotv-iptv.uwp.ac.cn'       # S
+  - 'hgwfkx5eb6j8bf3pd0c.exp.bcelive.com'  # S
+  - 'hls.liveshow.bdstatic.com'    # S
+  - 'hongan.live.cjyun.org'        # S
+  - 'httpdvb.slave.nx96200.cn'     # S
+  - 'httpdvb.slave.ttcatv.tv'      # S
+  - 'httpdvb.slave.yqdtv.com'      # S
+  - 'huaiyin-tv-hls.cm.jstv.com'   # S
+  - 'huanggang.live.cjyun.org'     # S
+  - 'huaweicdn.hb.chinamobile.com'  # S
+  - 'hwottcdn.ln.chinamobile.com'  # S
+  - 'hwrr.jx.chinamobile.com'      # S
+  - 'iptv.pdsu.edu.cn'             # S
+  - 'itv.ahau.edu.cn'              # S
+  - 'ivi.bupt.edu.cn'              # S
+  - 'jiawang-tv-hls.cm.jstv.com'   # S
+  - 'js.hls.huya.com'              # S
+  - 'jwcdnqx.hebyun.com.cn'        # S
+  - 'jwliveqxzb.hebyun.com.cn'     # S
+  - 'jwplay.hebyun.com.cn'         # S
+  - 'kid.hfcatv.com.cn'            # S
+  - 'ksdlive.gwpd.iqilu.com'       # S
+  - 'l2fpdktp.live.sxmty.com'      # S
+  - 'l2yx82zv.live2.danghongyun.com'  # S
+  - 'laifeng.live.cjyun.org'       # S
+  - 'lbyzztfe.live.sxmty.com'      # S
+  - 'lianshui-tv-hls.cm.jstv.com'  # S
+  - 'live-hls.ihzlh.linker.cc'     # S
+  - 'live.aikan.miguvideo.com'     # S
+  - 'live.aiyicheng.com.cn'        # S
+  - 'live.cloud.yanews.cn'         # S
+  - 'live.cms.anhuinews.com'       # S
+  - 'live.erdszs.org.cn'           # S
+  - 'live.g3proxy.lecloud.com'     # S
+  - 'live.gslb.letv.com'           # S
+  - 'live.hannews.com.cn'          # S
+  - 'live.hd.hdbs.cn'              # S
+  - 'live.jinnews.com.cn'          # S
+  - 'live.jmtv.com.cn'             # S
+  - 'live.plus.hugd.com'           # S
+  - 'live.rzw.com.cn'              # S
+  - 'live.sdetv.com.cn'            # S
+  - 'live.shaoxing.com.cn'         # S
+  - 'live.ugratv.cdnvideo.ru'      # S
+  - 'live.wxjy.com.cn'             # S
+  - 'live.xn--kprp9vt3co1csxbnw2bdmep13c3h9a.xn--55qw42g.cn'  # S
+  - 'live.zgthxw.org.cn'           # S
+  - 'live02.jxtvcn.com.cn'         # S
+  - 'live1.cloud.nbtv.cn'          # S
+  - 'live1.fhtv.net.cn'            # S
+  - 'live1.gatv.com.cn'            # S
+  - 'live1.kxm.xmtv.cn'            # S
+  - 'live1.lytv.com.cn'            # S
+  - 'live1.nty.tv189.com'          # S
+  - 'live1.plus.hugd.com'          # S
+  - 'live1.plus.wifizs.cn'         # S
+  - 'live2.gatv.com.cn'            # S
+  - 'live2.lytv.com.cn'            # S
+  - 'live2.plus.hebtv.com'         # S
+  - 'live3.nty.tv189.com'          # S
+  - 'live3.plus.hebtv.com'         # S
+  - 'live5.plus.hebtv.com'         # S
+  - 'live6.plus.hebtv.com'         # S
+  - 'live7.hbtv.com.cn'            # S
+  - 'live7.plus.hebtv.com'         # S
+  - 'livechina.cntv.wscdns.com'    # S
+  - 'livepgc.cmc.ningxiahuangheyun.com'  # S
+  - 'livewai.sdetv.com.cn'         # S
+  - 'liveyc.cmc.yuechirmt.cn'      # S
+  - 'localhost.weixin.qq.com'      # E
+  - 'luotian.live.cjyun.org'       # S
+  - 'm.m3u8.wifiwx.com'            # S
+  - 'm3u8-kd.channel.ganzitv.com'  # S
+  - 'm3u8.channel.dzsm.com'        # S
+  - 'm3u8.channel.ganzitv.com'     # S
+  - 'm3u8.channel.i0834.cn'        # S
+  - 'm3u8.channel.luzhoubs.com'    # S
+  - 'm3u8.channel.yatv.tv'         # S
+  - 'm3u8.channellive.lcbtv.com'   # S
+  - 'm3u8.file.leshantv.net'       # S
+  - 'm3u8.lschannel.yatv.tv'       # S
+  - 'm3u8.mschannel.yatv.tv'       # S
+  - 'm3u8.smchannel.yatv.tv'       # S
+  - 'm3u8.ycchannel.yatv.tv'       # S
+  - 'm3u8.yjchannel.yatv.tv'       # S
+  - 'media.hndyjyfw.gov.cn'        # S
+  - 'media.joycorp.co.kr'          # S
+  - 'mgugaklive.nowcdn.co.kr'      # S
+  - 'muspz2pi.live.sxmty.com'      # S
+  - 'n18.rcs.revma.com'            # S
+  - 'nczbpull.ncntv.com.cn'        # S
+  - 'necgokr2-724.acs.wecandeo.com'  # S
+  - 'nis.stream.publicradio.org'   # S
+  - 'open.live-web.timetv.cn'      # S
+  - 'ott.fj.chinamobile.com'       # S
+  - 'ott.js.chinamobile.com'       # S
+  - 'ottrrs.hl.chinamobile.com'    # S
+  - 'peixian-tv-hls.cm.jstv.com'   # S
+  - 'pili-live-hdl.hsyapp.sobeylingyun.com'  # S
+  - 'pili-live-hdl.zhdd.tianma3600.com'  # S
+  - 'pili-live-hls.140.i2863.com'  # S
+  - 'pili-live-hls.171.i2863.com'  # S
+  - 'pili-live-hls.212.i2863.com'  # S
+  - 'pili-live-hls.217.i2863.com'  # S
+  - 'pili-live-hls.221.i2863.com'  # S
+  - 'pili-live-hls.66.i2863.com'   # S
+  - 'pili-live-hls.ahtc.tianma3600.com'  # S
+  - 'pili-live-hls.blnews.com.cn'  # S
+  - 'pili-live-hls.cyyapp2019.sobeylive.com'  # S
+  - 'pili-live-hls.guangde.ahxmgk.com'  # S
+  - 'pili-live-hls.jhh.ddcpc.cn'   # S
+  - 'pili-live-hls.jrts.tianma3600.com'  # S
+  - 'pili-live-hls.jxxw.com.cn'    # S
+  - 'pili-live-hls.livekpdst.sobeycache.com'  # S
+  - 'pili-live-hls.livelztlj.sobeycache.com'  # S
+  - 'pili-live-hls.livewafangd.sobeycache.com'  # S
+  - 'pili-live-hls.nmgapp12019.sobeylive.com'  # S
+  - 'pili-live-hls.qnlive.appwuhan.com'  # S
+  - 'pili-live-hls.yldst.sobeylive.com'  # S
+  - 'pili-live-rtmp.143.i2863.com'  # S
+  - 'pili-live-rtmp.207.i2863.com'  # S
+  - 'pili-live-rtmp.210.i2863.com'  # S
+  - 'pili-live-rtmp.212.i2863.com'  # S
+  - 'pili-live-rtmp.56.i2863.com'  # S
+  - 'pili-live-rtmp.luan2.hfmt.net'  # S
+  - 'pili-live-rtmp.tvliving.gdmztv.com'  # S
+  - 'pili-publish.living.ksrmtzx.com'  # S
+  - 'pili-publish.yzxw.newaircloud.com'  # S
+  - 'play-dgv-xhncloud.voc.com.cn'  # S
+  - 'play.cec-tv.com.cn'           # S
+  - 'play.cytv01.cygbdst.com'      # S
+  - 'qichun.live.cjyun.org'        # S
+  - 'qmmqvzoz.live.sxmty.com'      # S
+  - 'r.gslb.lecloud.com'           # S
+  - 'res-1.cdn.office.net'         # C
+  - 'res-2.cdn.office.net'         # C
+  - 'res.cdn.office.net'           # C
+  - 'rudong-tv-hls.cm.jstv.com'    # S
+  - 'sc.rrs.169ol.com'             # S
+  - 'shuyang-tv-hls.cm.jstv.com'   # S
+  - 'sihong-tv-hls.cm.jstv.com'    # S
+  - 'siyang-tv-hls.cm.jstv.com'    # S
+  - 'slive.ytn.co.kr'              # S
+  - 'st-bak.viv.wanwang.space'     # AD
+  - 'static.hikarifield.co.jp'     # D
+  - 'steam.apac.qtlglb.com'        # D
+  - 'steam.eca.qtlglb.com'         # D F
+  - 'steam.naeu.qtlglb.com'        # D F
+  - 'steam.ru.qtlglb.com'          # D F
+  - 'steampipe.steamcontent.tnkjmec.com'  # G I
+  - 'storage.moegirl.org.cn'       # X
+  - 'stream.fhtv.net.cn'           # S
+  - 'stream.gsqytv.com.cn'         # S
+  - 'stream.gstv.com.cn'           # S
+  - 'stream.jinhua.com.cn'         # S
+  - 'stream.jmtv.com.cn'           # S
+  - 'stream.lytv.net.cn'           # S
+  - 'stream.rcs.revma.com'         # S
+  - 'stream.rzw.com.cn'            # S
+  - 'stream.slave.jxtvnet.tv'      # S
+  - 'stream.superfm99-1.com.tw'    # S
+  - 'stream.ycgbtv.com.cn'         # S
+  - 'stream2.jinhua.com.cn'        # S
+  - 'stream2.liveyun.hoge.cn'      # S
+  - 'stream4.liveyun.hoge.cn'      # S
+  - 'streamer.ksntv.com.cn'        # S
+  - 'suining-tv-hls.cm.jstv.com'   # S
+  - 'suizhou.source.cjyun.org'     # S
+  - 'taishun.news01.yunshanit.com'  # S
+  - 'test5.btzx.com.cn'            # S
+  - 'traffic.jbh.tjbh.com'         # S
+  - 'tv.drs.dzxw.net'              # S
+  - 'tv.drs.ganzitv.com'           # S
+  - 'tv.drs.hhtv.cc'               # S
+  - 'tv.drs.lzgbdst.com'           # S
+  - 'tv.jlu.edu.cn'                # S
+  - 'tv.pull.hebtv.com'            # S
+  - 'tv.uwp.ac.cn'                 # S
+  - 'tvdrs.wsrtv.com.cn'           # S
+  - 'tvfile.jjrm.org.cn'           # S
+  - 'tvfile.mcrm.org.cn'           # S
+  - 'tx.hls.huya.com'              # S
+  - 'txdirect.hls.huya.com'        # S
+  - 'ucdn.sd.chinamobile.com'      # S
+  - 'v.btzx.com.cn'                # S
+  - 'video.hannews.com.cn'         # S
+  - 'w1.livecdn.yicai.com'         # S
+  - 'womlive.cloud.wo.cn'          # S
+  - 'wowza.montevideo.com.uy'      # S
+  - 'wowza.ner.gov.tw'             # S
+  - 'wpc.124ce.sigmacdn.net'       # S
+  - 'wshls.live.migucloud.com'     # S
+  - 'wuxue.live.cjyun.org'         # S
+  - 'www.nxtv.com.cn'              # S
+  - 'www.thtv.org.cn'              # S
+  - 'www.ycen.com.cn'              # S
+  - 'xiangyang.live.cjyun.org'     # S
+  - 'xianning.live.cjyun.org'      # S
+  - 'xiaochang.live.cjyun.org'     # S
+  - 'xiaogan.live.cjyun.org'       # S
+  - 'xinl.live.maxtv.cn'           # S
+  - 'xjlive.xjsc.gov.cn'           # S
+  - 'xkmspyxn.live.sxmty.com'      # S
+  - 'xuanen.live.cjyun.org'        # S
+  - 'yandu-tv-hls.cm.jstv.com'     # S
+  - 'yangzhong-tv-hls.cm.jstv.com'  # S
+  - 'yiling.live.cjyun.org'        # S
+  - 'yingcheng.live.cjyun.org'     # S
+  - 'yizheng-tv-hls.cm.jstv.com'   # S
+  - 'yunshangyunmeng.live.cjyun.org'  # S
+  - 'ywotttv.bj.chinamobile.com'   # S
+  - 'zhongxiang.live.cjyun.org'    # S
+  - 'zigui.live.cjyun.org'         # S
+  - 'zv.3gv.ifeng.com'             # S
+  - '6.mms.vlog.xuite.net'         # S
+  - 'aljazeera-eng-hd-live.hls.adaptive.level3.net'  # S
+  - 'amdlive-ch01.ctnd.com.edgesuite.net'  # S
+  - 'amdlive-ch03.ctnd.com.edgesuite.net'  # S
+  - 'amdlive.ctnd.com.edgesuite.net'  # S
+  - 'b.ds.ch.dingtoo.com'          # S
+  - 'blizzard.gcdn.cloudn.co.kr'   # D F
+  - 'blzdist-d3.necdn.leihuo.netease.com'  # AD
+  - 'blzdist-di.necdn.leihuo.netease.com'  # AD
+  - 'blzdist-hs.necdn.leihuo.netease.com'  # AD
+  - 'blzdist-ow.necdn.leihuo.netease.com'  # AD
+  - 'blzdist-phx.necdn.leihuo.netease.com'  # AD
+  - 'blzdist-wow.necdn.leihuo.netease.com'  # AD
+  - 'cctv1.vtime.cntv.dnion.com'   # S
+  - 'cctv13.vtime.cntv.dnion.com'  # S
+  - 'dayeyun.live.tempsource.cjyun.org'  # S
+  - 'edge.music-choice-play-chaina1.top.comcast.net'  # S
+  - 'edge.steam-dns.top.comcast.net'  # D F
+  - 'flv.drs.tv.yatv.tv'           # S
+  - 'gcbsc.v.live.baishancdnx.cn'  # S
+  - 'gslbmeiah.cdn.hk.chinamobile.com'  # S
+  - 'guangshui.live.tempsource.cjyun.org'  # S
+  - 'hefeng.live.tempsource.cjyun.org'  # S
+  - 'hms24nc1972679559.live.aikan.miguvideo.com'  # S
+  - 'hms363nc1880172761.live.aikan.miguvideo.com'  # S
+  - 'httpdvb.slave.bfgd.com.cn'    # S
+  - 'httpdvb.slave.homed.hrtn.net'  # S
+  - 'jiayu.live.tempsource.cjyun.org'  # S
+  - 'keonline.shanghai.liveplay.qq.com'  # S
+  - 'lichuan.live.tempsource.cjyun.org'  # S
+  - 'live.plus.jinhua.com.cn'      # S
+  - 'live2.plus.jinhua.com.cn'     # S
+  - 'livecdn.pull.cdbs.com.cn'     # S
+  - 'local.live.jxtvcn.com.cn'     # S
+  - 'localhost.work.weixin.qq.com'  # E
+  - 'm-tvlmedia.public.bcs.ysten.com'  # S
+  - 'm3u8.channel.wsrtv.com.cn'    # S
+  - 'pili-live-hls.lyzx.live.chinacici.cn'  # S
+  - 'pili-live-hls.poyang.jxxw.com.cn'  # S
+  - 'pl1.cloud.dayang.com.cn'      # S
+  - 'res-h3.public.cdn.office.net'  # C
+  - 'shbu.live.bestvcdn.com.cn'    # S
+  - 'statics.teams.cdn.office.net'  # C
+  - 'store.ovp.wsrtv.com.cn'       # S
+  - 'teamviewer.com.cdn.cloudflare.net'  # P
+  - 'tvfile.jy.lsrm.org.cn'        # S
+  - 'tvfile.mb.lsrm.org.cn'        # S
+  - 'tvfile.sw.lsrm.org.cn'        # S
+  - 'tx.liveplay.live.kugou.com'   # S
+  - 'uplaypc-s-ubisoft.cdn.ubionline.com.cn'  # F G AD
+  - 'wshdl.load.cdn.zhanqi.tv'     # S
+  - 'yf.m.l.cztv.com'              # S
+  - 'yunshangdawu.live.tempsource.cjyun.org'  # S
+  - 'bst.broadcast.live.bestvcdn.com.cn'  # S
+  - 'e1.vdowowza.vip.hk1.tvb.com'  # S
+  - 'hwltc.tv.cdn.zj.chinamobile.com'  # S
+  - 'starfish.bj.aliyun.001.qingting.fm'  # S
+  - 'starfish.bj.aliyun.002.qingting.fm'  # S
+  - 'starfish.bj.aliyun.005.qingting.fm'  # S
+  - 'starfish.bj.aliyun.006.qingting.fm'  # S
+  - 'starfish.bj.aliyun.007.qingting.fm'  # S
+  - 'starfish.hz.aliyun.005.qingting.fm'  # S
+  - 'starfish.hz.aliyun.006.qingting.fm'  # S
+  - 'starfish.hz.aliyun.007.qingting.fm'  # S
+  - 'starfish.qd.aliyun.001.qingting.fm'  # S
+  - 'starfish.qd.aliyun.005.qingting.fm'  # S
+  - 'gs.hdp.ds.lunbocl.ott.cibntv.net'  # S
