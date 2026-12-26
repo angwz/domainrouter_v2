@@ -725,20 +725,20 @@
       "collections": [
         "Direct"
       ],
-      "entries": 537,
+      "entries": 538,
       "format": "mrs",
       "path": "clash-ipcidr/Direct-ipcidr.mrs",
-      "sha256": "41e9e174dfbe49f255e1903438776851620b73de5db404bbe57ac038409721f5"
+      "sha256": "4495610afa54443c8795d0c871296f136cab12bb2702d83a75c0790c7af68084"
     },
     {
       "behavior": "ipcidr",
       "collections": [
         "Direct"
       ],
-      "entries": 537,
+      "entries": 538,
       "format": "yaml",
       "path": "clash-ipcidr/Direct-ipcidr.yaml",
-      "sha256": "1d3344587e416bc89323edaa9bda7ae264230cf1889e3c28bfc674893c05010e"
+      "sha256": "de8d0418c98980112dd8bd645b16f4b5d99227d3e81263349ac48b15b6952d82"
     },
     {
       "behavior": "ipcidr",
@@ -942,18 +942,18 @@
     }
   ],
   "documents": {
-    "README.md": "34ca7cd93d353503d3d6bfdd4fb1c0ad47f11d267661807ab5e58e40285fad17",
+    "README.md": "ca96f679e3ef219473cdde5e0e622ef57df8e44e6b5069df9258af609a3e3a49",
     "reports/broad-rules.md": "9fe5026c8473b2c120b48c62ed8ce31140c1c9db4c272c6e2f0551107bf6e468"
   },
   "engine": "bcf57e9bcfecfd0a7b75cae99b834f19eb0759f74280b1c7017d820372c61536",
-  "generation": "71544318e00ccaff7828c6e637a825aec09d93b8e14c12dedd4d4a56d49ae1ca",
+  "generation": "133f83738bea528a6529f6fe9aa97c337a6b760daac6fe66d6ec0669de168e83",
   "generator": "domainrouter_v2 2.0.0",
   "geodata": {
     "v2ray/geoip.dat": {
-      "sha256": "c072900795bdcf367a04f7b83332f56a5f508ec5fb2c3b7b81cf3b7680141465"
+      "sha256": "753fc29b67c3fbeb8e10bd5de961265da51ce5dc1502d7f8e56145bc6e68a08e"
     },
     "v2ray/geoip.dat.sha256sum": {
-      "sha256": "dfae1d3c941a6ab5e82c0d8b9e7aebb67c903bd230f552b287001cc0b597f3a3"
+      "sha256": "01e6d046f54e73c0d17b9660c7605a9337d6f7fb06cc65d9a955e142ffce70bb"
     },
     "v2ray/geosite.dat": {
       "sha256": "a5858ccd76c035240af7d1b3f69df14f70016c9d1d2e4a205b59a3edc7084417"
@@ -967,7 +967,7 @@
   },
   "inputs": {
     "groups": "d5325d990ea2be5ff13bd4113e7f8a4338c599fca67254233bab10cb3aa2b69e",
-    "rules": "583afdc009ab54bfbb9721632a874949f25be5ecb0f1e9e46b4d42bf2d6e9b1e",
+    "rules": "a830103cdda4bcb6b5dd5aae3b2038c75665bb6ac3b6ec3832c20e03f85eaf7e",
     "sources": {
       "002e649058dcadcf": "47cbef120375369cc598bde820ca051fa22aadd0c3f6ba0a5ecdcac7012b8895",
       "008b3ec0423aef73": "aeab215b54dbef79fde0cc21a554e10bed27c5e1303b856c5f15e3f893e016f8",

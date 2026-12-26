@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-26T16:22:48+00:00
-- generation：`71544318e00ccaff`
+- 生成时间（UTC）：2026-12-26T17:49:58+00:00
+- generation：`133f83738bea528a`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -14,17 +14,30 @@
 
 | 来源 | 连续失败 | 原因 |
 | --- | --- | --- |
-| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 4 次 | 条目数从 260 骤降到 129，疑似上游异常 |
+| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 5 次 | 条目数从 260 骤降到 129，疑似上游异常 |
 
 ## 规则变化
 
-规则条目没有变化，只更新了来源标注或 MRS 文件。
+| 文件 | 条目 | 新增 | 删除 |
+| --- | --- | --- | --- |
+| `clash-ipcidr/Direct-ipcidr.yaml` | 537 → 538 | 1 | 0 |
+
+<details>
+<summary><code>clash-ipcidr/Direct-ipcidr.yaml</code></summary>
+
+新增（1）：
+
+```text
+38.59.227.0/24
+```
+
+</details>
 
 ## 优化统计
 
 | 规则组 | 输入 | 输出 | 重复 | 被覆盖 | 合并 |
 | --- | --- | --- | --- | --- | --- |
-| Direct | 3983 | 2761 | 357 | 22 | 859 |
+| Direct | 3984 | 2762 | 357 | 22 | 859 |
 | NS | 9 | 8 | 1 | 0 | 0 |
 | AI | 3081 | 1314 | 1708 | 29 | 47 |
 | TikTok | 75 | 61 | 12 | 2 | 0 |

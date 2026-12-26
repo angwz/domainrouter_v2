@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:22:48+00:00",
-  "generation": "71544318e00ccaff7828c6e637a825aec09d93b8e14c12dedd4d4a56d49ae1ca",
+  "generated_at": "2026-12-26T17:49:58+00:00",
+  "generation": "133f83738bea528a6529f6fe9aa97c337a6b760daac6fe66d6ec0669de168e83",
   "changed": true,
   "files": [
     {
@@ -329,8 +329,10 @@
     {
       "path": "clash-ipcidr/Direct-ipcidr.yaml",
       "before": 537,
-      "after": 537,
-      "added": [],
+      "after": 538,
+      "added": [
+        "38.59.227.0/24"
+      ],
       "removed": []
     },
     {
@@ -1257,7 +1259,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml",
       "format": "auto",
       "entries": 260,
-      "failures": 4,
+      "failures": 5,
       "failed_days": 1,
       "error": "条目数从 260 骤降到 129，疑似上游异常"
     },
@@ -2130,8 +2132,8 @@
   "optimization": [
     {
       "collections": "Direct",
-      "input": 3983,
-      "output": 2761,
+      "input": 3984,
+      "output": 2762,
       "duplicates": 357,
       "covered": 22,
       "merged": 859
