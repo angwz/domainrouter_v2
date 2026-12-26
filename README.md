@@ -97,7 +97,7 @@ MATCH: 🐟 Final
 
 | 项目 | 状态 |
 | --- | --- |
-| 输出 | Mihomo rule-provider：YAML 与 MRS（MRS 限 domain、ipcidr）；subconverter 规则集清单两版（`rulesets.toml`、`rulesets-mrs.toml`）与 `groups.toml` |
+| 输出 | Mihomo rule-provider：YAML 与 MRS（MRS 限 domain、ipcidr）；subconverter 规则集清单两版（`rulesets.toml`、`rulesets-mrs.toml`）与 `groups.toml`；V2Ray `v2ray/geosite.dat` 与 `v2ray/geoip.dat`（含 `.sha256sum`，供 honk / dae / Xray 使用） |
 | 验证目标 | Mihomo v1.19.33；subconverter 行为按 angwz/subconverter@a33d49e 源码模拟 |
 | 平台 | Windows 10 x64 已实测；Linux 由 CI 覆盖 |
 | 计划中 | Web 编辑界面、AI 建议 |

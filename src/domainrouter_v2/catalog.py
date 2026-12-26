@@ -12,6 +12,7 @@ from __future__ import annotations
 from collections.abc import Callable
 from urllib.parse import urlsplit
 
+from domainrouter_v2.geodata import GEOIP_PATH, GEOSITE_PATH
 from domainrouter_v2.planner import CLASSICAL, DOMAIN, IPCIDR, Artifact, Partition, Plan
 
 # 与 .github/workflows/daily-rules.yml 的 cron 保持一致（UTC 22:00）。
@@ -23,7 +24,12 @@ _BUILTIN = frozenset({"DIRECT", "REJECT"})
 
 
 def release_readme(
-    plan: Plan, base_url: str, resource_url: Callable[[str], str], *, mrs: bool
+    plan: Plan,
+    base_url: str,
+    resource_url: Callable[[str], str],
+    *,
+    mrs: bool,
+    geodata: bool = False,
 ) -> bytes:
     artifacts = [a for a in plan.artifacts.values() if a.partitions()]
     lines = [
@@ -52,6 +58,7 @@ def release_readme(
         *_collector_usage(resource_url, artifacts, mrs=mrs),
         "",
         *_subconverter_usage(resource_url, mrs=mrs),
+        *(["", *_geodata_usage(resource_url)] if geodata else []),
     ]
     return ("\n".join(lines) + "\n").encode("utf-8")
 
@@ -247,6 +254,31 @@ def _subconverter_usage(resource_url: Callable[[str], str], *, mrs: bool) -> lis
         f"[本项目]({PROJECT_URL}) 生成你自己的发布。",
     ]
     return lines
+
+
+def _geodata_usage(resource_url: Callable[[str], str]) -> list[str]:
+    geosite_url = resource_url(GEOSITE_PATH)
+    geoip_url = resource_url(GEOIP_PATH)
+    return [
+        "### honk / dae / Xray（V2Ray geodata）",
+        "",
+        "同步提供 V2Ray 格式的二进制规则库与 `.sha256sum` 校验文件，合集名对应各 tag"
+        "（另内置 RFC/IANA `private`）：",
+        "",
+        f"- `geosite.dat`：`{geosite_url}`",
+        f"- `geoip.dat`：`{geoip_url}`",
+        "",
+        "```dae",
+        "assets {",
+        "    geodata {",
+        f"        geosite: '{geosite_url}'",
+        f"        geoip: '{geoip_url}'",
+        "        auto_update: true",
+        "        checksum: true",
+        "    }",
+        "}",
+        "```",
+    ]
 
 
 def _mrs(yaml_path: str) -> str:

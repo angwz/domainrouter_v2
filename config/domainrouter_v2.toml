@@ -14,3 +14,5 @@ base_url = "https://raw.githubusercontent.com/angwz/domainrouter_v2/release"
 interval_seconds = 21600
 # 同时发布 domain/ipcidr 的 MRS（需要先运行 domainrouter_v2 tools prepare）。
 mrs = true
+# 同时发布 V2Ray geosite.dat / geoip.dat 及其 .sha256sum（供 honk / dae / Xray 使用）。
+geodata = true

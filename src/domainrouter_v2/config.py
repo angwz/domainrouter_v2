@@ -45,6 +45,7 @@ class Config:
     mrs: bool  # 同时发布 domain/ipcidr 的 MRS（需要 tools prepare 准备的 Mihomo）
     allow_empty_collections: frozenset[str]
     fetch: FetchConfig
+    geodata: bool = False  # 同时发布 V2Ray geosite.dat / geoip.dat（供 honk / dae / Xray 使用）
 
     def resource_url(self, relative: str) -> str:
         """发布基址 + 受控相对路径（逐段百分号编码）。"""
@@ -65,7 +66,7 @@ class Config:
 _ALLOWED = {
     "": {"schema_version", "project_root", "paths", "output", "policy", "fetch"},
     "paths": {"rules", "groups", "state"},
-    "output": {"directory", "base_url", "interval_seconds", "mrs"},
+    "output": {"directory", "base_url", "interval_seconds", "mrs", "geodata"},
     "policy": {"allow_empty_collections"},
     "fetch": set(FetchConfig.__dataclass_fields__),
 }
@@ -113,6 +114,9 @@ def parse_config(data: dict[str, Any], path: Path) -> Config:
     mrs = output.get("mrs", False)
     if not isinstance(mrs, bool):
         raise ConfigError("output.mrs 必须是 true 或 false")
+    geodata = output.get("geodata", False)
+    if not isinstance(geodata, bool):
+        raise ConfigError("output.geodata 必须是 true 或 false")
     allow_empty = policy.get("allow_empty_collections", [])
     if not isinstance(allow_empty, list) or not all(isinstance(x, str) for x in allow_empty):
         raise ConfigError("policy.allow_empty_collections 必须是字符串数组")
@@ -128,6 +132,7 @@ def parse_config(data: dict[str, Any], path: Path) -> Config:
         base_url=base_url,
         interval_seconds=interval,
         mrs=mrs,
+        geodata=geodata,
         allow_empty_collections=frozenset(allow_empty),
         fetch=fetch,
     )

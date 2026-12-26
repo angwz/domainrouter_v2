@@ -14,6 +14,7 @@ from datetime import datetime
 from pathlib import Path
 
 from domainrouter_v2.emit import stamp_updated, strip_updated
+from domainrouter_v2.geodata import GEODATA_DIR
 from domainrouter_v2.planner import PARTITIONS
 from domainrouter_v2.report import RunReport
 
@@ -32,12 +33,14 @@ def stage_release(release_dir: Path, files: dict[str, bytes], report: RunReport)
     if not report.changed:
         return False
     release_dir.mkdir(parents=True, exist_ok=True)
-    for partition in PARTITIONS:
-        directory = release_dir / partition.directory
+    for directory_name in (*(p.directory for p in PARTITIONS), GEODATA_DIR):
+        directory = release_dir / directory_name
         if directory.is_dir():
             for stale in directory.iterdir():
-                if stale.is_file() and f"{partition.directory}/{stale.name}" not in files:
+                if stale.is_file() and f"{directory_name}/{stale.name}" not in files:
                     stale.unlink()
+            if directory_name == GEODATA_DIR and not any(directory.iterdir()):
+                directory.rmdir()
     for name in PUBLISHED_FILES:
         # 例如关闭 output.mrs 后，旧的 rulesets-mrs.toml 不应继续留在 release 上
         if name not in files and (release_dir / name).is_file():
@@ -48,6 +51,7 @@ def stage_release(release_dir: Path, files: dict[str, bytes], report: RunReport)
     reports.mkdir()
     when = datetime.fromisoformat(report.generated_at)
     rule_dirs = {p.directory for p in PARTITIONS}
+    binary_dirs = {*rule_dirs, GEODATA_DIR}
     for path, data in files.items():
         top = path.split("/", 1)[0]
         target = release_dir / path
@@ -56,9 +60,9 @@ def stage_release(release_dir: Path, files: dict[str, bytes], report: RunReport)
             if target.exists() and strip_updated(target.read_bytes()) == data:
                 continue  # 内容未变：保留原文件及其更新时间
             output = stamp_updated(data, when)
-        elif top in rule_dirs:
+        elif top in binary_dirs:
             if target.exists() and target.read_bytes() == data:
-                continue  # 二进制规则集（MRS）不含时间，字节相同即未变
+                continue  # 二进制规则集（MRS / V2Ray dat）不含时间，字节相同即未变
         elif path not in PUBLISHED_FILES and top != REPORT_DIR:
             continue
         target.parent.mkdir(parents=True, exist_ok=True)

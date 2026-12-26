@@ -16,6 +16,7 @@ from typing import Any
 from domainrouter_v2.build import BROAD_REPORT, RELEASE_README, BuildResult, inline_dns_routes
 from domainrouter_v2.config import Config
 from domainrouter_v2.emit import read_payload, strip_updated
+from domainrouter_v2.geodata import GEODATA_DIR
 from domainrouter_v2.planner import PARTITIONS
 
 MAX_LISTED = 200
@@ -91,7 +92,7 @@ def rule_files_changed(previous_dir: Path | None, files: dict[str, bytes]) -> bo
     """规则目录中的文件集合或字节是否变化。YAML 比较前去掉发布时写入的 UPDATED 行。"""
     if previous_dir is None:
         return True
-    directories = {p.directory for p in PARTITIONS}
+    directories = {p.directory for p in PARTITIONS} | {GEODATA_DIR}
     current = {path for path in files if path.split("/", 1)[0] in directories}
     previous = {
         f"{directory}/{item.name}"

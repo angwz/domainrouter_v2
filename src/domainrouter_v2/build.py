@@ -289,7 +289,11 @@ def build(config: Config, *, write: bool = True) -> BuildResult:
             {
                 BROAD_REPORT: render_listing(result.filtered, result.broad),
                 RELEASE_README: release_readme(
-                    plan, config.base_url, config.resource_url, mrs=config.mrs
+                    plan,
+                    config.base_url,
+                    config.resource_url,
+                    mrs=config.mrs,
+                    geodata=config.geodata,
                 ),
             },
             inputs={
@@ -301,10 +305,12 @@ def build(config: Config, *, write: bool = True) -> BuildResult:
                 "base_url": config.base_url,
                 "interval_seconds": config.interval_seconds,
                 "mrs": config.mrs,
+                **({"geodata": True} if config.geodata else {}),
             },
             repository=config.repository_url,
             traces=result.traces,
             compile_binary=compiler,
+            geodata=config.geodata,
         )
     except MrsError as exc:
         result.diagnostics.append(error(Code.MRS_COMPILE, str(exc)))

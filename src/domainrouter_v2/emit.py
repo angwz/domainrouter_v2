@@ -24,6 +24,7 @@ import tomli_w
 
 import domainrouter_v2
 from domainrouter_v2.annotate import annotate
+from domainrouter_v2.geodata import build_geodata
 from domainrouter_v2.model.ip import Network
 from domainrouter_v2.model.rule import Logic, Member, render_member
 from domainrouter_v2.planner import (
@@ -219,6 +220,7 @@ def render_outputs(
     repository: str,
     traces: dict[tuple[str, ...], ArtifactTrace],
     compile_binary: Callable[[dict[str, bytes]], dict[str, bytes]] | None = None,
+    geodata: bool = False,
 ) -> dict[str, bytes]:
     """返回 {发布相对路径: 字节}。manifest 描述其余全部文件。
 
@@ -256,6 +258,10 @@ def render_outputs(
             files[path] = data
             source = by_stem[path.rsplit(".", 1)[0]]
             artifacts.append({**source, "path": path, "format": "mrs", "sha256": sha256(data)})
+    geodata_files: dict[str, bytes] = {}
+    if geodata:
+        geodata_files = build_geodata(plan)
+        files.update(geodata_files)
     files[RULESETS] = rulesets_toml(plan)
     if compile_binary is not None:
         files[RULESETS_MRS] = rulesets_toml(plan, binary=True)
@@ -266,7 +272,7 @@ def render_outputs(
         "inputs": inputs,
         "settings": settings,
     }
-    manifest = {
+    manifest: dict[str, Any] = {
         "schema_version": 1,
         **identity,
         "generation": sha256(canonical_json(identity)),
@@ -279,6 +285,10 @@ def render_outputs(
         "groups": {"sha256": sha256(files["groups.toml"])},
         "documents": {path: sha256(data) for path, data in sorted(documents.items())},
     }
+    if geodata_files:
+        manifest["geodata"] = {
+            path: {"sha256": sha256(data)} for path, data in sorted(geodata_files.items())
+        }
     files["manifest.json"] = (
         json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     ).encode("utf-8")
