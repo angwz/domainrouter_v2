@@ -188,6 +188,8 @@ rules:
 - `geosite.dat`：`https://raw.githubusercontent.com/angwz/domainrouter_v2/release/v2ray/geosite.dat`
 - `geoip.dat`：`https://raw.githubusercontent.com/angwz/domainrouter_v2/release/v2ray/geoip.dat`
 
+`geoip.dat` 另含国家标签：`geoip-ca`、`geoip-cloudflare`、`geoip-cn`、`geoip-hk`、`geoip-jp`、`geoip-us`，对应分流规则中的 `GEOIP,XX`。标签只收录IPv4 /24、IPv6 /48 及更大的网段（公网可路由的最小单位），更零碎的交给后续规则。
+
 ```dae
 assets {
     geodata {
