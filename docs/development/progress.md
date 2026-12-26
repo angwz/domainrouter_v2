@@ -32,7 +32,7 @@
 
 2026-12-26（已推送并发布：`main` `ba4106e` → `release` `ab519ed`）
 
-- my.wei：法国 OVH 主机的 IPv4、IPv6 网段由 `[Direct]` 移到 `[HK]`。`explain` 与线上 `geoip.dat` 均显示命中 HK；离线测试 483 通过，内核层 50,004 个请求 0 不一致；GitHub CI 与每日流程成功。路由器于次日 03:00 拉取，尚未用真实连接验证。
+- my.wei：法国 OVH 主机的 IPv4、IPv6 网段由 `[Direct]` 移到 `[HK]`。`explain` 与线上 `geoip.dat` 均显示命中 HK；离线测试 483 通过，内核层 50,004 个请求 0 不一致；GitHub CI 与每日流程成功。路由器已手动更新：honk 上法国 IPv4、IPv6 的真实连接均命中 `geoip` 规则并经 `hk_line` 转发。
 - my.wei：移除 blackmatrix7 的 `Cloudflare.list`、`CloudGlobal.list`、`Netflix.list`，Direct 加入 `azure@cn`。原因：honk 使用的 `geoip.dat` 无法携带 `no-resolve`，这些列表中的云厂商网段会先于后面的域名规则命中。
 - `fetch` 209 个来源 0 失败；`build` 0 错误 0 警告；`pytest -m "not kernel"` 483 通过；`ruff`、`mypy --strict` 通过。
 - `verify`：语义层 21 个合集 0 不一致；内核层（Mihomo v1.19.33）50,004 个请求 0 不一致，57 个 provider 条目数一致。首次因可用内存不足（系统可见 781 MB）在链接 `kernel-adapter` 时失败，内存增至约 1.8 GB 后通过。
