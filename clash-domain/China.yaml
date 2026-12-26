@@ -1,9 +1,9 @@
 # NAME: China
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-26 18:26:14 (UTC+8)
 # TYPE: domain
-# TOTAL: 113120
+# TOTAL: 113125
 # SOURCE A: my.wei
 # SOURCE B: blackmatrix7 · ChinaMax/ChinaMax.list
 # SOURCE C: blackmatrix7 · ChinaMaxNoMedia/ChinaMaxNoMedia.list
@@ -387,7 +387,7 @@ payload:
   - '+.027zpw.com'        # B C D H
   - '+.028-xhxgt.com'     # B C D H
   - '+.0283home.com'      # B C D
-  - '+.0289kh1448.xin'    # B C D H
+  - '+.0289kh1448.xin'    # B C D
   - '+.028csc.com'        # B C D H
   - '+.028desite.com'     # B C D H
   - '+.028f.com'          # B C D H
@@ -1074,7 +1074,7 @@ payload:
   - '+.0leb5s268.xin'     # B C D H
   - '+.0lircg1235.xin'    # B C D H
   - '+.0m7eaq04292.xin'   # B C D H
-  - '+.0mbvyf1437.xin'    # B C D H
+  - '+.0mbvyf1437.xin'    # B C D
   - '+.0me14c18373.xin'   # B C D H
   - '+.0mfqi124198.xin'   # B C D H
   - '+.0mk9ht2449.xin'    # B C D H
@@ -4315,7 +4315,7 @@ payload:
   - '+.3dmgame.net'       # B C D H
   - '+.3dmjiasu.com'      # B C D H
   - '+.3dmomoda.com'      # B C D H
-  - '+.3dmxku.com'        # B C D H
+  - '+.3dmxku.com'        # B C D
   - '+.3dnew.com'         # B C D
   - '+.3doe.com'          # B C D H
   - '+.3drrr.com'         # B C D
@@ -4739,7 +4739,7 @@ payload:
   - '+.45inst.com'        # B C D H
   - '+.45io.com'          # B C D H
   - '+.45it.com'          # B C D H
-  - '+.45ns.com'          # B C D H
+  - '+.45ns.com'          # B C D
   - '+.45r.com'           # B C D H
   - '+.45te.com'          # B C D H
   - '+.45win.com'         # B C D H
@@ -5431,7 +5431,7 @@ payload:
   - '+.51quzhe.com'       # B C D H
   - '+.51race.com'        # B C D H
   - '+.51rc.com'          # B C D H
-  - '+.51read.site'       # B C D H
+  - '+.51read.site'       # B C D
   - '+.51recovery.com'    # B C D H
   - '+.51rencai.com'      # B C D H
   - '+.51render.com'      # B C D H
@@ -7300,7 +7300,7 @@ payload:
   - '+.71757ae5f10241.beer'  # B C D
   - '+.7176.com'          # B C D H
   - '+.717c.com'          # B C D H
-  - '+.717down.com'       # B C D H
+  - '+.717down.com'       # B C D
   - '+.7181.com'          # B C D
   - '+.71908.com'         # B C D H
   - '+.7192.com'          # B C D H
@@ -7811,7 +7811,7 @@ payload:
   - '+.7yylucky.com'      # B C D H
   - '+.7yz.com'           # B C D H
   - '+.7yzone.com'        # B C D H
-  - '+.7z4bz6e2cp.world'  # B C D H
+  - '+.7z4bz6e2cp.world'  # B C D
   - '+.7zhan.com'         # B C D H
   - '+.7zkj.com'          # B C D H
   - '+.7zm.com'           # B C D H
@@ -8042,7 +8042,7 @@ payload:
   - '+.849558.com'        # H
   - '+.84d8388721016.beer'  # B C D
   - '+.84ke.com'          # B C D H
-  - '+.84ktv.com'         # B C D H
+  - '+.84ktv.com'         # B C D
   - '+.84ny.com'          # B C D H
   - '+.850718.xyz'        # B C D H
   - '+.85229666.com'      # B C D H
@@ -8879,6 +8879,7 @@ payload:
   - '+.950901.com'        # B C D H
   - '+.95095.com'         # B C D E G H
   - '+.950c6df3c6ee90b1.com'  # B C D
+  - '+.950k835945.cc'     # H
   - '+.95105105.com'      # B C D H
   - '+.95105369.com'      # B C D H
   - '+.95105555.com'      # B C D H
@@ -9523,8 +9524,7 @@ payload:
   - '+.a5xiazai.com'      # B C D H
   - '+.a61cee76f4df41b1.com'  # B C D
   - '+.a6562752811032.beer'  # B C D
-  - '+.a6api.com'         # B C D H
-  - '+.a6api.vip'         # H
+  - '+.a6api.com'         # B C D
   - '+.a6h8.com'          # B C D H
   - '+.a700in.ren'        # B C D H
   - '+.a74be6c3e1021.beer'  # B C D
@@ -10635,7 +10635,7 @@ payload:
   - '+.aier0771.com'      # B C D H
   - '+.aier0775.com'      # B C D H
   - '+.aierchina.com'     # B C D H
-  - '+.aierfano.com'      # B C D H
+  - '+.aierfano.com'      # B C D
   - '+.aierhb.com'        # B C D H
   - '+.aierhs.com'        # B C D H
   - '+.aierlz.com'        # B C D H
@@ -10849,7 +10849,7 @@ payload:
   - '+.aiqianxq.com'      # B C D H
   - '+.aiqibaba.com'      # B C D H
   - '+.aiqicha.com'       # B C D H
-  - '+.aiqiche.com'       # B C D H
+  - '+.aiqiche.com'       # B C D
   - '+.aiqin.com'         # B C D H
   - '+.aiqisoft.com'      # B C D H
   - '+.aiqiye.cc'         # B C D H
@@ -11992,7 +11992,7 @@ payload:
   - '+.annhe.net'         # B C D H
   - '+.anniekids.net'     # B C D H
   - '+.annil.com'         # B C D H
-  - '+.annoron.com'       # B C D H
+  - '+.annoron.com'       # B C D
   - '+.annto.com'         # B C D H
   - '+.annualreviews.org'  # B C D E G
   - '+.annuoxun.com'      # B C D H
@@ -12155,7 +12155,7 @@ payload:
   - '+.anyelse.com'       # B C D H
   - '+.anyew.com'         # B C D H
   - '+.anyforprint.com'   # B C D H
-  - '+.anyforweb.com'     # B C D H
+  - '+.anyforweb.com'     # B C D
   - '+.anygame.info'      # B C D H
   - '+.anyihua.com'       # B C D H
   - '+.anyimai.com'       # B C D H
@@ -12969,7 +12969,7 @@ payload:
   - '+.atatech.org'       # B C D E G H
   - '+.atats.shop'        # B C D H
   - '+.atb.so'            # B C D
-  - '+.atbug.com'         # B C D H
+  - '+.atbug.com'         # B C D
   - '+.atc-sh.com'        # B C D H
   - '+.atcc360.com'       # B C D H
   - '+.atchip.com'        # B C D H
@@ -14543,7 +14543,7 @@ payload:
   - '+.bbaod.com'         # B C D H
   - '+.bbaqw.com'         # B C D H
   - '+.bbb1415.com'       # B C D H
-  - '+.bbbaaa.com'        # B C D H
+  - '+.bbbaaa.com'        # B C D
   - '+.bbbao.com'         # B C D H
   - '+.bbbcdns.com'       # B C D E G H
   - '+.bbbtgo.com'        # B C D H
@@ -16691,7 +16691,7 @@ payload:
   - '+.blackbirdsport.com'  # B C D H
   - '+.blackdir.com'      # B C D H
   - '+.blackdragon.com'   # B C D E G H
-  - '+.blackeep.com'      # B C D H
+  - '+.blackeep.com'      # B C D
   - '+.blackh4t.org'      # B C D H
   - '+.blackint3.com'     # B C D H
   - '+.blackluxury.com'   # B C D H
@@ -17570,7 +17570,7 @@ payload:
   - '+.btclass.net'       # B C D H
   - '+.btcqingbao.com'    # B C D H
   - '+.btcside.com'       # B C D H
-  - '+.btcwatch.com'      # B C D H
+  - '+.btcwatch.com'      # B C D
   - '+.btcxue.com'        # B C D H
   - '+.btd56.com'         # B C D H
   - '+.btdair.com'        # B C D H
@@ -18214,7 +18214,7 @@ payload:
   - '+.c41b1d28472ea27c.com'  # B C D
   - '+.c437dfd45f96b488.com'  # B C D H
   - '+.c469f14b911012.beer'  # B C D
-  - '+.c4752e8a51.vip'    # B C D H
+  - '+.c4752e8a51.vip'    # B C D
   - '+.c47cb27580c5de6b.com'  # B C D
   - '+.c495f3eb10d6cf13.com'  # B C D
   - '+.c4d.live'          # B C D H
@@ -18619,7 +18619,7 @@ payload:
   - '+.cankao100.com'     # B C D H
   - '+.cankaoshouce.com'  # B C D H
   - '+.cankaoxiaoxi.com'  # B C D E G H
-  - '+.cankaoxx.com'      # B C D H
+  - '+.cankaoxx.com'      # B C D
   - '+.canlanjy.com'      # B C D H
   - '+.canonpumps.com'    # B C D H
   - '+.canpoint.net'      # B C D H
@@ -20167,7 +20167,7 @@ payload:
   - '+.cgufo.com'         # B C D H
   - '+.cguiw.com'         # B C D H
   - '+.cgutech.com'       # B C D H
-  - '+.cgvoo.com'         # B C D H
+  - '+.cgvoo.com'         # B C D
   - '+.cgwang.com'        # B C D H
   - '+.cgwenjian.com'     # B C D H
   - '+.cgwic.com'         # B C D H
@@ -22064,7 +22064,7 @@ payload:
   - '+.chinese-no1.com'   # B C D H
   - '+.chinese315.org'    # B C D H
   - '+.chineseacc.com'    # B C D H
-  - '+.chineseafs.org'    # B C D H
+  - '+.chineseafs.org'    # B C D
   - '+.chineseall.com'    # B C D H
   - '+.chinesechip.com'   # B C D H
   - '+.chinesecio.com'    # B C D H
@@ -22172,7 +22172,7 @@ payload:
   - '+.chn-das.com'       # B C D H
   - '+.chn0769.com'       # B C D H
   - '+.chn112.com'        # B C D H
-  - '+.chnart.com'        # B C D H
+  - '+.chnart.com'        # B C D
   - '+.chnau99999.com'    # B C D H
   - '+.chnboxing.com'     # B C D H
   - '+.chnbsg.com'        # B C D H
@@ -26228,7 +26228,7 @@ payload:
   - '+.ctfile.net'        # B C D H
   - '+.ctfmall.com'       # B C D H
   - '+.ctfo.com'          # B C D H
-  - '+.ctftools.com'      # B C D H
+  - '+.ctftools.com'      # B C D
   - '+.ctfund.com'        # B C D E G H
   - '+.ctgapp.com'        # B C D H
   - '+.ctgcdn.biz'        # B C D H
@@ -27038,7 +27038,7 @@ payload:
   - '+.dachkj.com'        # B C D H
   - '+.dachuanchina.com'  # B C D H
   - '+.dachuizichan.com'  # B C D H
-  - '+.dachun.tv'         # B C D H
+  - '+.dachun.tv'         # B C D
   - '+.dad86b446ac9f8b7.com'  # B C D
   - '+.dada114.net'       # B C D H
   - '+.dada360.com'       # B C D H
@@ -28021,7 +28021,7 @@ payload:
   - '+.ddzui.com'         # B C D H
   - '+.ddzuwu.com'        # B C D H
   - '+.de-ele.com'        # B C D H
-  - '+.de-moe.org'        # B C D H
+  - '+.de-moe.org'        # B C D
   - '+.de-tencentclb.cloud'  # B C D H
   - '+.de-tencentclb.com'  # B C D H
   - '+.de-tencentclb.net'  # B C D H
@@ -32309,7 +32309,7 @@ payload:
   - '+.emepu.com'         # B C D H
   - '+.emerald.com'       # B C D E G
   - '+.emeratech.com'     # B C D H
-  - '+.emergencyexit.xyz'  # B C D H
+  - '+.emergencyexit.xyz'  # B C D
   - '+.emfuture.com'      # B C D H
   - '+.emin123.com'       # B C D
   - '+.eminsheng.com'     # B C D H
@@ -34703,7 +34703,7 @@ payload:
   - '+.firsunbioscience.com'  # B C D H
   - '+.firwinds.site'     # B C D H
   - '+.fiscan007.com'     # B C D H
-  - '+.fisdhu.com'        # B C D H
+  - '+.fisdhu.com'        # B C D
   - '+.fish2bird.com'     # B C D H
   - '+.fish3000.com'      # B C D H
   - '+.fishcn.com'        # B C D H
@@ -36257,7 +36257,7 @@ payload:
   - '+.fzjxr.com'         # B C D H
   - '+.fzjxw.com'         # B C D H
   - '+.fzkjg.com'         # B C D H
-  - '+.fzl7.com'          # B C D H
+  - '+.fzl7.com'          # B C D
   - '+.fzlawyers.net'     # B C D H
   - '+.fzlft.com'         # B C D H
   - '+.fzlizhi.net'       # B C D H
@@ -37643,7 +37643,7 @@ payload:
   - '+.getquicker.net'    # B C D H
   - '+.getrebuild.com'    # B C D H
   - '+.getsays.com'       # H
-  - '+.getsurfboard.com'  # B C D H
+  - '+.getsurfboard.com'  # B C D
   - '+.gettopacoustic.com'  # B C D H
   - '+.getu.fun'          # B C D H
   - '+.getui.com'         # E G H  覆盖 +.dizhensubao.getui.com F
@@ -40345,7 +40345,7 @@ payload:
   - '+.guwenxuexi.com'    # B C D H
   - '+.guwu121.com'       # B C D H
   - '+.guxiang.com'       # B C D H
-  - '+.guxunw.com'        # B C D H
+  - '+.guxunw.com'        # B C D
   - '+.guyizisha.com'     # B C D H
   - '+.guyuehe.com'       # B C D H
   - '+.guyuehome.com'     # B C D H
@@ -43516,6 +43516,7 @@ payload:
   - '+.haoayi.xyz'        # B C D H
   - '+.haobangni.com'     # B C D H
   - '+.haobangscm.com'    # B C D H
+  - '+.haobird.site'      # H
   - '+.haobtc.com'        # B C D H
   - '+.haocai.com'        # B C D H
   - '+.haocaiqi.net'      # B C D H
@@ -44200,7 +44201,7 @@ payload:
   - '+.hbrebond.com'      # B C D H
   - '+.hbrfxh.com'        # B C D
   - '+.hbriso.com'        # B C D H
-  - '+.hbrmhospital.com'  # B C D H
+  - '+.hbrmhospital.com'  # B C D
   - '+.hbrsks.co'         # B C D H
   - '+.hbrsks.net'        # B C D H
   - '+.hbrsksw.com'       # B C D H
@@ -45120,7 +45121,7 @@ payload:
   - '+.heweather.net'     # B C D H
   - '+.hewebgl.com'       # B C D H
   - '+.heweifurniture.com'  # B C D H
-  - '+.hewukeji.com'      # B C D H
+  - '+.hewukeji.com'      # B C D
   - '+.hexaamc.com'       # B C D H
   - '+.hexagonsemi.com'   # B C D H
   - '+.hexchip.com'       # B C D H
@@ -45548,7 +45549,7 @@ payload:
   - '+.hifi168.com'       # B C D H
   - '+.hificat.com'       # B C D H
   - '+.hifidiy.net'       # B C D H
-  - '+.hifime.net'        # B C D H
+  - '+.hifime.net'        # B C D
   - '+.hifiok.com'        # B C D H
   - '+.hifishuo.com'      # B C D H
   - '+.hifiveai.com'      # B C D H
@@ -46972,7 +46973,7 @@ payload:
   - '+.hotdb.com'         # B C D H
   - '+.hoteamsoft.com'    # B C D H
   - '+.hoteastday.com'    # B C D H
-  - '+.hotelbaijin.com'   # B C D H
+  - '+.hotelbaijin.com'   # B C D
   - '+.hotelcis.com'      # B C D H
   - '+.hotelgg.com'       # B C D H
   - '+.hotelincn.com'     # B C D H
@@ -47600,7 +47601,7 @@ payload:
   - '+.huacolor.com'      # B C D H
   - '+.huada120.com'      # B C D H
   - '+.huadachem.com'     # B C D H
-  - '+.huadan.com'        # B C D H
+  - '+.huadan.com'        # B C D
   - '+.huadehyd.com'      # B C D H
   - '+.huaderack.com'     # B C D H
   - '+.huadian360.com'    # B C D H
@@ -47900,7 +47901,7 @@ payload:
   - '+.huaqiaobang.com'   # B C D H
   - '+.huaqidigital.com'  # B C D H
   - '+.huaqin.com'        # B C D H
-  - '+.huaqinchi.com'     # B C D H
+  - '+.huaqinchi.com'     # B C D
   - '+.huaqingkeji.net'   # B C D H
   - '+.huaqingtax.com'    # B C D H
   - '+.huaqiu.com'        # B C D H
@@ -48224,7 +48225,7 @@ payload:
   - '+.huichenglawyer.com'  # H
   - '+.huichengy.com'     # B C D H
   - '+.huichewang.com'    # B C D H
-  - '+.huichongduo.com'   # B C D H
+  - '+.huichongduo.com'   # B C D
   - '+.huichuangjialife.com'  # B C D H
   - '+.huichuangzhanlan.com'  # B C D H
   - '+.huida18.com'       # B C D H
@@ -49866,7 +49867,7 @@ payload:
   - '+.iappsign.com'      # B C D H
   - '+.iappstoday.com'    # B C D H
   - '+.iapptry.com'       # B C D H
-  - '+.iars-wuhan.com'    # B C D H
+  - '+.iars-wuhan.com'    # B C D
   - '+.iask-media.com'    # B C D H
   - '+.iask.com'          # B C D E G H
   - '+.iask.in'           # B C D H
@@ -50970,7 +50971,7 @@ payload:
   - '+.ilinyi.net'        # B C D H
   - '+.ilixiangguo.com'   # B C D H
   - '+.iliyu.com'         # B C D H
-  - '+.illl.xyz'          # B C D H
+  - '+.illl.xyz'          # B C D
   - '+.ilmgq.com'         # B C D H
   - '+.ilohas.com'        # B C D H
   - '+.iloli.bid'         # B C D H
@@ -52850,7 +52851,7 @@ payload:
   - '+.jc315.com'         # B C D H
   - '+.jc35.com'          # B C D H
   - '+.jc56.com'          # B C D H
-  - '+.jc615cezcq.world'  # B C D H
+  - '+.jc615cezcq.world'  # B C D
   - '+.jc808.com'         # B C D H
   - '+.jc85.com'          # B C D H
   - '+.jc88.net'          # B C D H
@@ -53940,7 +53941,7 @@ payload:
   - '+.jiejichengshi.com'  # B C D H
   - '+.jiejing.fun'       # B C D H
   - '+.jiekenmould.com'   # B C D H
-  - '+.jiekon.com'        # B C D H
+  - '+.jiekon.com'        # B C D
   - '+.jiekou.ltd'        # B C D H
   - '+.jieku.com'         # H
   - '+.jielaigroup.com'   # B C D H
@@ -54829,7 +54830,7 @@ payload:
   - '+.jiuyangongshe.com'  # B C D H
   - '+.jiuyaowangluo.com'  # B C D H
   - '+.jiuyejia.com'      # B C D H
-  - '+.jiuyew.com'        # B C D H
+  - '+.jiuyew.com'        # B C D
   - '+.jiuyezhinan.com'   # B C D H
   - '+.jiuyf.com'         # B C D H
   - '+.jiuyi120.com'      # B C D H
@@ -60902,7 +60903,6 @@ payload:
   - '+.letwind.com'       # B C D H
   - '+.letwx.com'         # B C D H
   - '+.leuok.com'         # B C D H
-  - '+.leux.net'          # H
   - '+.levc.com'          # B C D
   - '+.levcauto.com'      # B C D H
   - '+.levect.com'        # B C D H
@@ -61440,7 +61440,7 @@ payload:
   - '+.lih-invest.com'    # B C D H
   - '+.lihang-expo.com'   # B C D H
   - '+.lihaoshuyuan.com'  # B C D H
-  - '+.liheiat.xyz'       # B C D H
+  - '+.liheiat.xyz'       # B C D
   - '+.liheng1688.com'    # B C D H
   - '+.lihengjh.com'      # B C D H
   - '+.lihong.net'        # B C D H
@@ -62006,7 +62006,7 @@ payload:
   - '+.liulixuexiao.com'  # B C D H
   - '+.liulj.com'         # B C D H
   - '+.liulv.net'         # B C D H
-  - '+.liumapp.com'       # B C D H
+  - '+.liumapp.com'       # B C D
   - '+.liumeinet.com'     # B C D H
   - '+.liuming.work'      # B C D H
   - '+.liumuzulin.com'    # B C D H
@@ -63223,7 +63223,7 @@ payload:
   - '+.luohanyu.cc'       # B C D H
   - '+.luohuedu.net'      # B C D H
   - '+.luojiaci.net'      # B C D H
-  - '+.luojiadeyi.com'    # B C D H
+  - '+.luojiadeyi.com'    # B C D
   - '+.luojilab.com'      # B C D E G H
   - '+.luojiweiye.com'    # B C D H
   - '+.luokuang.com'      # B C D H
@@ -63322,7 +63322,7 @@ payload:
   - '+.luxuqing.com'      # B C D H
   - '+.luxury2008.com'    # B C D
   - '+.luxurybrandmall.com'  # B C D H
-  - '+.luxurychina.org'   # B C D H
+  - '+.luxurychina.org'   # B C D
   - '+.luxurymany.com'    # B C D H
   - '+.luxuryshopwatch.com'  # B C D H
   - '+.luxvisions-inno.com'  # B C D H
@@ -64446,7 +64446,7 @@ payload:
   - '+.mantianfei.net'    # B C D H
   - '+.mantusy.com'       # B C D H
   - '+.manulife-sinochem.com'  # B C D H
-  - '+.manuscripk.com'    # B C D H
+  - '+.manuscripk.com'    # B C D
   - '+.manwahholdings.com'  # B C D H
   - '+.manxing.net'       # B C D H
   - '+.manxiu-law.com'    # B C D H
@@ -66695,7 +66695,7 @@ payload:
   - '+.modevol.com'       # B C D H
   - '+.modian.com'        # B C D H
   - '+.modianverse.com'   # B C D H
-  - '+.modificatiy.com'   # B C D H
+  - '+.modificatiy.com'   # B C D
   - '+.modooplay.com'     # B C D H
   - '+.modouwangluo.com'  # B C D H
   - '+.modstart.com'      # B C D H
@@ -69924,7 +69924,7 @@ payload:
   - '+.nndims.com'        # B C D H
   - '+.nndj168.com'       # B C D H
   - '+.nndjg.com'         # B C D
-  - '+.nndjxcl.com'       # B C D H
+  - '+.nndjxcl.com'       # B C D
   - '+.nndsj.co'          # B C D H
   - '+.nndssk.com'        # B C D H
   - '+.nnduyi.com'        # B C D H
@@ -70630,7 +70630,7 @@ payload:
   - '+.nuoshell.com'      # B C D H
   - '+.nuoshou2023.com'   # B C D H
   - '+.nuosike.com'       # B C D H
-  - '+.nuoxun.com'        # B C D H
+  - '+.nuoxun.com'        # B C D
   - '+.nuoyasite.com'     # B C D H
   - '+.nuoye.xyz'         # B C D H
   - '+.nuozhan.com'       # B C D
@@ -74295,7 +74295,7 @@ payload:
   - '+.q88b.net'          # B C D H
   - '+.q88c.net'          # B C D H
   - '+.q89850n302.com'    # B C D
-  - '+.q96bq8m39p.world'  # B C D H
+  - '+.q96bq8m39p.world'  # B C D
   - '+.qa114.com'         # B C D H
   - '+.qacctv.com'        # B C D H
   - '+.qacn.net'          # B C D H
@@ -75641,7 +75641,7 @@ payload:
   - '+.qjwhzs.com'        # B C D H
   - '+.qjxgold.com'       # B C D H
   - '+.qjxns.com'         # B C D H
-  - '+.qjystang.com'      # B C D H
+  - '+.qjystang.com'      # B C D
   - '+.qjzl.com'          # B C D H
   - '+.qjzyy.com'         # B C D H
   - '+.qk01.cc'           # B C D H
@@ -78153,7 +78153,7 @@ payload:
   - '+.roudns.com'        # H
   - '+.rouexdmv.com'      # B C D H
   - '+.roujiaosuo.com'    # B C D H
-  - '+.roukabz.com'       # B C D H
+  - '+.roukabz.com'       # B C D
   - '+.roule.org'         # B C D H
   - '+.roundexpo.com'     # B C D H
   - '+.roundyule.com'     # B C D H
@@ -79150,7 +79150,7 @@ payload:
   - '+.sast.fun'          # B C D H
   - '+.sast.net'          # B C D H
   - '+.sat0.net'          # B C D H
-  - '+.satellitestress.st'  # B C D H
+  - '+.satellitestress.st'  # B C D
   - '+.satgssb.com'       # B C D H
   - '+.sating-tech.com'   # B C D
   - '+.sator.tech'        # B C D H
@@ -79606,7 +79606,7 @@ payload:
   - '+.scrsw.net'         # B C D H
   - '+.scrsy.net'         # B C D H
   - '+.scrumcn.com'       # B C D H
-  - '+.scs-jianyu.com'    # B C D H
+  - '+.scs-jianyu.com'    # B C D
   - '+.scscms.com'        # B C D H
   - '+.scsddyf.com'       # B C D H
   - '+.scsdzxh.org'       # B C D H
@@ -79899,7 +79899,7 @@ payload:
   - '+.sdhynytc.com'      # B C D H
   - '+.sdhz12333.com'     # B C D
   - '+.sdhzgs.com'        # B C D H
-  - '+.sdi23.com'         # B C D H
+  - '+.sdi23.com'         # B C D
   - '+.sdiandian.com'     # B C D H
   - '+.sdiccapital.com'   # B C D H
   - '+.sdicgdny.com'      # B C D H
@@ -80437,7 +80437,7 @@ payload:
   - '+.senmiaoliuxue.com'  # B C D H
   - '+.senmiaoschool.com'  # B C D H
   - '+.senmuse.com'       # B C D H
-  - '+.senorsen.com'      # B C D H
+  - '+.senorsen.com'      # B C D
   - '+.senpian.com'       # B C D H
   - '+.senra.me'          # B C D H
   - '+.sense-hk.com'      # B C D H
@@ -80999,7 +80999,7 @@ payload:
   - '+.shanghaivet.com'   # B C D H
   - '+.shanghaiwater.com'  # B C D H
   - '+.shanghaiweicon.com'  # B C D H
-  - '+.shanghaixuejia.com'  # B C D H
+  - '+.shanghaixuejia.com'  # B C D
   - '+.shanghaiyinyang.com'  # B C D H
   - '+.shanghaiyk.com'    # B C D H
   - '+.shanghaiyouxi.com'  # B C D H
@@ -81738,7 +81738,7 @@ payload:
   - '+.shibor.org'        # B C D H
   - '+.shicai.biz'        # B C D H
   - '+.shicaidai.com'     # B C D H
-  - '+.shicaizhanlan.com'  # B C D H
+  - '+.shicaizhanlan.com'  # B C D
   - '+.shicehao.com'      # B C D H
   - '+.shichangbu.com'    # B C D H
   - '+.shicheng6.com'     # B C D H
@@ -88445,6 +88445,7 @@ payload:
   - '+.tegoushe.com'      # B C D H
   - '+.tegvzpvz.com'      # B C D H
   - '+.tehang.com'        # B C D H
+  - '+.tehd2r.com'        # H
   - '+.tehlin-bj.com'     # B C D H
   - '+.tehub.com'         # B C D H
   - '+.tehuituan.com'     # B C D H
@@ -88852,7 +88853,7 @@ payload:
   - '+.terminus.io'       # B C D H
   - '+.terose.com'        # B C D H
   - '+.terra-master.com'  # B C D H
-  - '+.terrabbs.ink'      # B C D H
+  - '+.terrabbs.ink'      # B C D
   - '+.terran.tech'       # B C D H
   - '+.terransforce.com'  # B C D H
   - '+.terratribes.com'   # B C D H
@@ -92314,7 +92315,7 @@ payload:
   - '+.ukpathway.com'     # B C D H
   - '+.ukqu.com'          # B C D H
   - '+.ukrainevisacenter.com'  # B C D H
-  - '+.ukubang.com'       # B C D H
+  - '+.ukubang.com'       # B C D
   - '+.ukui.org'          # B C D H
   - '+.ukusk12.com'       # B C D H
   - '+.ukve4smo9gapv.com'  # B C D
@@ -100533,7 +100534,7 @@ payload:
   - '+.xintiaogroup.com'  # B C D H
   - '+.xintiaolv.com'     # B C D H
   - '+.xintiaoyouxi.com'  # B C D H
-  - '+.xintongwang.com'   # B C D H
+  - '+.xintongwang.com'   # B C D
   - '+.xintuan.com'       # B C D H
   - '+.xintucdn.com'      # B C D H
   - '+.xintuosoft.com'    # B C D H
@@ -101439,7 +101440,7 @@ payload:
   - '+.xn--z63a11k.com'   # B C D H
   - '+.xn--zfru1ggxt.fun'  # B C D H
   - '+.xn0.cc'            # B C D H
-  - '+.xn121.com'         # B C D H
+  - '+.xn121.com'         # B C D
   - '+.xna8.com'          # B C D H
   - '+.xnara.org'         # B C D H
   - '+.xnb.me'            # B C D H
@@ -101864,7 +101865,7 @@ payload:
   - '+.xuebangsoft.com'   # B C D H
   - '+.xuebasou.com'      # H
   - '+.xuebawang.net'     # B C D H
-  - '+.xuecaijie.com'     # B C D H
+  - '+.xuecaijie.com'     # B C D
   - '+.xuecan.net'        # B C D H
   - '+.xueche.com'        # B C D H
   - '+.xuechebu.com'      # B C D H
@@ -104122,7 +104123,7 @@ payload:
   - '+.yigoonet.com'      # B C D E G H
   - '+.yigouu.com'        # B C D H
   - '+.yiguanba.com'      # B C D H
-  - '+.yiguanghuagong.com'  # B C D H
+  - '+.yiguanghuagong.com'  # B C D
   - '+.yiguo.com'         # B C D H
   - '+.yihafo.com'        # B C D H
   - '+.yihaikerry.net'    # B C D H
@@ -104476,7 +104477,7 @@ payload:
   - '+.yinmaojx.com'      # B C D H
   - '+.yinmishu.com'      # B C D H
   - '+.yinning.vip'       # B C D H
-  - '+.yinongtao.com'     # B C D H
+  - '+.yinongtao.com'     # B C D
   - '+.yinpiao.com'       # B C D H
   - '+.yinqiao.com'       # B C D H
   - '+.yinqiaogroup.com'  # B C D H
@@ -104495,6 +104496,7 @@ payload:
   - '+.yinuoedu.net'      # B C D H
   - '+.yinuofuli.com'     # H
   - '+.yinuotech.com'     # B C D H
+  - '+.yinxhu.com'        # H
   - '+.yinxiang.com'      # B C D E G H
   - '+.yinxiangart.com'   # B C D H
   - '+.yinxianggame.com'  # B C D H
@@ -104549,6 +104551,7 @@ payload:
   - '+.yiqi.com'          # B C D H
   - '+.yiqi35.com'        # B C D H
   - '+.yiqi4.com'         # B C D H
+  - '+.yiqiaigc.com'      # H
   - '+.yiqianbao.com'     # B C D H
   - '+.yiqianbao.net'     # B C D H
   - '+.yiqianlian.com'    # B C D H
@@ -108238,6 +108241,7 @@ payload:
   - '+.zen-est.com'       # B C D H
   - '+.zencheer.com'      # B C D H
   - '+.zengenti.com'      # B C D H
+  - '+.zengjt.com'        # H
   - '+.zengjunpeng.com'   # B C D H
   - '+.zengjunyin.com'    # B C D H
   - '+.zenglong3d.com'    # B C D H
@@ -109943,7 +109947,7 @@ payload:
   - '+.zhugeculture.com'  # B C D H
   - '+.zhugefang.com'     # B C D H
   - '+.zhugeio.com'       # E G H
-  - '+.zhugejianzhi.com'  # B C D H
+  - '+.zhugejianzhi.com'  # B C D
   - '+.zhugexuetang.com'  # B C D H
   - '+.zhuhai-holitel.com'  # B C D H
   - '+.zhuhaidutyfree.com'  # B C D H
@@ -110962,6 +110966,7 @@ payload:
   - '+.zjxindongyang.com'  # B C D H
   - '+.zjxindu.com'       # B C D H
   - '+.zjxinghe.com'      # B C D H
+  - '+.zjxingyun.xin'     # H
   - '+.zjxinyun.com'      # B C D H
   - '+.zjxjrc.com'        # B C D H
   - '+.zjxlmb.com'        # B C D H

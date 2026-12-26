@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-26 18:26:14 (UTC+8)
 # TYPE: domain
-# TOTAL: 30031
+# TOTAL: 30037
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -3704,6 +3704,7 @@ payload:
   - '+.binance.vision'       # B C
   - '+.binanceapi.com'       # B C
   - '+.binancecnt.com'       # B C
+  - '+.binancefuture.com'    # B
   - '+.binanceru.net'        # B C
   - '+.binancezh.be'         # B C
   - '+.binancezh.biz'        # B C
@@ -6630,6 +6631,7 @@ payload:
   - '+.delltechnologies.com'  # B C
   - '+.delltechnologiescapital.com'  # B C
   - '+.delltechnologiesworld.com'  # B C
+  - '+.delta-dubbing.online'  # B
   - '+.deltacredit.ru'       # B C
   - '+.delvenetworks.com'    # B C
   - '+.demandware.com'       # B C
@@ -20052,6 +20054,7 @@ payload:
   - '+.redditspace.com'      # A B C
   - '+.redditstatic.com'     # A B C
   - '+.redditstatus.com'     # B C
+  - '+.reddituploads.com'    # B
   - '+.redfaptube.com'       # B C
   - '+.redgifs.com'          # B C
   - '+.redhat.com'           # A B C
@@ -24380,6 +24383,7 @@ payload:
   - '+.veporn.com'           # B C
   - '+.vepornhd.club'        # B C
   - '+.veporno.net'          # B C
+  - '+.vercel-analytics.com'  # B
   - '+.vercel-dns.com'       # B C
   - '+.vercel-insights.com'  # B
   - '+.vercel-status.com'    # B C
@@ -24389,6 +24393,7 @@ payload:
   - '+.vercel.com'           # B C
   - '+.vercel.dev'           # B C
   - '+.vercel.events'        # B C
+  - '+.vercel.link'          # B
   - '+.vercel.live'          # B C
   - '+.vercel.pub'           # B C
   - '+.vercel.sh'            # B C
@@ -25365,6 +25370,7 @@ payload:
   - '+.weldberies.ru'        # B C
   - '+.weldberres.ru'        # B C
   - '+.weldberric.ru'        # B C
+  - '+.welib.gl'             # B
   - '+.wellberes.ru'         # B C
   - '+.wellberies.ru'        # B C
   - '+.wellfuckedwife.com'   # B C

@@ -1,7 +1,7 @@
 # NAME: HK
 # GROUP: 🛫 香港专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-26 18:26:14 (UTC+8)
 # TYPE: domain
 # TOTAL: 1064
 # SOURCE A: my.wei
@@ -637,7 +637,7 @@ payload:
   - '+.redditspace.com'            # I
   - '+.redditstatic.com'           # I J
   - '+.redditstatus.com'           # I
-  - '+.reddituploads.com'          # J
+  - '+.reddituploads.com'          # I J
   - '+.renovacionxboxlive.com'     # T U
   - '+.repo.new'                   # AL AM
   - '+.rockstargames.com'          # AH AI

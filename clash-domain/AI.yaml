@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-26 18:26:14 (UTC+8)
 # TYPE: domain
-# TOTAL: 1132
+# TOTAL: 1135
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -46,6 +46,7 @@ payload:
   - '+.advancediddetection.com'  # D E F
   - '+.agentclientprotocol.com'  # L M
   - '+.ai.com'                   # N U
+  - '+.ai.dev'                   # L M R
   - '+.ai.studio'                # L M R
   - '+.algolia.net'              # K U
   - '+.anfutong.cn'              # B C
@@ -1050,9 +1051,7 @@ payload:
   - '+.youmind.site'             # L M
   - '+.zuckerberg.com'           # D E F
   - '+.zuckerberg.net'           # D E F
-  - '+.aicode.googleapis.com'    # L M R  合并 aicode.googleapis.com N
-  - '+.aida.googleapis.com'      # L M R  合并 aida.googleapis.com N
-  - '+.aisandbox-pa.googleapis.com'  # L M R  合并 aisandbox-pa.googleapis.com N
+  - '+.ai.google.dev'            # L M R  合并 ai.google.dev N S
   - '+.aistudio.google.com'      # L M N R
   - '+.anfutong.com.cn'          # B C
   - '+.antigravity.google.com'   # L M R
@@ -1073,10 +1072,10 @@ payload:
   - '+.events.statsigapi.net'    # A K U
   - '+.fbcdn-a.akamaihd.net'     # E  合并 fbcdn-a.akamaihd.net D F
   - '+.flow.google.com'          # L M R
-  - '+.geller-pa.googleapis.com'  # L M N R
+  - '+.geller-pa.googleapis.com'  # N  合并 geller-pa.googleapis.com L M R
   - '+.gemini.google.com'        # L M N R S
   - '+.gemini.gstatic.com'       # L M R
-  - '+.generativelanguage.googleapis.com'  # L M N R
+  - '+.generativelanguage.googleapis.com'  # N  合并 generativelanguage.googleapis.com L M R
   - '+.host.livekit.cloud'       # K L M T U
   - '+.jules.google.com'         # L M R  合并 jules.google.com N
   - '+.labs.google.com'          # L M R
@@ -1092,8 +1091,7 @@ payload:
   - '+.paypal.net.cn'            # B C
   - '+.paypal.org.cn'            # B C
   - '+.paypalhere.com.cn'        # B C
-  - '+.proactivebackend-pa.googleapis.com'  # L M N R S
-  - '+.robinfrontend-pa.googleapis.com'  # L M R  合并 robinfrontend-pa.googleapis.com N
+  - '+.proactivebackend-pa.googleapis.com'  # N S  合并 proactivebackend-pa.googleapis.com L M R
   - '+.stitch.withgoogle.com'    # L M R
   - '+.turn.livekit.cloud'       # K L M T U
   - '+.us.ovhcloud.com'          # A
@@ -1102,12 +1100,13 @@ payload:
   - '+.gateway.ai.cloudflare.com'  # L M  合并 gateway.ai.cloudflare.com N
   - '+.grazie.aws.intellij.net'  # L M
   - '+.ip6.static.sl-reverse.com'  # E
-  - '+.labstailwind.pa.googleapis.com'  # L M R
   - '+.twitter.map.fastly.net'   # G
   - '+.venmo.s3.amazonaws.com'   # C  合并 venmo.s3.amazonaws.com B
   - '+.openai.com.cdn.cloudflare.net'  # L M T  覆盖 chat.openai.com.cdn.cloudflare.net A K U
   - 'browser-intake-datadoghq.com'  # A K L M T U
-  - 'ai.google.dev'              # L M N R S
+  - 'aicode.googleapis.com'      # L M N R
+  - 'aida.googleapis.com'        # L M N R
+  - 'aisandbox-pa.googleapis.com'  # L M N R
   - 'antigravity-pa.googleapis.com'  # L M R
   - 'antigravity.googleapis.com'  # L M R
   - 'api.github.com'             # N
@@ -1132,6 +1131,7 @@ payload:
   - 'openai.qualtrics.com'       # L M T
   - 'pplx-res.cloudinary.com'    # L M
   - 'production-openaicom-storage.azureedge.net'  # A K L M T U
+  - 'robinfrontend-pa.googleapis.com'  # L M N R
   - 'servd-anthropic-website.b-cdn.net'  # L M O P
   - 'aicode.clients.google.com'  # L M R
   - 'aicode.clients6.google.com'  # L M R
@@ -1147,12 +1147,15 @@ payload:
   - 'gateway.bingviz.microsoftapp.net'  # K
   - 'geminiweb-pa.clients.google.com'  # L M R
   - 'geminiweb-pa.clients6.google.com'  # L M N R
+  - 'labstailwind.pa.googleapis.com'  # L M R
   - 'odc.officeapps.live.com'    # K
   - 'openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net'  # A L M T U
   - 'ppl-ai-file-upload.s3.amazonaws.com'  # L M
   - 'production-copilot-host-westus.webpubsub.azure.com'  # L M
   - 'webchannel-alkalimakersuite-pa.clients.google.com'  # L M R
   - 'webchannel-alkalimakersuite-pa.clients6.google.com'  # L M R
+  - 'alkalimakersuiteapplets.pa.clients.google.com'  # L M R
+  - 'alkalimakersuiteapplets.pa.clients6.google.com'  # L M R
   - 'copilotprodattachments.blob.core.windows.net'  # L M
   - 'http-intake.logs.us5.datadoghq.com'  # L M O
   - 'openaiassets.blob.core.windows.net'  # L M T

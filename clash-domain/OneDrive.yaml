@@ -1,9 +1,9 @@
 # NAME: OneDrive
 # GROUP: ⛅ OneDrive
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-26 18:26:14 (UTC+8)
 # TYPE: domain
-# TOTAL: 520
+# TOTAL: 522
 # SOURCE A: MetaCubeX · geosite/onedrive.yaml
 # SOURCE B: blackmatrix7 · OneDrive/OneDrive.list
 # SOURCE C: MetaCubeX · geosite/category-pt.yaml
@@ -244,7 +244,7 @@ payload:
   - '+.torrentday.com'         # F
   - '+.torrentleech.cc'        # C E
   - '+.torrentleech.org'       # C E F  覆盖 tracker.torrentleech.org D
-  - '+.torrentonline.cc'       # D  覆盖 +.archive.torrentonline.cc E, +.whybother.torrentonline.cc E 等 6 条
+  - '+.torrentonline.cc'       # D  覆盖 +.archive.torrentonline.cc E, +.hidden.torrentonline.cc E 等 7 条
   - '+.torrentseeds.org'       # F
   - '+.torrentsmd.com'         # E  合并 torrentsmd.com F
   - '+.torrentsmd.me'          # D
@@ -307,6 +307,7 @@ payload:
   - '+.t1.torrentstream.org'   # E
   - '+.torrent.eu.org'         # D  覆盖 +.tracker.torrent.eu.org E, tracker.torrent.eu.org F
   - '+.tr.abiir.top'           # E  合并 tr.abiir.top F
+  - '+.tr.abir.ga'             # E  合并 tr.abir.ga D
   - '+.tr.nyacat.pw'           # E  合并 tr.nyacat.pw D F
   - '+.tr3.ysagin.top'         # E  合并 tr3.ysagin.top D
   - '+.tr4ck3r.duckdns.org'    # E  合并 tr4ck3r.duckdns.org D F
@@ -324,7 +325,6 @@ payload:
   - '+.tracker.evergarden.uk'  # E  合并 tracker.evergarden.uk D
   - '+.tracker.fastpeer.top'   # E
   - '+.tracker.filemail.com'   # E  合并 tracker.filemail.com D F
-  - '+.tracker.flatuslifir.is'  # E  合并 tracker.flatuslifir.is F
   - '+.tracker.fnix.net'       # E  合并 tracker.fnix.net F
   - '+.tracker.foreverpirates.co'  # E  合并 tracker.foreverpirates.co D
   - '+.tracker.gcrenwp.top'    # E  合并 tracker.gcrenwp.top F
@@ -333,7 +333,9 @@ payload:
   - '+.tracker.internetwarriors.net'  # E  合并 tracker.internetwarriors.net D
   - '+.tracker.ixuexi.click'   # E  合并 tracker.ixuexi.click D
   - '+.tracker.jdx3.org'       # E
+  - '+.tracker.kagami.blog'    # E
   - '+.tracker.kuroy.me'       # E  合并 tracker.kuroy.me F
+  - '+.tracker.nekomi.cn'      # E  合并 tracker.nekomi.cn D F
   - '+.tracker.nyaa.net'       # D E
   - '+.tracker.nyaa.vc'        # E  合并 tracker.nyaa.vc D F
   - '+.tracker.okade.pro'      # D E
@@ -358,6 +360,7 @@ payload:
   - '+.tracker.willy.pro'      # E
   - '+.tracker.yume-hatsuyuki.moe'  # E  合并 tracker.yume-hatsuyuki.moe D F
   - '+.tracker1.520.jp'        # E  合并 tracker1.520.jp F
+  - '+.www.2600.com'           # E
   - '+.www.wareztorrent.com'   # E  合并 www.wareztorrent.com F
   - '+.xauat6.edu.cn'          # F
   - '+.hudbt.hust.edu.cn'      # C E F
@@ -439,7 +442,6 @@ payload:
   - 'torrent.ubuntu.com'       # D
   - 'torrents.artixlinux.org'  # D
   - 'torrents.tmtime.dev'      # F
-  - 'tr.abir.ga'               # D
   - 'tr.doogh.club'            # D
   - 'tr.highstar.shop'         # D F
   - 'tr.kxmp.cf'               # F
@@ -467,6 +469,7 @@ payload:
   - 'tracker.dump.cl'          # D
   - 'tracker.fansub.id'        # D
   - 'tracker.fatkhoala.org'    # D
+  - 'tracker.flatuslifir.is'   # F
   - 'tracker.gcrreen.xyz'      # D
   - 'tracker.gcvchp.com'       # D
   - 'tracker.gigatorrents.ws'  # D
@@ -485,7 +488,6 @@ payload:
   - 'tracker.monikadesign.uk'  # D
   - 'tracker.moviesdb.top'     # D
   - 'tracker.moxing.party'     # D
-  - 'tracker.nekomi.cn'        # D F
   - 'tracker.nucozer-tracker.ml'  # D
   - 'tracker.opentorrent.top'  # F
   - 'tracker.opentracker.se'   # D
