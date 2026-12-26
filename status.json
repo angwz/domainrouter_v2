@@ -292,7 +292,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media.yaml"
     },
     "1c4f75a4a2f565d2": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "etag": "W/\"108d705e052a432ab5282254b801160a35909b978c9d91e3599d1eeaf9928f84\"",
       "first_failure": "2026-12-25T02:03:29+00:00",
       "format": "auto",
@@ -1410,6 +1410,16 @@
       "last_modified": "",
       "raw_sha256": "af39782a0aa9d2e2fd87b6b6f1a236cd71518228a2dfcdfe1f55cacb5bf61e7c",
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonCN/AmazonCN.list"
+    },
+    "9b4caf8d0ab3973d": {
+      "consecutive_failures": 0,
+      "etag": "W/\"cbc3e23a9712328a920cbe21f5c14bbe6329e8874ee7e70d98e9efc2fd30e54b\"",
+      "first_failure": "",
+      "format": "auto",
+      "last_error": "",
+      "last_modified": "",
+      "raw_sha256": "6e2ac4b5b2b23256b95a2a3ae6eec86d21a2a6dcccffe8121c502ed7056425ca",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/azure%40cn.yaml"
     },
     "9d836ada24cc56f0": {
       "consecutive_failures": 0,
