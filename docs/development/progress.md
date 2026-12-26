@@ -31,11 +31,12 @@
 
 ## 最近一次验证
 
-2026-12-27
+2026-12-27（已推送并发布：`main` `06bf8e1` → `release` `b67430a`）
 
 - `geoip.dat` 新增国家标签 `geoip-{cloudflare,jp,ca,us,hk,cn}`，约 18 万条，文件由 0.3 MB 增至 2.9 MB；原有 17 个标签逐条未变。
 - `fetch` 215 个来源 0 失败；`build` 0 错误 0 警告；离线测试 486 通过；`ruff`、`mypy --strict` 通过；内核层 50,004 个请求 0 不一致。
-- honk beta.8（模拟数据面）：18 个国家样本全部命中预期策略组，进程内存由 87 MB 增至 95 MB。
+- honk beta.8：18 个国家样本全部命中预期策略组；113 条用例与 Clash 规则逐条比对，112 条一致，唯一差异为有意设计的 STUN。
+- 路由器实测（真实连接）：日本、美国、加拿大、香港、Cloudflare 的裸 IP（含 IPv6）走对应地区；OKX 走新加坡，GitLab 走美国，Netflix 走日本。热重载 2 秒，可用内存由 720 MB 降到约 660 MB。
 
 2026-12-26（已推送并发布：`main` `ba4106e` → `release` `ab519ed`）
 
@@ -66,7 +67,6 @@
 
 ## 下一步
 
-0. 发布本次 my.wei 改动，并先在 honk、再在 Clash 上实测 OKX、GitLab、Netflix 的出口。
-   - 方向：以 honk 的匹配行为为准，Clash 保持兼容。现有内核层验证只覆盖 Mihomo，后续需评估增加 honk 语义的验证（IP 规则没有 `no-resolve`）。
+0. 评估把 honk 纳入自动验证：现有内核层只覆盖 Mihomo，而规则行为以 honk 为准（IP 规则没有 `no-resolve`）。可用 `honk-core --mock-ebpf` 与路由追踪接口离线比对。
 1. 可视化编辑器第 2 阶段：网页最小版本与 GitHub Pages 部署；my.wei 改动后立即触发发布。
 2. 之后：设计私有输入；AI 建议。
