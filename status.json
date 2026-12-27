@@ -302,7 +302,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media.yaml"
     },
     "1c4f75a4a2f565d2": {
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "etag": "W/\"108d705e052a432ab5282254b801160a35909b978c9d91e3599d1eeaf9928f84\"",
       "first_failure": "2026-12-25T02:03:29+00:00",
       "format": "auto",
@@ -560,6 +560,16 @@
       "last_modified": "",
       "raw_sha256": "45ddb76fa1c2a863166d82f8d388d270f82b7cc9ad68f4d3c4a864d9555f2001",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/hk.list"
+    },
+    "311113ee7949d835": {
+      "consecutive_failures": 0,
+      "etag": "W/\"afbc452bc019b73442623cb9fd1fb4793728f0390f26b687c14cd8c814c5539e\"",
+      "first_failure": "",
+      "format": "auto",
+      "last_error": "",
+      "last_modified": "",
+      "raw_sha256": "96118dffc64d17f157b417c4366431660c74558ba95863a79e01b43b4af2dfc8",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/eBay/eBay.list"
     },
     "32c7ceed754a890a": {
       "consecutive_failures": 0,
@@ -843,12 +853,12 @@
     },
     "4dbf77a2da17ed04": {
       "consecutive_failures": 0,
-      "etag": "W/\"9957d3f8c4c2ed3d465078dac7f483736d715a4d39f988352cd8093bb94d4a80\"",
+      "etag": "W/\"a67954930161f4a3d2970f3637cd8e7855ffeb156c9d90cadfa4f3b540d8afea\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "0c2c8d809813cc59e9e1700a5ae27c88db307883fb7b191199d9114e00ae283b",
+      "raw_sha256": "3e574d9bcaa3b5923fee0e546fe37b2c70ea61d467a3dad3b8e8971fdb883913",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml"
     },
     "4fab523dea5d3ee4": {
@@ -1443,12 +1453,12 @@
     },
     "9497d167676ce0dc": {
       "consecutive_failures": 0,
-      "etag": "W/\"45a945cf89178901ba4f83599f49b2aa9b39332d5d2bb6fbc6402ae580c96f4b\"",
+      "etag": "W/\"76f1d061a6870624c1a2b4a1e5157788145df948ddcc32d70603032a5387a411\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "20ff9e4b579b50a9f03549dfdfd8a2996eec488aed82746bab4205896b452541",
+      "raw_sha256": "f0966fcc5fbf20f4a817cde0dde2a915399469994398c184916a69d78a071da8",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml"
     },
     "970022d58484531a": {
@@ -1610,6 +1620,16 @@
       "last_modified": "",
       "raw_sha256": "6ee615dbc0d4f25f05ec06724cb46eb68492af5b8b56b744f20ee8006c9cf2fa",
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Scholar/Scholar.list"
+    },
+    "b67780e1f8636ca4": {
+      "consecutive_failures": 0,
+      "etag": "W/\"635a3b14d3f1f93e276c2a7c11508ab7095bbf33bc46a4115b789c5b218e4fec\"",
+      "first_failure": "",
+      "format": "auto",
+      "last_error": "",
+      "last_modified": "",
+      "raw_sha256": "ba0eac1add3b165c7bdbd5848c3b850ae95adb377c0a5ee49fd40e3c845c63c3",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ebay.yaml"
     },
     "b6d587b1c5449979": {
       "consecutive_failures": 0,

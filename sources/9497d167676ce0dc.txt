@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 244, "fetched_at": "2026-12-26T10:25:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "20ff9e4b579b50a9f03549dfdfd8a2996eec488aed82746bab4205896b452541", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 242, "fetched_at": "2026-12-27T10:58:51+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f0966fcc5fbf20f4a817cde0dde2a915399469994398c184916a69d78a071da8", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
 d +.004430.xyz
 d +.1.tracker.eu.org
 d +.1337.abcvg.info
@@ -36,7 +36,6 @@ d +.discover.curiousfacts.blog
 d +.dmhy.best
 d +.dmhy.org
 d +.eastgame.org
-d +.edgev.duckdns.org
 d +.et8.org
 d +.evan.im
 d +.exodus.desync.com
@@ -165,7 +164,6 @@ d +.torrentleech.org
 d +.torrentsmd.com
 d +.totheglory.im
 d +.tr.abiir.top
-d +.tr.abir.ga
 d +.tr.nyacat.pw
 d +.tr3.ysagin.top
 d +.tr4ck3r.duckdns.org
@@ -180,6 +178,7 @@ d +.tracker.bluefrog.pw
 d +.tracker.bunk.im
 d +.tracker.cn.nyaa.net
 d +.tracker.corpscorp.online
+d +.tracker.cyberia.is
 d +.tracker.dhitechnical.com
 d +.tracker.dler.com
 d +.tracker.dler.org
@@ -239,7 +238,6 @@ d +.uhdbits.org
 d +.ultrahd.net
 d +.whybother.torrentonline.cc
 d +.wintersakura.net
-d +.www.2600.com
 d +.www.wareztorrent.com
 d +.zhuque.in
 d +.zmpt.cc
