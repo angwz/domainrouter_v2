@@ -302,7 +302,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media.yaml"
     },
     "1c4f75a4a2f565d2": {
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "etag": "W/\"108d705e052a432ab5282254b801160a35909b978c9d91e3599d1eeaf9928f84\"",
       "first_failure": "2026-12-25T02:03:29+00:00",
       "format": "auto",
