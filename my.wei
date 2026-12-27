@@ -14,10 +14,6 @@ SRC-PORT,9993
 https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/azure%40cn.yaml
 
 
-# OVH
-51.81.243.0/24
-2604:2dc0:200:f77::/64
-
 # Huawei
 166.108.229.0/24
 

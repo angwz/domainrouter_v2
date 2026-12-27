@@ -69,3 +69,4 @@
 | 50 | Google Cloud 单独走美国，Google 其余服务与 YouTube 的线路不变 | ✅ | 控制台与管理接口写入 `[AI]`，该分组先于 `[Google]` 匹配 |
 | 51 | eBay 走美国 | ✅ | my.wei 的 `[America]` 引用两份 eBay 上游清单 |
 | 52 | 射手网(伪) 直连时连接被重置 | ✅ | 多地实测后将 `assrt.net` 加入 `[HK]` |
+| 53 | 退租的美国旧服务器不再保留直连规则 | ✅ | my.wei 的 `[Direct]` 已移除其 IPv4 与 IPv6 网段 |
