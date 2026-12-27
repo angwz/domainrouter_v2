@@ -66,3 +66,6 @@
 | 47 | Clash 中按国家匹配 IP 的规则也要在 honk 上生效 | ✅ | `geoip.dat` 收录 `geoip-xx` 国家标签（[决定 0004](../decisions/0004-country-tags-in-geoip.md)），已发布并在路由器上以真实连接验证 |
 | 48 | 新购的法兰克福服务器在国家库中被误标为加拿大，需直连 | ✅ | my.wei 的 `[Direct]` 加入该网段；自有服务器一律显式列出，不依赖国家库 |
 | 49 | 停用的德国旧服务器不再保留直连规则 | ✅ | my.wei 的 `[Direct]` 已移除该网段 |
+| 50 | Google Cloud 单独走美国，Google 其余服务与 YouTube 的线路不变 | ✅ | 控制台与管理接口写入 `[AI]`，该分组先于 `[Google]` 匹配 |
+| 51 | eBay 走美国 | ✅ | my.wei 的 `[America]` 引用两份 eBay 上游清单 |
+| 52 | 射手网(伪) 直连时连接被重置 | ✅ | 多地实测后将 `assrt.net` 加入 `[HK]` |

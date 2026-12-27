@@ -178,6 +178,9 @@ DOMAIN-KEYWORD,annas-archive
 
 plex.tv
 
+# 射手网(伪)
+DOMAIN-SUFFIX,assrt.net
+
 # RN
 192.129.133.0/24
 2607:9d00:2000:137::/64
@@ -339,6 +342,16 @@ https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/g
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.list
 
 
+# Google Cloud：须写在 [Google] 之前的分组，控制台与管理接口单独走美国
+DOMAIN-SUFFIX,cloud.google.com
+DOMAIN,cloudconsole-pa.clients6.google.com
+DOMAIN,cloudresourcemanager.googleapis.com
+DOMAIN,cloudbilling.googleapis.com
+DOMAIN,serviceusage.googleapis.com
+DOMAIN,compute.googleapis.com
+DOMAIN,iam.googleapis.com
+
+
 # OpenAI
 DOMAIN-SUFFIX,openai.com
 DOMAIN,api.revenuecat.com
@@ -409,6 +422,11 @@ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash
 # Scholar
 https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-!cn.yaml
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Scholar/Scholar.list
+
+
+# eBay
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ebay.yaml
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/eBay/eBay.list
 
 
 # Intel
