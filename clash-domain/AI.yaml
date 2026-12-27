@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-26 18:26:14 (UTC+8)
+# UPDATED: 2026-12-27 18:59:52 (UTC+8)
 # TYPE: domain
-# TOTAL: 1135
+# TOTAL: 1142
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -1065,6 +1065,7 @@ payload:
   - '+.challenges.cloudflare.com'  # A K
   - '+.chatgpt.livekit.cloud'    # K L M T U
   - '+.client-api.arkoselabs.com'  # A K U
+  - '+.cloud.google.com'         # A
   - '+.cloudcode-pa.googleapis.com'  # N  合并 cloudcode-pa.googleapis.com L M R
   - '+.copilot.cloud.microsoft'  # I L M
   - '+.copilot.microsoft.com'    # I L M  合并 copilot.microsoft.com K
@@ -1117,11 +1118,15 @@ payload:
   - 'cdn.usefathom.com'          # Q
   - 'cloud.zed.dev'              # N
   - 'cloudaicompanion.googleapis.com'  # L M R
+  - 'cloudbilling.googleapis.com'  # A
+  - 'cloudresourcemanager.googleapis.com'  # A
+  - 'compute.googleapis.com'     # A
   - 'copilot-proxy.githubusercontent.com'  # L M
   - 'copilot-telemetry-service.githubusercontent.com'  # L M
   - 'copilot-telemetry.githubusercontent.com'  # L M
   - 'copilot-workspace.githubnext.com'  # L M
   - 'daily-cloudcode-pa.googleapis.com'  # L M N R
+  - 'iam.googleapis.com'         # A
   - 'in.appcenter.ms'            # K
   - 'location.microsoft.com'     # I K
   - 'notebooklm-pa.googleapis.com'  # L M R
@@ -1133,6 +1138,7 @@ payload:
   - 'production-openaicom-storage.azureedge.net'  # A K L M T U
   - 'robinfrontend-pa.googleapis.com'  # L M N R
   - 'servd-anthropic-website.b-cdn.net'  # L M O P
+  - 'serviceusage.googleapis.com'  # A
   - 'aicode.clients.google.com'  # L M R
   - 'aicode.clients6.google.com'  # L M R
   - 'alkalicore-pa.clients.google.com'  # L M R
@@ -1142,6 +1148,7 @@ payload:
   - 'antigravity.static.usercontent.goog'  # L M R
   - 'appsgenaiserver-pa.clients.google.com'  # L M R
   - 'appsgenaiserver-pa.clients6.google.com'  # L M R
+  - 'cloudconsole-pa.clients6.google.com'  # A
   - 'daily-cloudcode-pa.sandbox.googleapis.com'  # N
   - 'gateway.bingviz.microsoft.net'  # K
   - 'gateway.bingviz.microsoftapp.net'  # K

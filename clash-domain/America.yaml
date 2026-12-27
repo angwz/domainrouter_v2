@@ -1,9 +1,9 @@
 # NAME: America
 # GROUP: ⛳ 美国专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-26 18:26:14 (UTC+8)
+# UPDATED: 2026-12-27 18:59:52 (UTC+8)
 # TYPE: domain
-# TOTAL: 1732
+# TOTAL: 2099
 # SOURCE A: my.wei
 # SOURCE B: blackmatrix7 · USMedia/USMedia.list
 # SOURCE C: MetaCubeX · geosite/category-dev.yaml
@@ -12,14 +12,16 @@
 # SOURCE F: blackmatrix7 · Adobe/Adobe.list
 # SOURCE G: MetaCubeX · geosite/category-scholar-!cn.yaml
 # SOURCE H: blackmatrix7 · Scholar/Scholar.list
-# SOURCE I: MetaCubeX · geosite/intel.yaml
-# SOURCE J: blackmatrix7 · Intel/Intel.list
+# SOURCE I: MetaCubeX · geosite/ebay.yaml
+# SOURCE J: blackmatrix7 · eBay/eBay.list
+# SOURCE K: MetaCubeX · geosite/intel.yaml
+# SOURCE L: blackmatrix7 · Intel/Intel.list
 payload:
   - '+.android'                # C
   - '+.java'                   # C
   - '+.mit'                    # G H
-  - '+.us'                     # A  覆盖 +.hulu.us B, +.intel.us I J 等 3 条
-  - '+.01.org'                 # C I J
+  - '+.us'                     # A  覆盖 +.billpoint.us I, +.ebay.us I 等 6 条
+  - '+.01.org'                 # C K L
   - '+.10xfotolia.com'         # E F
   - '+.112263.com'             # B
   - '+.1lib.cloud'             # G H
@@ -32,20 +34,25 @@ payload:
   - '+.1lib.sk'                # G
   - '+.1lib.to'                # G H
   - '+.1lib.tw'                # G H
+  - '+.21centuryaccess.com'    # I
   - '+.2lib.org'               # G H
   - '+.2o7.net'                # E F
   - '+.3lib.net'               # G H
+  - '+.4ebaytraders.com'       # I
   - '+.aacrjournals.org'       # G
   - '+.ac.ir'                  # G
   - '+.ac.uk'                  # G  覆盖 +.ic.ac.uk H, +.imperial.ac.uk H 等 3 条
   - '+.accountkit.com'         # C
+  - '+.achievementanalytics.com'  # I
   - '+.aclweb.org'             # G H
   - '+.acm.org'                # G H
-  - '+.acpica.com'             # C I J
+  - '+.acpica.com'             # C K L
   - '+.acrobat.com'            # E F
   - '+.acs.org'                # G H
   - '+.adaptivecards.io'       # C
   - '+.adbecrsl.com'           # E F
+  - '+.adcommerce.cn'          # I
+  - '+.adcommerce.tv'          # I
   - '+.adobe-aemassets-value.com'  # E F
   - '+.adobe-audience-finder.com'  # E F
   - '+.adobe-video-partner-finder.com'  # E F
@@ -101,14 +108,14 @@ payload:
   - '+.almalinux.org'          # C
   - '+.alphaxiv.org'           # G
   - '+.alpinelinux.org'        # C
-  - '+.altera.com'             # I J
-  - '+.alteraforum.com'        # I J
-  - '+.alteraforums.com'       # J
-  - '+.alteraforums.net'       # J
-  - '+.alterauserforum.com'    # J
-  - '+.alterauserforum.net'    # J
-  - '+.alterauserforums.com'   # J
-  - '+.alterauserforums.net'   # J
+  - '+.altera.com'             # K L
+  - '+.alteraforum.com'        # K L
+  - '+.alteraforums.com'       # L
+  - '+.alteraforums.net'       # L
+  - '+.alterauserforum.com'    # L
+  - '+.alterauserforum.net'    # L
+  - '+.alterauserforums.com'   # L
+  - '+.alterauserforums.net'   # L
   - '+.altmetric.com'          # G H
   - '+.amamanualofstyle.com'   # G H
   - '+.amlg.io'                # B
@@ -131,9 +138,11 @@ payload:
   - '+.api-extractor.com'      # C
   - '+.apisof.net'             # C
   - '+.appcenter.ms'           # C
+  - '+.appforebay.cn'          # I
   - '+.apple-cloudkit.com'     # C D
   - '+.apple-mapkit.com'       # C D  覆盖 cdn-cn.apple-mapkit.com C, cdn-cn1.apple-mapkit.com C 等 10 条
   - '+.appleswift.com'         # C D
+  - '+.appsonebay.net'         # I
   - '+.apress.com'             # G H
   - '+.aps.org'                # G H
   - '+.arabidopsis.org'        # G
@@ -147,6 +156,7 @@ payload:
   - '+.artstor.org'            # G
   - '+.arxiv.org'              # G H
   - '+.ascelibrary.org'        # G H
+  - '+.asebay.com'             # I
   - '+.asha.org'               # G H
   - '+.askubuntu.com'          # C
   - '+.asm.org'                # G H
@@ -161,16 +171,24 @@ payload:
   - '+.atom.io'                # C
   - '+.atscaleconference.com'  # C
   - '+.authorxml.com'          # E F
+  - '+.automobile.fr'          # I
   - '+.azurecr.io'             # C
   - '+.b-ok.africa'            # G H
   - '+.b-ok.asia'              # G H
   - '+.b-ok.cc'                # G H
   - '+.b-ok.global'            # G H
   - '+.b-ok.org'               # G H
+  - '+.baazee.com'             # I
   - '+.badgen.net'             # C
-  - '+.barefootnetworks.com'   # I J
+  - '+.barefootnetworks.com'   # K L
   - '+.behance.net'            # E F
   - '+.berkeley.edu'           # G H
+  - '+.bidbay.com'             # I
+  - '+.bidorbuyindia.com'      # I
+  - '+.billpoint.com'          # I
+  - '+.billpoint.info'         # I
+  - '+.billpoint.tv'           # I
+  - '+.billpointnewzealand.com'  # I
   - '+.bintray.com'            # C
   - '+.biologists.com'         # G
   - '+.biomedcentral.com'      # G H
@@ -180,6 +198,7 @@ payload:
   - '+.blackstonespoliceservice.com'  # G H
   - '+.blackwell-synergy.com'  # H
   - '+.blazor.net'             # C
+  - '+.blogebay.com'           # I
   - '+.blogoverflow.com'       # C
   - '+.bloomsburycollections.com'  # G
   - '+.bloomsburydesignlibrary.com'  # G
@@ -188,6 +207,7 @@ payload:
   - '+.bmonkeys.net'           # C
   - '+.boldgrid.com'           # C
   - '+.book4you.org'           # G H
+  - '+.bookclubcorner.com'     # I
   - '+.bookfi.net'             # G H
   - '+.booksc.eu'              # G H
   - '+.booksc.me'              # G H
@@ -208,13 +228,20 @@ payload:
   - '+.buck.build'             # C
   - '+.buckbuild.com'          # C
   - '+.bugsnag.com'            # C
+  - '+.builtfromebay.com'      # I
   - '+.builtwithnix.org'       # C
   - '+.businesscatalyst.com'   # E F
   - '+.busybox.net'            # C
-  - '+.buyaltera.com'          # I J
+  - '+.buyaltera.com'          # K L
+  - '+.buyitnow.com'           # I
+  - '+.buyitnow.net'           # I
+  - '+.buyitnow.org'           # I
+  - '+.buyitnow.tv'            # I
+  - '+.buyitnowshop.net'       # I
   - '+.bvdinfo.com'            # G
   - '+.cabdirect.org'          # H
   - '+.cachix.org'             # C
+  - '+.cafr.ca'                # I
   - '+.cairn.info'             # G
   - '+.calendarserver.org'     # C D
   - '+.callhulu.com'           # B
@@ -224,7 +251,9 @@ payload:
   - '+.cambridgeschoolshakespeare.com'  # G H
   - '+.canonical.com'          # C
   - '+.capitaliq.com'          # G
+  - '+.carebay.com'            # I
   - '+.carekit.org'            # C D
+  - '+.cargigileads.com'       # I
   - '+.cas.org'                # G H
   - '+.cbs.com'                # B
   - '+.cbsaavideo.com'         # B
@@ -247,29 +276,31 @@ payload:
   - '+.cbstelevisioncity.com'  # B
   - '+.ccnsite.com'            # E F
   - '+.ccpsx.com'              # E F
+  - '+.cdn-terapeak.com'       # I
+  - '+.cebay.com'              # I
   - '+.ceicdata.com'           # G
-  - '+.celeron.com'            # I J
-  - '+.celeron.net'            # I J
+  - '+.celeron.com'            # K L
+  - '+.celeron.net'            # K L
   - '+.cell.com'               # G H
   - '+.centos.org'             # C
-  - '+.centrino.com'           # I J
-  - '+.centrino.net'           # I J
+  - '+.centrino.com'           # K L
+  - '+.centrino.net'           # K L
   - '+.chemnetbase.com'        # G
-  - '+.chips.com'              # I J
+  - '+.chips.com'              # K L
   - '+.chocolatey.org'         # C
   - '+.choicereviews.org'      # G
-  - '+.cilk.com'               # I J
-  - '+.cilk.net'               # I J
+  - '+.cilk.com'               # K L
+  - '+.cilk.net'               # K L
   - '+.cios.org'               # G
   - '+.cityu.hk'               # G
   - '+.clarivate.com'          # G H
-  - '+.clearlinux.cn'          # J
-  - '+.clearlinux.org'         # C I J
+  - '+.clearlinux.cn'          # L
+  - '+.clearlinux.org'         # C K L
   - '+.clinicalkey.com'        # G
   - '+.clojure.org'            # C
-  - '+.cloudinsights.com'      # I J
+  - '+.cloudinsights.com'      # K L
   - '+.cloudwp.dev'            # C
-  - '+.clusterconnection.com'  # I J
+  - '+.clusterconnection.com'  # K L
   - '+.cmu.edu'                # G
   - '+.cnki.net'               # H
   - '+.cnpmjs.org'             # C
@@ -279,7 +310,9 @@ payload:
   - '+.codebuff.com'           # C
   - '+.codeforaliving.io'      # C
   - '+.codethemicrobit.com'    # C
-  - '+.comm-verse.com'         # I
+  - '+.collective99.com'       # I
+  - '+.comm-verse.com'         # K
+  - '+.commerceos.com'         # I
   - '+.compass.is'             # C
   - '+.componentkit.org'       # C
   - '+.compose-spec.io'        # C
@@ -288,9 +321,16 @@ payload:
   - '+.computingreviews.com'   # G H
   - '+.comsoc.org'             # G
   - '+.conda.io'               # C
+  - '+.connectcommerce.cn'     # I
+  - '+.connectcommerce.hk'     # I
+  - '+.connectcommerce.info'   # I
+  - '+.connectcommerce.tv'     # I
+  - '+.connectedcommerce.cn'   # I
+  - '+.connectedcommerce.com'  # I
+  - '+.connectedcommerce.tv'   # I
   - '+.consul.io'              # C
-  - '+.coreduo.com'            # I J
-  - '+.coreextreme.com'        # I J
+  - '+.coreduo.com'            # K L
+  - '+.coreextreme.com'        # K L
   - '+.cotolia.com'            # E F
   - '+.cpan.org'               # C
   - '+.cqvip.com'              # H
@@ -298,15 +338,20 @@ payload:
   - '+.crates.io'              # C
   - '+.creativecloud.com'      # E F
   - '+.creativesdk.com'        # E F
+  - '+.crececonebay.com'       # I
+  - '+.creditcardsbay.com'     # I
   - '+.crocoblock.com'         # C
   - '+.crossref.org'           # H
-  - '+.crosswalk-project.com'  # I J
-  - '+.crosswalk-project.net'  # I J
+  - '+.crosswalk-project.com'  # K L
+  - '+.crosswalk-project.net'  # K L
   - '+.csiro.au'               # H
   - '+.csrankings.org'         # G
   - '+.cuhk.hk'                # G
   - '+.cups.org'               # C D
   - '+.cve.org'                # C
+  - '+.cyber-bay.cn'           # I
+  - '+.cyber-bay.info'         # I
+  - '+.cyber-bay.org'          # I
   - '+.cygwin.com'             # C
   - '+.cython.org'             # C
   - '+.dart.dev'               # C
@@ -314,7 +359,10 @@ payload:
   - '+.dartpad.dev'            # C
   - '+.datalore.io'            # C
   - '+.datasheets360.com'      # G
+  - '+.dba.dk'                 # I
   - '+.de1lib.org'             # G H
+  - '+.dealbay.com'            # I
+  - '+.dealtime.com'           # I
   - '+.debian.com'             # D
   - '+.debian.org'             # C
   - '+.deepdyve.com'           # H
@@ -328,11 +376,12 @@ payload:
   - '+.dev.to'                 # C
   - '+.developria.com'         # E F
   - '+.devopsassessment.net'   # C
+  - '+.didce.com'              # I
   - '+.discourse-cdn.com'      # C
   - '+.discourse.group'        # C
   - '+.discourse.org'          # C
-  - '+.dml-lang.org'           # I
-  - '+.doceapower.com'         # I J
+  - '+.dml-lang.org'           # K
+  - '+.doceapower.com'         # K L
   - '+.docker.com'             # C D
   - '+.docker.io'              # C D
   - '+.dockerstatic.com'       # C
@@ -345,20 +394,196 @@ payload:
   - '+.dot.net'                # C
   - '+.dotdeb.org'             # C
   - '+.douwriteright.com'      # E F
+  - '+.douya.org'              # I
   - '+.draftjs.org'            # C
+  - '+.dreamtoplay.com'        # I
   - '+.dtci.co'                # B
   - '+.dtci.technology'        # B
-  - '+.easic.com'              # I J
+  - '+.e-bay.com'              # I
+  - '+.e-bay.it'               # I J
+  - '+.e-bay.net'              # I
+  - '+.eachpay.com'            # I
+  - '+.eachpay.net'            # I
+  - '+.easic.com'              # K L
+  - '+.ebahy.com'              # I
+  - '+.ebay-authenticate.net'  # I
+  - '+.ebay-confirm.com'       # I
+  - '+.ebay-course.com'        # I
+  - '+.ebay-cz.com'            # I
+  - '+.ebay-delivery.com'      # I
+  - '+.ebay-discoveries.com'   # I
+  - '+.ebay-fashion.com'       # I
+  - '+.ebay-inc.com'           # I
+  - '+.ebay-inc.net'           # I
+  - '+.ebay-inc.org'           # I
+  - '+.ebay-online.com'        # I
+  - '+.ebay-sales.com'         # I
+  - '+.ebay-stories.com'       # I
+  - '+.ebay-us.com'            # I J
+  - '+.ebay-vacation.com'      # I
+  - '+.ebay.at'                # I J
+  - '+.ebay.be'                # I J
+  - '+.ebay.ca'                # I J
+  - '+.ebay.ch'                # I J
+  - '+.ebay.cn'                # I J
+  - '+.ebay.com'               # I J
+  - '+.ebay.de'                # I J
+  - '+.ebay.es'                # I J
+  - '+.ebay.fr'                # I J
+  - '+.ebay.ie'                # I J
+  - '+.ebay.in'                # I J
+  - '+.ebay.it'                # I J
+  - '+.ebay.jp'                # I
+  - '+.ebay.lt'                # I J
+  - '+.ebay.mn'                # I
+  - '+.ebay.nl'                # I J
+  - '+.ebay.org'               # I
+  - '+.ebay.ph'                # I J
+  - '+.ebay.pk'                # I J
+  - '+.ebay.pl'                # I J
+  - '+.ebay.sg'                # I
+  - '+.ebay.vn'                # I
+  - '+.ebay25.com'             # I
+  - '+.ebay68.com'             # I
+  - '+.ebaya.com'              # I
+  - '+.ebayads.com'            # I
+  - '+.ebayads.net'            # I
+  - '+.ebayadvertising.cn'     # I
+  - '+.ebayadvertising.com'    # I
+  - '+.ebayanunsios.net'       # I
+  - '+.ebayauction.com'        # I
+  - '+.ebayaustralia.com'      # I
+  - '+.ebaybags.com'           # I
+  - '+.ebaybank.com'           # I
+  - '+.ebaybenefits.com'       # I
+  - '+.ebayboutique.com'       # I
+  - '+.ebayca.com'             # I
+  - '+.ebayca.org'             # I
+  - '+.ebaycafe.com'           # I
+  - '+.ebaycar.com'            # I
+  - '+.ebaycareers.com'        # I
+  - '+.ebaycdn.net'            # I J
+  - '+.ebaychina.net'          # I
+  - '+.ebayclassifieds.cn'     # I
+  - '+.ebayclassifieds.com'    # I
+  - '+.ebayclassifieds.info'   # I
+  - '+.ebayclassifieds.org'    # I
+  - '+.ebayclassifieds.tv'     # I
+  - '+.ebayclassifiedsgroup.com'  # I
+  - '+.ebayclassifiedsgroup.info'  # I
+  - '+.ebayclassifiedsgroup.org'  # I
+  - '+.ebayclassifies.com'     # I
+  - '+.ebayclub.com'           # I
+  - '+.ebaycoins.com'          # I
+  - '+.ebaycom.com'            # I
+  - '+.ebaycommercenetwork.com'  # I
+  - '+.ebaycourse.com'         # I
+  - '+.ebayd.com'              # I
+  - '+.ebayde.com'             # I
+  - '+.ebaydesc.cn'            # I
+  - '+.ebaydlassifieds.com'    # I
+  - '+.ebaydns.cn'             # I
+  - '+.ebaydts.com'            # I
+  - '+.ebayedu.com'            # I
+  - '+.ebayeletro.com'         # I
+  - '+.ebayenterprise.cn'      # I
+  - '+.ebayenterprise.com'     # I
+  - '+.ebayenterprise.info'    # I
+  - '+.ebayenterprise.net'     # I
+  - '+.ebayenterprise.tv'      # I
+  - '+.ebayetc.com'            # I
+  - '+.ebayexpress.sg'         # I
+  - '+.ebayfashion.com'        # I
+  - '+.ebayfashion.net'        # I
+  - '+.ebayforcharity.org'     # I
+  - '+.ebayforeclosure.org'    # I
+  - '+.ebayfrance.com'         # I
+  - '+.ebayglobalshipping.com'  # I
+  - '+.ebaygroup.com'          # I
+  - '+.ebayhabit.com'          # I
+  - '+.ebayheels.com'          # I
+  - '+.ebayhots.com'           # I
+  - '+.ebayimg.com'            # I J
+  - '+.ebayinc.com'            # I J
+  - '+.ebayinc.net'            # I
+  - '+.ebayinc.org'            # I
+  - '+.ebayincconnectedcommerce.net'  # I
+  - '+.ebayinkblog.com'        # I
+  - '+.ebayinternetsalestax.com'  # I
+  - '+.ebayit.com'             # I
+  - '+.ebayjewelry.com'        # I
+  - '+.ebayjob.com'            # I
+  - '+.ebaykorea.com'          # J
+  - '+.ebayla.org'             # I
+  - '+.ebaylisting.com'        # I
+  - '+.ebaylocal.net'          # I
+  - '+.ebaylocationsdevacances.com'  # I
+  - '+.ebaymag.com'            # I
+  - '+.ebaymainstreet.com'     # I J
+  - '+.ebaymall.com'           # I
+  - '+.ebaymarketplace.net'    # I
+  - '+.ebaymotors.ca'          # I
+  - '+.ebaymotors.cn'          # I
+  - '+.ebaymotors.com'         # I
+  - '+.ebaymotors.org'         # I
+  - '+.ebaymotorsblog.com'     # I
+  - '+.ebaynow.com'            # I
+  - '+.ebaynyc.com'            # I
+  - '+.ebayon.com'             # I
+  - '+.ebayon.net'             # I
+  - '+.ebayoncampus.com'       # I
+  - '+.ebayopen.com'           # I
+  - '+.ebayopensource.com'     # I
+  - '+.ebayopensource.net'     # I
+  - '+.ebaypakistan.net'       # I
+  - '+.ebaypark.com'           # I
+  - '+.ebayparts.com'          # I
+  - '+.ebaypedia.cn'           # I
+  - '+.ebayprivacycenter.com'  # I J
+  - '+.ebayqq.com'             # I
+  - '+.ebayradio.com'          # I
+  - '+.ebayrtm.com'            # I J
+  - '+.ebayseller.com'         # I
+  - '+.ebayshoesstore.com'     # I
+  - '+.ebayshop.com'           # I
+  - '+.ebayshop111.com'        # I
+  - '+.ebayshopping.cn'        # I
+  - '+.ebayshopping.org'       # I
+  - '+.ebaysocial.com'         # I
+  - '+.ebaysocial.ru'          # I
+  - '+.ebaysoho.com'           # I
+  - '+.ebaysohos.com'          # I
+  - '+.ebaystatic.cn'          # I
+  - '+.ebaystatic.com'         # I J
+  - '+.ebaystore.com'          # I
+  - '+.ebaystore77.com'        # I
+  - '+.ebaystores.cn'          # I
+  - '+.ebaystyle.com'          # I
+  - '+.ebaysweden.com'         # I
+  - '+.ebayt.com'              # I
+  - '+.ebaytechblog.com'       # I
+  - '+.ebaytopratedseller.net'  # I
+  - '+.ebaytrading.com'        # I
+  - '+.ebaytradingassistant.com'  # I
+  - '+.ebaytv.org'             # I
+  - '+.ebayuae.net'            # I
+  - '+.ebayvakantiehuizen.com'  # I
+  - '+.ebayvalet.com'          # I
+  - '+.ebayvietnam.net'        # I
+  - '+.ebayworlds.com'         # I
+  - '+.ebayy.com'              # I
   - '+.ebsco.com'              # G
   - '+.ebscohost.com'          # G H
   - '+.echocdn.com'            # E F
   - '+.echosign.com'           # E F
   - '+.ecr.aws'                # C
   - '+.edgefonts.net'          # E F
+  - '+.edisebay.com'           # I
   - '+.editorx.com'            # C
   - '+.edu.hk'                 # G
   - '+.edu.ir'                 # G
   - '+.eduhk.hk'               # G
+  - '+.eebay.com'              # I
   - '+.elastic.co'             # D
   - '+.elastic.com'            # D
   - '+.electrochem.org'        # G
@@ -383,19 +608,23 @@ payload:
   - '+.enablementadobe.com'    # E F
   - '+.endnote.com'            # H
   - '+.engineeringvillage.com'  # G H
-  - '+.enpirion.com'           # I J
+  - '+.enpirion.com'           # K L
   - '+.epigeum.com'            # G H
+  - '+.epinions.com'           # I
   - '+.erlang.org'             # C
   - '+.err.sh'                 # C
+  - '+.esmplus.com'            # J
   - '+.espn.com'               # B
   - '+.espn.net'               # B
   - '+.espncdn.com'            # B
   - '+.espnqa.com'             # B
+  - '+.eu-consumer-empowerment.com'  # I
   - '+.eurekaselect.com'       # G
   - '+.europepmc.org'          # G H
   - '+.evise.com'              # G H
-  - '+.exascale-tech.com'      # I J
-  - '+.exploreintel.com'       # I J
+  - '+.exascale-tech.com'      # K L
+  - '+.expertmaker.com'        # I
+  - '+.exploreintel.com'       # K L
   - '+.f8.com'                 # C
   - '+.facebookappcenter.info'  # C
   - '+.facebookappcenter.net'  # C
@@ -404,6 +633,7 @@ payload:
   - '+.facebookdevelopergarage.com'  # C
   - '+.faciometrics.com'       # C
   - '+.facultyopinions.com'    # G
+  - '+.fairmarket.com'         # I
   - '+.fastlane.ci'            # C
   - '+.fastlane.tools'         # C
   - '+.fasttext.cc'            # C
@@ -449,11 +679,13 @@ payload:
   - '+.fotolja.com'            # E F
   - '+.foundationdb.org'       # C D
   - '+.fptolia.com'            # E F
+  - '+.fragrancebay.com'       # I
   - '+.framer.com'             # C
   - '+.framer.website'         # C
   - '+.framercanvas.com'       # C
   - '+.framerstatic.com'       # C
   - '+.framerusercontent.com'  # C
+  - '+.francemail.com'         # I
   - '+.freebsd.org'            # C
   - '+.freebuff.com'           # C
   - '+.freehulu.com'           # B
@@ -515,6 +747,8 @@ payload:
   - '+.gitlab.com'             # C D
   - '+.gitlab.io'              # C D
   - '+.gitlab.net'             # C
+  - '+.gittigidiyor.net'       # I
+  - '+.gittigidiyorsikayet.com'  # I
   - '+.global-sci.org'         # G
   - '+.globalsign.com'         # F
   - '+.globalspec.com'         # G
@@ -530,16 +764,22 @@ payload:
   - '+.golang.com'             # C
   - '+.golang.net'             # C
   - '+.golang.org'             # C
-  - '+.gordonmoore.com'        # I J
+  - '+.gordonmoore.com'        # K L
   - '+.gostorego.com'          # E F
   - '+.grafana.com'            # C
   - '+.grafana.net'            # C
-  - '+.granulate.io'           # I
+  - '+.granulate.io'           # K
   - '+.graphengine.io'         # C
   - '+.grazie.ai'              # C
   - '+.grss-ieee.org'          # G
-  - '+.hackharassment.com'     # I
+  - '+.gumtree.sg'             # I
+  - '+.hackharassment.com'     # K
   - '+.hacklang.org'           # C
+  - '+.half.com'               # I
+  - '+.half.tv'                # I
+  - '+.halfcanada.com'         # I
+  - '+.halfjapan.com'          # I
+  - '+.handbagsoutletebay.com'  # I
   - '+.hashicorp.com'          # C
   - '+.haskell.org'            # C
   - '+.haskellstack.org'       # C
@@ -589,8 +829,9 @@ payload:
   - '+.hulutv.com'             # B
   - '+.huluusa.com'            # B
   - '+.hyper.is'               # C
-  - '+.hyperscan.io'           # C I J
+  - '+.hyperscan.io'           # C K L
   - '+.icevirtuallibrary.com'  # G H
+  - '+.iebay.com'              # I
   - '+.ieee-aess.org'          # G
   - '+.ieee-cas.org'           # G
   - '+.ieee-ccnc.org'          # G
@@ -638,177 +879,179 @@ payload:
   - '+.imf.org'                # H
   - '+.imperialbusiness.school'  # G H
   - '+.informs.org'            # G H
-  - '+.insidefilms.com'        # I J
+  - '+.insidefilms.com'        # K L
   - '+.insiderdevtour.com'     # C
-  - '+.insight.tech'           # I
-  - '+.intc.com'               # I J
-  - '+.intel-research.net'     # I J
-  - '+.intel-university-collaboration.net'  # I J
-  - '+.intel.ac'               # I J
-  - '+.intel.ae'               # I J
-  - '+.intel.af'               # I J
-  - '+.intel.ag'               # I J
-  - '+.intel.ai'               # I J
-  - '+.intel.ar'               # I J
-  - '+.intel.at'               # I J
-  - '+.intel.az'               # I J
-  - '+.intel.ba'               # I J
-  - '+.intel.bg'               # I J
-  - '+.intel.bh'               # I J
-  - '+.intel.bi'               # I J
-  - '+.intel.bo'               # I J
-  - '+.intel.bs'               # I J
-  - '+.intel.by'               # I J
-  - '+.intel.ca'               # I J
-  - '+.intel.cc'               # I J
-  - '+.intel.cg'               # I J
-  - '+.intel.ch'               # I J
-  - '+.intel.cl'               # I J
-  - '+.intel.cm'               # I J
-  - '+.intel.cn'               # I J
-  - '+.intel.co'               # I
-  - '+.intel.com'              # I J
-  - '+.intel.cr'               # I J
-  - '+.intel.cu'               # I J
-  - '+.intel.cz'               # I J
-  - '+.intel.de'               # I J
-  - '+.intel.dev'              # I
-  - '+.intel.dk'               # I J
-  - '+.intel.dz'               # I J
-  - '+.intel.ec'               # I J
-  - '+.intel.ee'               # I J
-  - '+.intel.eg'               # I J
-  - '+.intel.es'               # I J
-  - '+.intel.eu'               # I J
-  - '+.intel.fi'               # I J
-  - '+.intel.fr'               # I J
-  - '+.intel.ga'               # I J
-  - '+.intel.gd'               # I J
-  - '+.intel.ge'               # I J
-  - '+.intel.gg'               # I
-  - '+.intel.gl'               # I J
-  - '+.intel.gm'               # I J
-  - '+.intel.gr'               # I J
-  - '+.intel.gs'               # I J
-  - '+.intel.gt'               # I J
-  - '+.intel.gy'               # I J
-  - '+.intel.hk'               # I J
-  - '+.intel.hn'               # I J
-  - '+.intel.ht'               # I J
-  - '+.intel.hu'               # I J
-  - '+.intel.id'               # I
-  - '+.intel.ie'               # I J
-  - '+.intel.in'               # I J
-  - '+.intel.io'               # I J
-  - '+.intel.it'               # I J
-  - '+.intel.je'               # I J
-  - '+.intel.jo'               # I J
-  - '+.intel.jp'               # I J
-  - '+.intel.ke'               # I J
-  - '+.intel.la'               # I J
-  - '+.intel.lc'               # I J
-  - '+.intel.lk'               # I J
-  - '+.intel.lt'               # I J
-  - '+.intel.lu'               # I J
-  - '+.intel.ly'               # I J
-  - '+.intel.ma'               # I J
-  - '+.intel.md'               # I J
-  - '+.intel.me'               # I J
-  - '+.intel.mg'               # I J
-  - '+.intel.mk'               # I J
-  - '+.intel.mn'               # I J
-  - '+.intel.mp'               # I J
-  - '+.intel.mt'               # I J
-  - '+.intel.mu'               # I J
-  - '+.intel.mw'               # I J
-  - '+.intel.mx'               # I J
-  - '+.intel.my'               # I J
-  - '+.intel.ng'               # I J
-  - '+.intel.nl'               # I J
-  - '+.intel.nu'               # I J
-  - '+.intel.nz'               # I J
-  - '+.intel.pa'               # I J
-  - '+.intel.pe'               # I J
-  - '+.intel.ph'               # I J
-  - '+.intel.pl'               # I J
-  - '+.intel.pn'               # I J
-  - '+.intel.re'               # I J
-  - '+.intel.ro'               # I J
-  - '+.intel.ru'               # I J
-  - '+.intel.rw'               # I J
-  - '+.intel.sa'               # I J
-  - '+.intel.sc'               # I J
-  - '+.intel.se'               # I J
-  - '+.intel.sg'               # I J
-  - '+.intel.si'               # I J
-  - '+.intel.sk'               # I J
-  - '+.intel.sn'               # I J
-  - '+.intel.sr'               # I J
-  - '+.intel.st'               # I J
-  - '+.intel.sv'               # I J
-  - '+.intel.sx'               # I J
-  - '+.intel.sy'               # I J
-  - '+.intel.tf'               # I J
-  - '+.intel.tj'               # I J
-  - '+.intel.tl'               # I J
-  - '+.intel.tm'               # I J
-  - '+.intel.tn'               # I J
-  - '+.intel.tt'               # I J
-  - '+.intel.tv'               # I J
-  - '+.intel.tw'               # I J
-  - '+.intel.ua'               # I J
-  - '+.intel.uk'               # I J
-  - '+.intel.uy'               # I J
-  - '+.intel.uz'               # I J
-  - '+.intel.vg'               # I J
-  - '+.intel.vn'               # I J
-  - '+.intel.vu'               # I J
-  - '+.intel.wf'               # I J
-  - '+.intel.yt'               # I J
-  - '+.intelamericasstore.com'  # I J
-  - '+.intelapacstore.com'     # I J
-  - '+.intelatom.net'          # I J
-  - '+.intelcapital.com'       # I J
-  - '+.intelcapital.net'       # I J
-  - '+.intelcloudbuilders.com'  # I J
-  - '+.intelcloudfinder.com'   # I J
-  - '+.intelemeastore.com'     # I J
-  - '+.inteleventexpress.com'  # I J
-  - '+.intelforchange.com'     # I J
-  - '+.intelfreepress.com'     # I J
-  - '+.intelgo.net'            # I J
-  - '+.intelinsight.com'       # I J
-  - '+.inteliotmarketplace.com'  # I J
-  - '+.intell.com'             # I J
-  - '+.intellearningseries.com'  # I J
+  - '+.insight.tech'           # K
+  - '+.intc.com'               # K L
+  - '+.intel-research.net'     # K L
+  - '+.intel-university-collaboration.net'  # K L
+  - '+.intel.ac'               # K L
+  - '+.intel.ae'               # K L
+  - '+.intel.af'               # K L
+  - '+.intel.ag'               # K L
+  - '+.intel.ai'               # K L
+  - '+.intel.ar'               # K L
+  - '+.intel.at'               # K L
+  - '+.intel.az'               # K L
+  - '+.intel.ba'               # K L
+  - '+.intel.bg'               # K L
+  - '+.intel.bh'               # K L
+  - '+.intel.bi'               # K L
+  - '+.intel.bo'               # K L
+  - '+.intel.bs'               # K L
+  - '+.intel.by'               # K L
+  - '+.intel.ca'               # K L
+  - '+.intel.cc'               # K L
+  - '+.intel.cg'               # K L
+  - '+.intel.ch'               # K L
+  - '+.intel.cl'               # K L
+  - '+.intel.cm'               # K L
+  - '+.intel.cn'               # K L
+  - '+.intel.co'               # K
+  - '+.intel.com'              # K L
+  - '+.intel.cr'               # K L
+  - '+.intel.cu'               # K L
+  - '+.intel.cz'               # K L
+  - '+.intel.de'               # K L
+  - '+.intel.dev'              # K
+  - '+.intel.dk'               # K L
+  - '+.intel.dz'               # K L
+  - '+.intel.ec'               # K L
+  - '+.intel.ee'               # K L
+  - '+.intel.eg'               # K L
+  - '+.intel.es'               # K L
+  - '+.intel.eu'               # K L
+  - '+.intel.fi'               # K L
+  - '+.intel.fr'               # K L
+  - '+.intel.ga'               # K L
+  - '+.intel.gd'               # K L
+  - '+.intel.ge'               # K L
+  - '+.intel.gg'               # K
+  - '+.intel.gl'               # K L
+  - '+.intel.gm'               # K L
+  - '+.intel.gr'               # K L
+  - '+.intel.gs'               # K L
+  - '+.intel.gt'               # K L
+  - '+.intel.gy'               # K L
+  - '+.intel.hk'               # K L
+  - '+.intel.hn'               # K L
+  - '+.intel.ht'               # K L
+  - '+.intel.hu'               # K L
+  - '+.intel.id'               # K
+  - '+.intel.ie'               # K L
+  - '+.intel.in'               # K L
+  - '+.intel.io'               # K L
+  - '+.intel.it'               # K L
+  - '+.intel.je'               # K L
+  - '+.intel.jo'               # K L
+  - '+.intel.jp'               # K L
+  - '+.intel.ke'               # K L
+  - '+.intel.la'               # K L
+  - '+.intel.lc'               # K L
+  - '+.intel.lk'               # K L
+  - '+.intel.lt'               # K L
+  - '+.intel.lu'               # K L
+  - '+.intel.ly'               # K L
+  - '+.intel.ma'               # K L
+  - '+.intel.md'               # K L
+  - '+.intel.me'               # K L
+  - '+.intel.mg'               # K L
+  - '+.intel.mk'               # K L
+  - '+.intel.mn'               # K L
+  - '+.intel.mp'               # K L
+  - '+.intel.mt'               # K L
+  - '+.intel.mu'               # K L
+  - '+.intel.mw'               # K L
+  - '+.intel.mx'               # K L
+  - '+.intel.my'               # K L
+  - '+.intel.ng'               # K L
+  - '+.intel.nl'               # K L
+  - '+.intel.nu'               # K L
+  - '+.intel.nz'               # K L
+  - '+.intel.pa'               # K L
+  - '+.intel.pe'               # K L
+  - '+.intel.ph'               # K L
+  - '+.intel.pl'               # K L
+  - '+.intel.pn'               # K L
+  - '+.intel.re'               # K L
+  - '+.intel.ro'               # K L
+  - '+.intel.ru'               # K L
+  - '+.intel.rw'               # K L
+  - '+.intel.sa'               # K L
+  - '+.intel.sc'               # K L
+  - '+.intel.se'               # K L
+  - '+.intel.sg'               # K L
+  - '+.intel.si'               # K L
+  - '+.intel.sk'               # K L
+  - '+.intel.sn'               # K L
+  - '+.intel.sr'               # K L
+  - '+.intel.st'               # K L
+  - '+.intel.sv'               # K L
+  - '+.intel.sx'               # K L
+  - '+.intel.sy'               # K L
+  - '+.intel.tf'               # K L
+  - '+.intel.tj'               # K L
+  - '+.intel.tl'               # K L
+  - '+.intel.tm'               # K L
+  - '+.intel.tn'               # K L
+  - '+.intel.tt'               # K L
+  - '+.intel.tv'               # K L
+  - '+.intel.tw'               # K L
+  - '+.intel.ua'               # K L
+  - '+.intel.uk'               # K L
+  - '+.intel.uy'               # K L
+  - '+.intel.uz'               # K L
+  - '+.intel.vg'               # K L
+  - '+.intel.vn'               # K L
+  - '+.intel.vu'               # K L
+  - '+.intel.wf'               # K L
+  - '+.intel.yt'               # K L
+  - '+.intelamericasstore.com'  # K L
+  - '+.intelapacstore.com'     # K L
+  - '+.intelatom.net'          # K L
+  - '+.intelcapital.com'       # K L
+  - '+.intelcapital.net'       # K L
+  - '+.intelcloudbuilders.com'  # K L
+  - '+.intelcloudfinder.com'   # K L
+  - '+.intelemeastore.com'     # K L
+  - '+.inteleventexpress.com'  # K L
+  - '+.intelforchange.com'     # K L
+  - '+.intelfreepress.com'     # K L
+  - '+.intelgo.net'            # K L
+  - '+.intelinsight.com'       # K L
+  - '+.inteliotmarketplace.com'  # K L
+  - '+.intell.com'             # K L
+  - '+.intellearningseries.com'  # K L
   - '+.intellij.com'           # C
   - '+.intellij.net'           # C
   - '+.intellij.org'           # C
-  - '+.intellinuxgraphics.com'  # C I J
-  - '+.intellinuxgraphics.net'  # C I J
-  - '+.intellinuxwireless.net'  # I J
-  - '+.intelnervana.com'       # I J
-  - '+.intelnet.component'     # J
-  - '+.intelplay.com'          # I J
-  - '+.intelquark.com'         # I J
-  - '+.intelrealsense.cn'      # I J
-  - '+.intelrealsense.com'     # I J
-  - '+.intelrealsense.net'     # I
-  - '+.intelreimbursement.com'  # I
-  - '+.intelrxt.com'           # I J
-  - '+.intelsalestraining.com'  # I J
-  - '+.intelsecurity.com'      # I J
-  - '+.intelserveredge.com'    # I J
-  - '+.intelsoftwarenetwork.com'  # I J
-  - '+.intelstore.com'         # I J
-  - '+.inteltechnologyprovider.com'  # I J
-  - '+.intelvmwarecybersecurity.com'  # I J
+  - '+.intellinuxgraphics.com'  # C K L
+  - '+.intellinuxgraphics.net'  # C K L
+  - '+.intellinuxwireless.net'  # K L
+  - '+.intelnervana.com'       # K L
+  - '+.intelnet.component'     # L
+  - '+.intelplay.com'          # K L
+  - '+.intelquark.com'         # K L
+  - '+.intelrealsense.cn'      # K L
+  - '+.intelrealsense.com'     # K L
+  - '+.intelrealsense.net'     # K
+  - '+.intelreimbursement.com'  # K
+  - '+.intelrxt.com'           # K L
+  - '+.intelsalestraining.com'  # K L
+  - '+.intelsecurity.com'      # K L
+  - '+.intelserveredge.com'    # K L
+  - '+.intelsoftwarenetwork.com'  # K L
+  - '+.intelstore.com'         # K L
+  - '+.inteltechnologyprovider.com'  # K L
+  - '+.intelvmwarecybersecurity.com'  # K L
   - '+.ioinformatics.org'      # G
   - '+.iop.org'                # G H
   - '+.iranlms.ir'             # G
+  - '+.irribay.com'            # I
   - '+.isca-speech.org'        # G H
   - '+.isiknowledge.com'       # G H
-  - '+.itnel.com'              # I J
+  - '+.itnel.com'              # K L
+  - '+.itsbetterwhenyouwinit.com'  # I
   - '+.itsoc.org'              # G
   - '+.ius.io'                 # C
   - '+.iwaponline.com'         # G
@@ -833,6 +1076,7 @@ payload:
   - '+.jfrog.com'              # C
   - '+.jfrog.org'              # C
   - '+.jhu.edu'                # H  覆盖 muse.jhu.edu G
+  - '+.jijiji.ca'              # I
   - '+.jitpack.io'             # D
   - '+.jmlr.org'               # G H
   - '+.jneurosci.org'          # G H
@@ -851,6 +1095,18 @@ payload:
   - '+.karger.com'             # G H
   - '+.kde.org'                # C
   - '+.kernel.org'             # C
+  - '+.kiji.ca'                # I
+  - '+.kijii.ca'               # I
+  - '+.kijij.ca'               # I
+  - '+.kijiji.ca'              # I
+  - '+.kijijiauto.ca'          # I
+  - '+.kijijiautos.ca'         # I
+  - '+.kijijidns.cn'           # I
+  - '+.kijijiforbusiness.ca'   # I
+  - '+.kijijii.ca'             # I
+  - '+.kijijiraps.ca'          # I
+  - '+.kijji.ca'               # I
+  - '+.kijjiji.ca'             # I
   - '+.knovel.com'             # G H
   - '+.kotl.in'                # C
   - '+.kotlinconf.com'         # C
@@ -858,7 +1114,7 @@ payload:
   - '+.ktor.io'                # C
   - '+.kubernetes.io'          # C
   - '+.kuke.com'               # G H
-  - '+.latencytop.com'         # I J
+  - '+.latencytop.com'         # K L
   - '+.launchpad.net'          # C
   - '+.launchpadcontent.net'   # C
   - '+.launchpadlibrarian.com'  # C
@@ -872,13 +1128,16 @@ payload:
   - '+.libsolutions.domains'   # G H
   - '+.libsolutions.net'       # G H
   - '+.liebertpub.com'         # H
+  - '+.liketwice.com'          # I
   - '+.linux.org'              # C
   - '+.linuxfoundation.org'    # C
   - '+.linuxfromscratch.org'   # C
   - '+.linuxmint.com'          # C
+  - '+.listinganalytics.net'   # I
   - '+.literatumonline.com'    # G H
+  - '+.liveauction.com'        # I
   - '+.livinno.org'            # G
-  - '+.lookinside.com'         # I J
+  - '+.lookinside.com'         # K L
   - '+.lua.org'                # C
   - '+.lxqt-project.org'       # C
   - '+.ma1lib.org'             # G H
@@ -896,11 +1155,12 @@ payload:
   - '+.magentocommerce.com'    # E F
   - '+.magentoliveconference.com'  # E F
   - '+.magentomobile.com'      # E F
-  - '+.makebettercode.com'     # I J
+  - '+.makebettercode.com'     # K L
   - '+.makeitopen.com'         # C
-  - '+.makesenseofdata.com'    # I J
+  - '+.makesenseofdata.com'    # K L
   - '+.manjaro.org'            # C
   - '+.mariadb.org'            # C
+  - '+.marketexecutive.net'    # I
   - '+.marketing-cloud.com'    # E F
   - '+.marketing-nirvana.com'  # E F
   - '+.marketo.com'            # E F
@@ -914,7 +1174,7 @@ payload:
   - '+.mcrouter.net'           # C
   - '+.mcrouter.org'           # C
   - '+.mdpi.com'               # G H
-  - '+.meccontroller.com'      # I
+  - '+.meccontroller.com'      # K
   - '+.medium.com'             # D
   - '+.medrxiv.org'            # G
   - '+.mendeley.com'           # G
@@ -932,6 +1192,7 @@ payload:
   - '+.microsoftsilverlight.net'  # C
   - '+.microsoftsilverlight.org'  # C
   - '+.microsoftsqlserver.com'  # C
+  - '+.milofetch.com'          # I
   - '+.mingw.org'              # C
   - '+.mit.edu'                # G H
   - '+.mit.net'                # G H
@@ -942,6 +1203,8 @@ payload:
   - '+.mktroute.com'           # E F
   - '+.mmdnn.com'              # C
   - '+.mobatek.net'            # C
+  - '+.mobile.de'              # I
+  - '+.mobileinternational.com'  # I
   - '+.mobilemarketo.com'      # E F
   - '+.mochajs.org'            # C
   - '+.modperl.pl'             # C
@@ -952,9 +1215,9 @@ payload:
   - '+.motocms.com'            # C
   - '+.motolia.com'            # E F
   - '+.motopress.com'          # C
-  - '+.movidius.com'           # I J
-  - '+.movidius.net'           # I J
-  - '+.movidius.org'           # I
+  - '+.movidius.com'           # K L
+  - '+.movidius.net'           # K L
+  - '+.movidius.org'           # K
   - '+.mpg.de'                 # H
   - '+.mpv.io'                 # C
   - '+.msdn.com'               # C
@@ -965,7 +1228,10 @@ payload:
   - '+.mtt.org'                # G
   - '+.mtvnservices.com'       # B
   - '+.mushymush.tv'           # B
+  - '+.musicbay.net'           # I
   - '+.mvnrepository.com'      # D
+  - '+.myconstructionworld.net'  # I
+  - '+.myebay.com'             # I
   - '+.myhulu.com'             # B
   - '+.myilibrary.com'         # H
   - '+.myjetbrains.com'        # C
@@ -975,22 +1241,26 @@ payload:
   - '+.mystrikingly.com'       # C
   - '+.nature.com'             # G H
   - '+.naturemag.org'          # G
+  - '+.nebay.net'              # I
   - '+.nejm.org'               # G H
   - '+.neovim.io'              # C
-  - '+.nervanasys.com'         # I J
+  - '+.nervanasys.com'         # K L
   - '+.netfilter.org'          # C
   - '+.neurology.org'          # G H
-  - '+.nevex.com'              # I J
+  - '+.nevex.com'              # K L
   - '+.newisiknowledge.com'    # G H
   - '+.newpipe.net'            # C
   - '+.newrelic.com'           # F
-  - '+.nextgenerationcenter.com'  # I J
+  - '+.nexcat.com'             # I
+  - '+.nexpart.com'            # I
+  - '+.nexpart.tv'             # I
+  - '+.nextgenerationcenter.com'  # K L
   - '+.nextjs.org'             # C
   - '+.nftables.org'           # C
   - '+.nginx.com'              # C
   - '+.nginx.org'              # C
-  - '+.niosii.com'             # I J
-  - '+.niosii.net'             # I J
+  - '+.niosii.com'             # K L
+  - '+.niosii.net'             # K L
   - '+.nix-community.org'      # C
   - '+.nix.dev'                # C
   - '+.nix.store'              # C
@@ -1014,19 +1284,19 @@ payload:
   - '+.oecd-ilibrary.org'      # G H
   - '+.oed.com'                # G H
   - '+.ogp.me'                 # C
-  - '+.omekinteractive.com'    # I J
+  - '+.omekinteractive.com'    # K L
   - '+.omniroot.com'           # F
-  - '+.omnitek.tv'             # I J
+  - '+.omnitek.tv'             # K L
   - '+.omniture.com'           # E F
   - '+.omscr.com'              # G H
   - '+.omtrdc.net'             # E F  覆盖 +.appleworldwidedeveloper.hb-api.omtrdc.net D, +.appleworldwidedeveloper.sc.omtrdc.net D 等 8 条
-  - '+.oneapi.com'             # C I J
-  - '+.oneapi.io'              # C I
+  - '+.oneapi.com'             # C K L
+  - '+.oneapi.io'              # C K
   - '+.opac-project.eu'        # G
   - '+.openai.com'             # D
-  - '+.openamt.com'            # I J
-  - '+.opencas.io'             # C I
-  - '+.opendroneid.org'        # C I J
+  - '+.openamt.com'            # K L
+  - '+.opencas.io'             # C K
+  - '+.opendroneid.org'        # C K L
   - '+.opengraphprotocol.com'  # C
   - '+.opengraphprotocol.org'  # C
   - '+.openjsf.org'            # C
@@ -1036,16 +1306,16 @@ payload:
   - '+.openssl.org'            # C
   - '+.opensuse.org'           # C
   - '+.opentranslatorstothings.org'  # C
-  - '+.openvino.ai'            # C I
-  - '+.openvinotoolkit.org'    # C I J
+  - '+.openvino.ai'            # C K
+  - '+.openvinotoolkit.org'    # C K L
   - '+.openwrt.org'            # C
-  - '+.optanedifference.com'   # I J
+  - '+.optanedifference.com'   # K L
   - '+.optica.org'             # G H
   - '+.originalhulu.com'       # B
   - '+.osapublishing.org'      # G H
   - '+.osdn.net'               # C
-  - '+.ospray.net'             # C I J
-  - '+.ospray.org'             # C I J
+  - '+.ospray.net'             # C K L
+  - '+.ospray.org'             # C K L
   - '+.oup.com'                # G H
   - '+.ouplaw.com'             # G H
   - '+.ovid.com'               # G H
@@ -1069,18 +1339,21 @@ payload:
   - '+.packagist.org'          # C
   - '+.packer.io'              # C
   - '+.paint.net'              # C
+  - '+.paisapay.cc'            # I
+  - '+.paisapay.info'          # I
+  - '+.paisapay.tv'            # I
   - '+.paramount.com'          # B
   - '+.paramountplus.com'      # B
   - '+.parastorage.com'        # C
   - '+.parse.com'              # C
-  - '+.passwordday.org'        # I
+  - '+.passwordday.org'        # K
   - '+.payhulu.com'            # B
-  - '+.pc.com'                 # I J
+  - '+.pc.com'                 # K L
   - '+.pcre.org'               # C
   - '+.pdf.new'                # E F
   - '+.peerj.com'              # G H
-  - '+.pentium.com'            # I J
-  - '+.pentium.net'            # I J
+  - '+.pentium.com'            # K L
+  - '+.pentium.net'            # K L
   - '+.perl.org'               # C
   - '+.phantomjs.org'          # C
   - '+.photolia.net'           # E F
@@ -1088,7 +1361,7 @@ payload:
   - '+.photoshop.com'          # E F
   - '+.php.net'                # C
   - '+.physiology.org'         # G H
-  - '+.pintool.com'            # I J
+  - '+.pintool.com'            # K L
   - '+.piwheels.org'           # C
   - '+.pkgbuild.com'           # C
   - '+.pkulaw.com'             # H
@@ -1097,7 +1370,7 @@ payload:
   - '+.playerjs.io'            # C
   - '+.plos.org'               # G H
   - '+.pluto.tv'               # B
-  - '+.pmem.org'               # I
+  - '+.pmem.org'               # K
   - '+.pnas.org'               # G H
   - '+.polymer-project.org'    # C
   - '+.polymerproject.org'     # C
@@ -1106,12 +1379,16 @@ payload:
   - '+.postgresql.org'         # C
   - '+.postman-echo.com'       # D
   - '+.postman.com'            # C
-  - '+.poweredbyintel.com'     # I J
+  - '+.poweredbyintel.com'     # K L
   - '+.pplusstatic.com'        # B
+  - '+.premobay.com'           # I
   - '+.princeton.edu'          # G H
-  - '+.projectcircuitbreaker.com'  # I
+  - '+.privatemarketplaces.net'  # I
+  - '+.projectcircuitbreaker.com'  # K
   - '+.projecteuclid.org'      # G
   - '+.proquest.com'           # G H
+  - '+.prostores.cn'           # I
+  - '+.prostores.com'          # I
   - '+.psyccareers.com'        # G H
   - '+.pub.dev'                # C
   - '+.putty.org'              # C
@@ -1124,9 +1401,11 @@ payload:
   - '+.python.org'             # C D
   - '+.pythonhosted.org'       # C D
   - '+.pyup.io'                # C
+  - '+.q10.jp'                 # I
+  - '+.qoo10.jp'               # I
   - '+.qt-project.org'         # C
   - '+.qt.io'                  # C
-  - '+.qualtrics.com'          # J
+  - '+.qualtrics.com'          # L
   - '+.quay.io'                # C D
   - '+.r-project.org'          # C
   - '+.raspberrypi.org'        # C
@@ -1141,8 +1420,8 @@ payload:
   - '+.readthedocs.org'        # C
   - '+.reaxys.com'             # G
   - '+.recoiljs.org'           # C
-  - '+.reconinstruments.com'   # I J
-  - '+.reconjet.com'           # I J
+  - '+.reconinstruments.com'   # K L
+  - '+.reconjet.com'           # K L
   - '+.reddit.com'             # D
   - '+.redhat.com'             # C D
   - '+.redhat.org'             # C
@@ -1151,17 +1430,19 @@ payload:
   - '+.regex101.com'           # C
   - '+.registerhulu.com'       # B
   - '+.remirepo.net'           # C
-  - '+.renderingtoolkit.org'   # C I
+  - '+.renchead.com'           # I
+  - '+.renderingtoolkit.org'   # C K
   - '+.replit.com'             # C
   - '+.repo.new'               # C
   - '+.researchandcare.org'    # C D
   - '+.researchgate.net'       # G H
-  - '+.researchintel.com'      # I J
+  - '+.researchintel.com'      # K L
   - '+.researchkit.cn'         # C D
   - '+.researchkit.hk'         # C D
   - '+.researchkit.net'        # C D
   - '+.researchkit.org'        # C D
   - '+.researchkit.tv'         # C D
+  - '+.rethink.net'            # I
   - '+.revenue-performance-management.com'  # E F
   - '+.rocksdb.com'            # C
   - '+.rocksdb.net'            # C
@@ -1179,7 +1460,7 @@ payload:
   - '+.s2stagehance.com'       # E F
   - '+.sae.org'                # G
   - '+.safetycli.com'          # C
-  - '+.saffrontech.com'        # I J
+  - '+.saffrontech.com'        # K L
   - '+.sagepub.com'            # G H
   - '+.sanjesh.org'            # G
   - '+.sankie.net'             # C
@@ -1205,7 +1486,7 @@ payload:
   - '+.scoop.sh'               # C
   - '+.scopus.com'             # G H
   - '+.semanticscholar.org'    # G H
-  - '+.sensorynetworks.com'    # I J
+  - '+.sensorynetworks.com'    # K L
   - '+.sentry-cdn.com'         # C
   - '+.sentry.dev'             # C
   - '+.sentry.io'              # C
@@ -1219,31 +1500,33 @@ payload:
   - '+.sharif.ir'              # G
   - '+.shellcheck.net'         # C
   - '+.shields.io'             # C
+  - '+.shopibay.net'           # I
+  - '+.shoping.com'            # I
   - '+.showtime.com'           # B
   - '+.siam.org'               # G H
   - '+.sigcomm.org'            # G
   - '+.sign.new'               # E F
   - '+.signalprocessingsociety.org'  # G
   - '+.sigops.org'             # G
-  - '+.sigopt.com'             # I
-  - '+.silicon-mobility.com'   # I
-  - '+.siliconmobility.com'    # I
+  - '+.sigopt.com'             # K
+  - '+.silicon-mobility.com'   # K
+  - '+.siliconmobility.com'    # K
   - '+.silverchair-cdn.com'    # G H
   - '+.singlelogin.app'        # G H
   - '+.singlelogin.me'         # G H
   - '+.singlelogin.re'         # G
   - '+.singlelogin.site'       # G
-  - '+.siport.com'             # I J
+  - '+.siport.com'             # K L
   - '+.sipriyearbook.org'      # G H
   - '+.skills.sh'              # C
-  - '+.smart-edge.com'         # I J
-  - '+.smart-edge.info'        # I
-  - '+.smart-edge.io'          # I
-  - '+.smart-edge.net'         # I
-  - '+.smart-edge.org'         # I
-  - '+.smart-edge.systems'     # I
-  - '+.smartedge.info'         # I
-  - '+.snap-telemetry.io'      # C I J
+  - '+.smart-edge.com'         # K L
+  - '+.smart-edge.info'        # K
+  - '+.smart-edge.io'          # K
+  - '+.smart-edge.net'         # K
+  - '+.smart-edge.org'         # K
+  - '+.smart-edge.systems'     # K
+  - '+.smartedge.info'         # K
+  - '+.snap-telemetry.io'      # C K L
   - '+.snapcraft.io'           # C
   - '+.snapstore.io'           # C
   - '+.sonatype.org'           # D
@@ -1251,6 +1534,9 @@ payload:
   - '+.sourceforge.net'        # C
   - '+.sourcegraph.com'        # C D
   - '+.sourcehut.org'          # C
+  - '+.sourcingforebay.net'    # I
+  - '+.sourcingforebay.tv'     # I
+  - '+.speybay.com'            # I
   - '+.spiedigitallibrary.org'  # G H
   - '+.spring.io'              # D
   - '+.spring.net'             # D
@@ -1283,13 +1569,15 @@ payload:
   - '+.static.fun'             # C
   - '+.statsmakemecry.com'     # G H
   - '+.stockagainstphotography.com'  # C
-  - '+.storageclassmemory.io'  # I
-  - '+.storageclassmemory.org'  # I
+  - '+.storageclassmemory.io'  # K
+  - '+.storageclassmemory.org'  # K
+  - '+.storesense.com'         # I
   - '+.strikingly.com'         # C
   - '+.strikinglycdn.com'      # C
   - '+.sublimetext.com'        # C
   - '+.sundanceignite2016.com'  # E F
   - '+.superuser.com'          # C
+  - '+.svpply.com'             # I
   - '+.swift.org'              # C D
   - '+.swiftui.cn'             # C D
   - '+.symantec.com'           # F
@@ -1301,27 +1589,42 @@ payload:
   - '+.tandfonline.com'        # G H
   - '+.taylorandfrancis.com'   # G H
   - '+.taylorfrancis.com'      # G H
+  - '+.tearapeak.com'          # I
   - '+.technologyandsociety.org'  # G
   - '+.techstreet.com'         # G
+  - '+.telebay.com'            # I
+  - '+.telesell.com'           # I
   - '+.templatemonster.com'    # C
   - '+.tenbyfotolia.com'       # E F
+  - '+.terapeack.com'          # I
+  - '+.terapeak.ca'            # I
+  - '+.terapeak.cn'            # I
+  - '+.terapeak.com'           # I
+  - '+.terapeak.hk'            # I
+  - '+.terapeak.info'          # I
+  - '+.teraperk.com'           # I
   - '+.termius.com'            # C
   - '+.termux.com'             # C
   - '+.termux.dev'             # C
   - '+.termux.org'             # C
   - '+.terraform.io'           # C
+  - '+.terrapeak.com'          # I
   - '+.tex-talk.net'           # C
+  - '+.texttobuy.org'          # I
   - '+.thawte.com'             # F
+  - '+.thebayuk.com'           # I
+  - '+.theebayshop.com'        # I
   - '+.thegithubshop.com'      # C
   - '+.thehulubraintrust.com'  # B
-  - '+.theintelstore.com'      # I J
+  - '+.theintelstore.com'      # K L
   - '+.thelancet.com'          # G H
+  - '+.theopportunityproject.org'  # I
   - '+.thesffblog.com'         # C
   - '+.thieme-connect.com'     # G
   - '+.thieme-connect.de'      # G
   - '+.thieme.de'              # G
-  - '+.threadingbuildingblocks.org'  # I
-  - '+.thunderbolttechnology.net'  # I J
+  - '+.threadingbuildingblocks.org'  # K
+  - '+.thunderbolttechnology.net'  # K L
   - '+.tickdata.com'           # G
   - '+.tilda.cc'               # C
   - '+.tilda.ru'               # C
@@ -1336,8 +1639,9 @@ payload:
   - '+.tortoisegit.org'        # C
   - '+.totalmateria.com'       # G
   - '+.toutapp.com'            # E F
-  - '+.trustedanalytics.com'   # I J
-  - '+.trustedanalytics.net'   # I J
+  - '+.towerauction.com'       # I
+  - '+.trustedanalytics.com'   # K L
+  - '+.trustedanalytics.net'   # K L
   - '+.tryengineering.org'     # G
   - '+.tubemogul.com'          # E
   - '+.turborepo.dev'          # C
@@ -1357,7 +1661,7 @@ payload:
   - '+.uni-bielefeld.de'       # H
   - '+.unity.com'              # C
   - '+.unity3d.com'            # C  覆盖 +.iads.unity3d.com C, +.unityads.unity3d.com C 等 8 条
-  - '+.universalscalablefirmware.org'  # C I
+  - '+.universalscalablefirmware.org'  # C K
   - '+.universitypressscholarship.com'  # G H
   - '+.unpkg.com'              # C D
   - '+.usaco.org'              # G
@@ -1370,6 +1674,7 @@ payload:
   - '+.vagrantcloud.com'       # C
   - '+.vagrantup.com'          # C
   - '+.vaultproject.io'        # C
+  - '+.vendu.com'              # I
   - '+.vercel-analytics.com'   # C
   - '+.vercel-dns.com'         # C
   - '+.vercel-insights.com'    # C
@@ -1403,10 +1708,10 @@ payload:
   - '+.visualstudio.eu'        # C
   - '+.visualstudio.net'       # C
   - '+.vivox.com'              # C
-  - '+.vokevr.com'             # I J
+  - '+.vokevr.com'             # K L
   - '+.votolia.com'            # E F
-  - '+.vpro.com'               # I J
-  - '+.vpro.net'               # I J
+  - '+.vpro.com'               # K L
+  - '+.vpro.net'               # K L
   - '+.vsassets.io'            # C
   - '+.vscode-cdn.net'         # C
   - '+.vscode-unpkg.net'       # C
@@ -1419,7 +1724,9 @@ payload:
   - '+.wanfangdata.com'        # H
   - '+.wapm.io'                # C
   - '+.wasmer.io'              # C
+  - '+.watch-ebay.org'         # I
   - '+.watchespn.com'          # B
+  - '+.weareebay.com'          # I
   - '+.webflow-ext.com'        # C
   - '+.webflow.com'            # C
   - '+.webflow.io'             # C
@@ -1432,6 +1739,7 @@ payload:
   - '+.website-files.com'      # C
   - '+.westlaw.com'            # G H
   - '+.westlawchina.com'       # H
+  - '+.whisolutions.com'       # I
   - '+.wiley.com'              # G H
   - '+.wireshark.org'          # C
   - '+.wix-code.com'           # C
@@ -1457,30 +1765,52 @@ payload:
   - '+.wpewebkit.org'          # C D
   - '+.wpmailsmtp.com'         # C
   - '+.wpvip.com'              # C
+  - '+.wrenchead.com'          # I
+  - '+.wwwdecide.com'          # I
+  - '+.wwwebay.com'            # I
+  - '+.wwwebay.net'            # I
   - '+.wwwhuluplus.com'        # B
+  - '+.wwwwebay.com'           # I
   - '+.x.org'                  # C
   - '+.xamarin.com'            # C
-  - '+.xeon.com'               # I J
+  - '+.xeon.com'               # K L
   - '+.xfce.org'               # C
+  - '+.xindelu.com'            # I
+  - '+.xn--3et96bj49ahpq.com'  # I
+  - '+.xn--4vq475g.com'        # I
+  - '+.xn--4vq477m.com'        # I
+  - '+.xn--7hv594h.com'        # I
+  - '+.xn--7hvy28f.cn'         # I
   - '+.xn--fiq80y.hk'          # G
   - '+.xn--fiq80y.xn--j6w193g'  # G
   - '+.xn--fiq80y3xbiwr.hk'    # G
   - '+.xn--fiq80y3xbiwr.xn--j6w193g'  # G
   - '+.xn--fiq80y3xbiwrs0kiu9d.hk'  # G
   - '+.xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g'  # G
+  - '+.xn--hb4aw0g.com'        # I
   - '+.xn--pssu7ci2j23mp9ny48b.hk'  # G
   - '+.xn--pssu7ci2j23mp9ny48b.xn--j6w193g'  # G
   - '+.xn--pssu7ci3q5oge0ai91q.xn--j6w193g'  # G
   - '+.xn--pssu7cv61af44b.hk'  # G
   - '+.xn--pssu7cv61af44b.xn--j6w193g'  # G
   - '+.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g'  # G
+  - '+.xn--q41am8x.com'        # I
+  - '+.xn--qoq462m.com'        # I
+  - '+.xn--tkry91n.com'        # I
+  - '+.xn--ubt498knmf.com'     # I
   - '+.xn--uis44a.xn--j6w193g'  # G
   - '+.xn--wcvs22d.xn--j6w193g'  # G
-  - '+.xn--ztsq84g.cn'         # I J
+  - '+.xn--xsq421m.com'        # I
+  - '+.xn--xsq605n.com'        # I
+  - '+.xn--xsq959n.com'        # I
+  - '+.xn--yf1at58a.com'       # I
+  - '+.xn--ztsq84g.cn'         # K L
   - '+.xposed.info'            # C
-  - '+.xscale.com'             # I J
+  - '+.xscale.com'             # K L
+  - '+.xxbay.com'              # I
   - '+.yale.edu'               # G H
   - '+.yarnpkg.com'            # C
+  - '+.yibei.org'              # I
   - '+.yogalayout.com'         # C
   - '+.youtrack.cloud'         # C
   - '+.z-lib.fm'               # G
@@ -1502,71 +1832,109 @@ payload:
   - '+.zlibcdn2.com'           # G H
   - '+.zotero.org'             # H
   - '+.zsh.org'                # C
+  - '+.about.co.kr'            # J
   - '+.academic.eb.com'        # G
   - '+.acaric.co.jp'           # G
-  - '+.altera.co.jp'           # I
+  - '+.altera.co.jp'           # K
   - '+.amdigital.co.uk'        # G
   - '+.assetshuluimcom-a.akamaihd.net'  # B
+  - '+.auction.co.kr'          # J
   - '+.bam.nr-data.net'        # F
+  - '+.connectcommerce.com.cn'  # I
   - '+.cws-hulu.conviva.com'   # B
+  - '+.cyber-bay.com.cn'       # I
   - '+.developer.apple.com'    # C D
   - '+.developerservices2.apple.com'  # C D
   - '+.devimages-cdn.apple.com'  # C D
   - '+.devstreaming-cdn.apple.com'  # C D
   - '+.dlib.eastview.com'      # G
   - '+.dln1.ncdn.ec'           # G
+  - '+.ebay.co.krhe'           # J
+  - '+.ebay.co.nz'             # I J
+  - '+.ebay.co.uk'             # I J
+  - '+.ebay.co.ve'             # I J
+  - '+.ebay.co.za'             # I J
+  - '+.ebay.com.ar'            # I J
+  - '+.ebay.com.au'            # I J
+  - '+.ebay.com.cn'            # I
+  - '+.ebay.com.ec'            # I J
+  - '+.ebay.com.hk'            # I J
+  - '+.ebay.com.mt'            # I J
+  - '+.ebay.com.my'            # I
+  - '+.ebay.com.ph'            # I J
+  - '+.ebay.com.sg'            # I J
+  - '+.ebay.net.cn'            # I
+  - '+.ebay.org.cn'            # I
+  - '+.ebay.yn.cn'             # I
+  - '+.ebay.zj.cn'             # I
+  - '+.ebayauthenticate.com.cn'  # I
+  - '+.ebaycbt.co.kr'          # I
+  - '+.ebayclassifieds.com.cn'  # I
+  - '+.ebaydesc.com.cn'        # I
+  - '+.ebayenterprise.com.cn'  # I
+  - '+.ebaymotors.com.cn'      # I
+  - '+.ebaypedia.com.cn'       # I
+  - '+.ebayshopping.com.cn'    # I
   - '+.espn.co.uk'             # B
   - '+.firebase.google.com'    # C
+  - '+.g9.co.kr'               # J
+  - '+.gmarket.co.kr'          # J
   - '+.greenend.org.uk'        # C
+  - '+.half.com.cn'            # I
   - '+.hanzhen.xmulib.org'     # G
   - '+.icsd.fiz-karlsruhe.de'  # G
   - '+.imperial.insendi.com'   # H  合并 imperial.insendi.com G
   - '+.infolinker.com.tw'      # G
-  - '+.intel.co.ae'            # I J
-  - '+.intel.co.cr'            # I J
-  - '+.intel.co.id'            # I J
-  - '+.intel.co.il'            # I J
-  - '+.intel.co.jp'            # I J
-  - '+.intel.co.kr'            # I J
-  - '+.intel.co.uk'            # I J
-  - '+.intel.co.za'            # I J
-  - '+.intel.com.ar'           # I J
-  - '+.intel.com.au'           # I J
-  - '+.intel.com.bo'           # I J
-  - '+.intel.com.br'           # I J
-  - '+.intel.com.cn'           # I J
-  - '+.intel.com.co'           # I J
-  - '+.intel.com.ec'           # I J
-  - '+.intel.com.hk'           # I J
-  - '+.intel.com.jm'           # I J
-  - '+.intel.com.mx'           # I J
-  - '+.intel.com.my'           # I J
-  - '+.intel.com.pe'           # I J
-  - '+.intel.com.ph'           # I J
-  - '+.intel.com.pr'           # I J
-  - '+.intel.com.py'           # I J
-  - '+.intel.com.tr'           # I J
-  - '+.intel.com.tw'           # I J
-  - '+.intel.com.uy'           # I J
-  - '+.intel.com.ve'           # I J
+  - '+.intel.co.ae'            # K L
+  - '+.intel.co.cr'            # K L
+  - '+.intel.co.id'            # K L
+  - '+.intel.co.il'            # K L
+  - '+.intel.co.jp'            # K L
+  - '+.intel.co.kr'            # K L
+  - '+.intel.co.uk'            # K L
+  - '+.intel.co.za'            # K L
+  - '+.intel.com.ar'           # K L
+  - '+.intel.com.au'           # K L
+  - '+.intel.com.bo'           # K L
+  - '+.intel.com.br'           # K L
+  - '+.intel.com.cn'           # K L
+  - '+.intel.com.co'           # K L
+  - '+.intel.com.ec'           # K L
+  - '+.intel.com.hk'           # K L
+  - '+.intel.com.jm'           # K L
+  - '+.intel.com.mx'           # K L
+  - '+.intel.com.my'           # K L
+  - '+.intel.com.pe'           # K L
+  - '+.intel.com.ph'           # K L
+  - '+.intel.com.pr'           # K L
+  - '+.intel.com.py'           # K L
+  - '+.intel.com.tr'           # K L
+  - '+.intel.com.tw'           # K L
+  - '+.intel.com.uy'           # K L
+  - '+.intel.com.ve'           # K L
   - '+.jetbrains.com.cn'       # C
+  - '+.kijijidns.com.cn'       # I
   - '+.lawdata.com.tw'         # G H
   - '+.mageconf.com.ua'        # E F
   - '+.marketo.co.uk'          # E F
   - '+.mcr.microsoft.com'      # C
   - '+.microsoftreactor.com.cn'  # C
+  - '+.mobileinternational.com.cn'  # I
   - '+.ncl.edu.tw'             # G
   - '+.nii.ac.jp'              # G
   - '+.p-events-delivery.akamaized.net'  # D  合并 p-events-delivery.akamaized.net C
   - '+.playgrounds-cdn.apple.com'  # C D
   - '+.prod.hjholdings.tv'     # B
+  - '+.prostores.com.cn'       # I
   - '+.reactorms.com.cn'       # C
   - '+.researchkit.com.cn'     # C D
   - '+.sci-hub.it.nf'          # G
   - '+.sci-hub.mksa.top'       # G
   - '+.sci.hubg.org'           # G
+  - '+.sourcingforebay.com.cn'  # I
   - '+.swiftui.com.cn'         # C D
   - '+.tandf.co.uk'            # G H
+  - '+.terapeak.com.hk'        # I
   - '+.timestamp.apple.com'    # C D
   - '+.uq.edu.au'              # H
   - '+.uq.h5p.com'             # H
@@ -1669,6 +2037,7 @@ payload:
   - 'cc-ext-prod-pkgs.s3.amazonaws.com'  # F
   - 'docker-pinata-support.s3.amazonaws.com'  # C
   - 'download.visualstudio.microsoft.com'  # C
+  - 'ebay-25-assets.s3-us-west-1.amazonaws.com'  # I
   - 'elib.maruzen.co.jp'       # G
   - 'github-cloud.s3.amazonaws.com'  # C
   - 'github-production-release-asset-2e65be.s3.amazonaws.com'  # C

@@ -1,9 +1,9 @@
 # NAME: OneDrive
 # GROUP: ⛅ OneDrive
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-26 18:26:14 (UTC+8)
+# UPDATED: 2026-12-27 18:59:52 (UTC+8)
 # TYPE: domain
-# TOTAL: 522
+# TOTAL: 521
 # SOURCE A: MetaCubeX · geosite/onedrive.yaml
 # SOURCE B: blackmatrix7 · OneDrive/OneDrive.list
 # SOURCE C: MetaCubeX · geosite/category-pt.yaml
@@ -276,7 +276,6 @@ payload:
   - '+.bt2.archive.org'        # E  合并 bt2.archive.org D F
   - '+.classix-unlimited.co.uk'  # F
   - '+.discover.curiousfacts.blog'  # E
-  - '+.edgev.duckdns.org'      # E
   - '+.exodus.desync.com'      # E  合并 exodus.desync.com D F
   - '+.mail.segso.net'         # E  合并 mail.segso.net D
   - '+.neu6.edu.cn'            # C E  覆盖 +.bt.neu6.edu.cn F
@@ -307,7 +306,6 @@ payload:
   - '+.t1.torrentstream.org'   # E
   - '+.torrent.eu.org'         # D  覆盖 +.tracker.torrent.eu.org E, tracker.torrent.eu.org F
   - '+.tr.abiir.top'           # E  合并 tr.abiir.top F
-  - '+.tr.abir.ga'             # E  合并 tr.abir.ga D
   - '+.tr.nyacat.pw'           # E  合并 tr.nyacat.pw D F
   - '+.tr3.ysagin.top'         # E  合并 tr3.ysagin.top D
   - '+.tr4ck3r.duckdns.org'    # E  合并 tr4ck3r.duckdns.org D F
@@ -318,6 +316,7 @@ payload:
   - '+.tracker.bluefrog.pw'    # E  合并 tracker.bluefrog.pw F
   - '+.tracker.bunk.im'        # E  合并 tracker.bunk.im D
   - '+.tracker.corpscorp.online'  # E  合并 tracker.corpscorp.online D F
+  - '+.tracker.cyberia.is'     # E
   - '+.tracker.dhitechnical.com'  # E  合并 tracker.dhitechnical.com D F
   - '+.tracker.ducks.party'    # E  合并 tracker.ducks.party D F
   - '+.tracker.edkj.club'      # E  合并 tracker.edkj.club D
@@ -360,7 +359,6 @@ payload:
   - '+.tracker.willy.pro'      # E
   - '+.tracker.yume-hatsuyuki.moe'  # E  合并 tracker.yume-hatsuyuki.moe D F
   - '+.tracker1.520.jp'        # E  合并 tracker1.520.jp F
-  - '+.www.2600.com'           # E
   - '+.www.wareztorrent.com'   # E  合并 www.wareztorrent.com F
   - '+.xauat6.edu.cn'          # F
   - '+.hudbt.hust.edu.cn'      # C E F
@@ -442,6 +440,7 @@ payload:
   - 'torrent.ubuntu.com'       # D
   - 'torrents.artixlinux.org'  # D
   - 'torrents.tmtime.dev'      # F
+  - 'tr.abir.ga'               # D
   - 'tr.doogh.club'            # D
   - 'tr.highstar.shop'         # D F
   - 'tr.kxmp.cf'               # F
