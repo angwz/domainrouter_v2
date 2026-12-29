@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26984, "fetched_at": "2026-12-27T10:58:49+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3e574d9bcaa3b5923fee0e546fe37b2c70ea61d467a3dad3b8e8971fdb883913", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27002, "fetched_at": "2026-12-29T14:25:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c29d506bf4a544d49c3e39e28bbf38bf8914a85012a438628af51729396a0831", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -19719,6 +19719,7 @@ d +.regex101.com
 d +.regiongold.com
 d +.registerhulu.com
 d +.registeridm.com
+d +.regprivate.ru
 d +.reiporno.com
 d +.relap.mail.ru
 d +.relateiq.com
@@ -21690,6 +21691,7 @@ d +.steelbrick.com
 d +.steemit.com
 d +.steezylist.com
 d +.steganos.com
+d +.stel.com
 d +.stellasora.global
 d +.stellasora.jp
 d +.stepdaughter.love
@@ -23566,6 +23568,7 @@ d +.v2.help
 d +.v2.hysteria.network
 d +.v2ex.co
 d +.v2ex.com
+d +.v2ex.pro
 d +.v2fly.org
 d +.v2ph.com
 d +.v2ray.com
@@ -26303,11 +26306,16 @@ d +.youtube.co.hu
 d +.youtube.co.id
 d +.youtube.co.il
 d +.youtube.co.in
+d +.youtube.co.it
 d +.youtube.co.jp
 d +.youtube.co.ke
 d +.youtube.co.kr
 d +.youtube.co.ma
+d +.youtube.co.me
+d +.youtube.co.ni
+d +.youtube.co.nl
 d +.youtube.co.nz
+d +.youtube.co.rs
 d +.youtube.co.th
 d +.youtube.co.tz
 d +.youtube.co.ug
@@ -26325,6 +26333,7 @@ d +.youtube.com.bo
 d +.youtube.com.br
 d +.youtube.com.by
 d +.youtube.com.co
+d +.youtube.com.cy
 d +.youtube.com.do
 d +.youtube.com.ec
 d +.youtube.com.ee
@@ -26338,6 +26347,7 @@ d +.youtube.com.hn
 d +.youtube.com.hr
 d +.youtube.com.jm
 d +.youtube.com.jo
+d +.youtube.com.kh
 d +.youtube.com.kw
 d +.youtube.com.lb
 d +.youtube.com.lv
@@ -26370,6 +26380,7 @@ d +.youtube.cr
 d +.youtube.cz
 d +.youtube.de
 d +.youtube.dk
+d +.youtube.ec
 d +.youtube.ee
 d +.youtube.es
 d +.youtube.fi
@@ -26378,8 +26389,10 @@ d +.youtube.ge
 d +.youtube.gr
 d +.youtube.gt
 d +.youtube.hk
+d +.youtube.hn
 d +.youtube.hr
 d +.youtube.hu
+d +.youtube.id
 d +.youtube.ie
 d +.youtube.in
 d +.youtube.iq
@@ -26390,6 +26403,7 @@ d +.youtube.jp
 d +.youtube.kr
 d +.youtube.kz
 d +.youtube.la
+d +.youtube.li
 d +.youtube.lk
 d +.youtube.lt
 d +.youtube.lu
@@ -26431,6 +26445,7 @@ d +.youtube.ua
 d +.youtube.ug
 d +.youtube.uy
 d +.youtube.vn
+d +.youtubebrandcast.com
 d +.youtubecisco.com
 d +.youtubeeducation.com
 d +.youtubefanfest.com
@@ -26443,6 +26458,8 @@ d +.youtubego.id
 d +.youtubego.in
 d +.youtubekids.com
 d +.youtubemobilesupport.com
+d +.youtubemusic.com
+d +.youtubetv.com
 d +.youversion.com
 d +.youversionapi.com
 d +.youwin.com
@@ -26878,6 +26895,7 @@ d ntppool2.time.nl
 d o1158394.ingest.us.sentry.io
 d o207216.ingest.sentry.io
 d o207216.ingest.us.sentry.io
+d o30969.ingest.us.sentry.io
 d o33249.ingest.sentry.io
 d o33249.ingest.us.sentry.io
 d o4504926511693824.ingest.sentry.io

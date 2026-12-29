@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 243, "fetched_at": "2026-12-29T04:05:54+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7f595d1e9c44b68d5197c3f310de585a970d6926e6fd469c30b545260caf70b9", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 241, "fetched_at": "2026-12-29T14:25:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "89d7b005a5c91975c43de9b52e024e4c8345c273cab3e6094ccb68668fc3dc25", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
 d +.004430.xyz
 d +.1.tracker.eu.org
 d +.1337.abcvg.info
@@ -67,7 +67,6 @@ d +.hdzone.me
 d +.hhan.club
 d +.hhanclub.net
 d +.hhanclub.top
-d +.hidden.torrentonline.cc
 d +.hitpt.com
 d +.ht.therarbg.to
 d +.hudbt.hust.edu.cn
@@ -164,9 +163,9 @@ d +.torrentleech.org
 d +.torrentsmd.com
 d +.totheglory.im
 d +.tr.abiir.top
-d +.tr.abir.ga
 d +.tr.btube3.com
 d +.tr.nyacat.pw
+d +.tr3.ysagin.top
 d +.tr4ck3r.duckdns.org
 d +.track3r.site
 d +.tracker-udp.gbitt.info
@@ -236,7 +235,6 @@ d +.tracker4.itzmx.com
 d +.ubits.club
 d +.uhdbits.org
 d +.ultrahd.net
-d +.v2.iperson.xyz
 d +.whybother.torrentonline.cc
 d +.wintersakura.net
 d +.www.wareztorrent.com

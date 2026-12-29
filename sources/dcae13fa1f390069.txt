@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 61, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "742a1428a532e7ba45876ea7d1e6b21dbd1752853a19caba59ccce300eafc863", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 63, "fetched_at": "2026-12-29T14:25:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "a79939bc5b9821cb89175b8420c35a8e341cb9f4a0690e632ec08bb883b01b21", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml", "version": 1}
 d +.ai.dev
 d +.ai.google.dev
 d +.ai.studio
@@ -28,6 +28,7 @@ d +.notebooklm.google
 d +.notebooklm.google.com
 d +.opal.google
 d +.opal.google.com
+d +.stitch.google.com
 d +.stitch.withgoogle.com
 d aicode.clients.google.com
 d aicode.clients6.google.com
@@ -58,5 +59,6 @@ d notebooklm-pa.googleapis.com
 d notebooklm.googleapis.com
 d proactivebackend-pa.googleapis.com
 d robinfrontend-pa.googleapis.com
+d stitch.googleapis.com
 d webchannel-alkalimakersuite-pa.clients.google.com
 d webchannel-alkalimakersuite-pa.clients6.google.com

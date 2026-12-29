@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1668, "fetched_at": "2026-12-25T02:03:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "512abbd43774a8a964a59cb86007b3a05096456c9f5f699f4dcfb66daa8da6be", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1669, "fetched_at": "2026-12-29T14:25:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "9e7e064f073094ac6696fb024060d47053957f4975689ed2358119906d964426", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml", "version": 1}
 d +.100beatscheap.com
 d +.12diasdepresentesdeitunes.com
 d +.12diasderegalosdeitunes.cl
@@ -1496,6 +1496,7 @@ d cstat.apple.com
 d cstat.cdn-apple.com
 d dd-cdn.origin-apple.com.akadns.net
 d dejavu.apple.com
+d device-config.pcms.apple.com
 d devimages-cdn.apple.com
 d devstreaming-cdn.apple.com
 d discussionschinese.apple.com

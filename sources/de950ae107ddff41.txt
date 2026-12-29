@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 969, "fetched_at": "2026-12-26T10:25:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "85e08b84d8ef82162517b459a383dc2c6bb51fff39a66fbe3cd6d9f5872041d5", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 983, "fetched_at": "2026-12-29T14:25:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "5146c725fdb28d90faac013970ce193edd1c4c408301d547f0f5d0d54baba6a0", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
 d +.0emm.com
 d +.1e100.net
 d +.1ucrs.com
@@ -701,11 +701,16 @@ d +.youtube.co.hu
 d +.youtube.co.id
 d +.youtube.co.il
 d +.youtube.co.in
+d +.youtube.co.it
 d +.youtube.co.jp
 d +.youtube.co.ke
 d +.youtube.co.kr
 d +.youtube.co.ma
+d +.youtube.co.me
+d +.youtube.co.ni
+d +.youtube.co.nl
 d +.youtube.co.nz
+d +.youtube.co.rs
 d +.youtube.co.th
 d +.youtube.co.tz
 d +.youtube.co.ug
@@ -723,6 +728,7 @@ d +.youtube.com.bo
 d +.youtube.com.br
 d +.youtube.com.by
 d +.youtube.com.co
+d +.youtube.com.cy
 d +.youtube.com.do
 d +.youtube.com.ec
 d +.youtube.com.ee
@@ -736,6 +742,7 @@ d +.youtube.com.hn
 d +.youtube.com.hr
 d +.youtube.com.jm
 d +.youtube.com.jo
+d +.youtube.com.kh
 d +.youtube.com.kw
 d +.youtube.com.lb
 d +.youtube.com.lv
@@ -768,6 +775,7 @@ d +.youtube.cr
 d +.youtube.cz
 d +.youtube.de
 d +.youtube.dk
+d +.youtube.ec
 d +.youtube.ee
 d +.youtube.es
 d +.youtube.fi
@@ -776,8 +784,10 @@ d +.youtube.ge
 d +.youtube.gr
 d +.youtube.gt
 d +.youtube.hk
+d +.youtube.hn
 d +.youtube.hr
 d +.youtube.hu
+d +.youtube.id
 d +.youtube.ie
 d +.youtube.in
 d +.youtube.iq
@@ -788,6 +798,7 @@ d +.youtube.jp
 d +.youtube.kr
 d +.youtube.kz
 d +.youtube.la
+d +.youtube.li
 d +.youtube.lk
 d +.youtube.lt
 d +.youtube.lu
@@ -829,6 +840,7 @@ d +.youtube.ua
 d +.youtube.ug
 d +.youtube.uy
 d +.youtube.vn
+d +.youtubebrandcast.com
 d +.youtubeeducation.com
 d +.youtubefanfest.com
 d +.youtubegaming.com
@@ -840,6 +852,8 @@ d +.youtubego.id
 d +.youtubego.in
 d +.youtubekids.com
 d +.youtubemobilesupport.com
+d +.youtubemusic.com
+d +.youtubetv.com
 d +.yt.be
 d +.ytimg.com
 d +.zukunftswerkstatt.de

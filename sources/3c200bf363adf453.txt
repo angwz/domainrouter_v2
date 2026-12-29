@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 253, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "116030fe94122f3ffd95cf64b0c0f83e28890cd235c978832067d58b03b40b05", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 255, "fetched_at": "2026-12-29T14:25:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "37f00e2b842389b2121a5e3885d8c9ffdb38cb85777167d2ae75a7b8b074b1b4", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.dev
 d +.ai.google.dev
@@ -176,6 +176,7 @@ d +.searchgpt.com
 d +.sider.ai
 d +.sora.com
 d +.spicywriter.com
+d +.stitch.google.com
 d +.stitch.withgoogle.com
 d +.suno.ai
 d +.suno.com
@@ -250,5 +251,6 @@ d production-copilot-host-westus.webpubsub.azure.com
 d production-openaicom-storage.azureedge.net
 d robinfrontend-pa.googleapis.com
 d servd-anthropic-website.b-cdn.net
+d stitch.googleapis.com
 d webchannel-alkalimakersuite-pa.clients.google.com
 d webchannel-alkalimakersuite-pa.clients6.google.com

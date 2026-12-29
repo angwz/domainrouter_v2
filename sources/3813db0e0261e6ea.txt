@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 949, "fetched_at": "2026-12-25T02:03:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "80ac7b08c2c99df83c8a7ea24080f4ff1b62ec2ff544cd4154c2c15709f71ce8", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 951, "fetched_at": "2026-12-29T14:25:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "541d7805bae8bc2d26155816ca5aa9497a3355651c2413a93352ab0fb1e316cf", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml", "version": 1}
 d +.365yg.com
 d +.99uri.cn
 d +.99uri.com
@@ -222,7 +222,9 @@ d +.cache4ever.com
 d +.cache666.com
 d +.capcut.cn
 d +.capcut.com
+d +.capcutapi.com
 d +.capcutcdn-us.com
+d +.capcutstatic.com
 d +.cdnbuild.com
 d +.cdnbuild.net
 d +.cdndns1.com

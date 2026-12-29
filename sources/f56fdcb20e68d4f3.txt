@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 28, "fetched_at": "2026-11-08T23:58:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "a6d05e864cb8f34ae73fb7ce448b6bc668f6dd1b72f4e35b86b5fdf26f0efc2f", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 29, "fetched_at": "2026-12-29T14:25:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d4fcc6ffdef2eee926331aecc9ac08b2552873c20490fbfef530b062491a48c8", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.yaml", "version": 1}
 d +.ads-twitter.com
 d +.cms-twdigitalassets.com
 d +.grok.com
@@ -27,3 +27,4 @@ d +.twvid.com
 d +.vine.co
 d +.x.ai
 d +.x.com
+d o30969.ingest.us.sentry.io

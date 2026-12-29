@@ -1,15 +1,13 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 179, "fetched_at": "2026-12-16T09:41:14+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ae6e8fe930634b6f7c15d75ee6fbe4b5a5e04c12e7aaaeaabe22316d4d5c0c0a", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 194, "fetched_at": "2026-12-29T14:25:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c5ad6cc99d9d3375e1e37aee5158b2bb69bdb53dc19b99ddeed2bac7fc6d85a3", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml", "version": 1}
 d +.ads.youtube.com
 d +.ggpht.cn
 d +.ggpht.com
 d +.googlevideo.com
-d +.wide-youtube.l.google.com
 d +.withyoutube.com
 d +.youtu.be
 d +.youtube
 d +.youtube-3rd-party.com
 d +.youtube-nocookie.com
-d +.youtube-ui.l.google.com
 d +.youtube.ae
 d +.youtube.al
 d +.youtube.am
@@ -33,11 +31,16 @@ d +.youtube.co.hu
 d +.youtube.co.id
 d +.youtube.co.il
 d +.youtube.co.in
+d +.youtube.co.it
 d +.youtube.co.jp
 d +.youtube.co.ke
 d +.youtube.co.kr
 d +.youtube.co.ma
+d +.youtube.co.me
+d +.youtube.co.ni
+d +.youtube.co.nl
 d +.youtube.co.nz
+d +.youtube.co.rs
 d +.youtube.co.th
 d +.youtube.co.tz
 d +.youtube.co.ug
@@ -55,6 +58,7 @@ d +.youtube.com.bo
 d +.youtube.com.br
 d +.youtube.com.by
 d +.youtube.com.co
+d +.youtube.com.cy
 d +.youtube.com.do
 d +.youtube.com.ec
 d +.youtube.com.ee
@@ -68,6 +72,7 @@ d +.youtube.com.hn
 d +.youtube.com.hr
 d +.youtube.com.jm
 d +.youtube.com.jo
+d +.youtube.com.kh
 d +.youtube.com.kw
 d +.youtube.com.lb
 d +.youtube.com.lv
@@ -100,17 +105,19 @@ d +.youtube.cr
 d +.youtube.cz
 d +.youtube.de
 d +.youtube.dk
+d +.youtube.ec
 d +.youtube.ee
 d +.youtube.es
 d +.youtube.fi
 d +.youtube.fr
 d +.youtube.ge
-d +.youtube.googleapis.com
 d +.youtube.gr
 d +.youtube.gt
 d +.youtube.hk
+d +.youtube.hn
 d +.youtube.hr
 d +.youtube.hu
+d +.youtube.id
 d +.youtube.ie
 d +.youtube.in
 d +.youtube.iq
@@ -121,6 +128,7 @@ d +.youtube.jp
 d +.youtube.kr
 d +.youtube.kz
 d +.youtube.la
+d +.youtube.li
 d +.youtube.lk
 d +.youtube.lt
 d +.youtube.lu
@@ -162,8 +170,8 @@ d +.youtube.ua
 d +.youtube.ug
 d +.youtube.uy
 d +.youtube.vn
+d +.youtubebrandcast.com
 d +.youtubeeducation.com
-d +.youtubeembeddedplayer.googleapis.com
 d +.youtubefanfest.com
 d +.youtubegaming.com
 d +.youtubego.co.id
@@ -172,9 +180,16 @@ d +.youtubego.com
 d +.youtubego.com.br
 d +.youtubego.id
 d +.youtubego.in
-d +.youtubei.googleapis.com
 d +.youtubekids.com
 d +.youtubemobilesupport.com
+d +.youtubemusic.com
+d +.youtubetv.com
 d +.yt.be
 d +.ytimg.com
+d jnn-pa.googleapis.com
+d wide-youtube.l.google.com
+d youtube-ui.l.google.com
+d youtube.googleapis.com
+d youtubeembeddedplayer.googleapis.com
+d youtubei.googleapis.com
 d yt3.googleusercontent.com
