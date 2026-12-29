@@ -70,3 +70,4 @@
 | 51 | eBay 走美国 | ✅ | my.wei 的 `[America]` 引用两份 eBay 上游清单 |
 | 52 | 射手网(伪) 直连时连接被重置 | ✅ | 多地实测后将 `assrt.net` 加入 `[HK]` |
 | 53 | 退租的美国旧服务器不再保留直连规则 | ✅ | my.wei 的 `[Direct]` 已移除其 IPv4 与 IPv6 网段 |
+| 54 | 家中需能打开、注册并使用 Deezer 官网 | ✅ | 香港出口被 Deezer 判为未开放；`deezer.com` 与 `dzcdn.net` 写入 `[America]`，先于 `[Media]` 匹配 |
