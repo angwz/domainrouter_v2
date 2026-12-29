@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-28T01:54:30+00:00
-- generation：`a5b644a0e9b2c68a`
+- 生成时间（UTC）：2026-12-29T04:07:09+00:00
+- generation：`753daf5b9a59ba4a`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -14,22 +14,36 @@
 
 | 来源 | 连续失败 | 原因 |
 | --- | --- | --- |
-| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 9 次 | 条目数从 260 骤降到 129，疑似上游异常 |
+| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 10 次 | 条目数从 260 骤降到 129，疑似上游异常 |
 
 ## 规则变化
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-ipcidr/Direct-ipcidr.yaml` | 537 → 535 | 0 | 2 |
+| `clash-domain/OneDrive.yaml` | 521 → 524 | 7 | 4 |
 
 <details>
-<summary><code>clash-ipcidr/Direct-ipcidr.yaml</code></summary>
+<summary><code>clash-domain/OneDrive.yaml</code></summary>
 
-删除（2）：
+新增（7）：
 
 ```text
-2604:2dc0:200:f77::/64
-51.81.243.0/24
++.edgev.duckdns.org
++.tr.abir.ga
++.tr.btube3.com
++.v2.iperson.xyz
+torrent.tracker.durukanbal.com
+tr3.ysagin.top
+tracker.dhitechnical.com
+```
+
+删除（4）：
+
+```text
++.torrent.tracker.durukanbal.com
++.tr3.ysagin.top
++.tracker.dhitechnical.com
+tr.abir.ga
 ```
 
 </details>
@@ -54,7 +68,7 @@
 | Singapore | 565 | 398 | 167 | 0 | 0 |
 | America | 2954 | 2103 | 668 | 177 | 8 |
 | ChinaMedia | 10226 | 7452 | 2247 | 447 | 117 |
-| OneDrive | 914 | 533 | 240 | 47 | 152 |
+| OneDrive | 915 | 536 | 240 | 47 | 148 |
 | Microsoft | 1466 | 768 | 616 | 75 | 14 |
 | Media | 13902 | 12601 | 1004 | 260 | 55 |
 | Proxy | 69235 | 30231 | 32771 | 6130 | 104 |

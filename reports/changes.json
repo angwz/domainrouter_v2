@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:54:30+00:00",
-  "generation": "a5b644a0e9b2c68abd93332d98b667f59102a8631e3beca2fd009f10d4aba077",
+  "generated_at": "2026-12-29T04:07:09+00:00",
+  "generation": "753daf5b9a59ba4a43be3ff36941b5ad9c1069bc5d7b5f59c4f8e63a670a79eb",
   "changed": true,
   "files": [
     {
@@ -245,9 +245,22 @@
     {
       "path": "clash-domain/OneDrive.yaml",
       "before": 521,
-      "after": 521,
-      "added": [],
-      "removed": []
+      "after": 524,
+      "added": [
+        "+.edgev.duckdns.org",
+        "+.tr.abir.ga",
+        "+.tr.btube3.com",
+        "+.v2.iperson.xyz",
+        "torrent.tracker.durukanbal.com",
+        "tr3.ysagin.top",
+        "tracker.dhitechnical.com"
+      ],
+      "removed": [
+        "+.torrent.tracker.durukanbal.com",
+        "+.tr3.ysagin.top",
+        "+.tracker.dhitechnical.com",
+        "tr.abir.ga"
+      ]
     },
     {
       "path": "clash-domain/Proxy.yaml",
@@ -328,13 +341,10 @@
     },
     {
       "path": "clash-ipcidr/Direct-ipcidr.yaml",
-      "before": 537,
+      "before": 535,
       "after": 535,
       "added": [],
-      "removed": [
-        "2604:2dc0:200:f77::/64",
-        "51.81.243.0/24"
-      ]
+      "removed": []
     },
     {
       "path": "clash-ipcidr/Google-ipcidr.yaml",
@@ -1260,8 +1270,8 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml",
       "format": "auto",
       "entries": 260,
-      "failures": 9,
-      "failed_days": 2,
+      "failures": 10,
+      "failed_days": 4,
       "error": "条目数从 260 骤降到 129，疑似上游异常"
     },
     {
@@ -1715,7 +1725,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml",
       "format": "auto",
-      "entries": 242,
+      "entries": 243,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2277,11 +2287,11 @@
     },
     {
       "collections": "OneDrive",
-      "input": 914,
-      "output": 533,
+      "input": 915,
+      "output": 536,
       "duplicates": 240,
       "covered": 47,
-      "merged": 152
+      "merged": 148
     },
     {
       "collections": "Microsoft",
