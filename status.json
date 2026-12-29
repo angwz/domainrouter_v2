@@ -302,7 +302,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media.yaml"
     },
     "1c4f75a4a2f565d2": {
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "etag": "W/\"108d705e052a432ab5282254b801160a35909b978c9d91e3599d1eeaf9928f84\"",
       "first_failure": "2026-12-25T02:03:29+00:00",
       "format": "auto",
@@ -1453,12 +1453,12 @@
     },
     "9497d167676ce0dc": {
       "consecutive_failures": 0,
-      "etag": "W/\"76f1d061a6870624c1a2b4a1e5157788145df948ddcc32d70603032a5387a411\"",
+      "etag": "W/\"ad2d1efcf89c341f811b1ac2e64fe35e0daf78361a56367fa60a18f4c38ea038\"",
       "first_failure": "",
       "format": "auto",
       "last_error": "",
       "last_modified": "",
-      "raw_sha256": "f0966fcc5fbf20f4a817cde0dde2a915399469994398c184916a69d78a071da8",
+      "raw_sha256": "7f595d1e9c44b68d5197c3f310de585a970d6926e6fd469c30b545260caf70b9",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml"
     },
     "970022d58484531a": {
