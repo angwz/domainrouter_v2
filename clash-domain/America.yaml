@@ -1,9 +1,9 @@
 # NAME: America
 # GROUP: ⛳ 美国专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-27 18:59:52 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
-# TOTAL: 2099
+# TOTAL: 2081
 # SOURCE A: my.wei
 # SOURCE B: blackmatrix7 · USMedia/USMedia.list
 # SOURCE C: MetaCubeX · geosite/category-dev.yaml
@@ -366,6 +366,7 @@ payload:
   - '+.debian.com'             # D
   - '+.debian.org'             # C
   - '+.deepdyve.com'           # H
+  - '+.deezer.com'             # A
   - '+.degruyter.com'          # G H
   - '+.demandbase.com'         # F
   - '+.demdex.net'             # E F
@@ -399,6 +400,7 @@ payload:
   - '+.dreamtoplay.com'        # I
   - '+.dtci.co'                # B
   - '+.dtci.technology'        # B
+  - '+.dzcdn.net'              # A
   - '+.e-bay.com'              # I
   - '+.e-bay.it'               # I J
   - '+.e-bay.net'              # I
@@ -2094,25 +2096,5 @@ payload:
   - 'copilotprodattachments.blob.core.windows.net'  # C
   - 'docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com'  # C
   - 'espn.api.edge.bamgrid.com'  # B
-  - 'productionresultssa0.blob.core.windows.net'  # C
-  - 'productionresultssa1.blob.core.windows.net'  # C
-  - 'productionresultssa10.blob.core.windows.net'  # C
-  - 'productionresultssa11.blob.core.windows.net'  # C
-  - 'productionresultssa12.blob.core.windows.net'  # C
-  - 'productionresultssa13.blob.core.windows.net'  # C
-  - 'productionresultssa14.blob.core.windows.net'  # C
-  - 'productionresultssa15.blob.core.windows.net'  # C
-  - 'productionresultssa16.blob.core.windows.net'  # C
-  - 'productionresultssa17.blob.core.windows.net'  # C
-  - 'productionresultssa18.blob.core.windows.net'  # C
-  - 'productionresultssa19.blob.core.windows.net'  # C
-  - 'productionresultssa2.blob.core.windows.net'  # C
-  - 'productionresultssa3.blob.core.windows.net'  # C
-  - 'productionresultssa4.blob.core.windows.net'  # C
-  - 'productionresultssa5.blob.core.windows.net'  # C
-  - 'productionresultssa6.blob.core.windows.net'  # C
-  - 'productionresultssa7.blob.core.windows.net'  # C
-  - 'productionresultssa8.blob.core.windows.net'  # C
-  - 'productionresultssa9.blob.core.windows.net'  # C
   - 'vscode.blob.core.windows.net'  # C
   - 'vscode.download.prss.microsoft.com'  # C

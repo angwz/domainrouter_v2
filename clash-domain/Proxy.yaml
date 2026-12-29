@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-27 18:59:52 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
-# TOTAL: 30073
+# TOTAL: 30090
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -20109,6 +20109,7 @@ payload:
   - '+.regiongold.com'       # B C
   - '+.registerhulu.com'     # B C
   - '+.registeridm.com'      # B C
+  - '+.regprivate.ru'        # B
   - '+.reimu.net'            # A C  覆盖 +.blog.reimu.net B
   - '+.reiporno.com'         # B C
   - '+.relateiq.com'         # B C
@@ -20863,7 +20864,7 @@ payload:
   - '+.sensueel.net'         # B C
   - '+.sentry-cdn.com'       # B C
   - '+.sentry.dev'           # B C
-  - '+.sentry.io'            # B  覆盖 +.disney.my.sentry.io C, disney.my.sentry.io B 等 8 条
+  - '+.sentry.io'            # B  覆盖 +.disney.my.sentry.io C, disney.my.sentry.io B 等 9 条
   - '+.senzuritv.net'        # B C
   - '+.seo-dash.net'         # B C
   - '+.seodirector.ai'       # B C
@@ -22155,6 +22156,7 @@ payload:
   - '+.steezylist.com'       # B C
   - '+.steganos.com'         # A B C
   - '+.steganos.net'         # A C
+  - '+.stel.com'             # B
   - '+.stellasora.global'    # B C
   - '+.stellasora.jp'        # B C
   - '+.stepchina.com'        # A C
@@ -24259,6 +24261,7 @@ payload:
   - '+.v2.help'              # A B C
   - '+.v2ex.co'              # A B C
   - '+.v2ex.com'             # A B C
+  - '+.v2ex.pro'             # B
   - '+.v2fly.org'            # A B C
   - '+.v2mm.tech'            # A C
   - '+.v2ph.com'             # B C
@@ -26911,6 +26914,7 @@ payload:
   - '+.youtube.cz'           # B C
   - '+.youtube.de'           # B C
   - '+.youtube.dk'           # B C
+  - '+.youtube.ec'           # B
   - '+.youtube.ee'           # B C
   - '+.youtube.es'           # B C
   - '+.youtube.fi'           # B C
@@ -26919,8 +26923,10 @@ payload:
   - '+.youtube.gr'           # B C
   - '+.youtube.gt'           # B C
   - '+.youtube.hk'           # B C
+  - '+.youtube.hn'           # B
   - '+.youtube.hr'           # B C
   - '+.youtube.hu'           # B C
+  - '+.youtube.id'           # B
   - '+.youtube.ie'           # B C
   - '+.youtube.in'           # B C
   - '+.youtube.iq'           # B C
@@ -26931,6 +26937,7 @@ payload:
   - '+.youtube.kr'           # B C
   - '+.youtube.kz'           # B C
   - '+.youtube.la'           # B C
+  - '+.youtube.li'           # B
   - '+.youtube.lk'           # B C
   - '+.youtube.lt'           # B C
   - '+.youtube.lu'           # B C
@@ -26972,6 +26979,7 @@ payload:
   - '+.youtube.ug'           # B C
   - '+.youtube.uy'           # B C
   - '+.youtube.vn'           # B C
+  - '+.youtubebrandcast.com'  # B
   - '+.youtubecisco.com'     # B C
   - '+.youtubecn.com'        # C
   - '+.youtubeeducation.com'  # B C
@@ -26982,6 +26990,8 @@ payload:
   - '+.youtubego.in'         # B C
   - '+.youtubekids.com'      # B C
   - '+.youtubemobilesupport.com'  # B C
+  - '+.youtubemusic.com'     # B
+  - '+.youtubetv.com'        # B
   - '+.youversion.com'       # A B C
   - '+.youversionapi.com'    # B
   - '+.youwin.com'           # A B C
@@ -29834,11 +29844,16 @@ payload:
   - '+.youtube.co.id'        # B C
   - '+.youtube.co.il'        # B C
   - '+.youtube.co.in'        # B C
+  - '+.youtube.co.it'        # B
   - '+.youtube.co.jp'        # B C
   - '+.youtube.co.ke'        # B C
   - '+.youtube.co.kr'        # B C
   - '+.youtube.co.ma'        # B C
+  - '+.youtube.co.me'        # B
+  - '+.youtube.co.ni'        # B
+  - '+.youtube.co.nl'        # B
   - '+.youtube.co.nz'        # B C
+  - '+.youtube.co.rs'        # B
   - '+.youtube.co.th'        # B C
   - '+.youtube.co.tz'        # B C
   - '+.youtube.co.ug'        # B C
@@ -29855,6 +29870,7 @@ payload:
   - '+.youtube.com.br'       # B C
   - '+.youtube.com.by'       # B C
   - '+.youtube.com.co'       # B C
+  - '+.youtube.com.cy'       # B
   - '+.youtube.com.do'       # B C
   - '+.youtube.com.ec'       # B C
   - '+.youtube.com.ee'       # B C
@@ -29868,6 +29884,7 @@ payload:
   - '+.youtube.com.hr'       # B C
   - '+.youtube.com.jm'       # B C
   - '+.youtube.com.jo'       # B C
+  - '+.youtube.com.kh'       # B
   - '+.youtube.com.kw'       # B C
   - '+.youtube.com.lb'       # B C
   - '+.youtube.com.lv'       # B C

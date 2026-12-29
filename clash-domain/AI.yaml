@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-27 18:59:52 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
-# TOTAL: 1142
+# TOTAL: 1144
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -939,7 +939,7 @@ payload:
   - '+.secure-paypal.info'       # B C
   - '+.securepaypal.info'        # B C
   - '+.segment.io'               # K U
-  - '+.sentry.io'                # A K U  覆盖 o207216.ingest.sentry.io L M T, o33249.ingest.sentry.io A L M T 等 5 条
+  - '+.sentry.io'                # A K U  覆盖 o207216.ingest.sentry.io L M T, o33249.ingest.sentry.io A L M T 等 6 条
   - '+.shopfacebook.com'         # D E F
   - '+.sider.ai'                 # L M
   - '+.simility.com'             # B C
@@ -1093,6 +1093,7 @@ payload:
   - '+.paypal.org.cn'            # B C
   - '+.paypalhere.com.cn'        # B C
   - '+.proactivebackend-pa.googleapis.com'  # N S  合并 proactivebackend-pa.googleapis.com L M R
+  - '+.stitch.google.com'        # L M R
   - '+.stitch.withgoogle.com'    # L M R
   - '+.turn.livekit.cloud'       # K L M T U
   - '+.us.ovhcloud.com'          # A
@@ -1139,6 +1140,7 @@ payload:
   - 'robinfrontend-pa.googleapis.com'  # L M N R
   - 'servd-anthropic-website.b-cdn.net'  # L M O P
   - 'serviceusage.googleapis.com'  # A
+  - 'stitch.googleapis.com'      # L M R
   - 'aicode.clients.google.com'  # L M R
   - 'aicode.clients6.google.com'  # L M R
   - 'alkalicore-pa.clients.google.com'  # L M R

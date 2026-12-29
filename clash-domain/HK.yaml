@@ -1,9 +1,9 @@
 # NAME: HK
 # GROUP: 🛫 香港专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-27 18:59:52 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
-# TOTAL: 1046
+# TOTAL: 1026
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/duolingo.yaml
 # SOURCE C: blackmatrix7 · Duolingo/Duolingo.list
@@ -42,822 +42,822 @@
 # SOURCE AJ: MetaCubeX · geosite/github.yaml
 # SOURCE AK: blackmatrix7 · GitHub/GitHub.list
 payload:
-  - '+.azure'                      # E
-  - '+.hk'                         # A  覆盖 +.alihealth.hk K, +.alipay.hk K 等 6 条
-  - '+.playstation'                # V
-  - '+.xbox'                       # R
-  - '+.100classicbooks.com'        # T U
-  - '+.21vbc.com'                  # E
-  - '+.21vbluecloud.com'           # E
-  - '+.21vbluecloud.net'           # E
-  - '+.aadrm.cn'                   # E
-  - '+.aadrm.com'                  # E
-  - '+.ac-pocketcamp.com'          # T U
-  - '+.adyen.com'                  # A
-  - '+.adyenpayments.com'          # A
-  - '+.ae-rus.net'                 # K
-  - '+.aedns.ru'                   # K
-  - '+.aeplatform.ru'              # K
-  - '+.aestatic.net'               # K
-  - '+.aggresmart.com'             # E
-  - '+.alibabacloud.com'           # K
-  - '+.alibabacloudsso.com'        # K
-  - '+.alice.sh'                   # A
-  - '+.alice.ws'                   # A
-  - '+.alicloud.com'               # K
-  - '+.aliexpress.ru'              # K
-  - '+.alipaymo.com'               # K
-  - '+.amiibo.com'                 # T U
-  - '+.anthemgame.com'             # Z AA
-  - '+.anthemthegame.com'          # Z AA
-  - '+.apexlegends.com'            # Z AA
-  - '+.apihub-internal.cn'         # E
-  - '+.appserviceenvironment.cn'   # E
-  - '+.argotunnel.com'             # D
-  - '+.assrt.net'                  # A
-  - '+.atom.io'                    # AJ AK
-  - '+.awayoutgame.com'            # Z AA
-  - '+.ayudanintendo.com'          # T U
-  - '+.azchcdna.com'               # E
-  - '+.azchcdnb.com'               # E
-  - '+.azchcdnc.com'               # E
-  - '+.azchcdnd.com'               # E
-  - '+.azchcdne.com'               # E
-  - '+.azchcdnf.com'               # E
-  - '+.azchcdng.com'               # E
-  - '+.azchcdnh.com'               # E
-  - '+.azchcdni.com'               # E
-  - '+.azchcdnj.com'               # E
-  - '+.azchcdnk.com'               # E
-  - '+.azchcdnl.com'               # E
-  - '+.azchcdnm.com'               # E
-  - '+.azchcdnn.com'               # E
-  - '+.azchcdno.com'               # E
-  - '+.azchcdnp.com'               # E
-  - '+.azchcdnq.com'               # E
-  - '+.azchcdnr.com'               # E
-  - '+.azchcdns.com'               # E
-  - '+.azcrmc-test.cn'             # E
-  - '+.azcrmc.cn'                  # E
-  - '+.azk8s.cn'                   # E
-  - '+.aznbcontent.cn'             # E
-  - '+.aztask.cn'                  # E
-  - '+.azure-api.cn'               # E
-  - '+.azure-api.net'              # E
-  - '+.azure-apihub.cn'            # E
-  - '+.azure-automation.cn'        # E
+  - '+.azure'                     # E
+  - '+.hk'                        # A  覆盖 +.alihealth.hk K, +.alipay.hk K 等 6 条
+  - '+.playstation'               # V
+  - '+.xbox'                      # R
+  - '+.100classicbooks.com'       # T U
+  - '+.21vbc.com'                 # E
+  - '+.21vbluecloud.com'          # E
+  - '+.21vbluecloud.net'          # E
+  - '+.aadrm.cn'                  # E
+  - '+.aadrm.com'                 # E
+  - '+.ac-pocketcamp.com'         # T U
+  - '+.adyen.com'                 # A
+  - '+.adyenpayments.com'         # A
+  - '+.ae-rus.net'                # K
+  - '+.aedns.ru'                  # K
+  - '+.aeplatform.ru'             # K
+  - '+.aestatic.net'              # K
+  - '+.aggresmart.com'            # E
+  - '+.alibabacloud.com'          # K
+  - '+.alibabacloudsso.com'       # K
+  - '+.alice.sh'                  # A
+  - '+.alice.ws'                  # A
+  - '+.alicloud.com'              # K
+  - '+.aliexpress.ru'             # K
+  - '+.alipaymo.com'              # K
+  - '+.amiibo.com'                # T U
+  - '+.anthemgame.com'            # Z AA
+  - '+.anthemthegame.com'         # Z AA
+  - '+.apexlegends.com'           # Z AA
+  - '+.apihub-internal.cn'        # E
+  - '+.appserviceenvironment.cn'  # E
+  - '+.argotunnel.com'            # D
+  - '+.assrt.net'                 # A
+  - '+.atom.io'                   # AJ AK
+  - '+.awayoutgame.com'           # Z AA
+  - '+.ayudanintendo.com'         # T U
+  - '+.azchcdna.com'              # E
+  - '+.azchcdnb.com'              # E
+  - '+.azchcdnc.com'              # E
+  - '+.azchcdnd.com'              # E
+  - '+.azchcdne.com'              # E
+  - '+.azchcdnf.com'              # E
+  - '+.azchcdng.com'              # E
+  - '+.azchcdnh.com'              # E
+  - '+.azchcdni.com'              # E
+  - '+.azchcdnj.com'              # E
+  - '+.azchcdnk.com'              # E
+  - '+.azchcdnl.com'              # E
+  - '+.azchcdnm.com'              # E
+  - '+.azchcdnn.com'              # E
+  - '+.azchcdno.com'              # E
+  - '+.azchcdnp.com'              # E
+  - '+.azchcdnq.com'              # E
+  - '+.azchcdnr.com'              # E
+  - '+.azchcdns.com'              # E
+  - '+.azcrmc-test.cn'            # E
+  - '+.azcrmc.cn'                 # E
+  - '+.azk8s.cn'                  # E
+  - '+.aznbcontent.cn'            # E
+  - '+.aztask.cn'                 # E
+  - '+.azure-api.cn'              # E
+  - '+.azure-api.net'             # E
+  - '+.azure-apihub.cn'           # E
+  - '+.azure-automation.cn'       # E
   - '+.azure-connectedvehicles-stage.cn'  # E
   - '+.azure-connectedvehicles.cn'  # E
-  - '+.azure-devices-int.net'      # E
+  - '+.azure-devices-int.net'     # E
   - '+.azure-devices-provisioning.cn'  # E
-  - '+.azure-devices.cn'           # E
-  - '+.azure-devices.net'          # E
-  - '+.azure-dns-1.cn'             # E
-  - '+.azure-dns-10.cn'            # E
-  - '+.azure-dns-2.cn'             # E
-  - '+.azure-dns-3.cn'             # E
-  - '+.azure-dns-4.cn'             # E
-  - '+.azure-dns-5.cn'             # E
-  - '+.azure-dns-6.cn'             # E
-  - '+.azure-dns-7.cn'             # E
-  - '+.azure-dns-8.cn'             # E
-  - '+.azure-dns-9.cn'             # E
-  - '+.azure-dns.cn'               # E
-  - '+.azure-dns.com'              # E
-  - '+.azure-dns.info'             # E
-  - '+.azure-dns.net'              # E
-  - '+.azure-dns.org'              # E
-  - '+.azure-mobile.cn'            # E
-  - '+.azure-mobile.net'           # E
-  - '+.azure-sphere.com'           # E
-  - '+.azure-test.net'             # E
-  - '+.azure.cn'                   # E
-  - '+.azure.com'                  # E  覆盖 +.in.applicationinsights.azure.com E, dc.applicationinsights.azure.com E 等 4 条
-  - '+.azure.net'                  # E
-  - '+.azurecomcdn.net'            # E
-  - '+.azurecomm.net'              # E
-  - '+.azurecontainer.io'          # E
-  - '+.azurecosmos.net'            # E
-  - '+.azurecosmosdb.com'          # E
-  - '+.azurecosmosdb.info'         # E
-  - '+.azurecosmosdb.net'          # E
-  - '+.azurecr-test.cn'            # E
-  - '+.azurecr.cn'                 # E
-  - '+.azuredatabricks.net'        # E
-  - '+.azuredevopslaunch.com'      # E
-  - '+.azuredigitaltwin.com'       # E
-  - '+.azuredigitaltwins.com'      # E
-  - '+.azuredigitaltwins.net'      # E
-  - '+.azuredns-prd.info'          # E
-  - '+.azuredns-prd.org'           # E
-  - '+.azureedge-test.net'         # E
-  - '+.azureedge.net'              # E
-  - '+.azureedge.us'               # E
-  - '+.azurefd.net'                # E
-  - '+.azurehdinsight.cn'          # E
-  - '+.azureiotcentral.com'        # E
-  - '+.azureiotsolutions.com'      # E
-  - '+.azureiotsuite.cn'           # E
-  - '+.azureiotsuite.com'          # E
-  - '+.azuremresolver.cn'          # E
-  - '+.azureplanetscale.info'      # E
-  - '+.azureplanetscale.net'       # E
-  - '+.azureprivatedns.cn'         # E
-  - '+.azurerms.cn'                # E
-  - '+.azuresandbox.cn'            # E
-  - '+.azureserviceprofiler.com'   # E
-  - '+.azuresmartspaces.net'       # E
-  - '+.azurestackvalidation.com'   # E
-  - '+.azurestaticapps.net'        # E
-  - '+.azurewebsites.net'          # E
-  - '+.b2clogin.cn'                # E
-  - '+.b3itech.cn'                 # E
-  - '+.bandwagonhost.com'          # A
-  - '+.battle.net'                 # AB AC
-  - '+.battlefield.com'            # Z AA
-  - '+.battlefield1943.com'        # Z AA
-  - '+.battlefield3.com'           # Z AA
-  - '+.battlefield4.com'           # Z AA
-  - '+.battlefield5.com'           # Z AA
+  - '+.azure-devices.cn'          # E
+  - '+.azure-devices.net'         # E
+  - '+.azure-dns-1.cn'            # E
+  - '+.azure-dns-10.cn'           # E
+  - '+.azure-dns-2.cn'            # E
+  - '+.azure-dns-3.cn'            # E
+  - '+.azure-dns-4.cn'            # E
+  - '+.azure-dns-5.cn'            # E
+  - '+.azure-dns-6.cn'            # E
+  - '+.azure-dns-7.cn'            # E
+  - '+.azure-dns-8.cn'            # E
+  - '+.azure-dns-9.cn'            # E
+  - '+.azure-dns.cn'              # E
+  - '+.azure-dns.com'             # E
+  - '+.azure-dns.info'            # E
+  - '+.azure-dns.net'             # E
+  - '+.azure-dns.org'             # E
+  - '+.azure-mobile.cn'           # E
+  - '+.azure-mobile.net'          # E
+  - '+.azure-sphere.com'          # E
+  - '+.azure-test.net'            # E
+  - '+.azure.cn'                  # E
+  - '+.azure.com'                 # E  覆盖 +.in.applicationinsights.azure.com E, dc.applicationinsights.azure.com E 等 4 条
+  - '+.azure.net'                 # E
+  - '+.azurecomcdn.net'           # E
+  - '+.azurecomm.net'             # E
+  - '+.azurecontainer.io'         # E
+  - '+.azurecosmos.net'           # E
+  - '+.azurecosmosdb.com'         # E
+  - '+.azurecosmosdb.info'        # E
+  - '+.azurecosmosdb.net'         # E
+  - '+.azurecr-test.cn'           # E
+  - '+.azurecr.cn'                # E
+  - '+.azuredatabricks.net'       # E
+  - '+.azuredevopslaunch.com'     # E
+  - '+.azuredigitaltwin.com'      # E
+  - '+.azuredigitaltwins.com'     # E
+  - '+.azuredigitaltwins.net'     # E
+  - '+.azuredns-prd.info'         # E
+  - '+.azuredns-prd.org'          # E
+  - '+.azureedge-test.net'        # E
+  - '+.azureedge.net'             # E
+  - '+.azureedge.us'              # E
+  - '+.azurefd.net'               # E
+  - '+.azurehdinsight.cn'         # E
+  - '+.azureiotcentral.com'       # E
+  - '+.azureiotsolutions.com'     # E
+  - '+.azureiotsuite.cn'          # E
+  - '+.azureiotsuite.com'         # E
+  - '+.azuremresolver.cn'         # E
+  - '+.azureplanetscale.info'     # E
+  - '+.azureplanetscale.net'      # E
+  - '+.azureprivatedns.cn'        # E
+  - '+.azurerms.cn'               # E
+  - '+.azuresandbox.cn'           # E
+  - '+.azureserviceprofiler.com'  # E
+  - '+.azuresmartspaces.net'      # E
+  - '+.azurestackvalidation.com'  # E
+  - '+.azurestaticapps.net'       # E
+  - '+.azurewebsites.net'         # E
+  - '+.b2clogin.cn'               # E
+  - '+.b3itech.cn'                # E
+  - '+.bandwagonhost.com'         # A
+  - '+.battle.net'                # AB AC
+  - '+.battlefield.com'           # Z AA
+  - '+.battlefield1943.com'       # Z AA
+  - '+.battlefield3.com'          # Z AA
+  - '+.battlefield4.com'          # Z AA
+  - '+.battlefield5.com'          # Z AA
   - '+.battlefieldbadcompany2.com'  # Z AA
-  - '+.battlefieldheroes.com'      # Z AA
-  - '+.battlefieldv.com'           # Z AA
-  - '+.battlefront2.com'           # Z AA
-  - '+.battlefrontii.com'          # Z AA
-  - '+.battlelog.com'              # Z AA
-  - '+.battlenet.com'              # AC
-  - '+.bejeweledstars.com'         # Z AA
-  - '+.bejewled-stars.com'         # Z AA
-  - '+.beth.games'                 # R S
-  - '+.bethesda.net'               # R S
-  - '+.bethesdagamestudios.com'    # R S
-  - '+.bethsoft.com'               # R S
-  - '+.bioware.com'                # Z AA
-  - '+.biowarestore.com'           # Z AA
-  - '+.bizographics.com'           # M N
-  - '+.blackboxgames.com'          # Z AA
-  - '+.blizzard.cn'                # AC
-  - '+.blizzard.com'               # AB AC
-  - '+.blizzardgames.cn'           # AC
-  - '+.blizzardgearstore.com'      # AB AC
-  - '+.blueaggrestore.com'         # E
-  - '+.bluecloudprod.com'          # E
-  - '+.blz-contentstack.com'       # AB AC
-  - '+.blzstatic.cn'               # AC
-  - '+.botframework.com'           # E
-  - '+.bowsersinsidestory.com'     # T U
-  - '+.browser.run'                # D
-  - '+.callersbane.com'            # R S
-  - '+.camelot-europe.com'         # Z AA
-  - '+.camelotherald.com'          # Z AA
-  - '+.camelotherald.net'          # Z AA
-  - '+.capitalgames.com'           # Z AA
-  - '+.cegid-cloud.cn'             # E
-  - '+.cf-china.info'              # D
-  - '+.cf-ipfs.com'                # D
-  - '+.cf-ns.com'                  # D
-  - '+.cf-ns.net'                  # D
-  - '+.cf-ns.site'                 # D
-  - '+.cf-ns.tech'                 # D
-  - '+.cfargotunnel.com'           # D
-  - '+.cfdata.org'                 # D
-  - '+.cfl.re'                     # D
-  - '+.cftest5.cn'                 # D
-  - '+.cftest6.cn'                 # D
-  - '+.cftest7.com'                # D
-  - '+.cftest8.com'                # D
-  - '+.chillingo.com'              # Z AA
-  - '+.chinacloud-mobile.cn'       # E
-  - '+.chinacloudapi.cn'           # E
-  - '+.chinacloudapp.cn'           # E
-  - '+.chinacloudsites.cn'         # E
-  - '+.cloudflare-cn.com'          # D
-  - '+.cloudflare-dns.com'         # D  合并 cloudflare-dns.com F  覆盖 1dot1dot1dot1.cloudflare-dns.com F, chrome.cloudflare-dns.com F 等 6 条
-  - '+.cloudflare-ech.com'         # D
-  - '+.cloudflare-esni.com'        # D
-  - '+.cloudflare-gateway.com'     # D
-  - '+.cloudflare-ipfs.com'        # D
-  - '+.cloudflare-quic.com'        # D
+  - '+.battlefieldheroes.com'     # Z AA
+  - '+.battlefieldv.com'          # Z AA
+  - '+.battlefront2.com'          # Z AA
+  - '+.battlefrontii.com'         # Z AA
+  - '+.battlelog.com'             # Z AA
+  - '+.battlenet.com'             # AC
+  - '+.bejeweledstars.com'        # Z AA
+  - '+.bejewled-stars.com'        # Z AA
+  - '+.beth.games'                # R S
+  - '+.bethesda.net'              # R S
+  - '+.bethesdagamestudios.com'   # R S
+  - '+.bethsoft.com'              # R S
+  - '+.bioware.com'               # Z AA
+  - '+.biowarestore.com'          # Z AA
+  - '+.bizographics.com'          # M N
+  - '+.blackboxgames.com'         # Z AA
+  - '+.blizzard.cn'               # AC
+  - '+.blizzard.com'              # AB AC
+  - '+.blizzardgames.cn'          # AC
+  - '+.blizzardgearstore.com'     # AB AC
+  - '+.blueaggrestore.com'        # E
+  - '+.bluecloudprod.com'         # E
+  - '+.blz-contentstack.com'      # AB AC
+  - '+.blzstatic.cn'              # AC
+  - '+.botframework.com'          # E
+  - '+.bowsersinsidestory.com'    # T U
+  - '+.browser.run'               # D
+  - '+.callersbane.com'           # R S
+  - '+.camelot-europe.com'        # Z AA
+  - '+.camelotherald.com'         # Z AA
+  - '+.camelotherald.net'         # Z AA
+  - '+.capitalgames.com'          # Z AA
+  - '+.cegid-cloud.cn'            # E
+  - '+.cf-china.info'             # D
+  - '+.cf-ipfs.com'               # D
+  - '+.cf-ns.com'                 # D
+  - '+.cf-ns.net'                 # D
+  - '+.cf-ns.site'                # D
+  - '+.cf-ns.tech'                # D
+  - '+.cfargotunnel.com'          # D
+  - '+.cfdata.org'                # D
+  - '+.cfl.re'                    # D
+  - '+.cftest5.cn'                # D
+  - '+.cftest6.cn'                # D
+  - '+.cftest7.com'               # D
+  - '+.cftest8.com'               # D
+  - '+.chillingo.com'             # Z AA
+  - '+.chinacloud-mobile.cn'      # E
+  - '+.chinacloudapi.cn'          # E
+  - '+.chinacloudapp.cn'          # E
+  - '+.chinacloudsites.cn'        # E
+  - '+.cloudflare-cn.com'         # D
+  - '+.cloudflare-dns.com'        # D  合并 cloudflare-dns.com F  覆盖 1dot1dot1dot1.cloudflare-dns.com F, chrome.cloudflare-dns.com F 等 6 条
+  - '+.cloudflare-ech.com'        # D
+  - '+.cloudflare-esni.com'       # D
+  - '+.cloudflare-gateway.com'    # D
+  - '+.cloudflare-ipfs.com'       # D
+  - '+.cloudflare-quic.com'       # D
   - '+.cloudflare-terms-of-service-abuse.com'  # D
-  - '+.cloudflare.app'             # D
-  - '+.cloudflare.com'             # D  覆盖 dns.cloudflare.com F
-  - '+.cloudflare.dev'             # D
-  - '+.cloudflare.net'             # D
-  - '+.cloudflare.pay'             # D
-  - '+.cloudflare.tv'              # D
-  - '+.cloudflareaccess.com'       # D
-  - '+.cloudflareanycast.net'      # D
-  - '+.cloudflareapps.com'         # D
-  - '+.cloudflarebolt.com'         # D
-  - '+.cloudflarebrowser.com'      # D
-  - '+.cloudflarechallenge.com'    # D
-  - '+.cloudflarechina.cn'         # D
-  - '+.cloudflareclient.com'       # D
-  - '+.cloudflarecn.net'           # D
-  - '+.cloudflarecp.com'           # D
-  - '+.cloudflareglobal.net'       # D
+  - '+.cloudflare.app'            # D
+  - '+.cloudflare.com'            # D  覆盖 dns.cloudflare.com F
+  - '+.cloudflare.dev'            # D
+  - '+.cloudflare.net'            # D
+  - '+.cloudflare.pay'            # D
+  - '+.cloudflare.tv'             # D
+  - '+.cloudflareaccess.com'      # D
+  - '+.cloudflareanycast.net'     # D
+  - '+.cloudflareapps.com'        # D
+  - '+.cloudflarebolt.com'        # D
+  - '+.cloudflarebrowser.com'     # D
+  - '+.cloudflarechallenge.com'   # D
+  - '+.cloudflarechina.cn'        # D
+  - '+.cloudflareclient.com'      # D
+  - '+.cloudflarecn.net'          # D
+  - '+.cloudflarecp.com'          # D
+  - '+.cloudflareglobal.net'      # D
   - '+.cloudflareinsights-cn.com'  # D
-  - '+.cloudflareinsights.com'     # D
-  - '+.cloudflareok.com'           # D
-  - '+.cloudflarepartners.com'     # D
-  - '+.cloudflareperf.com'         # D
-  - '+.cloudflareportal.com'       # D
-  - '+.cloudflarepreview.com'      # D
-  - '+.cloudflareprod.com'         # D
-  - '+.cloudflareregistrar.com'    # D
-  - '+.cloudflareresearch.com'     # D
-  - '+.cloudflareresolve.com'      # D
-  - '+.cloudflaressl.com'          # D
-  - '+.cloudflarestaging.com'      # D
-  - '+.cloudflarestatus.com'       # D
-  - '+.cloudflarestorage.com'      # D
-  - '+.cloudflarestoragegw.com'    # D
-  - '+.cloudflarestream.com'       # D
-  - '+.cloudflaresupport.com'      # D
-  - '+.cloudflaretest.com'         # D
-  - '+.cloudflarewarp.com'         # D
-  - '+.cloudflareworkers.com'      # D
-  - '+.cnbeta.com'                 # L
-  - '+.cnbetacdn.com'              # L
-  - '+.cncrivals.com'              # Z AA
-  - '+.commandandconquer.com'      # Z AA
-  - '+.conquerwithcharacter.com'   # Z AA
-  - '+.cosmosdb.info'              # E
-  - '+.cosmosdb.net'               # E
-  - '+.crysis.jp'                  # Z AA
-  - '+.daoc.net'                   # Z AA
-  - '+.darkageofcamelot.com'       # Z AA
-  - '+.darkness-risen.com'         # Z AA
-  - '+.dawngate.com'               # Z AA
-  - '+.dawngatechronicles.com'     # Z AA
-  - '+.deadspacegame.com'          # Z AA
-  - '+.dependabot.com'             # AJ AK
-  - '+.devopsms.com'               # E
-  - '+.diablo.com'                 # AB
-  - '+.diablo3.com'                # AB AC
-  - '+.diablo4.com'                # AB
-  - '+.diabloimmortal.com'         # AB AC
-  - '+.dialga.com'                 # T U
-  - '+.dice.se'                    # Z AA
-  - '+.dicela.com'                 # Z AA
-  - '+.dicela.net'                 # Z AA
-  - '+.diddykongracing.com'        # T U
-  - '+.dkr.com'                    # T U
-  - '+.dmit.io'                    # A
+  - '+.cloudflareinsights.com'    # D
+  - '+.cloudflareok.com'          # D
+  - '+.cloudflarepartners.com'    # D
+  - '+.cloudflareperf.com'        # D
+  - '+.cloudflareportal.com'      # D
+  - '+.cloudflarepreview.com'     # D
+  - '+.cloudflareprod.com'        # D
+  - '+.cloudflareregistrar.com'   # D
+  - '+.cloudflareresearch.com'    # D
+  - '+.cloudflareresolve.com'     # D
+  - '+.cloudflaressl.com'         # D
+  - '+.cloudflarestaging.com'     # D
+  - '+.cloudflarestatus.com'      # D
+  - '+.cloudflarestorage.com'     # D
+  - '+.cloudflarestoragegw.com'   # D
+  - '+.cloudflarestream.com'      # D
+  - '+.cloudflaresupport.com'     # D
+  - '+.cloudflaretest.com'        # D
+  - '+.cloudflarewarp.com'        # D
+  - '+.cloudflareworkers.com'     # D
+  - '+.cnbeta.com'                # L
+  - '+.cnbetacdn.com'             # L
+  - '+.cncrivals.com'             # Z AA
+  - '+.commandandconquer.com'     # Z AA
+  - '+.conquerwithcharacter.com'  # Z AA
+  - '+.cosmosdb.info'             # E
+  - '+.cosmosdb.net'              # E
+  - '+.crysis.jp'                 # Z AA
+  - '+.daoc.net'                  # Z AA
+  - '+.darkageofcamelot.com'      # Z AA
+  - '+.darkness-risen.com'        # Z AA
+  - '+.dawngate.com'              # Z AA
+  - '+.dawngatechronicles.com'    # Z AA
+  - '+.deadspacegame.com'         # Z AA
+  - '+.dependabot.com'            # AJ AK
+  - '+.devopsms.com'              # E
+  - '+.diablo.com'                # AB
+  - '+.diablo3.com'               # AB AC
+  - '+.diablo4.com'               # AB
+  - '+.diabloimmortal.com'        # AB AC
+  - '+.dialga.com'                # T U
+  - '+.dice.se'                   # Z AA
+  - '+.dicela.com'                # Z AA
+  - '+.dicela.net'                # Z AA
+  - '+.diddykongracing.com'       # T U
+  - '+.dkr.com'                   # T U
+  - '+.dmit.io'                   # A
   - '+.donkeykongcountryreturns.com'  # T U
-  - '+.doom.com'                   # R
-  - '+.dota2.com'                  # O P
-  - '+.dragonage.com'              # Z AA
-  - '+.dragonagekeep.com'          # Z AA
-  - '+.dragonagemovie.com'         # Z AA
-  - '+.drmario-world.com'          # T U
-  - '+.dungeonkeeper.cn'           # Z AA
-  - '+.dungeonkeeper.com'          # Z AA
-  - '+.duolingo.cn'                # B C
-  - '+.duolingo.com'               # B C  覆盖 +.ads-api.duolingo.com B, +.metrics.duolingo.com B 等 3 条
-  - '+.ea-anz-press.com'           # Z AA
-  - '+.ea.com'                     # Z AA
-  - '+.eaaccess.com'               # Z AA
-  - '+.eablackbox.com'             # Z AA
-  - '+.eacashcard.com'             # Z AA
-  - '+.eacodigos.com'              # Z AA
-  - '+.eafootballworld.com'        # Z AA
-  - '+.eamirrorsedge.com'          # Z AA
-  - '+.eamobile.com'               # Z AA
-  - '+.eamythic.com'               # Z AA
-  - '+.eamythic.net'               # Z AA
-  - '+.eanordic.com'               # Z AA
-  - '+.eaplay.com'                 # Z AA
-  - '+.easports.com'               # Z AA
-  - '+.easports.jp'                # Z AA
-  - '+.easportsactive.com'         # Z AA
-  - '+.easportsactiveonline.com'   # Z AA
-  - '+.easportsfootball.com'       # Z AA
-  - '+.easportsfootballclub.com'   # Z AA
-  - '+.easportsmma.com'            # Z AA
-  - '+.easportsworld.com'          # Z AA
-  - '+.eastore.com'                # Z AA
-  - '+.elderscrolls.com'           # R
-  - '+.electronicarts.com'         # Z AA
-  - '+.electronicarts.fr'          # Z AA
-  - '+.encryptedsni.com'           # D
-  - '+.every1dns.net'              # D
-  - '+.excitebots.com'             # T U
-  - '+.fanatical.com'              # P
-  - '+.fifastreet.com'             # Z AA
-  - '+.fifastreet3.com'            # Z AA
-  - '+.fire-emblem-heroes.com'     # T U
-  - '+.fireemblemawakening.com'    # T U
-  - '+.firesidegatherings.com'     # AB AC
-  - '+.flipnotestudio.com'         # T U
-  - '+.forza.net'                  # R
-  - '+.forzamotorsport.net'        # R S
+  - '+.doom.com'                  # R
+  - '+.dota2.com'                 # O P
+  - '+.dragonage.com'             # Z AA
+  - '+.dragonagekeep.com'         # Z AA
+  - '+.dragonagemovie.com'        # Z AA
+  - '+.drmario-world.com'         # T U
+  - '+.dungeonkeeper.cn'          # Z AA
+  - '+.dungeonkeeper.com'         # Z AA
+  - '+.duolingo.cn'               # B C
+  - '+.duolingo.com'              # B C  覆盖 +.ads-api.duolingo.com B, +.metrics.duolingo.com B 等 3 条
+  - '+.ea-anz-press.com'          # Z AA
+  - '+.ea.com'                    # Z AA
+  - '+.eaaccess.com'              # Z AA
+  - '+.eablackbox.com'            # Z AA
+  - '+.eacashcard.com'            # Z AA
+  - '+.eacodigos.com'             # Z AA
+  - '+.eafootballworld.com'       # Z AA
+  - '+.eamirrorsedge.com'         # Z AA
+  - '+.eamobile.com'              # Z AA
+  - '+.eamythic.com'              # Z AA
+  - '+.eamythic.net'              # Z AA
+  - '+.eanordic.com'              # Z AA
+  - '+.eaplay.com'                # Z AA
+  - '+.easports.com'              # Z AA
+  - '+.easports.jp'               # Z AA
+  - '+.easportsactive.com'        # Z AA
+  - '+.easportsactiveonline.com'  # Z AA
+  - '+.easportsfootball.com'      # Z AA
+  - '+.easportsfootballclub.com'  # Z AA
+  - '+.easportsmma.com'           # Z AA
+  - '+.easportsworld.com'         # Z AA
+  - '+.eastore.com'               # Z AA
+  - '+.elderscrolls.com'          # R
+  - '+.electronicarts.com'        # Z AA
+  - '+.electronicarts.fr'         # Z AA
+  - '+.encryptedsni.com'          # D
+  - '+.every1dns.net'             # D
+  - '+.excitebots.com'            # T U
+  - '+.fanatical.com'             # P
+  - '+.fifastreet.com'            # Z AA
+  - '+.fifastreet3.com'           # Z AA
+  - '+.fire-emblem-heroes.com'    # T U
+  - '+.fireemblemawakening.com'   # T U
+  - '+.firesidegatherings.com'    # AB AC
+  - '+.flipnotestudio.com'        # T U
+  - '+.forza.net'                 # R
+  - '+.forzamotorsport.net'       # R S
   - '+.forzaracingchampionship.com'  # R S
-  - '+.forzarc.com'                # R S
-  - '+.foundationdns.com'          # D
-  - '+.foundationdns.net'          # D
-  - '+.foundationdns.org'          # D
-  - '+.frostbite.com'              # Z AA
-  - '+.futpromos.com'              # Z AA
-  - '+.futunited.com'              # Z AA
-  - '+.gamepass.com'               # R S
-  - '+.geforce.cn'                 # AH AI
-  - '+.geforce.com'                # AH AI
-  - '+.gh.io'                      # AJ
-  - '+.ghcr.io'                    # AJ AK
-  - '+.ghe.com'                    # AJ
-  - '+.ghostgames.com'             # Z AA
-  - '+.giratina.com'               # T U
-  - '+.git.io'                     # AJ AK
-  - '+.github.ai'                  # AJ
-  - '+.github.blog'                # AJ AK
-  - '+.github.career'              # AJ
-  - '+.github.com'                 # AJ AK  覆盖 +.cafe.github.com AJ, +.collector.github.com AJ
-  - '+.github.community'           # AJ AK
-  - '+.github.dev'                 # AJ AK
-  - '+.github.io'                  # AJ AK
-  - '+.githubapp.com'              # AJ AK
-  - '+.githubassets.com'           # AJ AK
-  - '+.githubcopilot.com'          # AJ AK
-  - '+.githubhackathon.com'        # AJ AK
-  - '+.githubnext.com'             # AJ AK
-  - '+.githubpreview.dev'          # AJ AK
-  - '+.githubstatus.com'           # AJ AK
-  - '+.githubsupport.com'          # AJ
-  - '+.githubuniverse.com'         # AJ AK
-  - '+.githubusercontent.com'      # AJ AK  覆盖 copilot-telemetry-service.githubusercontent.com AJ, copilot-telemetry.githubusercontent.com AJ
-  - '+.gloryofheracles.com'        # T U
-  - '+.gog-services.com'           # AD
-  - '+.gog-statics.com'            # AD AE
-  - '+.gog.com'                    # AD AE  覆盖 +.insights-collector.gog.com AD
-  - '+.gogalaxy.com'               # AD
-  - '+.gotcosmos.com'              # E
-  - '+.gputechconf.cn'             # AH AI
-  - '+.gputechconf.com'            # AH AI
-  - '+.gputechconf.eu'             # AH AI
-  - '+.gputechconf.in'             # AH AI
-  - '+.gputechconf.jp'             # AH AI
-  - '+.hackyourconsole.com'        # T U
-  - '+.hdinsightservices.cn'       # E
-  - '+.heroesofdragonage.com'      # Z AA
-  - '+.heroesofthestorm.com'       # AB AC
-  - '+.hf.co'                      # AH
-  - '+.hf.space'                   # AH
-  - '+.huggingface.co'             # AH
-  - '+.humblebundle.com'           # P
-  - '+.hutpromos.com'              # Z AA
-  - '+.imagedelivery.net'          # D
-  - '+.industrialtoys.com'         # Z AA
-  - '+.isbgpsafeyet.com'           # D
-  - '+.kimsufi.com'                # A
-  - '+.kirbysepicyarn.com'         # T U
-  - '+.kirbysuperstarultra.com'    # T U
-  - '+.kyurem.com'                 # T U
-  - '+.legendofzelda.cn'           # T U
-  - '+.licdn.cn'                   # M N
-  - '+.licdn.com'                  # M N
-  - '+.linkedin.at'                # M N
-  - '+.linkedin.cn'                # M N
-  - '+.linkedin.com'               # M N
-  - '+.lnkd.in'                    # M N
-  - '+.lordofultima.com'           # Z AA
-  - '+.maddenchampionship.com'     # Z AA
-  - '+.maddenrewards.com'          # Z AA
-  - '+.maddenseason.info'          # Z AA
-  - '+.maddenseason.net'           # Z AA
-  - '+.maddenseason.org'           # Z AA
+  - '+.forzarc.com'               # R S
+  - '+.foundationdns.com'         # D
+  - '+.foundationdns.net'         # D
+  - '+.foundationdns.org'         # D
+  - '+.frostbite.com'             # Z AA
+  - '+.futpromos.com'             # Z AA
+  - '+.futunited.com'             # Z AA
+  - '+.gamepass.com'              # R S
+  - '+.geforce.cn'                # AH AI
+  - '+.geforce.com'               # AH AI
+  - '+.gh.io'                     # AJ
+  - '+.ghcr.io'                   # AJ AK
+  - '+.ghe.com'                   # AJ
+  - '+.ghostgames.com'            # Z AA
+  - '+.giratina.com'              # T U
+  - '+.git.io'                    # AJ AK
+  - '+.github.ai'                 # AJ
+  - '+.github.blog'               # AJ AK
+  - '+.github.career'             # AJ
+  - '+.github.com'                # AJ AK  覆盖 +.cafe.github.com AJ, +.collector.github.com AJ
+  - '+.github.community'          # AJ AK
+  - '+.github.dev'                # AJ AK
+  - '+.github.io'                 # AJ AK
+  - '+.githubapp.com'             # AJ AK
+  - '+.githubassets.com'          # AJ AK
+  - '+.githubcopilot.com'         # AJ AK
+  - '+.githubhackathon.com'       # AJ AK
+  - '+.githubnext.com'            # AJ AK
+  - '+.githubpreview.dev'         # AJ AK
+  - '+.githubstatus.com'          # AJ AK
+  - '+.githubsupport.com'         # AJ
+  - '+.githubuniverse.com'        # AJ AK
+  - '+.githubusercontent.com'     # AJ AK  覆盖 copilot-telemetry-service.githubusercontent.com AJ, copilot-telemetry.githubusercontent.com AJ
+  - '+.gloryofheracles.com'       # T U
+  - '+.gog-services.com'          # AD
+  - '+.gog-statics.com'           # AD AE
+  - '+.gog.com'                   # AD AE  覆盖 +.insights-collector.gog.com AD
+  - '+.gogalaxy.com'              # AD
+  - '+.gotcosmos.com'             # E
+  - '+.gputechconf.cn'            # AH AI
+  - '+.gputechconf.com'           # AH AI
+  - '+.gputechconf.eu'            # AH AI
+  - '+.gputechconf.in'            # AH AI
+  - '+.gputechconf.jp'            # AH AI
+  - '+.hackyourconsole.com'       # T U
+  - '+.hdinsightservices.cn'      # E
+  - '+.heroesofdragonage.com'     # Z AA
+  - '+.heroesofthestorm.com'      # AB AC
+  - '+.hf.co'                     # AH
+  - '+.hf.space'                  # AH
+  - '+.huggingface.co'            # AH
+  - '+.humblebundle.com'          # P
+  - '+.hutpromos.com'             # Z AA
+  - '+.imagedelivery.net'         # D
+  - '+.industrialtoys.com'        # Z AA
+  - '+.isbgpsafeyet.com'          # D
+  - '+.kimsufi.com'               # A
+  - '+.kirbysepicyarn.com'        # T U
+  - '+.kirbysuperstarultra.com'   # T U
+  - '+.kyurem.com'                # T U
+  - '+.legendofzelda.cn'          # T U
+  - '+.licdn.cn'                  # M N
+  - '+.licdn.com'                 # M N
+  - '+.linkedin.at'               # M N
+  - '+.linkedin.cn'               # M N
+  - '+.linkedin.com'              # M N
+  - '+.lnkd.in'                   # M N
+  - '+.lordofultima.com'          # Z AA
+  - '+.maddenchampionship.com'    # Z AA
+  - '+.maddenrewards.com'         # Z AA
+  - '+.maddenseason.info'         # Z AA
+  - '+.maddenseason.net'          # Z AA
+  - '+.maddenseason.org'          # Z AA
   - '+.management-azure-devices-int.net'  # E
   - '+.management-azure-devices-provisioning.cn'  # E
   - '+.management-azure-devices.cn'  # E
   - '+.management-azure-devices.net'  # E
   - '+.marioandluigidreamteam.com'  # T U
-  - '+.mariobroswii.com'           # T U
-  - '+.mariokart.cn'               # T U
-  - '+.mariokart7.com'             # T U
-  - '+.mariokart8.com'             # T U
-  - '+.mariosupersluggers.com'     # T U
-  - '+.masseffect.com'             # Z AA
-  - '+.masseffectarchives.com'     # Z AA
-  - '+.maxis.com'                  # Z AA
-  - '+.mcchcdn.com'                # E
-  - '+.mediawiki.org'              # I J
-  - '+.mgmt-azure-api.cn'          # E
-  - '+.microsoftazuread-sso.com'   # E
+  - '+.mariobroswii.com'          # T U
+  - '+.mariokart.cn'              # T U
+  - '+.mariokart7.com'            # T U
+  - '+.mariokart8.com'            # T U
+  - '+.mariosupersluggers.com'    # T U
+  - '+.masseffect.com'            # Z AA
+  - '+.masseffectarchives.com'    # Z AA
+  - '+.maxis.com'                 # Z AA
+  - '+.mcchcdn.com'               # E
+  - '+.mediawiki.org'             # I J
+  - '+.mgmt-azure-api.cn'         # E
+  - '+.microsoftazuread-sso.com'  # E
   - '+.microsoftazuresponsorships.com'  # E
-  - '+.microsoftazurestatus.cn'    # E
-  - '+.microsofteca.com'           # E
-  - '+.microsoftiotcentral.com'    # E
-  - '+.microsoftmetrics.cn'        # E
-  - '+.miitomo.com'                # T U
-  - '+.miiverse.com'               # T U
-  - '+.minecraft-services.net'     # R
-  - '+.minecraft.net'              # R S
-  - '+.minecraftservices.com'      # R
-  - '+.minecraftshop.com'          # R S
-  - '+.mirrorsedge.com'            # Z AA
-  - '+.mirrorsedge.jp'             # Z AA
-  - '+.mirrorsedge.net'            # Z AA
-  - '+.mirrorsedge2.com'           # Z AA
-  - '+.mirrorsedge2d.com'          # Z AA
-  - '+.mncmsidlab1.cn'             # E
-  - '+.mojang.com'                 # R S
-  - '+.msappproxy.cn'              # E
-  - '+.mschcdn.com'                # E
-  - '+.msftcloudes.cn'             # E
-  - '+.msgamestudios.com'          # S
-  - '+.msidentity.cn'              # E
-  - '+.msidlabpbmc.cn'             # E
-  - '+.msn.net'                    # E
-  - '+.myoctocat.com'              # AJ AK
-  - '+.mysims.com'                 # Z AA
-  - '+.mysimsracing.com'           # Z AA
-  - '+.mythicentertainment.com'    # Z AA
-  - '+.mythicentertainment.net'    # Z AA
-  - '+.mythicgames.com'            # Z AA
-  - '+.nametra.de'                 # A
-  - '+.needforspeed.com'           # Z AA
-  - '+.needforspeedboost.com'      # Z AA
+  - '+.microsoftazurestatus.cn'   # E
+  - '+.microsofteca.com'          # E
+  - '+.microsoftiotcentral.com'   # E
+  - '+.microsoftmetrics.cn'       # E
+  - '+.miitomo.com'               # T U
+  - '+.miiverse.com'              # T U
+  - '+.minecraft-services.net'    # R
+  - '+.minecraft.net'             # R S
+  - '+.minecraftservices.com'     # R
+  - '+.minecraftshop.com'         # R S
+  - '+.mirrorsedge.com'           # Z AA
+  - '+.mirrorsedge.jp'            # Z AA
+  - '+.mirrorsedge.net'           # Z AA
+  - '+.mirrorsedge2.com'          # Z AA
+  - '+.mirrorsedge2d.com'         # Z AA
+  - '+.mncmsidlab1.cn'            # E
+  - '+.mojang.com'                # R S
+  - '+.msappproxy.cn'             # E
+  - '+.mschcdn.com'               # E
+  - '+.msftcloudes.cn'            # E
+  - '+.msgamestudios.com'         # S
+  - '+.msidentity.cn'             # E
+  - '+.msidlabpbmc.cn'            # E
+  - '+.msn.net'                   # E
+  - '+.myoctocat.com'             # AJ AK
+  - '+.mysims.com'                # Z AA
+  - '+.mysimsracing.com'          # Z AA
+  - '+.mythicentertainment.com'   # Z AA
+  - '+.mythicentertainment.net'   # Z AA
+  - '+.mythicgames.com'           # Z AA
+  - '+.nametra.de'                # A
+  - '+.needforspeed.com'          # Z AA
+  - '+.needforspeedboost.com'     # Z AA
   - '+.needforspeeddriftkings.com'  # Z AA
   - '+.needforspeedeliminator.com'  # Z AA
   - '+.needforspeedlightning.com'  # Z AA
   - '+.needforspeedoverdrive.com'  # Z AA
-  - '+.needforspeedproven.com'     # Z AA
-  - '+.needforspeedredline.com'    # Z AA
-  - '+.needforspeedshowdown.com'   # Z AA
+  - '+.needforspeedproven.com'    # Z AA
+  - '+.needforspeedredline.com'   # Z AA
+  - '+.needforspeedshowdown.com'  # Z AA
   - '+.needforspeedstreetkings.com'  # Z AA
-  - '+.needforspeedtakedown.com'   # Z AA
-  - '+.needforspeedtherun.com'     # Z AA
+  - '+.needforspeedtakedown.com'  # Z AA
+  - '+.needforspeedtherun.com'    # Z AA
   - '+.needforspeedtimeattack.com'  # Z AA
   - '+.needforspeedundergroundeast.com'  # Z AA
-  - '+.nentindo.net'               # T
-  - '+.newsupermariobrosu.com'     # T U
-  - '+.nfsworld.com'               # Z AA
+  - '+.nentindo.net'              # T
+  - '+.newsupermariobrosu.com'    # T U
+  - '+.nfsworld.com'              # Z AA
   - '+.nintendo-europe-sales.com'  # T U
-  - '+.nintendo-europe.com'        # T U
-  - '+.nintendo.at'                # T U
-  - '+.nintendo.be'                # T U
-  - '+.nintendo.ch'                # T U
-  - '+.nintendo.com'               # T U
-  - '+.nintendo.de'                # T U
-  - '+.nintendo.dk'                # T U
-  - '+.nintendo.es'                # T U
-  - '+.nintendo.eu'                # T U
-  - '+.nintendo.fi'                # T U
-  - '+.nintendo.fr'                # T U
-  - '+.nintendo.it'                # T U
-  - '+.nintendo.jp'                # U
-  - '+.nintendo.net'               # T U
-  - '+.nintendo.nl'                # T U
-  - '+.nintendo.no'                # T U
-  - '+.nintendo.pt'                # T U
-  - '+.nintendo.ru'                # T U
-  - '+.nintendo.se'                # T U
-  - '+.nintendo.tw'                # T U
-  - '+.nintendo3ds.com'            # T U
-  - '+.nintendodsi.com'            # T U
-  - '+.nintendoeurope.com'         # T U
-  - '+.nintendolabo.cn'            # T U
-  - '+.nintendonetwork.net'        # T U
-  - '+.nintendonyc.com'            # T U
-  - '+.nintendostore.com'          # T U
-  - '+.nintendoswitch.cn'          # T U
-  - '+.nintendoswitch.com'         # T U
-  - '+.nintendoswitch.net'         # T U
+  - '+.nintendo-europe.com'       # T U
+  - '+.nintendo.at'               # T U
+  - '+.nintendo.be'               # T U
+  - '+.nintendo.ch'               # T U
+  - '+.nintendo.com'              # T U
+  - '+.nintendo.de'               # T U
+  - '+.nintendo.dk'               # T U
+  - '+.nintendo.es'               # T U
+  - '+.nintendo.eu'               # T U
+  - '+.nintendo.fi'               # T U
+  - '+.nintendo.fr'               # T U
+  - '+.nintendo.it'               # T U
+  - '+.nintendo.jp'               # U
+  - '+.nintendo.net'              # T U
+  - '+.nintendo.nl'               # T U
+  - '+.nintendo.no'               # T U
+  - '+.nintendo.pt'               # T U
+  - '+.nintendo.ru'               # T U
+  - '+.nintendo.se'               # T U
+  - '+.nintendo.tw'               # T U
+  - '+.nintendo3ds.com'           # T U
+  - '+.nintendodsi.com'           # T U
+  - '+.nintendoeurope.com'        # T U
+  - '+.nintendolabo.cn'           # T U
+  - '+.nintendonetwork.net'       # T U
+  - '+.nintendonyc.com'           # T U
+  - '+.nintendostore.com'         # T U
+  - '+.nintendoswitch.cn'         # T U
+  - '+.nintendoswitch.com'        # T U
+  - '+.nintendoswitch.net'        # T U
   - '+.nintendoswitchtogether.com'  # T U
-  - '+.nintendowifi.net'           # U
-  - '+.nintendowii.com'            # T U
-  - '+.nodehatch.com'              # A
-  - '+.nodeimage.com'              # A
-  - '+.nodequality.com'            # A
-  - '+.npm.community'              # AJ AK
-  - '+.npmjs.com'                  # AJ AK
-  - '+.npmjs.org'                  # AJ AK
-  - '+.nvidia.asia'                # AH AI
-  - '+.nvidia.at'                  # AH AI
-  - '+.nvidia.be'                  # AH AI
-  - '+.nvidia.ch'                  # AH AI
-  - '+.nvidia.cn'                  # AH AI
-  - '+.nvidia.com'                 # AH AI  覆盖 cn.download.nvidia.com AH
-  - '+.nvidia.cz'                  # AH AI
-  - '+.nvidia.de'                  # AH AI
-  - '+.nvidia.dk'                  # AH AI
-  - '+.nvidia.es'                  # AH AI
-  - '+.nvidia.eu'                  # AH AI
-  - '+.nvidia.fi'                  # AH AI
-  - '+.nvidia.fr'                  # AH AI
-  - '+.nvidia.in'                  # AH AI
-  - '+.nvidia.it'                  # AH AI
-  - '+.nvidia.jp'                  # AH AI
-  - '+.nvidia.lu'                  # AH AI
-  - '+.nvidia.mx'                  # AH AI
-  - '+.nvidia.nl'                  # AH AI
-  - '+.nvidia.no'                  # AH AI
-  - '+.nvidia.pl'                  # AH AI
-  - '+.nvidia.ro'                  # AH AI
-  - '+.nvidia.ru'                  # AH AI
-  - '+.nvidia.se'                  # AH AI
-  - '+.nvidia.tw'                  # AH AI
-  - '+.nvidiaforhp.com'            # AH AI
-  - '+.nvidiagrid.net'             # AH AI
-  - '+.octocaptcha.com'            # AJ
-  - '+.opensource.guide'           # AJ AK
-  - '+.origin.com'                 # Z AA
-  - '+.origin.tv'                  # Z AA
-  - '+.orithegame.com'             # R S
-  - '+.ovh.ca'                     # A
-  - '+.ovh.com'                    # A
-  - '+.ovh.de'                     # A
-  - '+.ovh.ie'                     # A
-  - '+.ovh.net'                    # A
-  - '+.ovhcloud.com'               # A
-  - '+.pacloudflare.com'           # D
-  - '+.pages.dev'                  # D
-  - '+.personaltrainermath.com'    # T U
-  - '+.plantsvszombies2.com'       # Z AA
-  - '+.play4free.com'              # Z AA
-  - '+.playapex.com'               # Z AA
-  - '+.playartifact.com'           # O P
-  - '+.playfab.com'                # E
-  - '+.playfabapi.com'             # E
-  - '+.playhearthstone.com'        # AB AC
-  - '+.playnintendo.com'           # T U
-  - '+.playoverwatch.com'          # AB AC
-  - '+.playstation.com'            # V W  覆盖 +.my.playstation.com A, +.store.playstation.com A
-  - '+.playstation.net'            # V W
-  - '+.playstationnetwork.com'     # V W
-  - '+.playwarcraft3.com'          # AB AC
-  - '+.plex.tv'                    # A
-  - '+.pogo.com'                   # Z AA
-  - '+.pogobeta.com'               # Z AA
-  - '+.pokedex3d.com'              # T U
-  - '+.pokemon-moon.com'           # T U
-  - '+.pokemon-sun.com'            # T U
-  - '+.pokemon-sunmoon.com'        # T U
-  - '+.pokemon-unitepgame.com'     # T
-  - '+.pokemon.com'                # T U
-  - '+.pokemonbank.com'            # T U
-  - '+.pokemonblackwhite.com'      # T U
-  - '+.pokemonbw.com'              # T U
-  - '+.pokemonchampionships.com'   # T U
-  - '+.pokemongoldsilver.com'      # T U
-  - '+.pokemonhome.com'            # T U
-  - '+.pokemonletsgoeevee.com'     # T U
-  - '+.pokemonletsgopikachu.com'   # T U
+  - '+.nintendowifi.net'          # U
+  - '+.nintendowii.com'           # T U
+  - '+.nodehatch.com'             # A
+  - '+.nodeimage.com'             # A
+  - '+.nodequality.com'           # A
+  - '+.npm.community'             # AJ AK
+  - '+.npmjs.com'                 # AJ AK
+  - '+.npmjs.org'                 # AJ AK
+  - '+.nvidia.asia'               # AH AI
+  - '+.nvidia.at'                 # AH AI
+  - '+.nvidia.be'                 # AH AI
+  - '+.nvidia.ch'                 # AH AI
+  - '+.nvidia.cn'                 # AH AI
+  - '+.nvidia.com'                # AH AI  覆盖 cn.download.nvidia.com AH
+  - '+.nvidia.cz'                 # AH AI
+  - '+.nvidia.de'                 # AH AI
+  - '+.nvidia.dk'                 # AH AI
+  - '+.nvidia.es'                 # AH AI
+  - '+.nvidia.eu'                 # AH AI
+  - '+.nvidia.fi'                 # AH AI
+  - '+.nvidia.fr'                 # AH AI
+  - '+.nvidia.in'                 # AH AI
+  - '+.nvidia.it'                 # AH AI
+  - '+.nvidia.jp'                 # AH AI
+  - '+.nvidia.lu'                 # AH AI
+  - '+.nvidia.mx'                 # AH AI
+  - '+.nvidia.nl'                 # AH AI
+  - '+.nvidia.no'                 # AH AI
+  - '+.nvidia.pl'                 # AH AI
+  - '+.nvidia.ro'                 # AH AI
+  - '+.nvidia.ru'                 # AH AI
+  - '+.nvidia.se'                 # AH AI
+  - '+.nvidia.tw'                 # AH AI
+  - '+.nvidiaforhp.com'           # AH AI
+  - '+.nvidiagrid.net'            # AH AI
+  - '+.octocaptcha.com'           # AJ
+  - '+.opensource.guide'          # AJ AK
+  - '+.origin.com'                # Z AA
+  - '+.origin.tv'                 # Z AA
+  - '+.orithegame.com'            # R S
+  - '+.ovh.ca'                    # A
+  - '+.ovh.com'                   # A
+  - '+.ovh.de'                    # A
+  - '+.ovh.ie'                    # A
+  - '+.ovh.net'                   # A
+  - '+.ovhcloud.com'              # A
+  - '+.pacloudflare.com'          # D
+  - '+.pages.dev'                 # D
+  - '+.personaltrainermath.com'   # T U
+  - '+.plantsvszombies2.com'      # Z AA
+  - '+.play4free.com'             # Z AA
+  - '+.playapex.com'              # Z AA
+  - '+.playartifact.com'          # O P
+  - '+.playfab.com'               # E
+  - '+.playfabapi.com'            # E
+  - '+.playhearthstone.com'       # AB AC
+  - '+.playnintendo.com'          # T U
+  - '+.playoverwatch.com'         # AB AC
+  - '+.playstation.com'           # V W  覆盖 +.my.playstation.com A, +.store.playstation.com A
+  - '+.playstation.net'           # V W
+  - '+.playstationnetwork.com'    # V W
+  - '+.playwarcraft3.com'         # AB AC
+  - '+.plex.tv'                   # A
+  - '+.pogo.com'                  # Z AA
+  - '+.pogobeta.com'              # Z AA
+  - '+.pokedex3d.com'             # T U
+  - '+.pokemon-moon.com'          # T U
+  - '+.pokemon-sun.com'           # T U
+  - '+.pokemon-sunmoon.com'       # T U
+  - '+.pokemon-unitepgame.com'    # T
+  - '+.pokemon.com'               # T U
+  - '+.pokemonbank.com'           # T U
+  - '+.pokemonblackwhite.com'     # T U
+  - '+.pokemonbw.com'             # T U
+  - '+.pokemonchampionships.com'  # T U
+  - '+.pokemongoldsilver.com'     # T U
+  - '+.pokemonhome.com'           # T U
+  - '+.pokemonletsgoeevee.com'    # T U
+  - '+.pokemonletsgopikachu.com'  # T U
   - '+.pokemonmysterydungeon.com'  # T U
-  - '+.pokemonpicross.com'         # T U
-  - '+.pokemonplatinum.com'        # T U
-  - '+.pokemonrubysapphire.com'    # T U
-  - '+.pokemonsunmoon.com'         # T U
-  - '+.pokemonswordshield.com'     # T U
-  - '+.pokemonultrasunmoon.com'    # T U
-  - '+.pokemonvgc.com'             # T U
-  - '+.pokemonwifi.net'            # T U
-  - '+.popcap.com'                 # Z AA
-  - '+.projectapex.com'            # Z AA
-  - '+.pvzgw2.com'                 # Z AA
-  - '+.pvzheroes.com'              # Z AA
-  - '+.r2.dev'                     # D
-  - '+.rawgit.com'                 # AK
-  - '+.rawgithub.com'              # AK
-  - '+.redd.it'                    # G H
-  - '+.reddit.com'                 # G H
-  - '+.redditblog.com'             # G
-  - '+.reddithelp.com'             # G
-  - '+.redditinc.com'              # G
-  - '+.redditmail.com'             # G H
-  - '+.redditmedia.com'            # G H
-  - '+.redditspace.com'            # G
-  - '+.redditstatic.com'           # G H
-  - '+.redditstatus.com'           # G
-  - '+.reddituploads.com'          # G H
-  - '+.renovacionxboxlive.com'     # R S
-  - '+.repo.new'                   # AJ AK
-  - '+.rockstargames.com'          # AF AG
-  - '+.rockstarnorth.com'          # AF
-  - '+.rsg.ms'                     # AF
-  - '+.rsg.sc'                     # AF AG
-  - '+.s.team'                     # O P
-  - '+.seaofsolitude.com'          # Z AA
-  - '+.serverlesslibrary.net'      # E
-  - '+.shotwithgeforce.com'        # AH AI
-  - '+.simcity-buildit.com'        # Z AA
-  - '+.simcity.com'                # Z AA
-  - '+.skate2.com'                 # Z AA
+  - '+.pokemonpicross.com'        # T U
+  - '+.pokemonplatinum.com'       # T U
+  - '+.pokemonrubysapphire.com'   # T U
+  - '+.pokemonsunmoon.com'        # T U
+  - '+.pokemonswordshield.com'    # T U
+  - '+.pokemonultrasunmoon.com'   # T U
+  - '+.pokemonvgc.com'            # T U
+  - '+.pokemonwifi.net'           # T U
+  - '+.popcap.com'                # Z AA
+  - '+.projectapex.com'           # Z AA
+  - '+.pvzgw2.com'                # Z AA
+  - '+.pvzheroes.com'             # Z AA
+  - '+.r2.dev'                    # D
+  - '+.rawgit.com'                # AK
+  - '+.rawgithub.com'             # AK
+  - '+.redd.it'                   # G H
+  - '+.reddit.com'                # G H
+  - '+.redditblog.com'            # G
+  - '+.reddithelp.com'            # G
+  - '+.redditinc.com'             # G
+  - '+.redditmail.com'            # G H
+  - '+.redditmedia.com'           # G H
+  - '+.redditspace.com'           # G
+  - '+.redditstatic.com'          # G H
+  - '+.redditstatus.com'          # G
+  - '+.reddituploads.com'         # G H
+  - '+.renovacionxboxlive.com'    # R S
+  - '+.repo.new'                  # AJ AK
+  - '+.rockstargames.com'         # AF AG
+  - '+.rockstarnorth.com'         # AF
+  - '+.rsg.ms'                    # AF
+  - '+.rsg.sc'                    # AF AG
+  - '+.s.team'                    # O P
+  - '+.seaofsolitude.com'         # Z AA
+  - '+.serverlesslibrary.net'     # E
+  - '+.shotwithgeforce.com'       # AH AI
+  - '+.simcity-buildit.com'       # Z AA
+  - '+.simcity.com'               # Z AA
+  - '+.skate2.com'                # Z AA
   - '+.sonyentertainmentnetwork.com'  # V W  覆盖 account.sonyentertainmentnetwork.com A, id.sonyentertainmentnetwork.com A 等 4 条
-  - '+.sovcloud-mx.cn'             # E
-  - '+.sovcloud-static.cn'         # E
-  - '+.sovcloud-usercontent.cn'    # E
-  - '+.sovcloud.cn'                # E
-  - '+.soyoustart.com'             # A
-  - '+.spearhead.kr'               # Z AA
-  - '+.speedhunters.com'           # Z AA
-  - '+.splatoon2tournament.com'    # T U
-  - '+.spore.com'                  # Z AA
-  - '+.ssx3.com'                   # Z AA
-  - '+.starcraft.com'              # AB AC
-  - '+.starcraft2.com'             # AB AC
-  - '+.starfox.com'                # T U
-  - '+.starwarsbattlefront.com'    # Z AA
-  - '+.starwarsbattlefront2.com'   # Z AA
-  - '+.starwarsfallenorder.com'    # Z AA
+  - '+.sovcloud-mx.cn'            # E
+  - '+.sovcloud-static.cn'        # E
+  - '+.sovcloud-usercontent.cn'   # E
+  - '+.sovcloud.cn'               # E
+  - '+.soyoustart.com'            # A
+  - '+.spearhead.kr'              # Z AA
+  - '+.speedhunters.com'          # Z AA
+  - '+.splatoon2tournament.com'   # T U
+  - '+.spore.com'                 # Z AA
+  - '+.ssx3.com'                  # Z AA
+  - '+.starcraft.com'             # AB AC
+  - '+.starcraft2.com'            # AB AC
+  - '+.starfox.com'               # T U
+  - '+.starwarsbattlefront.com'   # Z AA
+  - '+.starwarsbattlefront2.com'  # Z AA
+  - '+.starwarsfallenorder.com'   # Z AA
   - '+.starwarsjedifallenorder.com'  # Z AA
   - '+.starwarstheoldrepublic.com'  # Z AA
-  - '+.steam-api.com'              # O P
-  - '+.steam-chat.com'             # O P
-  - '+.steam.tv'                   # O P
-  - '+.steamchina.com'             # O  覆盖 +.cdn-ali.content.steamchina.com P, +.cdn-qc.content.steamchina.com P 等 3 条
-  - '+.steamcommunity.com'         # O P
-  - '+.steamconnecttest.com'       # O P
-  - '+.steamcontent.com'           # O  覆盖 alibaba.cdn.steampipe.steamcontent.com O
-  - '+.steamdeck.com'              # O P
-  - '+.steamgames.com'             # O P
-  - '+.steamos.cloud'              # O
-  - '+.steampowered.com'           # O P
-  - '+.steamserver.net'            # O
-  - '+.steamstat.us'               # P
-  - '+.steamstatic.com'            # O P
-  - '+.steamunlocked.net'          # P
-  - '+.steamusercontent.com'       # O
-  - '+.supermario.com'             # T U
-  - '+.supermario3dworld.com'      # T U
-  - '+.supermariogalaxy.com'       # T U
-  - '+.supermariorun.com'          # T U
-  - '+.superpapermario.com'        # T U
-  - '+.supersmashbros.cn'          # T U
-  - '+.swjedifallenorder.com'      # Z AA
-  - '+.swjfo.com'                  # Z AA
-  - '+.swtor.com'                  # Z AA
-  - '+.swtor.net'                  # Z AA
-  - '+.teamneedforspeed.com'       # Z AA
-  - '+.tegrazone.co'               # AH AI
-  - '+.tegrazone.com'              # AH AI
-  - '+.tegrazone.jp'               # AH AI
-  - '+.tegrazone.kr'               # AH AI
-  - '+.tellmewhygame.com'          # R S
-  - '+.thedreadwolfrises.com'      # Z AA
-  - '+.thegithubshop.com'          # AJ AK
-  - '+.thelegendarystarfy.com'     # T U
-  - '+.thesims.com'                # Z AA
-  - '+.thesims3.com'               # Z AA
-  - '+.thesims4.com'               # Z AA
-  - '+.thesimssocial.com'          # Z AA
-  - '+.thewonderful101.com'        # T U
-  - '+.tiberiumalliances.com'      # Z AA
-  - '+.tiburon.com'                # Z AA
-  - '+.titanfall.com'              # Z AA
-  - '+.tmall.ru'                   # K
-  - '+.tnt-ea.com'                 # Z AA
-  - '+.toolforge.org'              # I J
-  - '+.trafficmanager.cn'          # E
-  - '+.trafficmanager.net'         # E
-  - '+.trustcenter.cn'             # E
-  - '+.trycloudflare.com'          # D
-  - '+.tryfunctions.com'           # E
-  - '+.ubi.com'                    # X Y
-  - '+.ubisoft.com'                # X Y
-  - '+.ubisoftconnect.com'         # X
-  - '+.ultimaforever.com'          # Z AA
-  - '+.ultimaonline.com'           # Z AA
-  - '+.underlords.com'             # O P
-  - '+.unravel2.com'               # Z AA
-  - '+.unraveltwo.com'             # Z AA
-  - '+.uo.com'                     # Z AA
-  - '+.uoherald.com'               # Z AA
-  - '+.uplay.com'                  # X Y
-  - '+.valve.net'                  # O P
-  - '+.valvesoftware.com'          # O P
-  - '+.videodelivery.net'          # D
-  - '+.visceralgames.com'          # Z AA
-  - '+.w.wiki'                     # I J
-  - '+.wariolandshakeit.com'       # T U
-  - '+.wariowarediy.com'           # T U
-  - '+.warp.plus'                  # D
-  - '+.wii-u.com'                  # T U
-  - '+.wiifit.com'                 # T U
-  - '+.wiifitu.com'                # T U
-  - '+.wiipartyu.com'              # T U
-  - '+.wiisports.com'              # T U
-  - '+.wiisportsresort.com'        # T U
-  - '+.wiiugamepad.com'            # T U
-  - '+.wiivc.net'                  # T U
-  - '+.wikibooks.org'              # I J
-  - '+.wikidata.org'               # I J
-  - '+.wikileaks.org'              # J
-  - '+.wikimedia.org'              # I J
-  - '+.wikimediacloud.org'         # I J
-  - '+.wikimediafoundation.org'    # I J
-  - '+.wikinews.org'               # I J
-  - '+.wikipedia.com'              # J
-  - '+.wikipedia.org'              # I J
-  - '+.wikiquote.org'              # I J
-  - '+.wikisource.org'             # I J
-  - '+.wikiversity.org'            # I J
-  - '+.wikivoyage.org'             # I J
-  - '+.wiktionary.org'             # I J
-  - '+.windowsazure.cn'            # E
-  - '+.windowsazure.com'           # E
-  - '+.windowsazurestatus.cn'      # E
-  - '+.wmcloud.org'                # I J
-  - '+.wmflabs.org'                # I J
-  - '+.wmfusercontent.org'         # I J
-  - '+.wmsjsteam.com'              # O P
-  - '+.workers.dev'                # D
-  - '+.worldofwarcraft.com'        # AB AC
-  - '+.wowchina.com'               # AC
-  - '+.xbox.co'                    # R S
-  - '+.xbox.com'                   # R S
-  - '+.xbox.eu'                    # R S
-  - '+.xbox.org'                   # R S
-  - '+.xbox360.co'                 # R S
-  - '+.xbox360.com'                # R S
-  - '+.xbox360.eu'                 # R S
-  - '+.xbox360.org'                # R S
-  - '+.xboxab.com'                 # R S
-  - '+.xboxab.net'                 # S
-  - '+.xboxgamepass.com'           # R S
-  - '+.xboxgamestudios.com'        # R S
-  - '+.xboxlive.cn'                # Q R S
-  - '+.xboxlive.com'               # R S
-  - '+.xboxone.co'                 # R S
-  - '+.xboxone.com'                # R S
-  - '+.xboxone.eu'                 # R S
-  - '+.xboxplayanywhere.com'       # R S
-  - '+.xboxservice.com'            # S
-  - '+.xboxservices.com'           # R S
-  - '+.xboxstudios.com'            # R S
-  - '+.xbx.lv'                     # R S
-  - '+.xdsummit.com'               # Z AA
-  - '+.xenoblade.com'              # T U
-  - '+.xn--mts47c3w9b1qr.cn'       # T U
-  - '+.xn--mts47c3w9b1qr.net'      # T U
-  - '+.yogify.com'                 # Z AA
-  - '+.yoshisnewisland.com'        # T U
-  - '+.youku.tv'                   # K
-  - '+.youkuplay.com'              # K
-  - '+.zerotier.com'               # A
-  - '+.alibabacloud.co.in'         # K
-  - '+.alibabacloud.com.au'        # K
-  - '+.alibabacloud.com.my'        # K
-  - '+.alibabacloud.com.sg'        # K
-  - '+.alibabacloud.com.tw'        # K
+  - '+.steam-api.com'             # O P
+  - '+.steam-chat.com'            # O P
+  - '+.steam.tv'                  # O P
+  - '+.steamchina.com'            # O  覆盖 +.cdn-ali.content.steamchina.com P, +.cdn-qc.content.steamchina.com P 等 3 条
+  - '+.steamcommunity.com'        # O P
+  - '+.steamconnecttest.com'      # O P
+  - '+.steamcontent.com'          # O  覆盖 alibaba.cdn.steampipe.steamcontent.com O
+  - '+.steamdeck.com'             # O P
+  - '+.steamgames.com'            # O P
+  - '+.steamos.cloud'             # O
+  - '+.steampowered.com'          # O P
+  - '+.steamserver.net'           # O
+  - '+.steamstat.us'              # P
+  - '+.steamstatic.com'           # O P
+  - '+.steamunlocked.net'         # P
+  - '+.steamusercontent.com'      # O
+  - '+.supermario.com'            # T U
+  - '+.supermario3dworld.com'     # T U
+  - '+.supermariogalaxy.com'      # T U
+  - '+.supermariorun.com'         # T U
+  - '+.superpapermario.com'       # T U
+  - '+.supersmashbros.cn'         # T U
+  - '+.swjedifallenorder.com'     # Z AA
+  - '+.swjfo.com'                 # Z AA
+  - '+.swtor.com'                 # Z AA
+  - '+.swtor.net'                 # Z AA
+  - '+.teamneedforspeed.com'      # Z AA
+  - '+.tegrazone.co'              # AH AI
+  - '+.tegrazone.com'             # AH AI
+  - '+.tegrazone.jp'              # AH AI
+  - '+.tegrazone.kr'              # AH AI
+  - '+.tellmewhygame.com'         # R S
+  - '+.thedreadwolfrises.com'     # Z AA
+  - '+.thegithubshop.com'         # AJ AK
+  - '+.thelegendarystarfy.com'    # T U
+  - '+.thesims.com'               # Z AA
+  - '+.thesims3.com'              # Z AA
+  - '+.thesims4.com'              # Z AA
+  - '+.thesimssocial.com'         # Z AA
+  - '+.thewonderful101.com'       # T U
+  - '+.tiberiumalliances.com'     # Z AA
+  - '+.tiburon.com'               # Z AA
+  - '+.titanfall.com'             # Z AA
+  - '+.tmall.ru'                  # K
+  - '+.tnt-ea.com'                # Z AA
+  - '+.toolforge.org'             # I J
+  - '+.trafficmanager.cn'         # E
+  - '+.trafficmanager.net'        # E
+  - '+.trustcenter.cn'            # E
+  - '+.trycloudflare.com'         # D
+  - '+.tryfunctions.com'          # E
+  - '+.ubi.com'                   # X Y
+  - '+.ubisoft.com'               # X Y
+  - '+.ubisoftconnect.com'        # X
+  - '+.ultimaforever.com'         # Z AA
+  - '+.ultimaonline.com'          # Z AA
+  - '+.underlords.com'            # O P
+  - '+.unravel2.com'              # Z AA
+  - '+.unraveltwo.com'            # Z AA
+  - '+.uo.com'                    # Z AA
+  - '+.uoherald.com'              # Z AA
+  - '+.uplay.com'                 # X Y
+  - '+.valve.net'                 # O P
+  - '+.valvesoftware.com'         # O P
+  - '+.videodelivery.net'         # D
+  - '+.visceralgames.com'         # Z AA
+  - '+.w.wiki'                    # I J
+  - '+.wariolandshakeit.com'      # T U
+  - '+.wariowarediy.com'          # T U
+  - '+.warp.plus'                 # D
+  - '+.wii-u.com'                 # T U
+  - '+.wiifit.com'                # T U
+  - '+.wiifitu.com'               # T U
+  - '+.wiipartyu.com'             # T U
+  - '+.wiisports.com'             # T U
+  - '+.wiisportsresort.com'       # T U
+  - '+.wiiugamepad.com'           # T U
+  - '+.wiivc.net'                 # T U
+  - '+.wikibooks.org'             # I J
+  - '+.wikidata.org'              # I J
+  - '+.wikileaks.org'             # J
+  - '+.wikimedia.org'             # I J
+  - '+.wikimediacloud.org'        # I J
+  - '+.wikimediafoundation.org'   # I J
+  - '+.wikinews.org'              # I J
+  - '+.wikipedia.com'             # J
+  - '+.wikipedia.org'             # I J
+  - '+.wikiquote.org'             # I J
+  - '+.wikisource.org'            # I J
+  - '+.wikiversity.org'           # I J
+  - '+.wikivoyage.org'            # I J
+  - '+.wiktionary.org'            # I J
+  - '+.windowsazure.cn'           # E
+  - '+.windowsazure.com'          # E
+  - '+.windowsazurestatus.cn'     # E
+  - '+.wmcloud.org'               # I J
+  - '+.wmflabs.org'               # I J
+  - '+.wmfusercontent.org'        # I J
+  - '+.wmsjsteam.com'             # O P
+  - '+.workers.dev'               # D
+  - '+.worldofwarcraft.com'       # AB AC
+  - '+.wowchina.com'              # AC
+  - '+.xbox.co'                   # R S
+  - '+.xbox.com'                  # R S
+  - '+.xbox.eu'                   # R S
+  - '+.xbox.org'                  # R S
+  - '+.xbox360.co'                # R S
+  - '+.xbox360.com'               # R S
+  - '+.xbox360.eu'                # R S
+  - '+.xbox360.org'               # R S
+  - '+.xboxab.com'                # R S
+  - '+.xboxab.net'                # S
+  - '+.xboxgamepass.com'          # R S
+  - '+.xboxgamestudios.com'       # R S
+  - '+.xboxlive.cn'               # Q R S
+  - '+.xboxlive.com'              # R S
+  - '+.xboxone.co'                # R S
+  - '+.xboxone.com'               # R S
+  - '+.xboxone.eu'                # R S
+  - '+.xboxplayanywhere.com'      # R S
+  - '+.xboxservice.com'           # S
+  - '+.xboxservices.com'          # R S
+  - '+.xboxstudios.com'           # R S
+  - '+.xbx.lv'                    # R S
+  - '+.xdsummit.com'              # Z AA
+  - '+.xenoblade.com'             # T U
+  - '+.xn--mts47c3w9b1qr.cn'      # T U
+  - '+.xn--mts47c3w9b1qr.net'     # T U
+  - '+.yogify.com'                # Z AA
+  - '+.yoshisnewisland.com'       # T U
+  - '+.youku.tv'                  # K
+  - '+.youkuplay.com'             # K
+  - '+.zerotier.com'              # A
+  - '+.alibabacloud.co.in'        # K
+  - '+.alibabacloud.com.au'       # K
+  - '+.alibabacloud.com.my'       # K
+  - '+.alibabacloud.com.sg'       # K
+  - '+.alibabacloud.com.tw'       # K
   - '+.ap-southeast-1.aliyuncs.com'  # K
-  - '+.battlenet.com.cn'           # AC
-  - '+.blizzcon-a.akamaihd.net'    # AC  合并 blizzcon-a.akamaihd.net AB
-  - '+.blzddist1-a.akamaihd.net'   # AC  合并 blzddist1-a.akamaihd.net AB
+  - '+.battlenet.com.cn'          # AC
+  - '+.blizzcon-a.akamaihd.net'   # AC  合并 blizzcon-a.akamaihd.net AB
+  - '+.blzddist1-a.akamaihd.net'  # AC  合并 blzddist1-a.akamaihd.net AB
   - '+.blzddistkr1-a.akamaihd.net'  # AC  合并 blzddistkr1-a.akamaihd.net AB
-  - '+.blzmedia-a.akamaihd.net'    # AC  合并 blzmedia-a.akamaihd.net AB
-  - '+.blznav.akamaized.net'       # AC  合并 blznav.akamaized.net AB
-  - '+.bnet.163.com'               # AC
-  - '+.bnetcmsus-a.akamaihd.net'   # AC  合并 bnetcmsus-a.akamaihd.net AB
+  - '+.blzmedia-a.akamaihd.net'   # AC  合并 blzmedia-a.akamaihd.net AB
+  - '+.blznav.akamaized.net'      # AC  合并 blznav.akamaized.net AB
+  - '+.bnet.163.com'              # AC
+  - '+.bnetcmsus-a.akamaihd.net'  # AC  合并 bnetcmsus-a.akamaihd.net AB
   - '+.bnetproduct-a.akamaihd.net'  # AC  合并 bnetproduct-a.akamaihd.net AB
-  - '+.bnetshopus.akamaized.net'   # AC  合并 bnetshopus.akamaized.net AB
+  - '+.bnetshopus.akamaized.net'  # AC  合并 bnetshopus.akamaized.net AB
   - '+.client-update.queniuqe.com'  # O
-  - '+.cn-hongkong.aliyuncs.com'   # K
-  - '+.cnbeta.com.tw'              # L
-  - '+.csgo.com.cn'                # O
-  - '+.csgo.wmsj.cn'               # O P
-  - '+.dota2.com.cn'               # O
-  - '+.dota2.wmsj.cn'              # O P
-  - '+.dungeonkeeper.com.cn'       # Z AA
-  - '+.eaassets-a.akamaihd.net'    # AA  合并 eaassets-a.akamaihd.net Z
-  - '+.eakorea.co.kr'              # Z AA
+  - '+.cn-hongkong.aliyuncs.com'  # K
+  - '+.cnbeta.com.tw'             # L
+  - '+.csgo.com.cn'               # O
+  - '+.csgo.wmsj.cn'              # O P
+  - '+.dota2.com.cn'              # O
+  - '+.dota2.wmsj.cn'             # O P
+  - '+.dungeonkeeper.com.cn'      # Z AA
+  - '+.eaassets-a.akamaihd.net'   # AA  合并 eaassets-a.akamaihd.net Z
+  - '+.eakorea.co.kr'             # Z AA
   - '+.gamedownloads-rockstargames-com.akamaized.net'  # AG  合并 gamedownloads-rockstargames-com.akamaized.net AF
-  - '+.geforce.co.kr'              # AH AI
-  - '+.geforce.co.uk'              # AH AI
-  - '+.geforce.com.tw'             # AH AI
-  - '+.gog.qtlglb.com'             # AE  合并 gog.qtlglb.com AD
-  - '+.gputechconf.co.kr'          # AH AI
-  - '+.gputechconf.com.au'         # AH AI
-  - '+.gputechconf.com.tw'         # AH AI
-  - '+.l-0005.dc-msedge.net'       # M N
-  - '+.l-0005.l-msedge.net'        # M N
-  - '+.legendofzelda.com.cn'       # T U
-  - '+.mariokart.com.cn'           # T U
+  - '+.geforce.co.kr'             # AH AI
+  - '+.geforce.co.uk'             # AH AI
+  - '+.geforce.com.tw'            # AH AI
+  - '+.gog.qtlglb.com'            # AE  合并 gog.qtlglb.com AD
+  - '+.gputechconf.co.kr'         # AH AI
+  - '+.gputechconf.com.au'        # AH AI
+  - '+.gputechconf.com.tw'        # AH AI
+  - '+.l-0005.dc-msedge.net'      # M N
+  - '+.l-0005.l-msedge.net'       # M N
+  - '+.legendofzelda.com.cn'      # T U
+  - '+.mariokart.com.cn'          # T U
   - '+.media-rockstargames-com.akamaized.net'  # AG  合并 media-rockstargames-com.akamaized.net AF
-  - '+.miitomo.com.cn'             # T U
-  - '+.nintendo.co.jp'             # T U
-  - '+.nintendo.co.kr'             # T U
-  - '+.nintendo.co.uk'             # T U
-  - '+.nintendo.co.za'             # T U
-  - '+.nintendo.com.au'            # U
-  - '+.nintendo.com.pt'            # T U
-  - '+.nintendoswitch.com.cn'      # T U
-  - '+.nvidia.co.at'               # AH AI
-  - '+.nvidia.co.in'               # AH AI
-  - '+.nvidia.co.jp'               # AH AI
-  - '+.nvidia.co.kr'               # AH AI
-  - '+.nvidia.co.uk'               # AH AI
-  - '+.nvidia.com.au'              # AH AI
-  - '+.nvidia.com.br'              # AH AI
-  - '+.nvidia.com.mx'              # AH AI
-  - '+.nvidia.com.pe'              # AH AI
-  - '+.nvidia.com.pl'              # AH AI
-  - '+.nvidia.com.tr'              # AH AI
-  - '+.nvidia.com.tw'              # AH AI
-  - '+.nvidia.com.ua'              # AH AI
-  - '+.nvidia.com.ve'              # AH AI
-  - '+.one.one.one'                # D  覆盖 one.one.one.one F
-  - '+.origin-a.akamaihd.net'      # AA  合并 origin-a.akamaihd.net Z
+  - '+.miitomo.com.cn'            # T U
+  - '+.nintendo.co.jp'            # T U
+  - '+.nintendo.co.kr'            # T U
+  - '+.nintendo.co.uk'            # T U
+  - '+.nintendo.co.za'            # T U
+  - '+.nintendo.com.au'           # U
+  - '+.nintendo.com.pt'           # T U
+  - '+.nintendoswitch.com.cn'     # T U
+  - '+.nvidia.co.at'              # AH AI
+  - '+.nvidia.co.in'              # AH AI
+  - '+.nvidia.co.jp'              # AH AI
+  - '+.nvidia.co.kr'              # AH AI
+  - '+.nvidia.co.uk'              # AH AI
+  - '+.nvidia.com.au'             # AH AI
+  - '+.nvidia.com.br'             # AH AI
+  - '+.nvidia.com.mx'             # AH AI
+  - '+.nvidia.com.pe'             # AH AI
+  - '+.nvidia.com.pl'             # AH AI
+  - '+.nvidia.com.tr'             # AH AI
+  - '+.nvidia.com.tw'             # AH AI
+  - '+.nvidia.com.ua'             # AH AI
+  - '+.nvidia.com.ve'             # AH AI
+  - '+.one.one.one'               # D  覆盖 one.one.one.one F
+  - '+.origin-a.akamaihd.net'     # AA  合并 origin-a.akamaihd.net Z
   - '+.oss-ap-northeast-1.aliyuncs.com'  # K
   - '+.oss-ap-northeast-2.aliyuncs.com'  # K
   - '+.oss-ap-south-1.aliyuncs.com'  # K
@@ -873,183 +873,183 @@ payload:
   - '+.oss-me-east-1.aliyuncs.com'  # K
   - '+.oss-us-east-1.aliyuncs.com'  # K
   - '+.oss-us-west-1.aliyuncs.com'  # K
-  - '+.ovh.co.uk'                  # A
-  - '+.reddit.app.link'            # G
+  - '+.ovh.co.uk'                 # A
+  - '+.reddit.app.link'           # G
   - '+.steambroadcast.akamaized.net'  # P  合并 steambroadcast.akamaized.net O
-  - '+.steamcdn-a.akamaihd.net'    # P  合并 steamcdn-a.akamaihd.net O
+  - '+.steamcdn-a.akamaihd.net'   # P  合并 steamcdn-a.akamaihd.net O
   - '+.steamcommunity-a.akamaihd.net'  # P  合并 steamcommunity-a.akamaihd.net O
-  - '+.steamcontent.tnkjmec.com'   # P
+  - '+.steamcontent.tnkjmec.com'  # P
   - '+.steammobile.akamaized.net'  # P  合并 steammobile.akamaized.net O
   - '+.steampipe-kr.akamaized.net'  # P  合并 steampipe-kr.akamaized.net O
   - '+.steampipe-partner.akamaized.net'  # P  合并 steampipe-partner.akamaized.net O
-  - '+.steampipe.akamaized.net'    # P  合并 steampipe.akamaized.net O
+  - '+.steampipe.akamaized.net'   # P  合并 steampipe.akamaized.net O
   - '+.steamstore-a.akamaihd.net'  # P  合并 steamstore-a.akamaihd.net O
   - '+.steamusercontent-a.akamaihd.net'  # P  合并 steamusercontent-a.akamaihd.net O
   - '+.steamuserimages-a.akamaihd.net'  # P  合并 steamuserimages-a.akamaihd.net O
   - '+.steamvideo-a.akamaihd.net'  # P  合并 steamvideo-a.akamaihd.net O
-  - '+.supermariobros.com.cn'      # T U
-  - '+.supersmashbros.com.cn'      # T U
-  - '+.tegrazone.co.kr'            # AH AI
+  - '+.supermariobros.com.cn'     # T U
+  - '+.supersmashbros.com.cn'     # T U
+  - '+.tegrazone.co.kr'           # AH AI
   - '+.videos-rockstargames-com.akamaized.net'  # AG  合并 videos-rockstargames-com.akamaized.net AF
   - '+.blizzard.nefficient.co.kr'  # AC  合并 blizzard.nefficient.co.kr AB
-  - '+.blz.nosdn.127.net'          # AC
-  - '+.cdp.cloud.unity3d.com'      # AC
+  - '+.blz.nosdn.127.net'         # AC
+  - '+.cdp.cloud.unity3d.com'     # AC
   - '+.cloudsync-prod.s3.amazonaws.com'  # AA  合并 cloudsync-prod.s3.amazonaws.com Z
-  - '+.di.res.netease.com'         # AC
-  - '+.diablo3.nosdn.127.net'      # AC
-  - '+.dl.steam.clngaa.com'        # O P
-  - '+.dl.steam.ksyna.com'         # P
-  - '+.ea.tt.omtrdc.net'           # AA  合并 ea.tt.omtrdc.net Z
-  - '+.f3b7q2p3.ssl.hwcdn.net'     # P  合并 f3b7q2p3.ssl.hwcdn.net O
+  - '+.di.res.netease.com'        # AC
+  - '+.diablo3.nosdn.127.net'     # AC
+  - '+.dl.steam.clngaa.com'       # O P
+  - '+.dl.steam.ksyna.com'        # P
+  - '+.ea.tt.omtrdc.net'          # AA  合并 ea.tt.omtrdc.net Z
+  - '+.f3b7q2p3.ssl.hwcdn.net'    # P  合并 f3b7q2p3.ssl.hwcdn.net O
   - '+.github-atom-io-herokuapp-com.freetls.fastly.net'  # AK
   - '+.github-cloud.s3.amazonaws.com'  # AK  合并 github-cloud.s3.amazonaws.com AJ
-  - '+.gstore.val.manlaxy.com'     # O
+  - '+.gstore.val.manlaxy.com'    # O
   - '+.hearthstone.nosdn.127.net'  # AC
-  - '+.heroes.nos.netease.com'     # AC
-  - '+.nvidia.tt.omtrdc.net'       # AI  合并 nvidia.tt.omtrdc.net AH
-  - '+.overwatch.nosdn.127.net'    # AC
-  - '+.reddit.map.fastly.net'      # G
-  - '+.sc2.nosdn.127.net'          # AC
-  - '+.st.dl.bscstorage.net'       # O P
-  - '+.st.dl.eccdnx.com'           # O P
-  - '+.st.dl.pinyuncloud.com'      # O P
-  - '+.steam.apac.qtlglb.com'      # O P
-  - '+.steam.cdn.on.net'           # O P
-  - '+.steam.cdn.webra.ru'         # O P
-  - '+.steam.eca.qtlglb.com'       # O P
-  - '+.steam.naeu.qtlglb.com'      # O P
-  - '+.steam.ru.qtlglb.com'        # O P
+  - '+.heroes.nos.netease.com'    # AC
+  - '+.nvidia.tt.omtrdc.net'      # AI  合并 nvidia.tt.omtrdc.net AH
+  - '+.overwatch.nosdn.127.net'   # AC
+  - '+.reddit.map.fastly.net'     # G
+  - '+.sc2.nosdn.127.net'         # AC
+  - '+.st.dl.bscstorage.net'      # O P
+  - '+.st.dl.eccdnx.com'          # O P
+  - '+.st.dl.pinyuncloud.com'     # O P
+  - '+.steam.apac.qtlglb.com'     # O P
+  - '+.steam.cdn.on.net'          # O P
+  - '+.steam.cdn.webra.ru'        # O P
+  - '+.steam.eca.qtlglb.com'      # O P
+  - '+.steam.naeu.qtlglb.com'     # O P
+  - '+.steam.ru.qtlglb.com'       # O P
   - '+.steampowered.com.8686c.com'  # O P
   - '+.steamstatic.com.8686c.com'  # O P
   - '+.ubisoft-orbit-savegames.s3.amazonaws.com'  # Y  合并 ubisoft-orbit-savegames.s3.amazonaws.com X
   - '+.ubisoft-uplay-savegames.s3.amazonaws.com'  # Y  合并 ubisoft-uplay-savegames.s3.amazonaws.com X
-  - '+.wow.nosdn.127.net'          # AC
+  - '+.wow.nosdn.127.net'         # AC
   - '+.edge.steam-dns.top.comcast.net'  # O P
-  - '+.nvda.d2.sc.omtrdc.net'      # AI
+  - '+.nvda.d2.sc.omtrdc.net'     # AI
   - '+.reddituploads.com.cdn-cf.behance.net'  # H
   - '+.reddituploads.com.cdn-cf.dropbox.com'  # H
-  - '+.steam.cdn.orcon.net.nz'     # O P
+  - '+.steam.cdn.orcon.net.nz'    # O P
   - '+.steam.cdn.slingshot.co.nz'  # O P
-  - '8888.google'                  # F
-  - 'applied-privacy.net'          # F
-  - 'dns.google'                   # F
-  - 'dns.sb'                       # F
-  - 'doh.li'                       # F
-  - 'doh.pub'                      # F
-  - 'doh.sb'                       # F
-  - 'jcdns.fun'                    # F
-  - 'rubyfish.cn'                  # F
-  - 'adblock.mydns.network'        # F
-  - 'azure.microsoft.com'          # E
+  - '8888.google'                 # F
+  - 'applied-privacy.net'         # F
+  - 'dns.google'                  # F
+  - 'dns.sb'                      # F
+  - 'doh.li'                      # F
+  - 'doh.pub'                     # F
+  - 'doh.sb'                      # F
+  - 'jcdns.fun'                   # F
+  - 'rubyfish.cn'                 # F
+  - 'adblock.mydns.network'       # F
+  - 'azure.microsoft.com'         # E
   - 'azuremarketplace.microsoft.com'  # E
-  - 'cdn-doh.ssnm.xyz'             # F
-  - 'dns-family.adguard.com'       # F
-  - 'dns-nyc.aaflalo.me'           # F
-  - 'dns-tls.qis.io'               # F
-  - 'dns-unfiltered.adguard.com'   # F
-  - 'dns.aaflalo.me'               # F
-  - 'dns.adguard.com'              # F
-  - 'dns.alidns.com'               # F
-  - 'dns.cfiec.net'                # F
-  - 'dns.containerpi.com'          # F
-  - 'dns.dns-over-https.com'       # F
-  - 'dns.dnsoverhttps.net'         # F
-  - 'dns.flatuslifir.is'           # F
-  - 'dns.google.com'               # F
-  - 'dns.hostux.net'               # F
-  - 'dns.ipv6dns.com'              # F
-  - 'dns.keweon.center'            # F
-  - 'dns.nextdns.io'               # F
-  - 'dns.quad9.net'                # F
-  - 'dns.rubyfish.cn'              # F
-  - 'dns.surfshark.com'            # F
-  - 'dns.twnic.tw'                 # F
-  - 'dns10.quad9.net'              # F
-  - 'dns11.quad9.net'              # F
-  - 'dns9.quad9.net'               # F
-  - 'doh-de.blahdns.com'           # F
-  - 'doh-fi.blahdns.com'           # F
-  - 'doh-jp.blahdns.com'           # F
-  - 'doh-pure.onedns.net'          # F
-  - 'doh.42l.fr'                   # F
-  - 'doh.armadillodns.net'         # F
-  - 'doh.cleanbrowsing.org'        # F
-  - 'doh.crypto.sx'                # F
-  - 'doh.dns.sb'                   # F
-  - 'doh.dnslify.com'              # F
-  - 'doh.ffmuc.net'                # F
-  - 'doh.libredns.gr'              # F
-  - 'doh.mullvad.net'              # F
-  - 'doh.onedns.net'               # F
-  - 'doh.opendns.com'              # F
-  - 'doh.powerdns.com'             # F
-  - 'doh.powerdns.org'             # F
-  - 'doh.qis.io'                   # F
-  - 'doh.seby.io'                  # F
-  - 'doh.securedns.eu'             # F
-  - 'doh.tiar.app'                 # F
-  - 'doh.tiarap.org'               # F
-  - 'doh.xfinity.com'              # F
-  - 'dohdot.coxlab.net'            # F
-  - 'dot-pure.onedns.net'          # F
-  - 'dot.onedns.net'               # F
-  - 'eaasserts-a.akamaihd.net'     # AA
-  - 'edns.233py.com'               # F
-  - 'github-api.arkoselabs.com'    # AJ
-  - 'gog-cdn.akamaized.net'        # AD
-  - 'gog.salesmanago.com'          # AE
-  - 'i.233py.com'                  # F
-  - 'ibksturm.synology.me'         # F
-  - 'ibuki.cgnat.net'              # F
+  - 'cdn-doh.ssnm.xyz'            # F
+  - 'dns-family.adguard.com'      # F
+  - 'dns-nyc.aaflalo.me'          # F
+  - 'dns-tls.qis.io'              # F
+  - 'dns-unfiltered.adguard.com'  # F
+  - 'dns.aaflalo.me'              # F
+  - 'dns.adguard.com'             # F
+  - 'dns.alidns.com'              # F
+  - 'dns.cfiec.net'               # F
+  - 'dns.containerpi.com'         # F
+  - 'dns.dns-over-https.com'      # F
+  - 'dns.dnsoverhttps.net'        # F
+  - 'dns.flatuslifir.is'          # F
+  - 'dns.google.com'              # F
+  - 'dns.hostux.net'              # F
+  - 'dns.ipv6dns.com'             # F
+  - 'dns.keweon.center'           # F
+  - 'dns.nextdns.io'              # F
+  - 'dns.quad9.net'               # F
+  - 'dns.rubyfish.cn'             # F
+  - 'dns.surfshark.com'           # F
+  - 'dns.twnic.tw'                # F
+  - 'dns10.quad9.net'             # F
+  - 'dns11.quad9.net'             # F
+  - 'dns9.quad9.net'              # F
+  - 'doh-de.blahdns.com'          # F
+  - 'doh-fi.blahdns.com'          # F
+  - 'doh-jp.blahdns.com'          # F
+  - 'doh-pure.onedns.net'         # F
+  - 'doh.42l.fr'                  # F
+  - 'doh.armadillodns.net'        # F
+  - 'doh.cleanbrowsing.org'       # F
+  - 'doh.crypto.sx'               # F
+  - 'doh.dns.sb'                  # F
+  - 'doh.dnslify.com'             # F
+  - 'doh.ffmuc.net'               # F
+  - 'doh.libredns.gr'             # F
+  - 'doh.mullvad.net'             # F
+  - 'doh.onedns.net'              # F
+  - 'doh.opendns.com'             # F
+  - 'doh.powerdns.com'            # F
+  - 'doh.powerdns.org'            # F
+  - 'doh.qis.io'                  # F
+  - 'doh.seby.io'                 # F
+  - 'doh.securedns.eu'            # F
+  - 'doh.tiar.app'                # F
+  - 'doh.tiarap.org'              # F
+  - 'doh.xfinity.com'             # F
+  - 'dohdot.coxlab.net'           # F
+  - 'dot-pure.onedns.net'         # F
+  - 'dot.onedns.net'              # F
+  - 'eaasserts-a.akamaihd.net'    # AA
+  - 'edns.233py.com'              # F
+  - 'github-api.arkoselabs.com'   # AJ
+  - 'gog-cdn.akamaized.net'       # AD
+  - 'gog.salesmanago.com'         # AE
+  - 'i.233py.com'                 # F
+  - 'ibksturm.synology.me'        # F
+  - 'ibuki.cgnat.net'             # F
   - 'img-prod-cms-rt-microsoft-com.akamaized.net'  # S
-  - 'jp.tiar.app'                  # F
-  - 'jp.tiarap.org'                # F
-  - 'login.live.com'               # S
-  - 'logincdn.msauth.net'          # S
-  - 'lv.queniujq.cn'               # O
-  - 'nvidia.custhelp.com'          # AH
-  - 'odvr.nic.cz'                  # F
-  - 'ordns.he.net'                 # F
+  - 'jp.tiar.app'                 # F
+  - 'jp.tiarap.org'               # F
+  - 'login.live.com'              # S
+  - 'logincdn.msauth.net'         # S
+  - 'lv.queniujq.cn'              # O
+  - 'nvidia.custhelp.com'         # AH
+  - 'odvr.nic.cz'                 # F
+  - 'ordns.he.net'                # F
   - 'originasserts.akamaized.net'  # AA
-  - 'rdns.faelix.net'              # F
-  - 'sdns.233py.com'               # F
+  - 'rdns.faelix.net'             # F
+  - 'sdns.233py.com'              # F
   - 'security-filter-dns.cleanbrowsing.org'  # F
-  - 'sm2.doh.pub'                  # F
+  - 'sm2.doh.pub'                 # F
   - 'store-images.s-microsoft.com'  # S
-  - 'ubistatic1-a.akamaihd.net'    # X
-  - 'ubistatic10-a.akamaihd.net'   # X
-  - 'ubistatic11-a.akamaihd.net'   # X
-  - 'ubistatic12-a.akamaihd.net'   # X
-  - 'ubistatic13-a.akamaihd.net'   # X
-  - 'ubistatic14-a.akamaihd.net'   # X
-  - 'ubistatic15-a.akamaihd.net'   # X
-  - 'ubistatic16-a.akamaihd.net'   # X
-  - 'ubistatic17-a.akamaihd.net'   # X
-  - 'ubistatic18-a.akamaihd.net'   # X
-  - 'ubistatic19-a.akamaihd.net'   # X
-  - 'ubistatic2-a.akamaihd.net'    # X
-  - 'ubistatic20-a.akamaihd.net'   # X
-  - 'ubistatic21-a.akamaihd.net'   # X
-  - 'ubistatic22-a.akamaihd.net'   # X
-  - 'ubistatic23-a.akamaihd.net'   # X
-  - 'ubistatic24-a.akamaihd.net'   # X
-  - 'ubistatic3-a.akamaihd.net'    # X
-  - 'ubistatic4-a.akamaihd.net'    # X
-  - 'ubistatic5-a.akamaihd.net'    # X
-  - 'ubistatic6-a.akamaihd.net'    # X
-  - 'ubistatic7-a.akamaihd.net'    # X
-  - 'ubistatic8-a.akamaihd.net'    # X
-  - 'ubistatic9-a.akamaihd.net'    # X
-  - 'unfiltered.adguard-dns.com'   # F
-  - 'xz.pphimalayanrt.com'         # O
-  - 'dns.aa.net.uk'                # F
-  - 'doh.centraleu.pi-dns.com'     # F
-  - 'doh.eastus.pi-dns.com'        # F
+  - 'ubistatic1-a.akamaihd.net'   # X
+  - 'ubistatic10-a.akamaihd.net'  # X
+  - 'ubistatic11-a.akamaihd.net'  # X
+  - 'ubistatic12-a.akamaihd.net'  # X
+  - 'ubistatic13-a.akamaihd.net'  # X
+  - 'ubistatic14-a.akamaihd.net'  # X
+  - 'ubistatic15-a.akamaihd.net'  # X
+  - 'ubistatic16-a.akamaihd.net'  # X
+  - 'ubistatic17-a.akamaihd.net'  # X
+  - 'ubistatic18-a.akamaihd.net'  # X
+  - 'ubistatic19-a.akamaihd.net'  # X
+  - 'ubistatic2-a.akamaihd.net'   # X
+  - 'ubistatic20-a.akamaihd.net'  # X
+  - 'ubistatic21-a.akamaihd.net'  # X
+  - 'ubistatic22-a.akamaihd.net'  # X
+  - 'ubistatic23-a.akamaihd.net'  # X
+  - 'ubistatic24-a.akamaihd.net'  # X
+  - 'ubistatic3-a.akamaihd.net'   # X
+  - 'ubistatic4-a.akamaihd.net'   # X
+  - 'ubistatic5-a.akamaihd.net'   # X
+  - 'ubistatic6-a.akamaihd.net'   # X
+  - 'ubistatic7-a.akamaihd.net'   # X
+  - 'ubistatic8-a.akamaihd.net'   # X
+  - 'ubistatic9-a.akamaihd.net'   # X
+  - 'unfiltered.adguard-dns.com'  # F
+  - 'xz.pphimalayanrt.com'        # O
+  - 'dns.aa.net.uk'               # F
+  - 'doh.centraleu.pi-dns.com'    # F
+  - 'doh.eastus.pi-dns.com'       # F
   - 'doh.familyshield.opendns.com'  # F
-  - 'doh.northeu.pi-dns.com'       # F
-  - 'doh.westus.pi-dns.com'        # F
+  - 'doh.northeu.pi-dns.com'      # F
+  - 'doh.westus.pi-dns.com'       # F
   - 'e122475.dscg.akamaiedge.net'  # M N
-  - 'example.doh.blockerdns.com'   # F
+  - 'example.doh.blockerdns.com'  # F
   - 'family.canadianshield.cira.ca'  # F
   - 'github-production-release-asset-2e65be.s3.amazonaws.com'  # AJ
   - 'github-production-repository-file-5c1aeb.s3.amazonaws.com'  # AJ
@@ -1057,34 +1057,14 @@ payload:
   - 'github-production-upload-manifest-file-7fdce7.s3.amazonaws.com'  # AJ
   - 'github-production-user-asset-6210df.s3.amazonaws.com'  # AJ
   - 'gog-cdn-lumen.secure2.footprint.net'  # AD
-  - 'licdn.cn.cdn20.com'           # M N
-  - 'linkedin.sc.omtrdc.net'       # M N
+  - 'licdn.cn.cdn20.com'          # M N
+  - 'linkedin.sc.omtrdc.net'      # M N
   - 'private.canadianshield.cira.ca'  # F
   - 'protected.canadianshield.cira.ca'  # F
   - 'ubisoft.siteintercept.qualtrics.com'  # X
   - 'a4e8s8k3.map2.ssl.hwcdn.net'  # O
   - 'copilotprodattachments.blob.core.windows.net'  # AJ
   - 'prodforza.blob.core.windows.net'  # R
-  - 'productionresultssa0.blob.core.windows.net'  # AJ
-  - 'productionresultssa1.blob.core.windows.net'  # AJ
-  - 'productionresultssa10.blob.core.windows.net'  # AJ
-  - 'productionresultssa11.blob.core.windows.net'  # AJ
-  - 'productionresultssa12.blob.core.windows.net'  # AJ
-  - 'productionresultssa13.blob.core.windows.net'  # AJ
-  - 'productionresultssa14.blob.core.windows.net'  # AJ
-  - 'productionresultssa15.blob.core.windows.net'  # AJ
-  - 'productionresultssa16.blob.core.windows.net'  # AJ
-  - 'productionresultssa17.blob.core.windows.net'  # AJ
-  - 'productionresultssa18.blob.core.windows.net'  # AJ
-  - 'productionresultssa19.blob.core.windows.net'  # AJ
-  - 'productionresultssa2.blob.core.windows.net'  # AJ
-  - 'productionresultssa3.blob.core.windows.net'  # AJ
-  - 'productionresultssa4.blob.core.windows.net'  # AJ
-  - 'productionresultssa5.blob.core.windows.net'  # AJ
-  - 'productionresultssa6.blob.core.windows.net'  # AJ
-  - 'productionresultssa7.blob.core.windows.net'  # AJ
-  - 'productionresultssa8.blob.core.windows.net'  # AJ
-  - 'productionresultssa9.blob.core.windows.net'  # AJ
   - 'steamcloudsweden.blob.core.windows.net'  # O
   - 'steamcommunity-a.akamaihd.net.edgesuite.net'  # O
   - 'steamugcquincy.blob.core.windows.net'  # O

@@ -1,9 +1,9 @@
 # NAME: YouTube
 # GROUP: 💻 YouTube
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-16 17:42:05 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
-# TOTAL: 185
+# TOTAL: 200
 # SOURCE A: MetaCubeX · geosite/youtube.yaml
 # SOURCE B: blackmatrix7 · YouTube/YouTube.list
 # SOURCE C: blackmatrix7 · GoogleDrive/GoogleDrive.list
@@ -41,6 +41,7 @@ payload:
   - '+.youtube.cz'       # A B
   - '+.youtube.de'       # A B
   - '+.youtube.dk'       # A B
+  - '+.youtube.ec'       # A
   - '+.youtube.ee'       # A B
   - '+.youtube.es'       # A B
   - '+.youtube.fi'       # A B
@@ -49,8 +50,10 @@ payload:
   - '+.youtube.gr'       # A B
   - '+.youtube.gt'       # A B
   - '+.youtube.hk'       # A B
+  - '+.youtube.hn'       # A
   - '+.youtube.hr'       # A B
   - '+.youtube.hu'       # A B
+  - '+.youtube.id'       # A
   - '+.youtube.ie'       # A B
   - '+.youtube.in'       # A B
   - '+.youtube.iq'       # A B
@@ -61,6 +64,7 @@ payload:
   - '+.youtube.kr'       # A B
   - '+.youtube.kz'       # A B
   - '+.youtube.la'       # A B
+  - '+.youtube.li'       # A
   - '+.youtube.lk'       # A B
   - '+.youtube.lt'       # A B
   - '+.youtube.lu'       # A B
@@ -102,6 +106,7 @@ payload:
   - '+.youtube.ug'       # A B
   - '+.youtube.uy'       # A B
   - '+.youtube.vn'       # A B
+  - '+.youtubebrandcast.com'  # A
   - '+.youtubeeducation.com'  # A B
   - '+.youtubefanfest.com'  # A B
   - '+.youtubegaming.com'  # A B
@@ -110,6 +115,8 @@ payload:
   - '+.youtubego.in'     # A B
   - '+.youtubekids.com'  # A B
   - '+.youtubemobilesupport.com'  # A B
+  - '+.youtubemusic.com'  # A
+  - '+.youtubetv.com'    # A
   - '+.yt.be'            # A B
   - '+.ytimg.com'        # A B
   - '+.docs.google.com'  # C
@@ -122,11 +129,16 @@ payload:
   - '+.youtube.co.id'    # A B
   - '+.youtube.co.il'    # A B
   - '+.youtube.co.in'    # A B
+  - '+.youtube.co.it'    # A
   - '+.youtube.co.jp'    # A B
   - '+.youtube.co.ke'    # A B
   - '+.youtube.co.kr'    # A B
   - '+.youtube.co.ma'    # A B
+  - '+.youtube.co.me'    # A
+  - '+.youtube.co.ni'    # A
+  - '+.youtube.co.nl'    # A
   - '+.youtube.co.nz'    # A B
+  - '+.youtube.co.rs'    # A
   - '+.youtube.co.th'    # A B
   - '+.youtube.co.tz'    # A B
   - '+.youtube.co.ug'    # A B
@@ -143,6 +155,7 @@ payload:
   - '+.youtube.com.br'   # A B
   - '+.youtube.com.by'   # A B
   - '+.youtube.com.co'   # A B
+  - '+.youtube.com.cy'   # A
   - '+.youtube.com.do'   # A B
   - '+.youtube.com.ec'   # A B
   - '+.youtube.com.ee'   # A B
@@ -156,6 +169,7 @@ payload:
   - '+.youtube.com.hr'   # A B
   - '+.youtube.com.jm'   # A B
   - '+.youtube.com.jo'   # A B
+  - '+.youtube.com.kh'   # A
   - '+.youtube.com.kw'   # A B
   - '+.youtube.com.lb'   # A B
   - '+.youtube.com.lv'   # A B
@@ -184,12 +198,13 @@ payload:
   - '+.youtube.com.ua'   # A B
   - '+.youtube.com.uy'   # A B
   - '+.youtube.com.ve'   # A B
-  - '+.youtube.googleapis.com'  # A B
-  - '+.youtubeembeddedplayer.googleapis.com'  # A B
+  - '+.youtube.googleapis.com'  # B  合并 youtube.googleapis.com A
+  - '+.youtubeembeddedplayer.googleapis.com'  # B  合并 youtubeembeddedplayer.googleapis.com A
   - '+.youtubego.co.id'  # A B
   - '+.youtubego.co.in'  # A B
   - '+.youtubego.com.br'  # A B
-  - '+.youtubei.googleapis.com'  # A B
-  - '+.wide-youtube.l.google.com'  # A B
-  - '+.youtube-ui.l.google.com'  # A B
+  - '+.youtubei.googleapis.com'  # B  合并 youtubei.googleapis.com A
+  - '+.wide-youtube.l.google.com'  # B  合并 wide-youtube.l.google.com A
+  - '+.youtube-ui.l.google.com'  # B  合并 youtube-ui.l.google.com A
+  - 'jnn-pa.googleapis.com'  # A
   - 'www.googleapis.com'  # C

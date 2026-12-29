@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:07:09+00:00",
-  "generation": "753daf5b9a59ba4a43be3ff36941b5ad9c1069bc5d7b5f59c4f8e63a670a79eb",
+  "generated_at": "2026-12-29T14:26:40+00:00",
+  "generation": "f7c9be50370d68fe4b7a5d9429f1d8e18d6e892d122576a1eb29e083ef9769bb",
   "changed": true,
   "files": [
     {
@@ -147,16 +147,43 @@
     {
       "path": "clash-domain/AI.yaml",
       "before": 1142,
-      "after": 1142,
-      "added": [],
+      "after": 1144,
+      "added": [
+        "+.stitch.google.com",
+        "stitch.googleapis.com"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/America.yaml",
       "before": 2099,
-      "after": 2099,
-      "added": [],
-      "removed": []
+      "after": 2081,
+      "added": [
+        "+.deezer.com",
+        "+.dzcdn.net"
+      ],
+      "removed": [
+        "productionresultssa0.blob.core.windows.net",
+        "productionresultssa1.blob.core.windows.net",
+        "productionresultssa10.blob.core.windows.net",
+        "productionresultssa11.blob.core.windows.net",
+        "productionresultssa12.blob.core.windows.net",
+        "productionresultssa13.blob.core.windows.net",
+        "productionresultssa14.blob.core.windows.net",
+        "productionresultssa15.blob.core.windows.net",
+        "productionresultssa16.blob.core.windows.net",
+        "productionresultssa17.blob.core.windows.net",
+        "productionresultssa18.blob.core.windows.net",
+        "productionresultssa19.blob.core.windows.net",
+        "productionresultssa2.blob.core.windows.net",
+        "productionresultssa3.blob.core.windows.net",
+        "productionresultssa4.blob.core.windows.net",
+        "productionresultssa5.blob.core.windows.net",
+        "productionresultssa6.blob.core.windows.net",
+        "productionresultssa7.blob.core.windows.net",
+        "productionresultssa8.blob.core.windows.net",
+        "productionresultssa9.blob.core.windows.net"
+      ]
     },
     {
       "path": "clash-domain/Apple.yaml",
@@ -168,8 +195,11 @@
     {
       "path": "clash-domain/Bilibili.yaml",
       "before": 1161,
-      "after": 1161,
-      "added": [],
+      "after": 1163,
+      "added": [
+        "+.capcutapi.com",
+        "+.capcutstatic.com"
+      ],
       "removed": []
     },
     {
@@ -196,16 +226,52 @@
     {
       "path": "clash-domain/Google.yaml",
       "before": 884,
-      "after": 884,
-      "added": [],
+      "after": 898,
+      "added": [
+        "+.youtube.co.it",
+        "+.youtube.co.me",
+        "+.youtube.co.ni",
+        "+.youtube.co.nl",
+        "+.youtube.co.rs",
+        "+.youtube.com.cy",
+        "+.youtube.com.kh",
+        "+.youtube.ec",
+        "+.youtube.hn",
+        "+.youtube.id",
+        "+.youtube.li",
+        "+.youtubebrandcast.com",
+        "+.youtubemusic.com",
+        "+.youtubetv.com"
+      ],
       "removed": []
     },
     {
       "path": "clash-domain/HK.yaml",
       "before": 1046,
-      "after": 1046,
+      "after": 1026,
       "added": [],
-      "removed": []
+      "removed": [
+        "productionresultssa0.blob.core.windows.net",
+        "productionresultssa1.blob.core.windows.net",
+        "productionresultssa10.blob.core.windows.net",
+        "productionresultssa11.blob.core.windows.net",
+        "productionresultssa12.blob.core.windows.net",
+        "productionresultssa13.blob.core.windows.net",
+        "productionresultssa14.blob.core.windows.net",
+        "productionresultssa15.blob.core.windows.net",
+        "productionresultssa16.blob.core.windows.net",
+        "productionresultssa17.blob.core.windows.net",
+        "productionresultssa18.blob.core.windows.net",
+        "productionresultssa19.blob.core.windows.net",
+        "productionresultssa2.blob.core.windows.net",
+        "productionresultssa3.blob.core.windows.net",
+        "productionresultssa4.blob.core.windows.net",
+        "productionresultssa5.blob.core.windows.net",
+        "productionresultssa6.blob.core.windows.net",
+        "productionresultssa7.blob.core.windows.net",
+        "productionresultssa8.blob.core.windows.net",
+        "productionresultssa9.blob.core.windows.net"
+      ]
     },
     {
       "path": "clash-domain/Japan.yaml",
@@ -244,29 +310,41 @@
     },
     {
       "path": "clash-domain/OneDrive.yaml",
-      "before": 521,
-      "after": 524,
+      "before": 524,
+      "after": 523,
       "added": [
-        "+.edgev.duckdns.org",
-        "+.tr.abir.ga",
-        "+.tr.btube3.com",
-        "+.v2.iperson.xyz",
-        "torrent.tracker.durukanbal.com",
-        "tr3.ysagin.top",
-        "tracker.dhitechnical.com"
+        "+.tr3.ysagin.top",
+        "tr.abir.ga"
       ],
       "removed": [
-        "+.torrent.tracker.durukanbal.com",
-        "+.tr3.ysagin.top",
-        "+.tracker.dhitechnical.com",
-        "tr.abir.ga"
+        "+.tr.abir.ga",
+        "+.v2.iperson.xyz",
+        "tr3.ysagin.top"
       ]
     },
     {
       "path": "clash-domain/Proxy.yaml",
       "before": 30073,
-      "after": 30073,
-      "added": [],
+      "after": 30090,
+      "added": [
+        "+.regprivate.ru",
+        "+.stel.com",
+        "+.v2ex.pro",
+        "+.youtube.co.it",
+        "+.youtube.co.me",
+        "+.youtube.co.ni",
+        "+.youtube.co.nl",
+        "+.youtube.co.rs",
+        "+.youtube.com.cy",
+        "+.youtube.com.kh",
+        "+.youtube.ec",
+        "+.youtube.hn",
+        "+.youtube.id",
+        "+.youtube.li",
+        "+.youtubebrandcast.com",
+        "+.youtubemusic.com",
+        "+.youtubetv.com"
+      ],
       "removed": []
     },
     {
@@ -300,8 +378,24 @@
     {
       "path": "clash-domain/YouTube.yaml",
       "before": 185,
-      "after": 185,
-      "added": [],
+      "after": 200,
+      "added": [
+        "+.youtube.co.it",
+        "+.youtube.co.me",
+        "+.youtube.co.ni",
+        "+.youtube.co.nl",
+        "+.youtube.co.rs",
+        "+.youtube.com.cy",
+        "+.youtube.com.kh",
+        "+.youtube.ec",
+        "+.youtube.hn",
+        "+.youtube.id",
+        "+.youtube.li",
+        "+.youtubebrandcast.com",
+        "+.youtubemusic.com",
+        "+.youtubetv.com",
+        "jnn-pa.googleapis.com"
+      ],
       "removed": []
     },
     {
@@ -717,7 +811,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml",
       "format": "auto",
-      "entries": 26984,
+      "entries": 27002,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1013,7 +1107,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.yaml",
       "format": "auto",
-      "entries": 64,
+      "entries": 44,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1077,7 +1171,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.yaml",
       "format": "auto",
-      "entries": 28,
+      "entries": 29,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1125,7 +1219,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml",
       "format": "auto",
-      "entries": 253,
+      "entries": 255,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1133,7 +1227,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml",
       "format": "auto",
-      "entries": 253,
+      "entries": 255,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1173,7 +1267,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.yaml",
       "format": "auto",
-      "entries": 61,
+      "entries": 63,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1221,7 +1315,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
       "format": "auto",
-      "entries": 1668,
+      "entries": 1669,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1253,7 +1347,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml",
       "format": "auto",
-      "entries": 735,
+      "entries": 715,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1270,7 +1364,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml",
       "format": "auto",
       "entries": 260,
-      "failures": 10,
+      "failures": 11,
       "failed_days": 4,
       "error": "条目数从 260 骤降到 129，疑似上游异常"
     },
@@ -1541,7 +1635,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.yaml",
       "format": "auto",
-      "entries": 21,
+      "entries": 22,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1661,7 +1755,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml",
       "format": "auto",
-      "entries": 949,
+      "entries": 951,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1725,7 +1819,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml",
       "format": "auto",
-      "entries": 243,
+      "entries": 241,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1765,7 +1859,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml",
       "format": "auto",
-      "entries": 969,
+      "entries": 983,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1789,7 +1883,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml",
       "format": "auto",
-      "entries": 179,
+      "entries": 194,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2175,10 +2269,10 @@
     },
     {
       "collections": "AI",
-      "input": 3088,
-      "output": 1321,
-      "duplicates": 1708,
-      "covered": 29,
+      "input": 3095,
+      "output": 1323,
+      "duplicates": 1712,
+      "covered": 30,
       "merged": 47
     },
     {
@@ -2191,8 +2285,8 @@
     },
     {
       "collections": "Bilibili",
-      "input": 1527,
-      "output": 1177,
+      "input": 1529,
+      "output": 1179,
       "duplicates": 310,
       "covered": 36,
       "merged": 8
@@ -2215,25 +2309,25 @@
     },
     {
       "collections": "YouTube",
-      "input": 368,
-      "output": 190,
-      "duplicates": 176,
+      "input": 383,
+      "output": 205,
+      "duplicates": 171,
       "covered": 2,
-      "merged": 0
+      "merged": 10
     },
     {
       "collections": "Google",
-      "input": 8368,
-      "output": 7593,
+      "input": 8382,
+      "output": 7607,
       "duplicates": 612,
       "covered": 103,
       "merged": 85
     },
     {
       "collections": "Telegram",
-      "input": 103,
+      "input": 104,
       "output": 62,
-      "duplicates": 32,
+      "duplicates": 33,
       "covered": 0,
       "merged": 9
     },
@@ -2247,18 +2341,18 @@
     },
     {
       "collections": "HK",
-      "input": 1687,
-      "output": 1117,
+      "input": 1667,
+      "output": 1097,
       "duplicates": 498,
       "covered": 38,
       "merged": 68
     },
     {
       "collections": "Apple",
-      "input": 3468,
+      "input": 3469,
       "output": 1591,
       "duplicates": 1426,
-      "covered": 292,
+      "covered": 293,
       "merged": 2
     },
     {
@@ -2271,8 +2365,8 @@
     },
     {
       "collections": "America",
-      "input": 2954,
-      "output": 2103,
+      "input": 2936,
+      "output": 2085,
       "duplicates": 668,
       "covered": 177,
       "merged": 8
@@ -2287,10 +2381,10 @@
     },
     {
       "collections": "OneDrive",
-      "input": 915,
-      "output": 536,
+      "input": 913,
+      "output": 535,
       "duplicates": 240,
-      "covered": 47,
+      "covered": 46,
       "merged": 148
     },
     {
@@ -2311,10 +2405,10 @@
     },
     {
       "collections": "Proxy",
-      "input": 69235,
-      "output": 30231,
+      "input": 69253,
+      "output": 30248,
       "duplicates": 32771,
-      "covered": 6130,
+      "covered": 6131,
       "merged": 104
     },
     {

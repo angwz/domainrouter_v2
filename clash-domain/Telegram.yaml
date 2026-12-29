@@ -1,7 +1,7 @@
 # NAME: Telegram
 # GROUP: 🛸 Telegram
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-18 09:10:25 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
 # TOTAL: 30
 # SOURCE A: my.wei
@@ -17,7 +17,7 @@ payload:
   - '+.legra.ph'              # C D
   - '+.mbrx.app'              # C
   - '+.quiz.directory'        # B C
-  - '+.stel.com'              # C
+  - '+.stel.com'              # B C
   - '+.t.me'                  # B C D
   - '+.tdesktop.com'          # B C D
   - '+.telega.one'            # B C D

@@ -1,9 +1,9 @@
 # NAME: OneDrive
 # GROUP: ⛅ OneDrive
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-29 12:07:09 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
-# TOTAL: 524
+# TOTAL: 523
 # SOURCE A: MetaCubeX · geosite/onedrive.yaml
 # SOURCE B: blackmatrix7 · OneDrive/OneDrive.list
 # SOURCE C: MetaCubeX · geosite/category-pt.yaml
@@ -244,7 +244,7 @@ payload:
   - '+.torrentday.com'         # F
   - '+.torrentleech.cc'        # C E
   - '+.torrentleech.org'       # C E F  覆盖 tracker.torrentleech.org D
-  - '+.torrentonline.cc'       # D  覆盖 +.archive.torrentonline.cc E, +.hidden.torrentonline.cc E 等 7 条
+  - '+.torrentonline.cc'       # D  覆盖 +.archive.torrentonline.cc E, +.whybother.torrentonline.cc E 等 6 条
   - '+.torrentseeds.org'       # F
   - '+.torrentsmd.com'         # E  合并 torrentsmd.com F
   - '+.torrentsmd.me'          # D
@@ -307,9 +307,9 @@ payload:
   - '+.t1.torrentstream.org'   # E
   - '+.torrent.eu.org'         # D  覆盖 +.tracker.torrent.eu.org E, tracker.torrent.eu.org F
   - '+.tr.abiir.top'           # E  合并 tr.abiir.top F
-  - '+.tr.abir.ga'             # E  合并 tr.abir.ga D
   - '+.tr.btube3.com'          # E
   - '+.tr.nyacat.pw'           # E  合并 tr.nyacat.pw D F
+  - '+.tr3.ysagin.top'         # E  合并 tr3.ysagin.top D
   - '+.tr4ck3r.duckdns.org'    # E  合并 tr4ck3r.duckdns.org D F
   - '+.tracker.23794.top'      # E  合并 tracker.23794.top D
   - '+.tracker.7471.top'       # E  合并 tracker.7471.top D F
@@ -360,7 +360,6 @@ payload:
   - '+.tracker.willy.pro'      # E
   - '+.tracker.yume-hatsuyuki.moe'  # E  合并 tracker.yume-hatsuyuki.moe D F
   - '+.tracker1.520.jp'        # E  合并 tracker1.520.jp F
-  - '+.v2.iperson.xyz'         # E
   - '+.www.wareztorrent.com'   # E  合并 www.wareztorrent.com F
   - '+.xauat6.edu.cn'          # F
   - '+.hudbt.hust.edu.cn'      # C E F
@@ -441,13 +440,13 @@ payload:
   - 'torrent.ubuntu.com'       # D
   - 'torrents.artixlinux.org'  # D
   - 'torrents.tmtime.dev'      # F
+  - 'tr.abir.ga'               # D
   - 'tr.doogh.club'            # D
   - 'tr.highstar.shop'         # D F
   - 'tr.kxmp.cf'               # F
   - 'tr.qfruiti.in'            # D
   - 'tr.torland.ga'            # D
   - 'tr.zukizuki.org'          # F
-  - 'tr3.ysagin.top'           # D
   - 'tracker.1h.is'            # F
   - 'tracker.6ahddutb1ucc3cp.ru'  # D
   - 'tracker.ali213.net'       # D

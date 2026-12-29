@@ -1,9 +1,9 @@
 # NAME: Bilibili
 # GROUP: 📺 哔哩哔哩
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-29 22:26:40 (UTC+8)
 # TYPE: domain
-# TOTAL: 1161
+# TOTAL: 1163
 # SOURCE A: MetaCubeX · geosite/bilibili.yaml
 # SOURCE B: blackmatrix7 · BiliBili/BiliBili.list
 # SOURCE C: MetaCubeX · geosite/biliintl.yaml
@@ -289,7 +289,9 @@ payload:
   - '+.cache666.com'          # E
   - '+.capcut.cn'             # E
   - '+.capcut.com'            # E
+  - '+.capcutapi.com'         # E
   - '+.capcutcdn-us.com'      # E
+  - '+.capcutstatic.com'      # E
   - '+.capturetheflag.fun'    # F
   - '+.cdn-build.com'         # F
   - '+.cdn-build.net'         # F
