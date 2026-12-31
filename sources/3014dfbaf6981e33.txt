@@ -1,4 +1,8 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 40, "fetched_at": "2026-11-08T23:58:17+00:00", "format": "auto", "invalid": 0, "raw_sha256": "408348fbea471aa9b83fee1a34c08d07f5f7d85b321bae1fe0de809f8088829f", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 44, "fetched_at": "2026-12-31T02:05:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7efb9c1c7eed357bbe0b533ccdfcbd05660c2cecff6667d9e10f785a726f22b9", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.yaml", "version": 1}
+d +.ads-api.tiktok.com
+d +.ads-sg.tiktok.com
+d +.ads.tiktok.com
+d +.analytics-sg.tiktok.com
 d +.analytics.tiktok.com
 d +.bytedapm.com
 d +.muscdn.com

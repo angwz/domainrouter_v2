@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 713, "fetched_at": "2026-12-25T02:03:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7dee2ae8bf75798ae192db92cc3659fcfb6690e5e57f47931699b88f08378d25", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 714, "fetched_at": "2026-12-31T02:05:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "a8ce75fb248d7b4d52cee1ed8b27b28335bb472351286dac1e416ca471c132a5", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.yaml", "version": 1}
 d +.1drv.com
 d +.1drv.ms
 d +.21vbc.com
@@ -15,6 +15,7 @@ d +.api-extractor.com
 d +.apihub-internal.cn
 d +.apisof.net
 d +.appcenter.ms
+d +.applicationinsights.azure.com
 d +.applicationinsights.io
 d +.applicationinsights.net
 d +.appserviceenvironment.cn
@@ -88,6 +89,7 @@ d +.azurecosmosdb.info
 d +.azurecosmosdb.net
 d +.azurecr-test.cn
 d +.azurecr.cn
+d +.azurecr.io
 d +.azuredatabricks.net
 d +.azuredevopslaunch.com
 d +.azuredigitaltwin.com
@@ -247,9 +249,9 @@ d +.ie11.com
 d +.ie8.co
 d +.ie9.com
 d +.imaginecup.pl
-d +.in.applicationinsights.azure.com
 d +.ingads.com
 d +.insiderdevtour.com
+d +.int-azure-api.net
 d +.internetexplorer.co
 d +.internetexplorer.com
 d +.intunewiki.com
@@ -601,6 +603,7 @@ d +.wbd.ms
 d +.what-fan.net
 d +.windows
 d +.windows-int.net
+d +.windows-ppe.net
 d +.windows.com
 d +.windows.net
 d +.windows.nl
@@ -653,7 +656,6 @@ d collaborateppe.download.prss.microsoft.com
 d copilot-telemetry-service.githubusercontent.com
 d copilot-telemetry.githubusercontent.com
 d ctldl.windowsupdate.com
-d dc.applicationinsights.azure.com
 d dc.services.visualstudio.com
 d developer.microsoft.com
 d download.microsoft.com
@@ -674,7 +676,6 @@ d itacademy.download.prss.microsoft.com
 d itacademyuat.download.prss.microsoft.com
 d lex.download.prss.microsoft.com
 d lexuat.download.prss.microsoft.com
-d live.applicationinsights.azure.com
 d mbs.download.prss.microsoft.com
 d mpnbenefits.download.prss.microsoft.com
 d mpnbenefitsrtl.download.prss.microsoft.com

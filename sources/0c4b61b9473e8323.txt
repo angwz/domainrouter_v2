@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 689, "fetched_at": "2026-11-20T02:47:59+00:00", "format": "auto", "invalid": 0, "raw_sha256": "77113496b61e77ea3bcafca2579db27fbc60944fd1dce1ece7ab18dadb60b11b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 691, "fetched_at": "2026-12-31T02:05:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "36b2c5b47cb64d8b524299b0266664ba29f78ee2041aebccc83ed1e965efabfd", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.yaml", "version": 1}
 d +.17roco.com
 d +.97ting.com
 d +.acctdns.com
@@ -551,6 +551,7 @@ d +.tencentcloud.com
 d +.tencentcloudapi.com
 d +.tencentcloudclub.com
 d +.tencentcloudcr.com
+d +.tencentcloudmaas.com
 d +.tencentcloudmarket.com
 d +.tencentcloudns.com
 d +.tencentcloudsec.com
@@ -570,6 +571,7 @@ d +.tencentelasticsearch.com
 d +.tencentgames.com
 d +.tencentid.com
 d +.tencentidentity.com
+d +.tencentmaas.com
 d +.tencentmiying.com
 d +.tencentmusic.com
 d +.tencentproxy.com

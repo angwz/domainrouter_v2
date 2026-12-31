@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27002, "fetched_at": "2026-12-29T14:25:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c29d506bf4a544d49c3e39e28bbf38bf8914a85012a438628af51729396a0831", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 27013, "fetched_at": "2026-12-31T02:05:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d9500e194425cf8f8f9842f0379119691f907c349a92429f67d845f0aab1846b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml", "version": 1}
 d +.000webhost.com
 d +.01.org
 d +.02weqj32.com
@@ -921,9 +921,12 @@ d +.adpl.org.hk
 d +.adporn.cc
 d +.adpornu.xyz
 d +.ads-api.duolingo.com
+d +.ads-api.tiktok.com
 d +.ads-pixiv.net
+d +.ads-sg.tiktok.com
 d +.ads-twitter.com
 d +.ads.sber.ru
+d +.ads.tiktok.com
 d +.ads.viqeo.tv
 d +.ads.yahoo.com
 d +.ads.yandex
@@ -1733,6 +1736,7 @@ d +.analscreen.com
 d +.analtime.org
 d +.analvids.com
 d +.analytics-alv.google.com
+d +.analytics-sg.tiktok.com
 d +.analytics.cloud.unity3d.com
 d +.analytics.facebook.com
 d +.analytics.tiktok.com
@@ -2244,6 +2248,7 @@ d +.applexpo.net
 d +.applezh.com
 d +.applf.com
 d +.applfe.com
+d +.applicationinsights.azure.com
 d +.applicationinsights.io
 d +.applicationinsights.net
 d +.applle.com
@@ -12401,7 +12406,6 @@ d +.imtagram.com
 d +.imtintl.com
 d +.imzog.com
 d +.in-bank.ru
-d +.in.applicationinsights.azure.com
 d +.inaporn.com
 d +.inasian.club
 d +.inbox.ru
@@ -12564,6 +12568,7 @@ d +.instgram.com
 d +.institut-tibetain.org
 d +.instituteofwar.org
 d +.insuyo.xyz
+d +.int-azure-api.net
 d +.intagram.com
 d +.intagrm.com
 d +.intc.com
@@ -16422,6 +16427,7 @@ d +.namethatporn.com
 d +.namethatpornad.com
 d +.namu.wiki
 d +.nan-net.com
+d +.nano.org
 d +.nanopool.org
 d +.nantobank.co.jp
 d +.nanyang.com
@@ -21619,6 +21625,7 @@ d +.starlink.com
 d +.starott.com
 d +.starp2p.com
 d +.starplus.com
+d +.starrails.com
 d +.starship-ent.com
 d +.starsze.icu
 d +.start.com
@@ -23512,6 +23519,7 @@ d +.ustream.tv
 d +.usvimosquito.com
 d +.usvimosquitoproject.com
 d +.utdstc.com
+d +.utopia.cool
 d +.utopianpal.com
 d +.uug22.com
 d +.uug23.com
@@ -24228,6 +24236,7 @@ d +.vmwsalesrewards.com
 d +.vmwservices.com
 d +.vmwxw.com
 d +.vnanchoi.ca
+d +.vneshtbank.ru
 d +.vnet.link
 d +.vnware.net
 d +.voa.gov
@@ -24992,6 +25001,7 @@ d +.wilsoncenter.org
 d +.wimpmusic.com
 d +.windows
 d +.windows-int.net
+d +.windows-ppe.net
 d +.windows.com
 d +.windows.net
 d +.windows.nl
@@ -26747,6 +26757,7 @@ d adblogger.vk.ru
 d adeventtracker.spotify.com
 d adfstat.yandex.ru
 d adobeereg.com
+d ads-api.twitter.com
 d ads-gate.wildberries.ru
 d ads-img.mozilla.org
 d ads-integration.rustore.ru
@@ -26836,7 +26847,6 @@ d courses.myecnu.org
 d crl.versign.net
 d databank.worldbank.org
 d datarouter.apps.netherrealm.com
-d dc.applicationinsights.azure.com
 d dc.services.visualstudio.com
 d deribit.cdn.prismic.io
 d deutschewelle.h-cdn.com
@@ -26865,7 +26875,6 @@ d informer.yandex.ru
 d licdn.cn.cdn20.com
 d link.theplatform.com
 d live-patreon-marketing.pantheonsite.io
-d live.applicationinsights.azure.com
 d log.strm.yandex.ru
 d loyalnost-adv.ozon.ru
 d marketing-info.wildberries.ru
@@ -26957,6 +26966,8 @@ d stats.dev.telega.info
 d stats.rustore.ru
 d stats.telega.info
 d stats.vk-portal.net
+d stats.wordpress.com
+d stats.wp.com
 d stdtime.gov.hk
 d straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 d supercell.helpshift.com

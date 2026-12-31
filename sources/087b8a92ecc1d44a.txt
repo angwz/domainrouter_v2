@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 140, "fetched_at": "2026-12-22T02:58:24+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0ccae876ad8ee101ba25973ddcd8ff0b9ed469055350c05165db492262193846", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 147, "fetched_at": "2026-12-31T02:05:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3b16bc0456af891012564c87355dee9b47cb1d7793e8ba83f6e75228d1fefab7", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-cn.yaml", "version": 1}
 d +.ai-indeed.com
 d +.aispeech.com
 d +.antafu.com
@@ -12,6 +12,7 @@ d +.bigmodel.cn
 d +.building.fun
 d +.butterfly-static.cn
 d +.butterflyai.cn
+d +.chat.baidu.com
 d +.chatglm.cn
 d +.chatterfly.cn
 d +.chatterfly.tencent.com
@@ -40,6 +41,7 @@ d +.deepseeksvc.com
 d +.diandianlife.top
 d +.doubao-dev.com
 d +.doubao.com
+d +.doubao.link
 d +.doubaoapps.com
 d +.doubaocdn.com
 d +.doudou.com
@@ -82,7 +84,9 @@ d +.miaoda.cn
 d +.miaoyanai.com
 d +.mimo.mi.com
 d +.mimo.xiaomi.com
+d +.minimax.cn
 d +.minimaxi.com
+d +.modelscope.cn
 d +.moonshot.cn
 d +.myparallelstory.com
 d +.n.cn
@@ -96,6 +100,7 @@ d +.pixeldance.com
 d +.qianwen.aliyun.com
 d +.qianwen.com
 d +.qianwenai.com
+d +.qianwenaiapi.com
 d +.rwkv.cn
 d +.rwkv.com
 d +.safeskill.cn
@@ -106,6 +111,7 @@ d +.sensefoundry.cn
 d +.sensenova.cn
 d +.sensetime.com
 d +.shunjing.xin
+d +.siliconflow.cn
 d +.skillhub.cn
 d +.sleeplesshorizon.cn
 d +.stepfun.com
@@ -128,6 +134,7 @@ d +.xiaomimimo.com
 d +.xiezuocat.com
 d +.xinghuo.xfyun.cn
 d +.xingyeai.com
+d +.yiyan.baidu.com
 d +.yoma.cn
 d +.yuanbao.tencent.com
 d +.yuanqi.tencent.com

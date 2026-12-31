@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 951, "fetched_at": "2026-12-29T14:25:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "541d7805bae8bc2d26155816ca5aa9497a3355651c2413a93352ab0fb1e316cf", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 956, "fetched_at": "2026-12-31T02:05:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "8a138bd9950158260c8ba3209609b9b91acc749b91809a534953fd1c03d89b5c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.yaml", "version": 1}
 d +.365yg.com
 d +.99uri.cn
 d +.99uri.com
@@ -12,6 +12,9 @@ d +.activity04.com
 d +.activity05.com
 d +.activitybyte.com
 d +.ad.toutiao.com
+d +.ads-api.tiktok.com
+d +.ads-sg.tiktok.com
+d +.ads.tiktok.com
 d +.ai-guardrail.com
 d +.ai-guardrail.com.cn
 d +.ai-kaleidoscope.com
@@ -25,6 +28,7 @@ d +.ali-restore.net
 d +.amemv.cn
 d +.amemv.com
 d +.amemv.net
+d +.analytics-sg.tiktok.com
 d +.analytics.tiktok.com
 d +.anycross.com
 d +.api-building.fun
@@ -274,6 +278,7 @@ d +.dongchedi.com
 d +.dongchediapp.com
 d +.doubao-dev.com
 d +.doubao.com
+d +.doubao.link
 d +.doubaoapps.com
 d +.doubaocdn.com
 d +.doubo03.com

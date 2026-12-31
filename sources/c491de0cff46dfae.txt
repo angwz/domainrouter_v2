@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 255, "fetched_at": "2026-12-29T14:25:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "37f00e2b842389b2121a5e3885d8c9ffdb38cb85777167d2ae75a7b8b074b1b4", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 256, "fetched_at": "2026-12-31T02:05:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "2a553f49db190566eb910c3fb61e1e2f418cc81cda57efffa88834a6460259b8", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.yaml", "version": 1}
 d +.agentclientprotocol.com
 d +.ai.dev
 d +.ai.google.dev
@@ -94,6 +94,7 @@ d +.gemini.gstatic.com
 d +.gemma.ai
 d +.generativeai.google
 d +.githubcopilot.com
+d +.google.ai
 d +.grazie.ai
 d +.grazie.aws.intellij.net
 d +.grok.com

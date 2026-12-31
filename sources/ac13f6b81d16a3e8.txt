@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 108671, "fetched_at": "2026-12-26T10:25:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "24e815ef07552d16b221761b24393271a674547c2588a2ba409dd4da361d5c7a", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 108686, "fetched_at": "2026-12-31T02:05:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "6e534799ed26e61406f062fa9b0472d8c0dc6d8fb8a4c67c3f0e75b0ffe341f6", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/cn.yaml", "version": 1}
 d +.0.zone
 d +.00.net
 d +.000.link
@@ -10606,6 +10606,10 @@ d +.allptt.com
 d +.allrace.com
 d +.allred.vip
 d +.allsafeip.com
+d +.allsaints.group
+d +.allsaints.site
+d +.allsaints.tv
+d +.allsaintsm.com
 d +.allsaintsmusic.com
 d +.allschool.com
 d +.allschoolcdn.com
@@ -11856,6 +11860,9 @@ d +.aso100.com
 d +.aso114.com
 d +.aso120.com
 d +.asoasm.com
+d +.asofme.com
+d +.asofone.com
+d +.asofone.xyz
 d +.asosde.com
 d +.asosoaiid.com
 d +.asp168.com
@@ -12736,6 +12743,7 @@ d +.baiduwebgame.com
 d +.baiduxiaodai.com
 d +.baiduxiaoshuo.com
 d +.baiduyangguang.org
+d +.baiduyijian.com
 d +.baiduyun.com
 d +.baiduyun.wiki
 d +.baiduyuncdn.com
@@ -18116,6 +18124,7 @@ d +.cddq120.com
 d +.cddscj.com
 d +.cddsgk.com
 d +.cddwlkj.com
+d +.cddyjy.com
 d +.cdeaa.com
 d +.cdedu.com
 d +.cdeledu.com
@@ -18851,6 +18860,7 @@ d +.cgreentown.com
 d +.cgris.net
 d +.cgrpark.com
 d +.cgrzzl.com
+d +.cgsan.com
 d +.cgsec.com
 d +.cgsfusion.com
 d +.cgsoft.net
@@ -25293,6 +25303,7 @@ d +.cyrx.com
 d +.cys.world
 d +.cysq.com
 d +.cystool.com
+d +.cysuo.com
 d +.cyswkj.com
 d +.cyswxa.com
 d +.cysy-cn.com
@@ -28468,6 +28479,7 @@ d +.doubaninfo.com
 d +.doubanio.com
 d +.doubao-dev.com
 d +.doubao.com
+d +.doubao.link
 d +.doubaoapps.com
 d +.doubaocdn.com
 d +.doubaozhidao.com
@@ -55280,6 +55292,7 @@ d +.kdcloud.com
 d +.kdclub.net
 d +.kdcnu.com
 d +.kdf.ink
+d +.kdgalaxy.com
 d +.kdgcsoft.com
 d +.kdhaf.com
 d +.kdhj-edu.net
@@ -71861,6 +71874,7 @@ d +.qianwa.com
 d +.qianwanku.com
 d +.qianwen.com
 d +.qianwenai.com
+d +.qianwenaiapi.com
 d +.qianxiangbank.com
 d +.qianxibj.net
 d +.qianximiye.com
@@ -85281,6 +85295,7 @@ d +.tencentcloudga030.net
 d +.tencentcloudipv6.com
 d +.tencentcloudlab.com
 d +.tencentcloudlive.com
+d +.tencentcloudmaas.com
 d +.tencentcloudmarket.com
 d +.tencentcloudmq.com
 d +.tencentcloudns.com

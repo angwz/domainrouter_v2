@@ -1,4 +1,5 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 25, "fetched_at": "2026-11-17T04:17:31+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f60802dc36157d1625d559c303a7297758a87b0bcd11056a2032e0790fe0f763", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev%40cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26, "fetched_at": "2026-12-31T02:05:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0757652b5a28c9e0f367049398a5a9ea5741d594f34d0a164ada70e51dbdf7e6", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev%40cn.yaml", "version": 1}
+d +.azurecr.cn
 d +.cdn.jetbrains.com
 d +.jetbrains.com.cn
 d +.microsoftreactor.cn

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 154, "fetched_at": "2026-11-08T23:58:08+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ae9cb64c87c13e6d3fc7fa728ec73caac46e22d8bd9b3c0022a12274d431b3f4", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/azure.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 154, "fetched_at": "2026-12-31T02:05:26+00:00", "format": "auto", "invalid": 0, "raw_sha256": "4a36cde83170da55922f37253acf99bd755f8288c5054d28f107e39c1406181b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/azure.yaml", "version": 1}
 d +.21vbc.com
 d +.21vbluecloud.com
 d +.21vbluecloud.net
@@ -6,6 +6,7 @@ d +.aadrm.cn
 d +.aadrm.com
 d +.aggresmart.com
 d +.apihub-internal.cn
+d +.applicationinsights.azure.com
 d +.appserviceenvironment.cn
 d +.azchcdna.com
 d +.azchcdnb.com
@@ -73,6 +74,7 @@ d +.azurecosmosdb.info
 d +.azurecosmosdb.net
 d +.azurecr-test.cn
 d +.azurecr.cn
+d +.azurecr.io
 d +.azuredatabricks.net
 d +.azuredevopslaunch.com
 d +.azuredigitaltwin.com
@@ -115,7 +117,7 @@ d +.cosmosdb.net
 d +.devopsms.com
 d +.gotcosmos.com
 d +.hdinsightservices.cn
-d +.in.applicationinsights.azure.com
+d +.int-azure-api.net
 d +.management-azure-devices-int.net
 d +.management-azure-devices-provisioning.cn
 d +.management-azure-devices.cn
@@ -151,5 +153,3 @@ d +.windowsazure.com
 d +.windowsazurestatus.cn
 d azure.microsoft.com
 d azuremarketplace.microsoft.com
-d dc.applicationinsights.azure.com
-d live.applicationinsights.azure.com

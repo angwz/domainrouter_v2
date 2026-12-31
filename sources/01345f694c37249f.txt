@@ -1,9 +1,10 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 132, "fetched_at": "2026-11-08T23:58:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "cd4b526f5a17139c057cfbcf4554f0026e9360e81ea76d830027b8cfde4dd3dd", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/baidu.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 136, "fetched_at": "2026-12-31T02:05:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "9364f73e91dd6502682841c99d0eaa2106259fd0425485df0689ed460c768aec", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/baidu.yaml", "version": 1}
 d +.91.com
 d +.adscdn.baidu.com
 d +.adx.xiaodutv.com
 d +.afd.baidu.com
 d +.afdconf.baidu.com
+d +.aipage.cn
 d +.aipage.com
 d +.antpcdn.com
 d +.apollo.auto
@@ -20,6 +21,7 @@ d +.baidubcr.com
 d +.baiducontent.com
 d +.baidupcs.com
 d +.baidustatic.com
+d +.baiduyijian.com
 d +.baiduyuncdn.cn
 d +.baiduyuncdn.com
 d +.baiduyuncdn.net
@@ -30,6 +32,7 @@ d +.bce-cdn.cn
 d +.bce-cdn.com
 d +.bce-cdn.net
 d +.bcebos.com
+d +.bcehost.com
 d +.bcelive.com
 d +.bdcloudapi.com
 d +.bdimg.com
@@ -51,6 +54,7 @@ d +.cpro.baidu.com
 d +.cpro.baidustatic.com
 d +.cpu.baidu.com
 d +.cstm.baidu.com
+d +.cysuo.com
 d +.dlnel.com
 d +.dlnel.org
 d +.drmcmm.baidu.com

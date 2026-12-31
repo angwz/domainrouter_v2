@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 904, "fetched_at": "2026-12-25T02:03:31+00:00", "format": "auto", "invalid": 0, "raw_sha256": "facb644aee02fbf3c1cbdc74f0d3654d252c7364bc2bee49be6351cd1e57498e", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 905, "fetched_at": "2026-12-31T02:05:29+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3e3aa4365ab19e891bbbe9bfd4419fbae7248e75893025b4a31b457392a2ec49", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
 d +.100classicbooks.com
 d +.2k.com
 d +.2kcoretech.online
@@ -629,6 +629,7 @@ d +.starcraft.com
 d +.starcraft2.com
 d +.starfox.com
 d +.stargazer-games.com
+d +.starrails.com
 d +.starwarsbattlefront.com
 d +.starwarsbattlefront2.com
 d +.starwarsfallenorder.com
