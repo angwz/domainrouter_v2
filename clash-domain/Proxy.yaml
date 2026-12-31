@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-29 22:26:40 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 30090
+# TOTAL: 30096
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -2858,7 +2858,7 @@ payload:
   - '+.azure-mobile.net'     # B C
   - '+.azure-sphere.com'     # B C
   - '+.azure-test.net'       # B C
-  - '+.azure.com'            # A B C  覆盖 +.in.applicationinsights.azure.com B, dc.applicationinsights.azure.com B 等 3 条
+  - '+.azure.com'            # A B C  覆盖 +.applicationinsights.azure.com B
   - '+.azure.net'            # B C
   - '+.azurecomcdn.net'      # B C
   - '+.azurecomm.net'        # B C
@@ -12752,6 +12752,7 @@ payload:
   - '+.instituteofwar.org'   # B C
   - '+.instructables.com'    # A C
   - '+.insuyo.xyz'           # B C
+  - '+.int-azure-api.net'    # B
   - '+.intagram.com'         # B C
   - '+.intagrm.com'          # B C
   - '+.intc.com'             # B C
@@ -16700,6 +16701,7 @@ payload:
   - '+.namsisi.com'          # C
   - '+.namu.wiki'            # A B C
   - '+.nan-net.com'          # B C
+  - '+.nano.org'             # B
   - '+.nanonamad.com'        # C
   - '+.nanopool.org'         # A B C
   - '+.nanyang.com'          # A B C
@@ -22089,6 +22091,7 @@ payload:
   - '+.starott.com'          # B C
   - '+.starp2p.com'          # A B C
   - '+.starplus.com'         # B C
+  - '+.starrails.com'        # B
   - '+.starship-ent.com'     # B C
   - '+.starsze.icu'          # B C
   - '+.start.com'            # B C
@@ -23197,7 +23200,7 @@ payload:
   - '+.tik-tokapi.com'       # B C
   - '+.tiktok-minis.com'     # B C
   - '+.tiktok-row.net'       # B C
-  - '+.tiktok.com'           # A B C  覆盖 +.analytics.tiktok.com B
+  - '+.tiktok.com'           # A B C  覆盖 +.ads-api.tiktok.com B, +.ads-sg.tiktok.com B 等 5 条
   - '+.tiktokcdn-eu.com'     # A B C
   - '+.tiktokcdn-us.com'     # A B C
   - '+.tiktokcdn.com'        # A B C
@@ -23849,7 +23852,7 @@ payload:
   - '+.twitstat.com'         # A B C
   - '+.twittbot.net'         # A C
   - '+.twitter.biz'          # B C
-  - '+.twitter.com'          # B C
+  - '+.twitter.com'          # B C  覆盖 ads-api.twitter.com B
   - '+.twitter.jp'           # B C
   - '+.twitter4j.org'        # B C
   - '+.twittercommunity.com'  # B C
@@ -24198,6 +24201,7 @@ payload:
   - '+.usvimosquito.com'     # B C
   - '+.usvimosquitoproject.com'  # B C
   - '+.utdstc.com'           # B C
+  - '+.utopia.cool'          # B
   - '+.utopianpal.com'       # A B C
   - '+.uu-gg.com'            # A C
   - '+.uug22.com'            # B C
@@ -24829,6 +24833,7 @@ payload:
   - '+.vmwservices.com'      # B C
   - '+.vmwxw.com'            # B C
   - '+.vnanchoi.ca'          # B C
+  - '+.vneshtbank.ru'        # B
   - '+.vnet.link'            # A B C
   - '+.vnware.net'           # B C
   - '+.voa.gov'              # B C
@@ -25615,6 +25620,7 @@ payload:
   - '+.wilsoncenter.org'     # A B C
   - '+.wimpmusic.com'        # B C
   - '+.windows-int.net'      # B C
+  - '+.windows-ppe.net'      # B
   - '+.windows.com'          # B  覆盖 time.windows.com C
   - '+.windows.net'          # B  覆盖 +.blob.core.windows.net C, +.streaming.mediaservices.windows.net C 等 3 条
   - '+.windows.nl'           # B C
@@ -25729,7 +25735,7 @@ payload:
   - '+.woopie.jp'            # A B C
   - '+.woopie.tv'            # A B C
   - '+.wordcamp.org'         # B C
-  - '+.wordpress.com'        # A B C
+  - '+.wordpress.com'        # A B C  覆盖 stats.wordpress.com B
   - '+.wordpress.net'        # B C
   - '+.wordpress.org'        # B C
   - '+.wordpress.tv'         # B C
@@ -25789,7 +25795,7 @@ payload:
   - '+.woyaolian.org'        # A B C
   - '+.wozy.in'              # A C
   - '+.wp-themes.com'        # B C
-  - '+.wp.com'               # A B C
+  - '+.wp.com'               # A B C  覆盖 stats.wp.com B
   - '+.wpewebkit.org'        # B C
   - '+.wplace.live'          # A B C
   - '+.wpmailsmtp.com'       # B C

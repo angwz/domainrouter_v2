@@ -1,9 +1,9 @@
 # NAME: America
 # GROUP: ⛳ 美国专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-29 22:26:40 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 2081
+# TOTAL: 2082
 # SOURCE A: my.wei
 # SOURCE B: blackmatrix7 · USMedia/USMedia.list
 # SOURCE C: MetaCubeX · geosite/category-dev.yaml
@@ -172,6 +172,7 @@ payload:
   - '+.atscaleconference.com'  # C
   - '+.authorxml.com'          # E F
   - '+.automobile.fr'          # I
+  - '+.azurecr.cn'             # C
   - '+.azurecr.io'             # C
   - '+.b-ok.africa'            # G H
   - '+.b-ok.asia'              # G H
@@ -1754,7 +1755,7 @@ payload:
   - '+.wkap.nl'                # G H
   - '+.wolterskluwer.com'      # G
   - '+.wordcamp.org'           # C
-  - '+.wordpress.com'          # C
+  - '+.wordpress.com'          # C  覆盖 stats.wordpress.com C
   - '+.wordpress.net'          # C
   - '+.wordpress.org'          # C
   - '+.wordpress.tv'           # C
@@ -1763,7 +1764,7 @@ payload:
   - '+.worldsecureemail.com'   # E F
   - '+.worldsecuresystems.com'  # E F
   - '+.wp-themes.com'          # C
-  - '+.wp.com'                 # C
+  - '+.wp.com'                 # C  覆盖 stats.wp.com C
   - '+.wpewebkit.org'          # C D
   - '+.wpmailsmtp.com'         # C
   - '+.wpvip.com'              # C

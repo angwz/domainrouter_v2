@@ -1,9 +1,9 @@
 # NAME: HK
 # GROUP: 🛫 香港专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-29 22:26:40 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 1026
+# TOTAL: 1028
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/duolingo.yaml
 # SOURCE C: blackmatrix7 · Duolingo/Duolingo.list
@@ -132,7 +132,7 @@ payload:
   - '+.azure-sphere.com'          # E
   - '+.azure-test.net'            # E
   - '+.azure.cn'                  # E
-  - '+.azure.com'                 # E  覆盖 +.in.applicationinsights.azure.com E, dc.applicationinsights.azure.com E 等 4 条
+  - '+.azure.com'                 # E  覆盖 +.applicationinsights.azure.com E, production-copilot-host-westus.webpubsub.azure.com AJ
   - '+.azure.net'                 # E
   - '+.azurecomcdn.net'           # E
   - '+.azurecomm.net'             # E
@@ -143,6 +143,7 @@ payload:
   - '+.azurecosmosdb.net'         # E
   - '+.azurecr-test.cn'           # E
   - '+.azurecr.cn'                # E
+  - '+.azurecr.io'                # E
   - '+.azuredatabricks.net'       # E
   - '+.azuredevopslaunch.com'     # E
   - '+.azuredigitaltwin.com'      # E
@@ -408,6 +409,7 @@ payload:
   - '+.hutpromos.com'             # Z AA
   - '+.imagedelivery.net'         # D
   - '+.industrialtoys.com'        # Z AA
+  - '+.int-azure-api.net'         # E
   - '+.isbgpsafeyet.com'          # D
   - '+.kimsufi.com'               # A
   - '+.kirbysepicyarn.com'        # T U

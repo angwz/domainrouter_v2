@@ -1,9 +1,9 @@
 # NAME: Google
 # GROUP: 📩 Google
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-29 22:26:40 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 898
+# TOTAL: 899
 # SOURCE A: MetaCubeX · geosite/google.yaml
 # SOURCE B: blackmatrix7 · Google/Google.list
 payload:
@@ -261,6 +261,7 @@ payload:
   - '+.google-syndication.com'  # A B
   - '+.google.ad'           # A B
   - '+.google.ae'           # A B
+  - '+.google.ai'           # A
   - '+.google.al'           # A B
   - '+.google.am'           # A B
   - '+.google.as'           # A B

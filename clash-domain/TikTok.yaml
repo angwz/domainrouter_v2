@@ -1,7 +1,7 @@
 # NAME: TikTok
 # GROUP: 📱 TikTok
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-09 07:59:16 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
 # TOTAL: 58
 # SOURCE A: MetaCubeX · geosite/tiktok.yaml
@@ -27,7 +27,7 @@ payload:
   - '+.tik-tokapi.com'                 # A B
   - '+.tiktok-minis.com'               # A
   - '+.tiktok-row.net'                 # A
-  - '+.tiktok.com'                     # A B  覆盖 +.analytics.tiktok.com A
+  - '+.tiktok.com'                     # A B  覆盖 +.ads-api.tiktok.com A, +.ads-sg.tiktok.com A 等 5 条
   - '+.tiktokcdn-eu.com'               # A
   - '+.tiktokcdn-us.com'               # A B
   - '+.tiktokcdn.com'                  # A B

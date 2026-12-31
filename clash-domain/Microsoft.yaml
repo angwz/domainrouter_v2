@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # GROUP: 🪟 Microsoft
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 761
+# TOTAL: 763
 # SOURCE A: MetaCubeX · geosite/microsoft.yaml
 # SOURCE B: blackmatrix7 · Microsoft/Microsoft.list
 # SOURCE C: ruleset.skk.moe · non_ip/microsoft.txt
@@ -99,7 +99,7 @@ payload:
   - '+.azure-sphere.com'         # A B
   - '+.azure-test.net'           # A B
   - '+.azure.cn'                 # A B
-  - '+.azure.com'                # A B C  覆盖 +.in.applicationinsights.azure.com A, dc.applicationinsights.azure.com A 等 3 条
+  - '+.azure.com'                # A B C  覆盖 +.applicationinsights.azure.com A
   - '+.azure.net'                # A B C
   - '+.azurecomcdn.net'          # A B
   - '+.azurecomm.net'            # A B
@@ -110,6 +110,7 @@ payload:
   - '+.azurecosmosdb.net'        # A B
   - '+.azurecr-test.cn'          # A B
   - '+.azurecr.cn'               # A B
+  - '+.azurecr.io'               # A
   - '+.azuredatabricks.net'      # A B
   - '+.azuredevopslaunch.com'    # A B
   - '+.azuredigitaltwin.com'     # A B
@@ -291,6 +292,7 @@ payload:
   - '+.imaginecup.pl'            # A B
   - '+.ingads.com'               # A B
   - '+.insiderdevtour.com'       # A B
+  - '+.int-azure-api.net'        # A
   - '+.internetexplorer.co'      # A B
   - '+.internetexplorer.com'     # A B
   - '+.intunewiki.com'           # A B
@@ -673,7 +675,7 @@ payload:
   - '+.wbd.ms'                   # A B
   - '+.what-fan.net'             # A B
   - '+.windows-int.net'          # A B
-  - '+.windows-ppe.net'          # B C
+  - '+.windows-ppe.net'          # A B C
   - '+.windows.com'              # A B C
   - '+.windows.net'              # A B C
   - '+.windows.nl'               # A B

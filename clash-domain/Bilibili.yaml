@@ -1,9 +1,9 @@
 # NAME: Bilibili
 # GROUP: 📺 哔哩哔哩
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-29 22:26:40 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 1163
+# TOTAL: 1164
 # SOURCE A: MetaCubeX · geosite/bilibili.yaml
 # SOURCE B: blackmatrix7 · BiliBili/BiliBili.list
 # SOURCE C: MetaCubeX · geosite/biliintl.yaml
@@ -346,6 +346,7 @@ payload:
   - '+.doubao-dev.com'        # E
   - '+.doubao.cn'             # F
   - '+.doubao.com'            # E F
+  - '+.doubao.link'           # E
   - '+.doubaoapps.com'        # E
   - '+.doubaocdn.com'         # E
   - '+.doubo03.com'           # E
@@ -755,7 +756,7 @@ payload:
   - '+.tik-tokapi.com'        # E
   - '+.tiktok-minis.com'      # E
   - '+.tiktok-row.net'        # E
-  - '+.tiktok.com'            # E  覆盖 +.analytics.tiktok.com E
+  - '+.tiktok.com'            # E  覆盖 +.ads-api.tiktok.com E, +.ads-sg.tiktok.com E 等 5 条
   - '+.tiktokcdn-eu.com'      # E
   - '+.tiktokcdn-us.com'      # E
   - '+.tiktokcdn.com'         # E

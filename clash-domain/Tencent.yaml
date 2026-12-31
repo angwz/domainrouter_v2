@@ -1,9 +1,9 @@
 # NAME: Tencent
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-11-20 10:49:08 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 2597
+# TOTAL: 2599
 # SOURCE A: blackmatrix7 · WeChat/WeChat.list
 # SOURCE B: blackmatrix7 · TencentVideo/TencentVideo.list
 # SOURCE C: MetaCubeX · geosite/tencent-games.yaml
@@ -1626,6 +1626,7 @@ payload:
   - '+.tencentcloudlab.com'   # E
   - '+.tencentcloudlive.cn'   # E
   - '+.tencentcloudlive.com'  # E
+  - '+.tencentcloudmaas.com'  # D
   - '+.tencentcloudmarket.com'  # D E
   - '+.tencentcloudmq.cn'     # E
   - '+.tencentcloudmq.com'    # E
@@ -1704,6 +1705,7 @@ payload:
   - '+.tencentlink.com'       # E
   - '+.tencentlkfz.com'       # E
   - '+.tencentlog.com'        # E
+  - '+.tencentmaas.com'       # D
   - '+.tencentmdb.cn'         # E
   - '+.tencentmdb.com'        # E
   - '+.tencentmeeting.com'    # E

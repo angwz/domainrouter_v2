@@ -1,7 +1,7 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-29T14:26:40+00:00
-- generation：`f7c9be50370d68fe`
+- 生成时间（UTC）：2026-12-31T02:06:47+00:00
+- generation：`6eda17579d7d3e78`
 - 结果：有变化，已更新发布文件
 
 ## 宽泛规则
@@ -14,29 +14,33 @@
 
 | 来源 | 连续失败 | 原因 |
 | --- | --- | --- |
-| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 11 次 | 条目数从 260 骤降到 129，疑似上游异常 |
+| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 13 次 | 条目数从 260 骤降到 129，疑似上游异常 |
 
 ## 规则变化
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/AI.yaml` | 1142 → 1144 | 2 | 0 |
-| `clash-domain/America.yaml` | 2099 → 2081 | 2 | 20 |
-| `clash-domain/Bilibili.yaml` | 1161 → 1163 | 2 | 0 |
-| `clash-domain/Google.yaml` | 884 → 898 | 14 | 0 |
-| `clash-domain/HK.yaml` | 1046 → 1026 | 0 | 20 |
-| `clash-domain/OneDrive.yaml` | 524 → 523 | 2 | 3 |
-| `clash-domain/Proxy.yaml` | 30073 → 30090 | 17 | 0 |
-| `clash-domain/YouTube.yaml` | 185 → 200 | 15 | 0 |
+| `clash-domain/AI.yaml` | 1144 → 1145 | 1 | 0 |
+| `clash-domain/America.yaml` | 2081 → 2082 | 1 | 0 |
+| `clash-domain/Bilibili.yaml` | 1163 → 1164 | 1 | 0 |
+| `clash-domain/China.yaml` | 113125 → 113140 | 15 | 0 |
+| `clash-domain/ChinaMedia.yaml` | 5707 → 5711 | 4 | 0 |
+| `clash-domain/Direct.yaml` | 2171 → 2178 | 7 | 0 |
+| `clash-domain/Google.yaml` | 898 → 899 | 1 | 0 |
+| `clash-domain/HK.yaml` | 1026 → 1028 | 2 | 0 |
+| `clash-domain/Microsoft.yaml` | 761 → 763 | 2 | 0 |
+| `clash-domain/OneDrive.yaml` | 523 → 523 | 2 | 2 |
+| `clash-domain/Proxy.yaml` | 30090 → 30096 | 6 | 0 |
+| `clash-domain/Singapore.yaml` | 394 → 395 | 1 | 0 |
+| `clash-domain/Tencent.yaml` | 2597 → 2599 | 2 | 0 |
 
 <details>
 <summary><code>clash-domain/AI.yaml</code></summary>
 
-新增（2）：
+新增（1）：
 
 ```text
-+.stitch.google.com
-stitch.googleapis.com
++.google.ai
 ```
 
 </details>
@@ -44,36 +48,10 @@ stitch.googleapis.com
 <details>
 <summary><code>clash-domain/America.yaml</code></summary>
 
-新增（2）：
+新增（1）：
 
 ```text
-+.deezer.com
-+.dzcdn.net
-```
-
-删除（20）：
-
-```text
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
++.azurecr.cn
 ```
 
 </details>
@@ -81,11 +59,66 @@ productionresultssa9.blob.core.windows.net
 <details>
 <summary><code>clash-domain/Bilibili.yaml</code></summary>
 
-新增（2）：
+新增（1）：
 
 ```text
-+.capcutapi.com
-+.capcutstatic.com
++.doubao.link
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/China.yaml</code></summary>
+
+新增（15）：
+
+```text
++.allsaints.group
++.allsaints.site
++.allsaints.tv
++.allsaintsm.com
++.asofme.com
++.asofone.com
++.asofone.xyz
++.baiduyijian.com
++.cddyjy.com
++.cgsan.com
++.cysuo.com
++.doubao.link
++.kdgalaxy.com
++.qianwenaiapi.com
++.tencentcloudmaas.com
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/ChinaMedia.yaml</code></summary>
+
+新增（4）：
+
+```text
++.aipage.cn
++.baiduyijian.com
++.cysuo.com
++.starrails.com
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/Direct.yaml</code></summary>
+
+新增（7）：
+
+```text
++.chat.baidu.com
++.doubao.link
++.minimax.cn
++.modelscope.cn
++.qianwenaiapi.com
++.siliconflow.cn
++.yiyan.baidu.com
 ```
 
 </details>
@@ -93,23 +126,10 @@ productionresultssa9.blob.core.windows.net
 <details>
 <summary><code>clash-domain/Google.yaml</code></summary>
 
-新增（14）：
+新增（1）：
 
 ```text
-+.youtube.co.it
-+.youtube.co.me
-+.youtube.co.ni
-+.youtube.co.nl
-+.youtube.co.rs
-+.youtube.com.cy
-+.youtube.com.kh
-+.youtube.ec
-+.youtube.hn
-+.youtube.id
-+.youtube.li
-+.youtubebrandcast.com
-+.youtubemusic.com
-+.youtubetv.com
++.google.ai
 ```
 
 </details>
@@ -117,29 +137,23 @@ productionresultssa9.blob.core.windows.net
 <details>
 <summary><code>clash-domain/HK.yaml</code></summary>
 
-删除（20）：
+新增（2）：
 
 ```text
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
++.azurecr.io
++.int-azure-api.net
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/Microsoft.yaml</code></summary>
+
+新增（2）：
+
+```text
++.azurecr.io
++.int-azure-api.net
 ```
 
 </details>
@@ -150,16 +164,15 @@ productionresultssa9.blob.core.windows.net
 新增（2）：
 
 ```text
-+.tr3.ysagin.top
-tr.abir.ga
++.tr.abir.ga
++.tracker.2550505.my
 ```
 
-删除（3）：
+删除（2）：
 
 ```text
-+.tr.abir.ga
-+.v2.iperson.xyz
-tr3.ysagin.top
++.edgev.duckdns.org
+tr.abir.ga
 ```
 
 </details>
@@ -167,51 +180,38 @@ tr3.ysagin.top
 <details>
 <summary><code>clash-domain/Proxy.yaml</code></summary>
 
-新增（17）：
+新增（6）：
 
 ```text
-+.regprivate.ru
-+.stel.com
-+.v2ex.pro
-+.youtube.co.it
-+.youtube.co.me
-+.youtube.co.ni
-+.youtube.co.nl
-+.youtube.co.rs
-+.youtube.com.cy
-+.youtube.com.kh
-+.youtube.ec
-+.youtube.hn
-+.youtube.id
-+.youtube.li
-+.youtubebrandcast.com
-+.youtubemusic.com
-+.youtubetv.com
++.int-azure-api.net
++.nano.org
++.starrails.com
++.utopia.cool
++.vneshtbank.ru
++.windows-ppe.net
 ```
 
 </details>
 
 <details>
-<summary><code>clash-domain/YouTube.yaml</code></summary>
+<summary><code>clash-domain/Singapore.yaml</code></summary>
 
-新增（15）：
+新增（1）：
 
 ```text
-+.youtube.co.it
-+.youtube.co.me
-+.youtube.co.ni
-+.youtube.co.nl
-+.youtube.co.rs
-+.youtube.com.cy
-+.youtube.com.kh
-+.youtube.ec
-+.youtube.hn
-+.youtube.id
-+.youtube.li
-+.youtubebrandcast.com
-+.youtubemusic.com
-+.youtubetv.com
-jnn-pa.googleapis.com
++.nano.org
+```
+
+</details>
+
+<details>
+<summary><code>clash-domain/Tencent.yaml</code></summary>
+
+新增（2）：
+
+```text
++.tencentcloudmaas.com
++.tencentmaas.com
 ```
 
 </details>
@@ -220,27 +220,27 @@ jnn-pa.googleapis.com
 
 | 规则组 | 输入 | 输出 | 重复 | 被覆盖 | 合并 |
 | --- | --- | --- | --- | --- | --- |
-| Direct | 3981 | 2759 | 357 | 22 | 859 |
+| Direct | 3989 | 2766 | 358 | 22 | 859 |
 | NS | 9 | 8 | 1 | 0 | 0 |
-| AI | 3095 | 1323 | 1712 | 30 | 47 |
-| TikTok | 75 | 61 | 12 | 2 | 0 |
-| Bilibili | 1529 | 1179 | 310 | 36 | 8 |
-| Tencent | 3376 | 2650 | 558 | 167 | 0 |
+| AI | 3099 | 1324 | 1714 | 31 | 47 |
+| TikTok | 79 | 61 | 12 | 6 | 0 |
+| Bilibili | 1534 | 1180 | 310 | 40 | 8 |
+| Tencent | 3378 | 2652 | 558 | 167 | 0 |
 | Netflix | 146 | 146 | 0 | 0 | 0 |
 | YouTube | 383 | 205 | 171 | 2 | 10 |
-| Google | 8382 | 7607 | 612 | 103 | 85 |
+| Google | 8383 | 7608 | 612 | 103 | 85 |
 | Telegram | 104 | 62 | 33 | 0 | 9 |
 | Japan | 537 | 308 | 195 | 33 | 0 |
-| HK | 1667 | 1097 | 498 | 38 | 68 |
+| HK | 1667 | 1099 | 498 | 36 | 68 |
 | Apple | 3469 | 1591 | 1426 | 293 | 2 |
-| Singapore | 565 | 398 | 167 | 0 | 0 |
-| America | 2936 | 2085 | 668 | 177 | 8 |
-| ChinaMedia | 10226 | 7452 | 2247 | 447 | 117 |
-| OneDrive | 913 | 535 | 240 | 46 | 148 |
-| Microsoft | 1466 | 768 | 616 | 75 | 14 |
+| Singapore | 566 | 399 | 167 | 0 | 0 |
+| America | 2939 | 2086 | 668 | 179 | 8 |
+| ChinaMedia | 10234 | 7456 | 2249 | 449 | 117 |
+| OneDrive | 915 | 535 | 240 | 47 | 150 |
+| Microsoft | 1467 | 770 | 617 | 73 | 14 |
 | Media | 13902 | 12601 | 1004 | 260 | 55 |
-| Proxy | 69253 | 30248 | 32771 | 6131 | 104 |
-| China | 501052 | 125794 | 333117 | 618 | 41523 |
+| Proxy | 69264 | 30254 | 32771 | 6136 | 104 |
+| China | 501067 | 125809 | 333117 | 618 | 41523 |
 
 ## 会触发 DNS 解析的手写内联规则
 

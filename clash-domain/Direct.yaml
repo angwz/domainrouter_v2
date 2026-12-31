@@ -1,9 +1,9 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-26 22:30:41 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 2171
+# TOTAL: 2178
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/azure%40cn.yaml
 # SOURCE C: ruleset.skk.moe · non_ip/microsoft_cdn.txt
@@ -165,7 +165,7 @@ payload:
   - '+.azure-mobile.cn'            # B
   - '+.azure.cn'                   # B
   - '+.azurecr-test.cn'            # B
-  - '+.azurecr.cn'                 # B
+  - '+.azurecr.cn'                 # B AC
   - '+.azurehdinsight.cn'          # B
   - '+.azureiotsuite.cn'           # B
   - '+.azuremresolver.cn'          # B
@@ -362,6 +362,7 @@ payload:
   - '+.doh.pub'                    # Y
   - '+.doubao-dev.com'             # V
   - '+.doubao.com'                 # V
+  - '+.doubao.link'                # V
   - '+.doubaoapps.com'             # V
   - '+.doubaocdn.com'              # V
   - '+.doudou.com'                 # V
@@ -515,10 +516,12 @@ payload:
   - '+.microsoftmetrics.cn'        # B
   - '+.microsoftreactor.cn'        # AC
   - '+.mindspore.cn'               # K AB
+  - '+.minimax.cn'                 # V
   - '+.minimaxi.com'               # V
   - '+.mncmsidlab1.cn'             # B
   - '+.mndqlib.net'                # J
   - '+.moark.com'                  # K AB
+  - '+.modelscope.cn'              # V
   - '+.moonshot.cn'                # V
   - '+.ms-bank.cn'                 # U
   - '+.msappproxy.cn'              # B
@@ -586,6 +589,7 @@ payload:
   - '+.qbittorrent.org'            # Q
   - '+.qianwen.com'                # V
   - '+.qianwenai.com'              # V
+  - '+.qianwenaiapi.com'           # V
   - '+.qiuwen.wiki'                # X
   - '+.qiuwenbaike.cn'             # X
   - '+.qiyou.cn'                   # O
@@ -622,6 +626,7 @@ payload:
   - '+.shrbank.com'                # U
   - '+.shunjing.xin'               # V
   - '+.sifou.com'                  # K AB
+  - '+.siliconflow.cn'             # V
   - '+.skillhub.cn'                # V
   - '+.sleeplesshorizon.cn'        # V
   - '+.sndu.cn'                    # K AB
@@ -797,6 +802,7 @@ payload:
   - '+.cdn.nintendo.net'           # D
   - '+.cdn.ubi.com'                # D F
   - '+.cgbchina.com.cn'            # U
+  - '+.chat.baidu.com'             # V
   - '+.chatterfly.tencent.com'     # V
   - '+.china-railway.com.cn'       # Z
   - '+.chinaunionpay.com.cn'       # U
@@ -920,6 +926,7 @@ payload:
   - '+.wind.com.cn'                # J
   - '+.xinghuo.xfyun.cn'           # V
   - '+.xuexi365.com.cn'            # J
+  - '+.yiyan.baidu.com'            # V
   - '+.yuanbao.tencent.com'        # V
   - '+.yuanqi.tencent.com'         # V
   - '+.zaifan.com.cn'              # J

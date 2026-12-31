@@ -1,9 +1,9 @@
 # NAME: China
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-26 18:26:14 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 113125
+# TOTAL: 113140
 # SOURCE A: my.wei
 # SOURCE B: blackmatrix7 · ChinaMax/ChinaMax.list
 # SOURCE C: blackmatrix7 · ChinaMaxNoMedia/ChinaMaxNoMedia.list
@@ -11616,6 +11616,10 @@ payload:
   - '+.allrace.com'       # B C D H
   - '+.allred.vip'        # B C D H
   - '+.allsafeip.com'     # B C D H
+  - '+.allsaints.group'   # H
+  - '+.allsaints.site'    # H
+  - '+.allsaints.tv'      # H
+  - '+.allsaintsm.com'    # H
   - '+.allsaintsmusic.com'  # B C D H
   - '+.allschool.com'     # B C D H
   - '+.allschoolcdn.com'  # B C D H
@@ -12900,6 +12904,9 @@ payload:
   - '+.aso114.com'        # B C D H
   - '+.aso120.com'        # B C D H
   - '+.asoasm.com'        # B C D H
+  - '+.asofme.com'        # H
+  - '+.asofone.com'       # H
+  - '+.asofone.xyz'       # H
   - '+.asosde.com'        # B C D H
   - '+.asosoaiid.com'     # B C D H
   - '+.asp168.com'        # B C D H
@@ -13828,6 +13835,7 @@ payload:
   - '+.baiduxiaodai.com'  # B H
   - '+.baiduxiaoshuo.com'  # B H
   - '+.baiduyangguang.org'  # B H
+  - '+.baiduyijian.com'   # H
   - '+.baiduyun.com'      # B H
   - '+.baiduyun.wiki'     # B H
   - '+.baiduyuncdn.com'   # B H
@@ -19404,6 +19412,7 @@ payload:
   - '+.cddscj.com'        # B C D H
   - '+.cddsgk.com'        # B C D H
   - '+.cddwlkj.com'       # B C D H
+  - '+.cddyjy.com'        # H
   - '+.cdea4d2cb10261.beer'  # B C D
   - '+.cdeaa.com'         # B C D H
   - '+.cded23c0b11011.beer'  # B C D
@@ -20152,6 +20161,7 @@ payload:
   - '+.cgris.net'         # B C D H
   - '+.cgrpark.com'       # B C D H
   - '+.cgrzzl.com'        # B C D H
+  - '+.cgsan.com'         # H
   - '+.cgsec.com'         # B C D H
   - '+.cgsfusion.com'     # B C D H
   - '+.cgsoft.net'        # B C D H
@@ -26696,6 +26706,7 @@ payload:
   - '+.cys.world'         # B C D H
   - '+.cysq.com'          # B C D H
   - '+.cystool.com'       # B C D H
+  - '+.cysuo.com'         # H
   - '+.cyswkj.com'        # B C D H
   - '+.cyswxa.com'        # B C D H
   - '+.cysy-cn.com'       # B C D H
@@ -29984,6 +29995,7 @@ payload:
   - '+.doubanio.com'      # B C D E G H
   - '+.doubao-dev.com'    # B C D H
   - '+.doubao.com'        # B C D H
+  - '+.doubao.link'       # H
   - '+.doubaoapps.com'    # H
   - '+.doubaocdn.com'     # B C D H
   - '+.doubaozhidao.com'  # B C D H
@@ -57855,6 +57867,7 @@ payload:
   - '+.kdclub.net'        # B C D H
   - '+.kdcnu.com'         # B C D H
   - '+.kdf.ink'           # B C D H
+  - '+.kdgalaxy.com'      # H
   - '+.kdgcsoft.com'      # B C D H
   - '+.kdhaf.com'         # H
   - '+.kdhj-edu.net'      # B C D H
@@ -74890,6 +74903,7 @@ payload:
   - '+.qianwanku.com'     # B C D H
   - '+.qianwen.com'       # B C D H
   - '+.qianwenai.com'     # B C D H
+  - '+.qianwenaiapi.com'  # H
   - '+.qianxiangbank.com'  # B C D H
   - '+.qianxibj.net'      # B C D H
   - '+.qianximiye.com'    # B C D H
@@ -88623,6 +88637,7 @@ payload:
   - '+.tencentcloudipv6.com'  # B C D H
   - '+.tencentcloudlab.com'  # B C D H
   - '+.tencentcloudlive.com'  # B C D H
+  - '+.tencentcloudmaas.com'  # H
   - '+.tencentcloudmarket.com'  # B C D E G H
   - '+.tencentcloudmq.com'  # B C D H
   - '+.tencentcloudns.com'  # B C D E G H

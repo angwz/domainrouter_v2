@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2026-12-31 10:06:47 (UTC+8)
 # TYPE: domain
-# TOTAL: 5707
+# TOTAL: 5711
 # SOURCE A: MetaCubeX · geosite/category-social-media-cn.yaml
 # SOURCE B: MetaCubeX · geosite/category-media-cn.yaml
 # SOURCE C: blackmatrix7 · ChinaMedia/ChinaMedia.list
@@ -281,6 +281,7 @@ payload:
   - '+.aicccloud.com'          # O
   - '+.aicdn.work'             # S
   - '+.aiganggu.com'           # B
+  - '+.aipage.cn'              # R
   - '+.aipage.com'             # R S
   - '+.aiqicha.cn'             # S
   - '+.aiqicha.com'            # S
@@ -422,7 +423,7 @@ payload:
   - '+.aliyuncdn.com'          # L M
   - '+.aliyuncdn.net'          # L M
   - '+.aliyunceng.com'         # M
-  - '+.aliyuncs.com'           # M  覆盖 +.ap-southeast-1.aliyuncs.com L, +.cn-beijing.aliyuncs.com L 等 41 条
+  - '+.aliyuncs.com'           # M  覆盖 +.ap-southeast-1.aliyuncs.com L, +.cn-beijing.aliyuncs.com L 等 43 条
   - '+.aliyunddos0024.com'     # M
   - '+.aliyunddos1001.com'     # M
   - '+.aliyunddos1002.com'     # M
@@ -632,6 +633,7 @@ payload:
   - '+.baiduxiaodai.cn'        # S
   - '+.baiduxiaodai.com'       # S
   - '+.baiduyangguang.org'     # S
+  - '+.baiduyijian.com'        # R
   - '+.baiduyuncdn.cn'         # R S
   - '+.baiduyuncdn.com'        # R S
   - '+.baiduyuncdn.net'        # R S
@@ -684,7 +686,7 @@ payload:
   - '+.bcedns.com'             # S
   - '+.bcedns.net'             # S
   - '+.bcedocument.com'        # S
-  - '+.bcehost.com'            # S
+  - '+.bcehost.com'            # R S
   - '+.bcehosts.com'           # S
   - '+.bceidaas.com'           # S
   - '+.bceimg.cn'              # S
@@ -1211,6 +1213,7 @@ payload:
   - '+.cygames.jp'             # E G  覆盖 +.api-priconne-redive.cygames.jp F, +.omotenashi.cygames.jp F
   - '+.cyol.com'               # B
   - '+.cyol.net'               # B
+  - '+.cysuo.com'              # R
   - '+.cyzone.cn'              # B
   - '+.cza84.cn'               # N
   - '+.cztv.com'               # B  覆盖 hw-m-l.cztv.com D, yd-m-l.cztv.com D 等 4 条
@@ -3601,6 +3604,7 @@ payload:
   - '+.starcraft2.com'         # E F G
   - '+.starfox.com'            # E F G
   - '+.stargazer-games.com'    # E G
+  - '+.starrails.com'          # E G
   - '+.starwarsbattlefront.com'  # E F G
   - '+.starwarsbattlefront2.com'  # E F G
   - '+.starwarsfallenorder.com'  # E F G
