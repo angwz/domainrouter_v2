@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 6521, "fetched_at": "2026-11-23T02:07:56+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ebefefac22f17bebee98e5cf9b367c2d09b73188acfa0be483a54cc4eebc117b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-porn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 6522, "fetched_at": "2027-01-01T02:22:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3048289b43a6a3f9a99178af617f7f8983091278d4bdbfcd2deb939d0a763498", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-porn.yaml", "version": 1}
 d +.02weqj32.com
 d +.04647.club
 d +.0cgdklr5sfwj.com
@@ -3955,6 +3955,7 @@ d +.nudekenya.com
 d +.nudelive.com
 d +.nudematurewomenpics.com
 d +.nudemilfporn.com
+d +.nudeov.com
 d +.nudes7.com
 d +.nudespree.com
 d +.nudeteen.org

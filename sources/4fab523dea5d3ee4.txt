@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 96, "fetched_at": "2026-11-08T23:58:07+00:00", "format": "auto", "invalid": 0, "raw_sha256": "7aa772c67ebcbc1a6426aaecf9e9aac90bac2d0d2a0827a4118999968d5a7d8d", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 97, "fetched_at": "2027-01-01T02:22:00+00:00", "format": "auto", "invalid": 0, "raw_sha256": "551af15d9d185228cac0ce3900bab3a144916147863d29b40c395569569eb649", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-cn.yaml", "version": 1}
 d +.16q.cn
 d +.51ccd.com
 d +.5read.com
@@ -10,6 +10,7 @@ d +.bjinfobank.com
 d +.blyun.com
 d +.cae.cn
 d +.cas.cn
+d +.cass.cn
 d +.ccf.org.cn
 d +.chaoxing.cc
 d +.chaoxing.com

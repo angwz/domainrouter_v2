@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 469, "fetched_at": "2026-12-31T02:05:30+00:00", "format": "auto", "invalid": 0, "raw_sha256": "436450df0e7513437ba6adbe726e5de4ff2af0f4d1347c4a2f0af3b8f434db26", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 470, "fetched_at": "2027-01-01T02:22:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "463a4581b2ac846705224af9e7bc10ab78696201c50b10077484ce65e261871c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/alibaba.yaml", "version": 1}
 d +.11222.cn
 d +.1688.com
 d +.25pp.com
@@ -207,6 +207,7 @@ d +.dratio.com
 d +.dualstack-logs.amap.com
 d +.duanqu.com
 d +.e.stat.ykimg.com
+d +.effirst.com
 d +.ele.me
 d +.ele.to
 d +.eleme.cn

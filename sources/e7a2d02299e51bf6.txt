@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 149, "fetched_at": "2026-12-25T02:03:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "905d1cf0a4de58e2146ce304d55ee8dd607fbaf5ac536aeb0493b3e4e021e7ef", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 150, "fetched_at": "2027-01-01T02:22:00+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0754a34879d4d14f8b85f88c22fb3be1c5a2859ccb836c046bc616e0a5972d13", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml", "version": 1}
 d +.51changxie.com
 d +.51jianxie.cn
 d +.91changxie.com
@@ -88,6 +88,7 @@ d +.oend.net
 d +.openkylin.top
 d +.openmidas.com
 d +.openvela.com
+d +.oschina.cn
 d +.oschina.net
 d +.owsgo.com
 d +.pgyer.com

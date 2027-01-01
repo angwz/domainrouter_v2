@@ -1,8 +1,9 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 25, "fetched_at": "2026-11-08T23:58:09+00:00", "format": "auto", "invalid": 0, "raw_sha256": "cef5ed733306f7324ab9f5403ff180f51d680e2b584b798ddab97e3f376f3e53", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/blizzard.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 26, "fetched_at": "2027-01-01T02:22:02+00:00", "format": "auto", "invalid": 0, "raw_sha256": "9449a0a70e785592ff19cada1ddfcdbf8ccb6a0ebc38334ca8a295c2c327cbac", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/blizzard.yaml", "version": 1}
 d +.battle.net
 d +.blizzard.com
 d +.blizzardgearstore.com
 d +.blz-contentstack.com
+d +.blzstatic.com
 d +.diablo.com
 d +.diablo3.com
 d +.diablo4.com

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 984, "fetched_at": "2026-12-31T02:05:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e9c06727265a8057ef2b14d7bbde9aae7bce2ddd65bc4fdeb4203a513ab36af5", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 986, "fetched_at": "2027-01-01T02:22:03+00:00", "format": "auto", "invalid": 0, "raw_sha256": "44c60dae6812f1910c809317014c5a5a9f52785ac05aad27925e85d8e891521a", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml", "version": 1}
 d +.0emm.com
 d +.1e100.net
 d +.1ucrs.com
@@ -12,6 +12,7 @@ d +.admeld.com
 d +.admob-cn.com
 d +.admob.com
 d +.ads.youtube.com
+d +.adsbygoogle.com
 d +.adsense.com
 d +.adsensecustomsearchads.com
 d +.adsenseformobileapps.com
@@ -475,6 +476,7 @@ d +.googleearth.com
 d +.googlefiber.com
 d +.googlefiber.net
 d +.googlefinland.com
+d +.googlegroups.com
 d +.googlemail.com
 d +.googlemaps.com
 d +.googleoptimize-cn.com

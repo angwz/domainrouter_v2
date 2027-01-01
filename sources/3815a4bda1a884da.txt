@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 905, "fetched_at": "2026-12-31T02:05:29+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3e3aa4365ab19e891bbbe9bfd4419fbae7248e75893025b4a31b457392a2ec49", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 906, "fetched_at": "2027-01-01T02:22:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "f1c69e425aee6231d31a53fff2deec04e3942157d5516ac6ead553887aff2ae6", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games-!cn.yaml", "version": 1}
 d +.100classicbooks.com
 d +.2k.com
 d +.2kcoretech.online
@@ -59,6 +59,7 @@ d +.blox.com
 d +.bluearchive-cn.com
 d +.bluearchive.jp
 d +.blz-contentstack.com
+d +.blzstatic.com
 d +.bohemia.net
 d +.boombeach.com
 d +.bowsersinsidestory.com

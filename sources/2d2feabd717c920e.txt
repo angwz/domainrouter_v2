@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 718, "fetched_at": "2026-12-31T02:05:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "e8638997a112d7f2fba067c0ce0bb5240cccf4278b7fc34b9d99c2e5c6d5f8f0", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 719, "fetched_at": "2027-01-01T02:22:02+00:00", "format": "auto", "invalid": 0, "raw_sha256": "ec0f0e6ed640c443d51ecdf0399c514a45d19872285ac544691c8837ba4ae78f", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.yaml", "version": 1}
 d +.01.org
 d +.accountkit.com
 d +.acpica.com
@@ -416,6 +416,7 @@ d +.poshtestgallery.com
 d +.postgresql.org
 d +.postman.com
 d +.prd-lender.cdp.internal.unity3d.com
+d +.protobuf.dev
 d +.pub.dev
 d +.putty.org
 d +.pwabuilder.com

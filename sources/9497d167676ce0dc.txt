@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 243, "fetched_at": "2026-12-31T02:05:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "cdf1f30ee683e9a184c10a7f6b737f448ca3931b164a298bc31e3f2aa1dd41d3", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 242, "fetched_at": "2027-01-01T02:22:03+00:00", "format": "auto", "invalid": 0, "raw_sha256": "6a413c0c89f2cedd1c6f9be1430506aca4c223601cc387cf2bca8fdc8f602a79", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
 d +.004430.xyz
 d +.1.tracker.eu.org
 d +.1337.abcvg.info
@@ -7,7 +7,6 @@ d +.52dic.vip
 d +.52pt.site
 d +.admin.52ywp.com
 d +.animebytes.tv
-d +.announce.augrains.com
 d +.archive.torrentonline.cc
 d +.audiences.me
 d +.avistaz.to
@@ -36,6 +35,7 @@ d +.discover.curiousfacts.blog
 d +.dmhy.best
 d +.dmhy.org
 d +.eastgame.org
+d +.edgev.duckdns.org
 d +.et8.org
 d +.evan.im
 d +.exodus.desync.com
@@ -174,7 +174,6 @@ d +.tracker.23794.top
 d +.tracker.2550505.my
 d +.tracker.7471.top
 d +.tracker.aburaya.live
-d +.tracker.augrains.com
 d +.tracker.bittor.pw
 d +.tracker.bluefrog.pw
 d +.tracker.bunk.im
@@ -188,12 +187,12 @@ d +.tracker.edkj.club
 d +.tracker.evergarden.uk
 d +.tracker.fastpeer.top
 d +.tracker.filemail.com
-d +.tracker.fnix.net
 d +.tracker.foreverpirates.co
 d +.tracker.gcrenwp.top
 d +.tracker.gmi.gd
 d +.tracker.ilibr.org
 d +.tracker.internetwarriors.net
+d +.tracker.iperson.xyz
 d +.tracker.ixuexi.click
 d +.tracker.jdx3.org
 d +.tracker.kagami.blog
