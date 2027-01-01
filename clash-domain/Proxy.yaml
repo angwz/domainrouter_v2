@@ -1,9 +1,9 @@
 # NAME: Proxy
 # GROUP: 🌠 节点选择
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 30096
+# TOTAL: 30103
 # SOURCE A: blackmatrix7 · Proxy/Proxy.list
 # SOURCE B: MetaCubeX · geosite/geolocation-!cn.yaml
 # SOURCE C: blackmatrix7 · Global/Global.list
@@ -1050,6 +1050,7 @@ payload:
   - '+.ads-pixiv.net'        # B C
   - '+.ads-twitter.com'      # B
   - '+.adsadvisor.io'        # B
+  - '+.adsbygoogle.com'      # B
   - '+.adsense.com'          # A B C
   - '+.adsensecustomsearchads.com'  # B C
   - '+.adsenseformobileapps.com'  # B C
@@ -3994,6 +3995,7 @@ payload:
   - '+.blurams.com'          # B C
   - '+.blylq.buzz'           # B C
   - '+.blz-contentstack.com'  # B C
+  - '+.blzstatic.com'        # B
   - '+.bm-bank.ru'           # B C
   - '+.bmdru.com'            # A B C
   - '+.bmfinn.com'           # A C
@@ -17483,6 +17485,7 @@ payload:
   - '+.nudelive.com'         # B C
   - '+.nudematurewomenpics.com'  # B C
   - '+.nudemilfporn.com'     # B C
+  - '+.nudeov.com'           # B
   - '+.nudes7.com'           # B C
   - '+.nudespree.com'        # B C
   - '+.nudeteen.org'         # B C
@@ -19498,6 +19501,7 @@ payload:
   - '+.prostores.com'        # B C
   - '+.prostudiobeatscybersale.com'  # B C
   - '+.prothots.com'         # B C
+  - '+.protobuf.dev'         # B
   - '+.proton.me'            # A B C
   - '+.protondb.com'         # B C
   - '+.protonmail.ch'        # B C
@@ -20765,6 +20769,7 @@ payload:
   - '+.screenwisetrendspanel.com'  # B C
   - '+.screw-my-wife.com'    # B C
   - '+.scribd.com'           # A B C
+  - '+.scriptcat.org'        # B
   - '+.scripts-for-ucoz.ru'  # B C
   - '+.scriptspot.com'       # A B C
   - '+.scrolller.com'        # B C
@@ -23610,6 +23615,7 @@ payload:
   - '+.tsundora.com'         # B C
   - '+.tsyum.com'            # B C
   - '+.tt-rss.org'           # A C
+  - '+.tt.ru'                # B
   - '+.tt1069.com'           # A B C
   - '+.ttcdn-us.com'         # B C
   - '+.tteshop.com'          # C
@@ -25741,6 +25747,7 @@ payload:
   - '+.wordpress.tv'         # B C
   - '+.work2icu.org'         # A B C
   - '+.workatruna.com'       # A B C
+  - '+.workbuddy.ai'         # B
   - '+.workerempowerment.org'  # A B C
   - '+.workers.dev'          # A B C
   - '+.workersthebig.net'    # A C

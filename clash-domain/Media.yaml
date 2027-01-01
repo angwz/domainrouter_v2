@@ -1,9 +1,9 @@
 # NAME: Media
 # GROUP: 🛖 国际流媒体
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-25 10:04:22 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 11120
+# TOTAL: 11121
 # SOURCE A: blackmatrix7 · GlobalMedia/GlobalMedia.list
 # SOURCE B: MetaCubeX · geosite/category-media.yaml
 # SOURCE C: blackmatrix7 · IPTVOther/IPTVOther.list
@@ -5108,6 +5108,7 @@ payload:
   - '+.nudelive.com'            # E
   - '+.nudematurewomenpics.com'  # E
   - '+.nudemilfporn.com'        # E
+  - '+.nudeov.com'              # E
   - '+.nudes7.com'              # E
   - '+.nudespree.com'           # E
   - '+.nudeteen.org'            # E

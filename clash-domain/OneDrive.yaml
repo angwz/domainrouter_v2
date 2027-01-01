@@ -1,9 +1,9 @@
 # NAME: OneDrive
 # GROUP: ⛅ OneDrive
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 523
+# TOTAL: 524
 # SOURCE A: MetaCubeX · geosite/onedrive.yaml
 # SOURCE B: blackmatrix7 · OneDrive/OneDrive.list
 # SOURCE C: MetaCubeX · geosite/category-pt.yaml
@@ -31,7 +31,7 @@ payload:
   - '+.arabp2p.net'            # D
   - '+.asiancinema.me'         # F
   - '+.audiences.me'           # C E F
-  - '+.augrains.com'           # D  覆盖 +.announce.augrains.com E, +.tracker.augrains.com E
+  - '+.augrains.com'           # D
   - '+.avgv.cc'                # F
   - '+.avistaz.to'             # C E F
   - '+.awesome-hd.me'          # F
@@ -276,6 +276,7 @@ payload:
   - '+.bt2.archive.org'        # E  合并 bt2.archive.org D F
   - '+.classix-unlimited.co.uk'  # F
   - '+.discover.curiousfacts.blog'  # E
+  - '+.edgev.duckdns.org'      # E
   - '+.exodus.desync.com'      # E  合并 exodus.desync.com D F
   - '+.mail.segso.net'         # E  合并 mail.segso.net D
   - '+.neu6.edu.cn'            # C E  覆盖 +.bt.neu6.edu.cn F
@@ -326,12 +327,12 @@ payload:
   - '+.tracker.evergarden.uk'  # E  合并 tracker.evergarden.uk D
   - '+.tracker.fastpeer.top'   # E
   - '+.tracker.filemail.com'   # E  合并 tracker.filemail.com D F
-  - '+.tracker.fnix.net'       # E  合并 tracker.fnix.net F
   - '+.tracker.foreverpirates.co'  # E  合并 tracker.foreverpirates.co D
   - '+.tracker.gcrenwp.top'    # E  合并 tracker.gcrenwp.top F
   - '+.tracker.gmi.gd'         # E  合并 tracker.gmi.gd D F
   - '+.tracker.ilibr.org'      # E  合并 tracker.ilibr.org D
   - '+.tracker.internetwarriors.net'  # E  合并 tracker.internetwarriors.net D
+  - '+.tracker.iperson.xyz'    # E  合并 tracker.iperson.xyz F
   - '+.tracker.ixuexi.click'   # E  合并 tracker.ixuexi.click D
   - '+.tracker.jdx3.org'       # E
   - '+.tracker.kagami.blog'    # E
@@ -470,12 +471,12 @@ payload:
   - 'tracker.fansub.id'        # D
   - 'tracker.fatkhoala.org'    # D
   - 'tracker.flatuslifir.is'   # F
+  - 'tracker.fnix.net'         # F
   - 'tracker.gcrreen.xyz'      # D
   - 'tracker.gcvchp.com'       # D
   - 'tracker.gigatorrents.ws'  # D
   - 'tracker.halfchub.club'    # D
   - 'tracker.hismz.cn'         # D F
-  - 'tracker.iperson.xyz'      # F
   - 'tracker.ipfsscan.io'      # D
   - 'tracker.ipv6tracker.org'  # D
   - 'tracker.iro.moe'          # D

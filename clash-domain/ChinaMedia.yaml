@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 5711
+# TOTAL: 5713
 # SOURCE A: MetaCubeX · geosite/category-social-media-cn.yaml
 # SOURCE B: MetaCubeX · geosite/category-media-cn.yaml
 # SOURCE C: blackmatrix7 · ChinaMedia/ChinaMedia.list
@@ -790,6 +790,7 @@ payload:
   - '+.blurdev.com'            # J K
   - '+.blz-contentstack.com'   # E F G
   - '+.blzstatic.cn'           # F
+  - '+.blzstatic.com'          # E G
   - '+.bnet.cn'                # AA
   - '+.bohemia.net'            # E G
   - '+.bohu.co'                # M
@@ -1425,6 +1426,7 @@ payload:
   - '+.eduapaashwc.com'        # N
   - '+.eefcdn.com'             # B
   - '+.eefocus.com'            # B
+  - '+.effirst.com'            # L
   - '+.eft-store.com'          # E G
   - '+.eghimalayanak.com'      # M
   - '+.egsea.com'              # B

@@ -1,8 +1,14 @@
 # 规则更新说明
 
-- 生成时间（UTC）：2026-12-31T02:06:47+00:00
-- generation：`6eda17579d7d3e78`
+- 生成时间（UTC）：2027-01-01T02:23:33+00:00
+- generation：`ca2687950f40334b`
 - 结果：有变化，已更新发布文件
+
+## ⚠️ 可能已失效的来源
+
+以下来源已连续失败 7 天以上，仍在使用上次成功的内容。如果不再需要，请从 my.wei 中删除。
+
+- https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml（失败 7 天：条目数从 260 骤降到 129，疑似上游异常）
 
 ## 宽泛规则
 
@@ -14,25 +20,23 @@
 
 | 来源 | 连续失败 | 原因 |
 | --- | --- | --- |
-| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 13 次 | 条目数从 260 骤降到 129，疑似上游异常 |
+| https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml | 14 次 | 条目数从 260 骤降到 129，疑似上游异常 |
 
 ## 规则变化
 
 | 文件 | 条目 | 新增 | 删除 |
 | --- | --- | --- | --- |
-| `clash-domain/AI.yaml` | 1144 → 1145 | 1 | 0 |
-| `clash-domain/America.yaml` | 2081 → 2082 | 1 | 0 |
-| `clash-domain/Bilibili.yaml` | 1163 → 1164 | 1 | 0 |
-| `clash-domain/China.yaml` | 113125 → 113140 | 15 | 0 |
-| `clash-domain/ChinaMedia.yaml` | 5707 → 5711 | 4 | 0 |
-| `clash-domain/Direct.yaml` | 2171 → 2178 | 7 | 0 |
-| `clash-domain/Google.yaml` | 898 → 899 | 1 | 0 |
-| `clash-domain/HK.yaml` | 1026 → 1028 | 2 | 0 |
-| `clash-domain/Microsoft.yaml` | 761 → 763 | 2 | 0 |
-| `clash-domain/OneDrive.yaml` | 523 → 523 | 2 | 2 |
-| `clash-domain/Proxy.yaml` | 30090 → 30096 | 6 | 0 |
-| `clash-domain/Singapore.yaml` | 394 → 395 | 1 | 0 |
-| `clash-domain/Tencent.yaml` | 2597 → 2599 | 2 | 0 |
+| `clash-domain/AI.yaml` | 1145 → 1146 | 1 | 0 |
+| `clash-domain/America.yaml` | 2082 → 2083 | 1 | 0 |
+| `clash-domain/ChinaMedia.yaml` | 5711 → 5713 | 2 | 0 |
+| `clash-domain/Direct.yaml` | 2178 → 2180 | 2 | 0 |
+| `clash-domain/Google.yaml` | 899 → 901 | 2 | 0 |
+| `clash-domain/HK.yaml` | 1028 → 1029 | 1 | 0 |
+| `clash-domain/Media.yaml` | 11120 → 11121 | 1 | 0 |
+| `clash-domain/OneDrive.yaml` | 523 → 524 | 3 | 2 |
+| `clash-domain/Proxy.yaml` | 30096 → 30103 | 7 | 0 |
+| `clash-ipcidr/AI-ipcidr.yaml` | 167 → 166 | 1 | 2 |
+| `clash-ipcidr/Google-ipcidr.yaml` | 6698 → 6733 | 89 | 54 |
 
 <details>
 <summary><code>clash-domain/AI.yaml</code></summary>
@@ -40,7 +44,7 @@
 新增（1）：
 
 ```text
-+.google.ai
++.workbuddy.ai
 ```
 
 </details>
@@ -51,43 +55,7 @@
 新增（1）：
 
 ```text
-+.azurecr.cn
-```
-
-</details>
-
-<details>
-<summary><code>clash-domain/Bilibili.yaml</code></summary>
-
-新增（1）：
-
-```text
-+.doubao.link
-```
-
-</details>
-
-<details>
-<summary><code>clash-domain/China.yaml</code></summary>
-
-新增（15）：
-
-```text
-+.allsaints.group
-+.allsaints.site
-+.allsaints.tv
-+.allsaintsm.com
-+.asofme.com
-+.asofone.com
-+.asofone.xyz
-+.baiduyijian.com
-+.cddyjy.com
-+.cgsan.com
-+.cysuo.com
-+.doubao.link
-+.kdgalaxy.com
-+.qianwenaiapi.com
-+.tencentcloudmaas.com
++.protobuf.dev
 ```
 
 </details>
@@ -95,13 +63,11 @@
 <details>
 <summary><code>clash-domain/ChinaMedia.yaml</code></summary>
 
-新增（4）：
+新增（2）：
 
 ```text
-+.aipage.cn
-+.baiduyijian.com
-+.cysuo.com
-+.starrails.com
++.blzstatic.com
++.effirst.com
 ```
 
 </details>
@@ -109,16 +75,11 @@
 <details>
 <summary><code>clash-domain/Direct.yaml</code></summary>
 
-新增（7）：
+新增（2）：
 
 ```text
-+.chat.baidu.com
-+.doubao.link
-+.minimax.cn
-+.modelscope.cn
-+.qianwenaiapi.com
-+.siliconflow.cn
-+.yiyan.baidu.com
++.cass.cn
++.oschina.cn
 ```
 
 </details>
@@ -126,10 +87,11 @@
 <details>
 <summary><code>clash-domain/Google.yaml</code></summary>
 
-新增（1）：
+新增（2）：
 
 ```text
-+.google.ai
++.adsbygoogle.com
++.googlegroups.com
 ```
 
 </details>
@@ -137,23 +99,21 @@
 <details>
 <summary><code>clash-domain/HK.yaml</code></summary>
 
-新增（2）：
+新增（1）：
 
 ```text
-+.azurecr.io
-+.int-azure-api.net
++.blzstatic.com
 ```
 
 </details>
 
 <details>
-<summary><code>clash-domain/Microsoft.yaml</code></summary>
+<summary><code>clash-domain/Media.yaml</code></summary>
 
-新增（2）：
+新增（1）：
 
 ```text
-+.azurecr.io
-+.int-azure-api.net
++.nudeov.com
 ```
 
 </details>
@@ -161,18 +121,19 @@
 <details>
 <summary><code>clash-domain/OneDrive.yaml</code></summary>
 
-新增（2）：
+新增（3）：
 
 ```text
-+.tr.abir.ga
-+.tracker.2550505.my
++.edgev.duckdns.org
++.tracker.iperson.xyz
+tracker.fnix.net
 ```
 
 删除（2）：
 
 ```text
-+.edgev.duckdns.org
-tr.abir.ga
++.tracker.fnix.net
+tracker.iperson.xyz
 ```
 
 </details>
@@ -180,38 +141,192 @@ tr.abir.ga
 <details>
 <summary><code>clash-domain/Proxy.yaml</code></summary>
 
-新增（6）：
+新增（7）：
 
 ```text
-+.int-azure-api.net
-+.nano.org
-+.starrails.com
-+.utopia.cool
-+.vneshtbank.ru
-+.windows-ppe.net
++.adsbygoogle.com
++.blzstatic.com
++.nudeov.com
++.protobuf.dev
++.scriptcat.org
++.tt.ru
++.workbuddy.ai
 ```
 
 </details>
 
 <details>
-<summary><code>clash-domain/Singapore.yaml</code></summary>
+<summary><code>clash-ipcidr/AI-ipcidr.yaml</code></summary>
 
 新增（1）：
 
 ```text
-+.nano.org
+2a03:2887:ff04::/46
+```
+
+删除（2）：
+
+```text
+2a03:2887:ff05::/48
+2a03:2887:ff06::/47
 ```
 
 </details>
 
 <details>
-<summary><code>clash-domain/Tencent.yaml</code></summary>
+<summary><code>clash-ipcidr/Google-ipcidr.yaml</code></summary>
 
-新增（2）：
+新增（89）：
 
 ```text
-+.tencentcloudmaas.com
-+.tencentmaas.com
+136.36.160.0/19
+2605:a601:1310::/47
+2605:a601:1312:1000::/54
+2605:a601:1312:1400::/56
+2605:a601:1312:1501::/64
+2605:a601:1312:1502::/63
+2605:a601:1312:1504::/62
+2605:a601:1312:1508::/61
+2605:a601:1312:1510::/60
+2605:a601:1312:1520::/59
+2605:a601:1312:1540::/58
+2605:a601:1312:1580::/57
+2605:a601:1312:1600::/55
+2605:a601:1312:1800::/53
+2605:a601:1312:2000::/51
+2605:a601:1312:4000::/50
+2605:a601:1312:8000::/49
+2605:a601:1312::/52
+2605:a601:1313::/48
+2605:a601:1314::/46
+2605:a601:8034::/48
+2605:a601:9c45:8000::/52
+2605:a601:9c45:9001::/64
+2605:a601:9c45:9002::/63
+2605:a601:9c45:9004::/62
+2605:a601:9c45:9008::/61
+2605:a601:9c45:9010::/60
+2605:a601:9c45:9020::/59
+2605:a601:9c45:9040::/58
+2605:a601:9c45:9080::/57
+2605:a601:9c45:9100::/56
+2605:a601:9c45:9200::/55
+2605:a601:9c45:9400::/54
+2605:a601:9c45:9800::/53
+2605:a601:9c45:a000::/51
+2605:a601:a33d:8000::/50
+2605:a601:a33d::/49
+2605:a601:a33d:c000::/51
+2605:a601:a33d:e000::/53
+2605:a601:a33d:e800::/54
+2605:a601:a33d:ec00::/56
+2605:a601:a33d:ed01::/64
+2605:a601:a33d:ed02::/63
+2605:a601:a33d:ed04::/62
+2605:a601:a33d:ed08::/61
+2605:a601:a33d:ed10::/60
+2605:a601:a33d:ed20::/59
+2605:a601:a33d:ed40::/58
+2605:a601:a33d:ed80::/57
+2605:a601:a33d:ee00::/55
+2605:a601:a33d:f000::/52
+2605:a601:a400::/45
+2605:a601:a408::/47
+2605:a601:a40a:4000::/51
+2605:a601:a40a:6000::/52
+2605:a601:a40a:7000::/53
+2605:a601:a40a:7800::/54
+2605:a601:a40a:7c00::/55
+2605:a601:a40a:7e00::/56
+2605:a601:a40a:7f01::/64
+2605:a601:a40a:7f02::/63
+2605:a601:a40a:7f04::/62
+2605:a601:a40a:7f08::/61
+2605:a601:a40a:7f10::/60
+2605:a601:a40a:7f20::/59
+2605:a601:a40a:7f40::/58
+2605:a601:a40a:7f80::/57
+2605:a601:a40a:8000::/49
+2605:a601:a40a::/50
+2605:a601:a40b::/48
+2605:a601:a40c::/46
+2605:a601:a410::/44
+2605:a601:a420::/43
+2605:a601:a7e0:4000::/52
+2605:a601:a7e0:5000::/53
+2605:a601:a7e0:5800::/55
+2605:a601:a7e0:5a00::/56
+2605:a601:a7e0:5b01::/64
+2605:a601:a7e0:5b02::/63
+2605:a601:a7e0:5b04::/62
+2605:a601:a7e0:5b08::/61
+2605:a601:a7e0:5b10::/60
+2605:a601:a7e0:5b20::/59
+2605:a601:a7e0:5b40::/58
+2605:a601:a7e0:5b80::/57
+2605:a601:a7e0:5c00::/54
+2605:a601:a7e0:6000::/51
+2605:a601:a7e0::/50
+2605:a601:aa90::/44
+```
+
+删除（54）：
+
+```text
+136.36.160.0/22
+136.36.164.0/23
+136.36.166.0/24
+136.36.167.0/26
+136.36.167.113/32
+136.36.167.114/31
+136.36.167.116/30
+136.36.167.120/29
+136.36.167.128/25
+136.36.167.64/27
+136.36.167.96/28
+136.36.168.0/21
+136.36.176.0/20
+2605:a601:1310::/45
+2605:a601:8034:2000::/53
+2605:a601:8034:2800::/54
+2605:a601:8034:2c00::/55
+2605:a601:8034:2e01::/64
+2605:a601:8034:2e02::/63
+2605:a601:8034:2e04::/62
+2605:a601:8034:2e08::/61
+2605:a601:8034:2e10::/60
+2605:a601:8034:2e20::/59
+2605:a601:8034:2e40::/58
+2605:a601:8034:2e80::/57
+2605:a601:8034:2f00::/56
+2605:a601:8034:3000::/52
+2605:a601:8034:4000::/50
+2605:a601:8034:8000::/49
+2605:a601:8034::/51
+2605:a601:9c45:8000::/50
+2605:a601:a33d::/48
+2605:a601:a400::/42
+2605:a601:a7e0::/49
+2605:a601:aa90::/46
+2605:a601:aa94::/48
+2605:a601:aa95:4000::/52
+2605:a601:aa95:5000::/53
+2605:a601:aa95:5801::/64
+2605:a601:aa95:5802::/63
+2605:a601:aa95:5804::/62
+2605:a601:aa95:5808::/61
+2605:a601:aa95:5810::/60
+2605:a601:aa95:5820::/59
+2605:a601:aa95:5840::/58
+2605:a601:aa95:5880::/57
+2605:a601:aa95:5900::/56
+2605:a601:aa95:5a00::/55
+2605:a601:aa95:5c00::/54
+2605:a601:aa95:6000::/51
+2605:a601:aa95:8000::/49
+2605:a601:aa95::/50
+2605:a601:aa96::/47
+2605:a601:aa98::/45
 ```
 
 </details>
@@ -220,27 +335,27 @@ tr.abir.ga
 
 | 规则组 | 输入 | 输出 | 重复 | 被覆盖 | 合并 |
 | --- | --- | --- | --- | --- | --- |
-| Direct | 3989 | 2766 | 358 | 22 | 859 |
+| Direct | 3992 | 2768 | 359 | 22 | 859 |
 | NS | 9 | 8 | 1 | 0 | 0 |
-| AI | 3099 | 1324 | 1714 | 31 | 47 |
+| AI | 3100 | 1324 | 1715 | 31 | 47 |
 | TikTok | 79 | 61 | 12 | 6 | 0 |
 | Bilibili | 1534 | 1180 | 310 | 40 | 8 |
 | Tencent | 3378 | 2652 | 558 | 167 | 0 |
 | Netflix | 146 | 146 | 0 | 0 | 0 |
 | YouTube | 383 | 205 | 171 | 2 | 10 |
-| Google | 8383 | 7608 | 612 | 103 | 85 |
+| Google | 8420 | 7645 | 612 | 103 | 85 |
 | Telegram | 104 | 62 | 33 | 0 | 9 |
 | Japan | 537 | 308 | 195 | 33 | 0 |
-| HK | 1667 | 1099 | 498 | 36 | 68 |
+| HK | 1668 | 1100 | 498 | 36 | 68 |
 | Apple | 3469 | 1591 | 1426 | 293 | 2 |
 | Singapore | 566 | 399 | 167 | 0 | 0 |
-| America | 2939 | 2086 | 668 | 179 | 8 |
-| ChinaMedia | 10234 | 7456 | 2249 | 449 | 117 |
-| OneDrive | 915 | 535 | 240 | 47 | 150 |
+| America | 2940 | 2087 | 668 | 179 | 8 |
+| ChinaMedia | 10237 | 7458 | 2250 | 449 | 117 |
+| OneDrive | 914 | 536 | 240 | 45 | 150 |
 | Microsoft | 1467 | 770 | 617 | 73 | 14 |
-| Media | 13902 | 12601 | 1004 | 260 | 55 |
-| Proxy | 69264 | 30254 | 32771 | 6136 | 104 |
-| China | 501067 | 125809 | 333117 | 618 | 41523 |
+| Media | 13903 | 12602 | 1004 | 260 | 55 |
+| Proxy | 69271 | 30261 | 32771 | 6136 | 104 |
+| China | 501070 | 125809 | 333117 | 618 | 41526 |
 
 ## 会触发 DNS 解析的手写内联规则
 

@@ -1,9 +1,9 @@
 # NAME: America
 # GROUP: ⛳ 美国专线
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 2082
+# TOTAL: 2083
 # SOURCE A: my.wei
 # SOURCE B: blackmatrix7 · USMedia/USMedia.list
 # SOURCE C: MetaCubeX · geosite/category-dev.yaml
@@ -1392,6 +1392,7 @@ payload:
   - '+.proquest.com'           # G H
   - '+.prostores.cn'           # I
   - '+.prostores.com'          # I
+  - '+.protobuf.dev'           # C
   - '+.psyccareers.com'        # G H
   - '+.pub.dev'                # C
   - '+.putty.org'              # C

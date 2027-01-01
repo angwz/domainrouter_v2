@@ -1,9 +1,9 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 2178
+# TOTAL: 2180
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/azure%40cn.yaml
 # SOURCE C: ruleset.skk.moe · non_ip/microsoft_cdn.txt
@@ -216,6 +216,7 @@ payload:
   - '+.butterflyai.cn'             # V
   - '+.cae.cn'                     # J
   - '+.cas.cn'                     # J
+  - '+.cass.cn'                    # J
   - '+.ccb.cn'                     # U
   - '+.ccb.com'                    # U
   - '+.ccbcos.com'                 # U
@@ -567,6 +568,7 @@ payload:
   - '+.oraclefoundation.org'       # AG AH
   - '+.oracleimg.com'              # AG AH
   - '+.oracleinfinity.io'          # AG AH
+  - '+.oschina.cn'                 # K AB
   - '+.oschina.net'                # K AB
   - '+.owsgo.com'                  # K AB
   - '+.p.to'                       # E

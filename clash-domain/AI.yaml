@@ -1,9 +1,9 @@
 # NAME: AI
 # GROUP: 🗨️ ChatGPT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 1145
+# TOTAL: 1146
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/paypal.yaml
 # SOURCE C: blackmatrix7 · PayPal/PayPal.list
@@ -1027,6 +1027,7 @@ payload:
   - '+.windsurf.build'           # L M
   - '+.windsurf.com'             # L M  覆盖 server.self-serve.windsurf.com N
   - '+.wiremoneytoirelandwithxoomeasierandcheaper.com'  # B C
+  - '+.workbuddy.ai'             # L M
   - '+.workplace.com'            # D E F
   - '+.workplaceusecases.com'    # D E F
   - '+.worldhack.com'            # D E F

@@ -1,9 +1,9 @@
 # NAME: Google
 # GROUP: 📩 Google
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-01 10:23:33 (UTC+8)
 # TYPE: domain
-# TOTAL: 899
+# TOTAL: 901
 # SOURCE A: MetaCubeX · geosite/google.yaml
 # SOURCE B: blackmatrix7 · Google/Google.list
 payload:
@@ -34,6 +34,7 @@ payload:
   - '+.admeld.com'          # A B
   - '+.admob-cn.com'        # A B  合并 admob-cn.com A
   - '+.admob.com'           # A B  覆盖 c.admob.com A
+  - '+.adsbygoogle.com'     # A
   - '+.adsense.com'         # A B
   - '+.adsensecustomsearchads.com'  # A B
   - '+.adsenseformobileapps.com'  # A B
@@ -405,6 +406,7 @@ payload:
   - '+.googlefiber.net'     # A B
   - '+.googlefinland.com'   # A B
   - '+.googleflights-cn.net'  # B  合并 googleflights-cn.net A
+  - '+.googlegroups.com'    # A
   - '+.googlemail.com'      # A B
   - '+.googlemaps.com'      # A B
   - '+.googlemashups.com'   # B
