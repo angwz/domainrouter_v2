@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 242, "fetched_at": "2027-01-01T02:22:03+00:00", "format": "auto", "invalid": 0, "raw_sha256": "6a413c0c89f2cedd1c6f9be1430506aca4c223601cc387cf2bca8fdc8f602a79", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 242, "fetched_at": "2027-01-02T02:22:44+00:00", "format": "auto", "invalid": 0, "raw_sha256": "5824a6c4d323fc083824c43dfabfe419cc1f6584c5200f9d87dc0cddca288e50", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.yaml", "version": 1}
 d +.004430.xyz
 d +.1.tracker.eu.org
 d +.1337.abcvg.info
@@ -164,7 +164,6 @@ d +.torrentsmd.com
 d +.totheglory.im
 d +.tr.abiir.top
 d +.tr.abir.ga
-d +.tr.btube3.com
 d +.tr.nyacat.pw
 d +.tr3.ysagin.top
 d +.tr4ck3r.duckdns.org
@@ -184,6 +183,7 @@ d +.tracker.dler.com
 d +.tracker.dler.org
 d +.tracker.ducks.party
 d +.tracker.edkj.club
+d +.tracker.enitin.xyz
 d +.tracker.evergarden.uk
 d +.tracker.fastpeer.top
 d +.tracker.filemail.com
@@ -192,7 +192,6 @@ d +.tracker.gcrenwp.top
 d +.tracker.gmi.gd
 d +.tracker.ilibr.org
 d +.tracker.internetwarriors.net
-d +.tracker.iperson.xyz
 d +.tracker.ixuexi.click
 d +.tracker.jdx3.org
 d +.tracker.kagami.blog
@@ -215,6 +214,7 @@ d +.tracker.renfei.net
 d +.tracker.skynetcloud.site
 d +.tracker.skyts.net
 d +.tracker.startwork.cv
+d +.tracker.swarm.vrma.dev
 d +.tracker.t-rb.org
 d +.tracker.theoks.net
 d +.tracker.torrent.eu.org

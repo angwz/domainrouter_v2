@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 117, "fetched_at": "2026-12-25T02:03:31+00:00", "format": "auto", "invalid": 0, "raw_sha256": "04efe1efd6e73b5df9dfbd025d8a657cd58ceb3fa1784c9086d989624b46a70c", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-social-media-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 118, "fetched_at": "2027-01-02T02:22:45+00:00", "format": "auto", "invalid": 0, "raw_sha256": "81f4d08a6f8024edc1617b278cfa73430078d2ef073f590a9f871887791b5de7", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-social-media-cn.yaml", "version": 1}
 d +.97973.com
 d +.ad.sina.com.cn
 d +.ad.us.sinaimg.cn
@@ -28,6 +28,7 @@ d +.fanfou.com
 d +.gracg.com
 d +.hammi.cn
 d +.hoopchina.com.cn
+d +.hstong.com
 d +.hupu.com
 d +.hupucdn.com
 d +.immomo.com

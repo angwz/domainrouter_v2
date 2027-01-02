@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 19, "fetched_at": "2026-11-08T23:58:21+00:00", "format": "auto", "invalid": 0, "raw_sha256": "69bc9a96ff5768d901270bad6f393b925e661ae13bd4ab4427c90a16bd451682", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/meituan.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 21, "fetched_at": "2027-01-02T02:22:46+00:00", "format": "auto", "invalid": 0, "raw_sha256": "0ea32395df9f545aeef4bca9016a051dc1647aa0fd311481297f88b18612fa41", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/meituan.yaml", "version": 1}
 d +.100.me
 d +.51ping.com
 d +.baobaoaichi.cn
@@ -15,6 +15,8 @@ d +.imaicai.mobi
 d +.maoyan.com
 d +.meituan.com
 d +.meituan.net
+d +.mt.cn
 d +.mtyun.com
 d +.neixin.cn
+d +.qiandai.com
 d +.sankuai.com

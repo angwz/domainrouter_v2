@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 464, "fetched_at": "2026-12-03T21:17:55+00:00", "format": "auto", "invalid": 0, "raw_sha256": "66829a558027feb034cc4c14b83eb24ea12ded88e498dec955f8700eb6b3a4e0", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 488, "fetched_at": "2027-01-02T02:22:45+00:00", "format": "auto", "invalid": 0, "raw_sha256": "98270c073cf859a9a370b7fb97cda40763ebead7d3dbe0b96c32673c355632db", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.yaml", "version": 1}
 d +.0033.cn
 d +.10jqka.com.cn
 d +.17173.com
@@ -49,9 +49,15 @@ d +.bowangcaijing.cn
 d +.btime.com
 d +.caijing.com.cn
 d +.cailianpress.com
+d +.caiwennews.com
 d +.caixin.com
 d +.cankaoxiaoxi.com
+d +.cb.com.cn
 d +.cbinews.com
+d +.cbjai.com.cn
+d +.cbndata.com
+d +.cbnet.com.cn
+d +.cbnweek.com
 d +.ccidcom.com
 d +.ccn.com.cn
 d +.ccreports.com.cn
@@ -100,10 +106,13 @@ d +.ckxx.net
 d +.cls.cn
 d +.cmgadx.com
 d +.cneo.com.cn
+d +.cnfin.com
 d +.cnfol.com
 d +.cnfolimg.com
 d +.cnfood.cn
 d +.cnhubei.com
+d +.cnii.com.cn
+d +.cnledw.com
 d +.cnmo.com
 d +.cnms.net.cn
 d +.cnpharm.com
@@ -147,6 +156,8 @@ d +.dianzhenkeji.com
 d +.dili360.com
 d +.dingxinwen.cn
 d +.donews.com
+d +.dramx.com
+d +.dtcj.com
 d +.dutenews.com
 d +.dzh.com.cn
 d +.dzng.com
@@ -245,6 +256,7 @@ d +.ithome.com
 d +.jcrb.com
 d +.jfdaily.com
 d +.jfdaily.com.cn
+d +.jhnews.com.cn
 d +.jianyuweb.com
 d +.jiemian.com
 d +.jiemian.com.cn
@@ -252,6 +264,7 @@ d +.jin10.com
 d +.jinantimes.com.cn
 d +.jingjiribao.cn
 d +.jingpt.com
+d +.jinhua.com.cn
 d +.jiqizhixin.com
 d +.jjrbs.cn
 d +.jrj.com.cn
@@ -285,8 +298,10 @@ d +.liangtv.cn
 d +.lifeweek.com.cn
 d +.livechina.cn
 d +.livechina.com
+d +.lmtw.com
 d +.m.aty.sohu.com
 d +.mcndata.cn
+d +.mengya.com
 d +.miercn.com
 d +.minapp.com
 d +.mnw.cn
@@ -301,7 +316,10 @@ d +.news.cn
 d +.newscdn.cn
 d +.newsimg.cn
 d +.newssc.org
+d +.nfncb.cn
+d +.nfnews.com
 d +.nfpeople.com
+d +.nfzmy.com
 d +.oeeee.com
 d +.ofweek.com
 d +.olympicchannelchina.cn
@@ -340,6 +358,7 @@ d +.qzwb.com
 d +.radio.cn
 d +.rednet.cn
 d +.reke.at.sohu.com
+d +.rmlt.com.cn
 d +.ruanmei.com
 d +.saayaa.com
 d +.scdaily.cn
@@ -374,6 +393,7 @@ d +.statickksmg.com
 d +.stcn.com
 d +.stdaily.com
 d +.stockstar.com
+d +.sumg.com.cn
 d +.sxtvs.com
 d +.szhk.com
 d +.sznews.com
@@ -400,6 +420,7 @@ d +.toodaylab.com
 d +.topnews.cn
 d +.track.sohu.com
 d +.traveldaily.cn
+d +.trendforce.cn
 d +.tvcc.cn
 d +.tvcc.com.cn
 d +.upsort.com
@@ -409,7 +430,9 @@ d +.voc.com.cn
 d +.wallstcn.com
 d +.wallstreetcn.com
 d +.weiphone.net
+d +.weiyangx.com
 d +.wfdata.club
+d +.whb.cn
 d +.win7china.com
 d +.win8china.com
 d +.workercn.cn
@@ -435,6 +458,7 @@ d +.xxcb.cn
 d +.yangshipin.cn
 d +.yangtse.com
 d +.ycwb.com
+d +.yemacaijing.com
 d +.yesky.com
 d +.yeyou.com
 d +.yeyoucdn.com

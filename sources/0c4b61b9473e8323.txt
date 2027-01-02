@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 691, "fetched_at": "2026-12-31T02:05:28+00:00", "format": "auto", "invalid": 0, "raw_sha256": "36b2c5b47cb64d8b524299b0266664ba29f78ee2041aebccc83ed1e965efabfd", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 697, "fetched_at": "2027-01-02T02:22:44+00:00", "format": "auto", "invalid": 0, "raw_sha256": "22bea9149675a83f0644d5901c17fad4ada218cf4c1f4d9316b01ec59f3047b2", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.yaml", "version": 1}
 d +.17roco.com
 d +.97ting.com
 d +.acctdns.com
@@ -379,6 +379,7 @@ d +.qeodns.net
 d +.qidian.com
 d +.qlivecdn.com
 d +.qlogo.cn
+d +.qmail.com
 d +.qpic.cn
 d +.qq.cn.com
 d +.qq.com
@@ -405,6 +406,7 @@ d +.roblox.cn
 d +.robloxdev.cn
 d +.rongshuxia.com
 d +.rtx.com.cn
+d +.rtxapp.com
 d +.rumt-sg.com
 d +.rumt-us.com
 d +.rumt-zh.com
@@ -572,11 +574,14 @@ d +.tencentgames.com
 d +.tencentid.com
 d +.tencentidentity.com
 d +.tencentmaas.com
+d +.tencentmeeting.cn
+d +.tencentmeeting.com
 d +.tencentmiying.com
 d +.tencentmusic.com
 d +.tencentproxy.com
 d +.tencentrio.com
 d +.tencentstart.com
+d +.tencentsuite.com
 d +.tencenttid.com
 d +.tencentwemeet.club
 d +.tencentwepark.com
@@ -661,6 +666,7 @@ d +.wxcloudrun.com
 d +.wxgateway.com
 d +.wxlivecdn.com
 d +.wxmpurl.cn
+d +.wxworklive.com
 d +.xiangrikuijianzhan.com
 d +.xiangrikuisite.com
 d +.ximalaya.com

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 140, "fetched_at": "2026-12-25T02:03:27+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d59fef9b6ae205539f59d4b5c06addb31f3c0c1e70aca7be338277c4cc9257ea", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-bank-cn.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 148, "fetched_at": "2027-01-02T02:22:42+00:00", "format": "auto", "invalid": 0, "raw_sha256": "631585e5dbc72acfb84edb51bf834487c46f56ef77e47841d52f80cea3335517", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-bank-cn.yaml", "version": 1}
 d +.8008205555.cn
 d +.8008205555.com
 d +.95508.com
@@ -7,6 +7,8 @@ d +.95516.net
 d +.95588.com
 d +.95588.com.cn
 d +.abchina.com
+d +.abchina.com.cn
+d +.aibank.com
 d +.bank-of-china.com
 d +.bankcomm.cn
 d +.bankcomm.com
@@ -64,6 +66,7 @@ d +.cignacmbamc.com
 d +.citibank.com.cn
 d +.citic
 d +.citic-prudential.com.cn
+d +.citicaibank.cn
 d +.citicbank.com
 d +.citiccapital.com
 d +.citiciam.com
@@ -85,6 +88,7 @@ d +.cmf.biz
 d +.cmf.ltd
 d +.cmfchina.com
 d +.cmfunds.cn
+d +.crbank.com.cn
 d +.csc108.com
 d +.csxbank.com
 d +.cup.com.cn
@@ -92,6 +96,7 @@ d +.cup62.cn
 d +.dccnet.com.cn
 d +.ecitic.com
 d +.fbank.com
+d +.hsbank.com.cn
 d +.hsbc.com.cn
 d +.hsbcinsurance.com.cn
 d +.hsbcqh.com.cn
@@ -108,10 +113,12 @@ d +.icbcstandardbank.com
 d +.icbcstandardresources.com
 d +.icbcstandardsecurities.com
 d +.joying.com
+d +.jsbchina.cn
 d +.kcbebank.com
 d +.kshbank.cn
 d +.ms-bank.cn
 d +.mybank.cn
+d +.nbcb.com.cn
 d +.newupbank.com
 d +.njcb.com.cn
 d +.onebank.com.cn
@@ -119,6 +126,7 @@ d +.psbc.com
 d +.shrbank.com
 d +.spdb.com.cn
 d +.suningbank.com
+d +.suzhoubank.com
 d +.tctpwebankcdn.net
 d +.test-cignacmb.com
 d +.unionpay.com

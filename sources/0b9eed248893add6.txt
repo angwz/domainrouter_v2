@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 72, "fetched_at": "2026-11-20T02:48:00+00:00", "format": "auto", "invalid": 0, "raw_sha256": "3b7517f8f110c19e14222465575bfe441055e4699114acb10f4417d0b9c3b354", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/xiaomi.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 75, "fetched_at": "2027-01-02T02:22:45+00:00", "format": "auto", "invalid": 0, "raw_sha256": "c0fe2f42239c7a5141bb522f16b1c5f8dc4223c0444ea35355a4cde5b2300fe0", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/xiaomi.yaml", "version": 1}
 d +.a.market.xiaomi.com
 d +.ad.intl.xiaomi.com
 d +.ad.mi.com
@@ -31,10 +31,12 @@ d +.mijia.tech
 d +.mioffice.cn
 d +.miot-spec.org
 d +.mipay.com
+d +.mipay.net
 d +.misc.in.duokanbox.com
 d +.mitvos.com
 d +.miui.com
 d +.miwifi.com
+d +.mixiaojin.com
 d +.sentry.d.mi.com
 d +.sentry.d.xiaomi.net
 d +.stats.music.xiaomi.com
@@ -47,6 +49,7 @@ d +.xiaoaiassist.com
 d +.xiaomi.cn
 d +.xiaomi.com
 d +.xiaomi.net
+d +.xiaomiauto.com
 d +.xiaomicp.com
 d +.xiaomidns.cn
 d +.xiaomidns.com

@@ -1,4 +1,4 @@
-# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1218, "fetched_at": "2027-01-01T02:22:04+00:00", "format": "auto", "invalid": 0, "raw_sha256": "9f75009dd440b9637bcbe64a9a84fb038a2c8c1ecca045fd77afb6358179d98b", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml", "version": 1}
+# {"detected_format": "auto→mihomo-yaml/auto", "entries": 1220, "fetched_at": "2027-01-02T02:22:45+00:00", "format": "auto", "invalid": 0, "raw_sha256": "d55d3fb14cd44c4069c866fd6b4451fa55a9f12c8b80c3489b19651f8be70564", "skipped": 0, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml", "version": 1}
 d +.100classicbooks.com
 d +.123u.com
 d +.17173.com
@@ -384,6 +384,7 @@ d +.humblebundle.com
 d +.hutpromos.com
 d +.hycdn.cn
 d +.hycdn.com
+d +.hyhudong.com
 d +.hypergryph.cn
 d +.hypergryph.com
 d +.hypergryph.com.cn
@@ -490,6 +491,7 @@ d +.mail4399.com
 d +.maimai.wahlap.com
 d +.maindown4399.com
 d +.makearmanotwar.com
+d +.manjuu.com
 d +.marioandluigidreamteam.com
 d +.mariobroswii.com
 d +.mariokart.cn
