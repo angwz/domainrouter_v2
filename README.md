@@ -11,7 +11,7 @@
 
 | 规则集 | behavior | 条目 | 维护者的用法 | 下载 |
 | --- | --- | ---: | --- | --- |
-| Direct | `domain` | 2,180 | DIRECT | [YAML](clash-domain/Direct.yaml) · [MRS](clash-domain/Direct.mrs) |
+| Direct | `domain` | 2,192 | DIRECT | [YAML](clash-domain/Direct.yaml) · [MRS](clash-domain/Direct.mrs) |
 | Direct | `ipcidr` | 535 | DIRECT | [YAML](clash-ipcidr/Direct-ipcidr.yaml) · [MRS](clash-ipcidr/Direct-ipcidr.mrs) |
 | Direct | `classical` | 53 | DIRECT | [YAML](clash-classic/Direct-classic.yaml) |
 | NS | `domain` | 7 | 🏖️ Community | [YAML](clash-domain/NS.yaml) · [MRS](clash-domain/NS.mrs) |
@@ -24,7 +24,7 @@
 | Bilibili | `domain` | 1,164 | 📺 哔哩哔哩 | [YAML](clash-domain/Bilibili.yaml) · [MRS](clash-domain/Bilibili.mrs) |
 | Bilibili | `ipcidr` | 9 | 📺 哔哩哔哩 | [YAML](clash-ipcidr/Bilibili-ipcidr.yaml) · [MRS](clash-ipcidr/Bilibili-ipcidr.mrs) |
 | Bilibili | `classical` | 7 | 📺 哔哩哔哩 | [YAML](clash-classic/Bilibili-classic.yaml) |
-| Tencent | `domain` | 2,599 | DIRECT | [YAML](clash-domain/Tencent.yaml) · [MRS](clash-domain/Tencent.mrs) |
+| Tencent | `domain` | 2,600 | DIRECT | [YAML](clash-domain/Tencent.yaml) · [MRS](clash-domain/Tencent.mrs) |
 | Tencent | `ipcidr` | 52 | DIRECT | [YAML](clash-ipcidr/Tencent-ipcidr.yaml) · [MRS](clash-ipcidr/Tencent-ipcidr.mrs) |
 | Tencent | `classical` | 1 | DIRECT | [YAML](clash-classic/Tencent-classic.yaml) |
 | Netflix | `domain` | 24 | 🎬 Netflix | [YAML](clash-domain/Netflix.yaml) · [MRS](clash-domain/Netflix.mrs) |
@@ -51,10 +51,10 @@
 | Singapore | `classical` | 4 | 🧊 新加坡专线 | [YAML](clash-classic/Singapore-classic.yaml) |
 | America | `domain` | 2,083 | ⛳ 美国专线 | [YAML](clash-domain/America.yaml) · [MRS](clash-domain/America.mrs) |
 | America | `classical` | 4 | ⛳ 美国专线 | [YAML](clash-classic/America-classic.yaml) |
-| ChinaMedia | `domain` | 5,713 | DIRECT | [YAML](clash-domain/ChinaMedia.yaml) · [MRS](clash-domain/ChinaMedia.mrs) |
+| ChinaMedia | `domain` | 5,741 | DIRECT | [YAML](clash-domain/ChinaMedia.yaml) · [MRS](clash-domain/ChinaMedia.mrs) |
 | ChinaMedia | `ipcidr` | 1,730 | DIRECT | [YAML](clash-ipcidr/ChinaMedia-ipcidr.yaml) · [MRS](clash-ipcidr/ChinaMedia-ipcidr.mrs) |
 | ChinaMedia | `classical` | 15 | DIRECT | [YAML](clash-classic/ChinaMedia-classic.yaml) |
-| OneDrive | `domain` | 524 | ⛅ OneDrive | [YAML](clash-domain/OneDrive.yaml) · [MRS](clash-domain/OneDrive.mrs) |
+| OneDrive | `domain` | 525 | ⛅ OneDrive | [YAML](clash-domain/OneDrive.yaml) · [MRS](clash-domain/OneDrive.mrs) |
 | OneDrive | `ipcidr` | 3 | ⛅ OneDrive | [YAML](clash-ipcidr/OneDrive-ipcidr.yaml) · [MRS](clash-ipcidr/OneDrive-ipcidr.mrs) |
 | OneDrive | `classical` | 9 | ⛅ OneDrive | [YAML](clash-classic/OneDrive-classic.yaml) |
 | Microsoft | `domain` | 763 | 🪟 Microsoft | [YAML](clash-domain/Microsoft.yaml) · [MRS](clash-domain/Microsoft.mrs) |
@@ -65,7 +65,7 @@
 | Proxy | `domain` | 30,103 | 🌠 节点选择 | [YAML](clash-domain/Proxy.yaml) · [MRS](clash-domain/Proxy.mrs) |
 | Proxy | `ipcidr` | 119 | 🌠 节点选择 | [YAML](clash-ipcidr/Proxy-ipcidr.yaml) · [MRS](clash-ipcidr/Proxy-ipcidr.mrs) |
 | Proxy | `classical` | 39 | 🌠 节点选择 | [YAML](clash-classic/Proxy-classic.yaml) |
-| China | `domain` | 113,140 | DIRECT | [YAML](clash-domain/China.yaml) · [MRS](clash-domain/China.mrs) |
+| China | `domain` | 113,187 | DIRECT | [YAML](clash-domain/China.yaml) · [MRS](clash-domain/China.mrs) |
 | China | `ipcidr` | 12,568 | DIRECT | [YAML](clash-ipcidr/China-ipcidr.yaml) · [MRS](clash-ipcidr/China-ipcidr.mrs) |
 | China | `classical` | 101 | DIRECT | [YAML](clash-classic/China-classic.yaml) |
 

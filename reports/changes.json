@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:23:33+00:00",
-  "generation": "ca2687950f40334b0178c75d9a3c9e1c45cf61827dd78e53c10473f3bb27c7fc",
+  "generated_at": "2027-01-02T02:23:50+00:00",
+  "generation": "498c5f6c019090b53f9c3499d9a7bfee12d3c2a63189616db35b0f1853092448",
   "changed": true,
   "files": [
     {
@@ -146,20 +146,16 @@
     },
     {
       "path": "clash-domain/AI.yaml",
-      "before": 1145,
+      "before": 1146,
       "after": 1146,
-      "added": [
-        "+.workbuddy.ai"
-      ],
+      "added": [],
       "removed": []
     },
     {
       "path": "clash-domain/America.yaml",
-      "before": 2082,
+      "before": 2083,
       "after": 2083,
-      "added": [
-        "+.protobuf.dev"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -179,47 +175,135 @@
     {
       "path": "clash-domain/China.yaml",
       "before": 113140,
-      "after": 113140,
-      "added": [],
-      "removed": []
-    },
-    {
-      "path": "clash-domain/ChinaMedia.yaml",
-      "before": 5711,
-      "after": 5713,
+      "after": 113187,
       "added": [
-        "+.blzstatic.com",
-        "+.effirst.com"
+        "+.5dinc.com",
+        "+.advantagex.co",
+        "+.agentos-worker.net",
+        "+.attrifytech.com",
+        "+.bidmatrixdsp.com",
+        "+.bigdataxy.com",
+        "+.catarc.tech",
+        "+.chiffonmai.cloud",
+        "+.compass-fit.jp",
+        "+.dwz0.cc",
+        "+.eodeliver.com",
+        "+.ezijing.com",
+        "+.hainanyuanyu.com",
+        "+.healthlinkiot.com",
+        "+.heytapvideomode.com",
+        "+.huazan.com",
+        "+.iflypix.com",
+        "+.kantai8.com",
+        "+.kdfpy.com",
+        "+.kingdeect.com",
+        "+.kingdeepay.com",
+        "+.leisudata.com",
+        "+.microad.jp",
+        "+.microad.net",
+        "+.mingluji.com",
+        "+.miniscloud.com",
+        "+.moyincloud.com",
+        "+.nassch.com",
+        "+.nihaocdn.com",
+        "+.packyapi.com",
+        "+.qingyxr.com",
+        "+.roai.cloud",
+        "+.rtnsvc.com",
+        "+.shangou.com",
+        "+.spsspro.com",
+        "+.tec-do.com",
+        "+.tianheshiye.com",
+        "+.wkfm.net",
+        "+.xfb365.com",
+        "+.xianyu.com",
+        "+.xiaopeng.link",
+        "+.xunfeihealthcare.com",
+        "+.yonsuite.com",
+        "+.yundeeiot.com",
+        "+.yunmu.plus",
+        "+.yxtv.online",
+        "+.zmoyun.com"
       ],
       "removed": []
     },
     {
-      "path": "clash-domain/Direct.yaml",
-      "before": 2178,
-      "after": 2180,
+      "path": "clash-domain/ChinaMedia.yaml",
+      "before": 5713,
+      "after": 5741,
       "added": [
-        "+.cass.cn",
-        "+.oschina.cn"
+        "+.caiwennews.com",
+        "+.cb.com.cn",
+        "+.cbjai.com.cn",
+        "+.cbndata.com",
+        "+.cbnet.com.cn",
+        "+.cbnweek.com",
+        "+.cnfin.com",
+        "+.cnii.com.cn",
+        "+.cnledw.com",
+        "+.dramx.com",
+        "+.dtcj.com",
+        "+.hstong.com",
+        "+.hyhudong.com",
+        "+.jhnews.com.cn",
+        "+.jinhua.com.cn",
+        "+.lmtw.com",
+        "+.manjuu.com",
+        "+.mengya.com",
+        "+.mipay.net",
+        "+.mixiaojin.com",
+        "+.mt.cn",
+        "+.nfncb.cn",
+        "+.nfnews.com",
+        "+.nfzmy.com",
+        "+.qiandai.com",
+        "+.rmlt.com.cn",
+        "+.sumg.com.cn",
+        "+.trendforce.cn",
+        "+.weiyangx.com",
+        "+.whb.cn",
+        "+.xiaomiauto.com",
+        "+.yemacaijing.com"
+      ],
+      "removed": [
+        "live.plus.jinhua.com.cn",
+        "live2.plus.jinhua.com.cn",
+        "stream.jinhua.com.cn",
+        "stream2.jinhua.com.cn"
+      ]
+    },
+    {
+      "path": "clash-domain/Direct.yaml",
+      "before": 2180,
+      "after": 2192,
+      "added": [
+        "+.abchina.com.cn",
+        "+.aibank.com",
+        "+.citicaibank.cn",
+        "+.crbank.com.cn",
+        "+.hsbank.com.cn",
+        "+.jsbchina.cn",
+        "+.nbcb.com.cn",
+        "+.oafimg.cn",
+        "+.openatom.cn",
+        "+.openeuler.org",
+        "+.openloongarch.cn",
+        "+.suzhoubank.com"
       ],
       "removed": []
     },
     {
       "path": "clash-domain/Google.yaml",
-      "before": 899,
+      "before": 901,
       "after": 901,
-      "added": [
-        "+.adsbygoogle.com",
-        "+.googlegroups.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
       "path": "clash-domain/HK.yaml",
-      "before": 1028,
+      "before": 1029,
       "after": 1029,
-      "added": [
-        "+.blzstatic.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -231,11 +315,9 @@
     },
     {
       "path": "clash-domain/Media.yaml",
-      "before": 11120,
+      "before": 11121,
       "after": 11121,
-      "added": [
-        "+.nudeov.com"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -261,31 +343,23 @@
     },
     {
       "path": "clash-domain/OneDrive.yaml",
-      "before": 523,
-      "after": 524,
+      "before": 524,
+      "after": 525,
       "added": [
-        "+.edgev.duckdns.org",
-        "+.tracker.iperson.xyz",
-        "tracker.fnix.net"
+        "+.tracker.enitin.xyz",
+        "+.tracker.swarm.vrma.dev",
+        "tracker.iperson.xyz"
       ],
       "removed": [
-        "+.tracker.fnix.net",
-        "tracker.iperson.xyz"
+        "+.tr.btube3.com",
+        "+.tracker.iperson.xyz"
       ]
     },
     {
       "path": "clash-domain/Proxy.yaml",
-      "before": 30096,
+      "before": 30103,
       "after": 30103,
-      "added": [
-        "+.adsbygoogle.com",
-        "+.blzstatic.com",
-        "+.nudeov.com",
-        "+.protobuf.dev",
-        "+.scriptcat.org",
-        "+.tt.ru",
-        "+.workbuddy.ai"
-      ],
+      "added": [],
       "removed": []
     },
     {
@@ -305,8 +379,10 @@
     {
       "path": "clash-domain/Tencent.yaml",
       "before": 2599,
-      "after": 2599,
-      "added": [],
+      "after": 2600,
+      "added": [
+        "+.tencentmeeting.cn"
+      ],
       "removed": []
     },
     {
@@ -325,15 +401,10 @@
     },
     {
       "path": "clash-ipcidr/AI-ipcidr.yaml",
-      "before": 167,
+      "before": 166,
       "after": 166,
-      "added": [
-        "2a03:2887:ff04::/46"
-      ],
-      "removed": [
-        "2a03:2887:ff05::/48",
-        "2a03:2887:ff06::/47"
-      ]
+      "added": [],
+      "removed": []
     },
     {
       "path": "clash-ipcidr/Apple-ipcidr.yaml",
@@ -372,155 +443,10 @@
     },
     {
       "path": "clash-ipcidr/Google-ipcidr.yaml",
-      "before": 6698,
+      "before": 6733,
       "after": 6733,
-      "added": [
-        "136.36.160.0/19",
-        "2605:a601:1310::/47",
-        "2605:a601:1312:1000::/54",
-        "2605:a601:1312:1400::/56",
-        "2605:a601:1312:1501::/64",
-        "2605:a601:1312:1502::/63",
-        "2605:a601:1312:1504::/62",
-        "2605:a601:1312:1508::/61",
-        "2605:a601:1312:1510::/60",
-        "2605:a601:1312:1520::/59",
-        "2605:a601:1312:1540::/58",
-        "2605:a601:1312:1580::/57",
-        "2605:a601:1312:1600::/55",
-        "2605:a601:1312:1800::/53",
-        "2605:a601:1312:2000::/51",
-        "2605:a601:1312:4000::/50",
-        "2605:a601:1312:8000::/49",
-        "2605:a601:1312::/52",
-        "2605:a601:1313::/48",
-        "2605:a601:1314::/46",
-        "2605:a601:8034::/48",
-        "2605:a601:9c45:8000::/52",
-        "2605:a601:9c45:9001::/64",
-        "2605:a601:9c45:9002::/63",
-        "2605:a601:9c45:9004::/62",
-        "2605:a601:9c45:9008::/61",
-        "2605:a601:9c45:9010::/60",
-        "2605:a601:9c45:9020::/59",
-        "2605:a601:9c45:9040::/58",
-        "2605:a601:9c45:9080::/57",
-        "2605:a601:9c45:9100::/56",
-        "2605:a601:9c45:9200::/55",
-        "2605:a601:9c45:9400::/54",
-        "2605:a601:9c45:9800::/53",
-        "2605:a601:9c45:a000::/51",
-        "2605:a601:a33d:8000::/50",
-        "2605:a601:a33d::/49",
-        "2605:a601:a33d:c000::/51",
-        "2605:a601:a33d:e000::/53",
-        "2605:a601:a33d:e800::/54",
-        "2605:a601:a33d:ec00::/56",
-        "2605:a601:a33d:ed01::/64",
-        "2605:a601:a33d:ed02::/63",
-        "2605:a601:a33d:ed04::/62",
-        "2605:a601:a33d:ed08::/61",
-        "2605:a601:a33d:ed10::/60",
-        "2605:a601:a33d:ed20::/59",
-        "2605:a601:a33d:ed40::/58",
-        "2605:a601:a33d:ed80::/57",
-        "2605:a601:a33d:ee00::/55",
-        "2605:a601:a33d:f000::/52",
-        "2605:a601:a400::/45",
-        "2605:a601:a408::/47",
-        "2605:a601:a40a:4000::/51",
-        "2605:a601:a40a:6000::/52",
-        "2605:a601:a40a:7000::/53",
-        "2605:a601:a40a:7800::/54",
-        "2605:a601:a40a:7c00::/55",
-        "2605:a601:a40a:7e00::/56",
-        "2605:a601:a40a:7f01::/64",
-        "2605:a601:a40a:7f02::/63",
-        "2605:a601:a40a:7f04::/62",
-        "2605:a601:a40a:7f08::/61",
-        "2605:a601:a40a:7f10::/60",
-        "2605:a601:a40a:7f20::/59",
-        "2605:a601:a40a:7f40::/58",
-        "2605:a601:a40a:7f80::/57",
-        "2605:a601:a40a:8000::/49",
-        "2605:a601:a40a::/50",
-        "2605:a601:a40b::/48",
-        "2605:a601:a40c::/46",
-        "2605:a601:a410::/44",
-        "2605:a601:a420::/43",
-        "2605:a601:a7e0:4000::/52",
-        "2605:a601:a7e0:5000::/53",
-        "2605:a601:a7e0:5800::/55",
-        "2605:a601:a7e0:5a00::/56",
-        "2605:a601:a7e0:5b01::/64",
-        "2605:a601:a7e0:5b02::/63",
-        "2605:a601:a7e0:5b04::/62",
-        "2605:a601:a7e0:5b08::/61",
-        "2605:a601:a7e0:5b10::/60",
-        "2605:a601:a7e0:5b20::/59",
-        "2605:a601:a7e0:5b40::/58",
-        "2605:a601:a7e0:5b80::/57",
-        "2605:a601:a7e0:5c00::/54",
-        "2605:a601:a7e0:6000::/51",
-        "2605:a601:a7e0::/50",
-        "2605:a601:aa90::/44"
-      ],
-      "removed": [
-        "136.36.160.0/22",
-        "136.36.164.0/23",
-        "136.36.166.0/24",
-        "136.36.167.0/26",
-        "136.36.167.113/32",
-        "136.36.167.114/31",
-        "136.36.167.116/30",
-        "136.36.167.120/29",
-        "136.36.167.128/25",
-        "136.36.167.64/27",
-        "136.36.167.96/28",
-        "136.36.168.0/21",
-        "136.36.176.0/20",
-        "2605:a601:1310::/45",
-        "2605:a601:8034:2000::/53",
-        "2605:a601:8034:2800::/54",
-        "2605:a601:8034:2c00::/55",
-        "2605:a601:8034:2e01::/64",
-        "2605:a601:8034:2e02::/63",
-        "2605:a601:8034:2e04::/62",
-        "2605:a601:8034:2e08::/61",
-        "2605:a601:8034:2e10::/60",
-        "2605:a601:8034:2e20::/59",
-        "2605:a601:8034:2e40::/58",
-        "2605:a601:8034:2e80::/57",
-        "2605:a601:8034:2f00::/56",
-        "2605:a601:8034:3000::/52",
-        "2605:a601:8034:4000::/50",
-        "2605:a601:8034:8000::/49",
-        "2605:a601:8034::/51",
-        "2605:a601:9c45:8000::/50",
-        "2605:a601:a33d::/48",
-        "2605:a601:a400::/42",
-        "2605:a601:a7e0::/49",
-        "2605:a601:aa90::/46",
-        "2605:a601:aa94::/48",
-        "2605:a601:aa95:4000::/52",
-        "2605:a601:aa95:5000::/53",
-        "2605:a601:aa95:5801::/64",
-        "2605:a601:aa95:5802::/63",
-        "2605:a601:aa95:5804::/62",
-        "2605:a601:aa95:5808::/61",
-        "2605:a601:aa95:5810::/60",
-        "2605:a601:aa95:5820::/59",
-        "2605:a601:aa95:5840::/58",
-        "2605:a601:aa95:5880::/57",
-        "2605:a601:aa95:5900::/56",
-        "2605:a601:aa95:5a00::/55",
-        "2605:a601:aa95:5c00::/54",
-        "2605:a601:aa95:6000::/51",
-        "2605:a601:aa95:8000::/49",
-        "2605:a601:aa95::/50",
-        "2605:a601:aa96::/47",
-        "2605:a601:aa98::/45"
-      ]
+      "added": [],
+      "removed": []
     },
     {
       "path": "clash-ipcidr/HK-ipcidr.yaml",
@@ -678,7 +604,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev-cn.yaml",
       "format": "auto",
-      "entries": 150,
+      "entries": 154,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -766,7 +692,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-bank-cn.yaml",
       "format": "auto",
-      "entries": 140,
+      "entries": 148,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -822,7 +748,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-dev-cn.yaml",
       "format": "auto",
-      "entries": 150,
+      "entries": 154,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1439,8 +1365,8 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.yaml",
       "format": "auto",
       "entries": 260,
-      "failures": 14,
-      "failed_days": 7,
+      "failures": 15,
+      "failed_days": 8,
       "error": "条目数从 260 骤降到 129，疑似上游异常"
     },
     {
@@ -1574,7 +1500,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/cn.yaml",
       "format": "auto",
-      "entries": 108686,
+      "entries": 108733,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -1782,7 +1708,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.yaml",
       "format": "auto",
-      "entries": 691,
+      "entries": 697,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2046,7 +1972,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-social-media-cn.yaml",
       "format": "auto",
-      "entries": 117,
+      "entries": 118,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2054,7 +1980,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.yaml",
       "format": "auto",
-      "entries": 464,
+      "entries": 488,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2078,7 +2004,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.yaml",
       "format": "auto",
-      "entries": 1218,
+      "entries": 1220,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2166,7 +2092,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/xiaomi.yaml",
       "format": "auto",
-      "entries": 72,
+      "entries": 75,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2198,7 +2124,7 @@
     {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/meituan.yaml",
       "format": "auto",
-      "entries": 19,
+      "entries": 21,
       "failures": 0,
       "failed_days": 0,
       "error": ""
@@ -2328,9 +2254,9 @@
   "optimization": [
     {
       "collections": "Direct",
-      "input": 3992,
-      "output": 2768,
-      "duplicates": 359,
+      "input": 4008,
+      "output": 2780,
+      "duplicates": 363,
       "covered": 22,
       "merged": 859
     },
@@ -2368,9 +2294,9 @@
     },
     {
       "collections": "Tencent",
-      "input": 3378,
-      "output": 2652,
-      "duplicates": 558,
+      "input": 3384,
+      "output": 2653,
+      "duplicates": 563,
       "covered": 167,
       "merged": 0
     },
@@ -2448,19 +2374,19 @@
     },
     {
       "collections": "ChinaMedia",
-      "input": 10237,
-      "output": 7458,
+      "input": 10269,
+      "output": 7486,
       "duplicates": 2250,
-      "covered": 449,
+      "covered": 453,
       "merged": 117
     },
     {
       "collections": "OneDrive",
       "input": 914,
-      "output": 536,
+      "output": 537,
       "duplicates": 240,
       "covered": 45,
-      "merged": 150
+      "merged": 148
     },
     {
       "collections": "Microsoft",
@@ -2488,8 +2414,8 @@
     },
     {
       "collections": "China",
-      "input": 501070,
-      "output": 125809,
+      "input": 501117,
+      "output": 125856,
       "duplicates": 333117,
       "covered": 618,
       "merged": 41526

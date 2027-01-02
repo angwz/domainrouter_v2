@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2027-01-01 10:23:33 (UTC+8)
+# UPDATED: 2027-01-02 10:23:50 (UTC+8)
 # TYPE: domain
-# TOTAL: 5713
+# TOTAL: 5741
 # SOURCE A: MetaCubeX · geosite/category-social-media-cn.yaml
 # SOURCE B: MetaCubeX · geosite/category-media-cn.yaml
 # SOURCE C: blackmatrix7 · ChinaMedia/ChinaMedia.list
@@ -814,6 +814,7 @@ payload:
   - '+.cainiao-inc.com'        # L M
   - '+.cainiao.com'            # L M  覆盖 +.v6-adashx.ut.cainiao.com L
   - '+.cainiaoyizhan.com'      # L
+  - '+.caiwennews.com'         # B
   - '+.caixin.com'             # B
   - '+.caiyu.com'              # H I
   - '+.callersbane.com'        # E F G
@@ -831,6 +832,8 @@ payload:
   - '+.capturingreality.com'   # E G
   - '+.cbinews.com'            # B
   - '+.cbjq.com'               # E
+  - '+.cbndata.com'            # B
+  - '+.cbnweek.com'            # B
   - '+.ccidcom.com'            # B
   - '+.cctime.com'             # B
   - '+.cctv.cn'                # B C  覆盖 liveop.cctv.cn D
@@ -1114,11 +1117,13 @@ payload:
   - '+.cmread.com'             # V
   - '+.cmvideo.cn'             # C V Y  覆盖 gslbserv.itv.cmvideo.cn D
   - '+.cncrivals.com'          # E F G
+  - '+.cnfin.com'              # B
   - '+.cnfol.com'              # B
   - '+.cnfolimg.com'           # B
   - '+.cnfood.cn'              # B
   - '+.cnhubei.com'            # B
   - '+.cnjsun.com'             # M
+  - '+.cnledw.com'             # B
   - '+.cnmo.com'               # B
   - '+.cnpharm.com'            # B
   - '+.cnr.cn'                 # B  覆盖 ngcdn001.cnr.cn D, ngcdn002.cnr.cn D 等 18 条
@@ -1340,9 +1345,11 @@ payload:
   - '+.dragonage.com'          # E F G
   - '+.dragonagekeep.com'      # E F G
   - '+.dragonagemovie.com'     # E F G
+  - '+.dramx.com'              # B
   - '+.dratio.com'             # L M
   - '+.dreamcast.hk'           # C
   - '+.drmario-world.com'      # E F G
+  - '+.dtcj.com'               # B
   - '+.du-xiaomai.com'         # S
   - '+.duanqu.com'             # L
   - '+.duapp-preview.com'      # S
@@ -2136,6 +2143,7 @@ payload:
   - '+.hoyolab.com'            # E G
   - '+.hoyoverse.com'          # E G  覆盖 +.log-upload-os.hoyoverse.com E G
   - '+.hpearx.com'             # M
+  - '+.hstong.com'             # A
   - '+.hsw.cn'                 # B
   - '+.http.cn'                # M
   - '+.htyssdf.com'            # M
@@ -2251,6 +2259,7 @@ payload:
   - '+.hxnews.com'             # B
   - '+.hycdn.cn'               # E
   - '+.hycdn.com'              # E
+  - '+.hyhudong.com'           # E
   - '+.hypergryph.cn'          # E
   - '+.hypergryph.com'         # E
   - '+.hypergryph.net'         # E
@@ -2702,6 +2711,7 @@ payload:
   - '+.livechina.cn'           # B C
   - '+.livechina.com'          # B C
   - '+.livehwc3.cn'            # N O
+  - '+.lmtw.com'               # B
   - '+.lofter.com'             # AB AC
   - '+.logiseasy.com'          # H I
   - '+.lol-europe.com'         # E F G
@@ -2752,6 +2762,7 @@ payload:
   - '+.maindown4399.com'       # E
   - '+.maitix.com'             # L M
   - '+.makearmanotwar.com'     # E G
+  - '+.manjuu.com'             # E
   - '+.maoercdn.com'           # C
   - '+.maoyan.com'             # T U
   - '+.mappcloud.com'          # L
@@ -2782,6 +2793,7 @@ payload:
   - '+.meipian.me'             # A
   - '+.meituan.com'            # T U
   - '+.meituan.net'            # T U
+  - '+.mengya.com'             # B
   - '+.metalrevolution.com'    # E
   - '+.mftianshanam.com'       # M
   - '+.mgslb.cn'               # Q
@@ -2864,6 +2876,7 @@ payload:
   - '+.mios.cn'                # Q
   - '+.miot-spec.org'          # P Q
   - '+.mipay.com'              # P Q
+  - '+.mipay.net'              # P
   - '+.mipcdn.com'             # R S
   - '+.mipengine.com'          # S
   - '+.mipengine.org'          # S
@@ -2887,6 +2900,7 @@ payload:
   - '+.miui.cn'                # Q
   - '+.miui.com'               # P Q  覆盖 +.tracking.miui.com P, +.adv.sec.miui.com P 等 4 条
   - '+.miwifi.com'             # P Q
+  - '+.mixiaojin.com'          # P
   - '+.mixinshe.com'           # Q
   - '+.miyoushe.com'           # E
   - '+.miyun.com'              # Q
@@ -2922,6 +2936,7 @@ payload:
   - '+.mszdld.cn'              # E
   - '+.mszdld.com'             # E
   - '+.mszdld.net'             # E
+  - '+.mt.cn'                  # T
   - '+.mt3.com'                # M
   - '+.mtmyg.com'              # M
   - '+.mtyun.com'              # T U
@@ -3011,8 +3026,11 @@ payload:
   - '+.nextworkshop.net'       # E
   - '+.nexus-cdn.com'          # E G
   - '+.nexusmods.com'          # E G
+  - '+.nfncb.cn'               # B
+  - '+.nfnews.com'             # B
   - '+.nfpeople.com'           # B
   - '+.nfsworld.com'           # E F G
+  - '+.nfzmy.com'              # B
   - '+.nghmesc.com'            # M
   - '+.nhcilab.com'            # M
   - '+.nhmuni.com'             # S
@@ -3234,6 +3252,7 @@ payload:
   - '+.qbitai.com'             # B
   - '+.qgnvbc.com'             # M
   - '+.qgyksr.com'             # M
+  - '+.qiandai.com'            # T
   - '+.qiandunvpn.com'         # M
   - '+.qianliaowang.com'       # A
   - '+.qianlong.com'           # B
@@ -3814,6 +3833,7 @@ payload:
   - '+.tqiangg.net'            # M
   - '+.tradaquan.com'          # S
   - '+.traveldaily.cn'         # B
+  - '+.trendforce.cn'          # B
   - '+.treyarch.com'           # E G
   - '+.trfgvb.com'             # M
   - '+.tsm-yuntrust.com'       # M
@@ -3955,12 +3975,14 @@ payload:
   - '+.weibopay.com'           # A
   - '+.weiphone.net'           # B
   - '+.weiyang.cn'             # AB
+  - '+.weiyangx.com'           # B
   - '+.wenku.in'               # S
   - '+.wenyupages.com'         # C
   - '+.wfdata.club'            # B
   - '+.wgcdn.co'               # E G
   - '+.wgcrowd.io'             # E G
   - '+.whalecloud.com'         # L M
+  - '+.whb.cn'                 # B
   - '+.wii-u.com'              # E F G
   - '+.wiifit.com'             # E F G
   - '+.wiifitu.com'            # E F G
@@ -4070,6 +4092,7 @@ payload:
   - '+.xiaomi.com'             # P Q  覆盖 +.ad.xiaomi.com P, +.ad1.xiaomi.com P 等 14 条
   - '+.xiaomi.net'             # P Q  覆盖 +.sentry.d.xiaomi.net P
   - '+.xiaomi.org'             # Q
+  - '+.xiaomiauto.com'         # P
   - '+.xiaomicache.com'        # Q
   - '+.xiaomicorp.cn'          # Q
   - '+.xiaomicorp.com'         # Q
@@ -4160,6 +4183,7 @@ payload:
   - '+.ydvip00as.com'          # M
   - '+.ydvip00at.com'          # M
   - '+.yeah.net'               # AB AC
+  - '+.yemacaijing.com'        # B
   - '+.yesky.com'              # B
   - '+.yeyingkf.com'           # S
   - '+.yeyou.com'              # B E
@@ -4395,6 +4419,9 @@ payload:
   - '+.bnetshopus.akamaized.net'  # F  合并 bnetshopus.akamaized.net E G
   - '+.caijing.com.cn'         # B
   - '+.cainiao.com.cn'         # L M
+  - '+.cb.com.cn'              # B
+  - '+.cbjai.com.cn'           # B
+  - '+.cbnet.com.cn'           # B
   - '+.ccn.com.cn'             # B
   - '+.ccreports.com.cn'       # B
   - '+.cctv.com.cn'            # B
@@ -4423,6 +4450,7 @@ payload:
   - '+.cm.ipinyou.com'         # M
   - '+.cmft.com.cn'            # V
   - '+.cneo.com.cn'            # B
+  - '+.cnii.com.cn'            # B
   - '+.cnms.net.cn'            # B C
   - '+.cns.com.cn'             # B
   - '+.cntv.com.cn'            # B C
@@ -4506,9 +4534,11 @@ payload:
   - '+.jd.com.cn'              # H I
   - '+.jdl.com.cn'             # H I
   - '+.jfdaily.com.cn'         # B
+  - '+.jhnews.com.cn'          # B
   - '+.jhwan.com.cn'           # J K
   - '+.jiemian.com.cn'         # B
   - '+.jinantimes.com.cn'      # B
+  - '+.jinhua.com.cn'          # B  覆盖 stream.jinhua.com.cn D, stream2.jinhua.com.cn D 等 4 条
   - '+.jisuqiang.com.cn'       # M
   - '+.jrj.com.cn'             # B
   - '+.juhuiwan.com.cn'        # J K
@@ -4596,6 +4626,7 @@ payload:
   - '+.riot-store.co.kr'       # E G
   - '+.riotgames.co.kr'        # E F G
   - '+.riotgames.zendesk.com'  # F
+  - '+.rmlt.com.cn'            # B
   - '+.roblox-api.arkoselabs.com'  # E G
   - '+.roblox.co.jp'           # E G
   - '+.roblox.co.uk'           # E G
@@ -4623,6 +4654,7 @@ payload:
   - '+.steamuserimages-a.akamaihd.net'  # F  合并 steamuserimages-a.akamaihd.net E G
   - '+.steamvideo-a.akamaihd.net'  # F  合并 steamvideo-a.akamaihd.net E G
   - '+.store-cdn.huami.com'    # Q
+  - '+.sumg.com.cn'            # B
   - '+.supermariobros.com.cn'  # E F G
   - '+.supersmashbros.com.cn'  # E F G
   - '+.tangping.com.cn'        # M
@@ -5635,7 +5667,6 @@ payload:
   - 'stream.fhtv.net.cn'       # D
   - 'stream.gsqytv.com.cn'     # D
   - 'stream.gstv.com.cn'       # D
-  - 'stream.jinhua.com.cn'     # D
   - 'stream.jmtv.com.cn'       # D
   - 'stream.lytv.net.cn'       # D
   - 'stream.rcs.revma.com'     # D
@@ -5643,7 +5674,6 @@ payload:
   - 'stream.slave.jxtvnet.tv'  # D
   - 'stream.superfm99-1.com.tw'  # D
   - 'stream.ycgbtv.com.cn'     # D
-  - 'stream2.jinhua.com.cn'    # D
   - 'stream2.liveyun.hoge.cn'  # D
   - 'stream4.liveyun.hoge.cn'  # D
   - 'streamer.ksntv.com.cn'    # D
@@ -5712,8 +5742,6 @@ payload:
   - 'jiayu.live.tempsource.cjyun.org'  # D
   - 'keonline.shanghai.liveplay.qq.com'  # D
   - 'lichuan.live.tempsource.cjyun.org'  # D
-  - 'live.plus.jinhua.com.cn'  # D
-  - 'live2.plus.jinhua.com.cn'  # D
   - 'livecdn.pull.cdbs.com.cn'  # D
   - 'local.live.jxtvcn.com.cn'  # D
   - 'm-tvlmedia.public.bcs.ysten.com'  # D

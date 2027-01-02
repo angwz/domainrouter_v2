@@ -1,9 +1,9 @@
 # NAME: OneDrive
 # GROUP: ⛅ OneDrive
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2027-01-01 10:23:33 (UTC+8)
+# UPDATED: 2027-01-02 10:23:50 (UTC+8)
 # TYPE: domain
-# TOTAL: 524
+# TOTAL: 525
 # SOURCE A: MetaCubeX · geosite/onedrive.yaml
 # SOURCE B: blackmatrix7 · OneDrive/OneDrive.list
 # SOURCE C: MetaCubeX · geosite/category-pt.yaml
@@ -308,7 +308,6 @@ payload:
   - '+.torrent.eu.org'         # D  覆盖 +.tracker.torrent.eu.org E, tracker.torrent.eu.org F
   - '+.tr.abiir.top'           # E  合并 tr.abiir.top F
   - '+.tr.abir.ga'             # E  合并 tr.abir.ga D
-  - '+.tr.btube3.com'          # E
   - '+.tr.nyacat.pw'           # E  合并 tr.nyacat.pw D F
   - '+.tr3.ysagin.top'         # E  合并 tr3.ysagin.top D
   - '+.tr4ck3r.duckdns.org'    # E  合并 tr4ck3r.duckdns.org D F
@@ -323,6 +322,7 @@ payload:
   - '+.tracker.cyberia.is'     # E
   - '+.tracker.ducks.party'    # E  合并 tracker.ducks.party D F
   - '+.tracker.edkj.club'      # E  合并 tracker.edkj.club D
+  - '+.tracker.enitin.xyz'     # E
   - '+.tracker.eu.org'         # D  覆盖 +.1.tracker.eu.org E
   - '+.tracker.evergarden.uk'  # E  合并 tracker.evergarden.uk D
   - '+.tracker.fastpeer.top'   # E
@@ -332,7 +332,6 @@ payload:
   - '+.tracker.gmi.gd'         # E  合并 tracker.gmi.gd D F
   - '+.tracker.ilibr.org'      # E  合并 tracker.ilibr.org D
   - '+.tracker.internetwarriors.net'  # E  合并 tracker.internetwarriors.net D
-  - '+.tracker.iperson.xyz'    # E  合并 tracker.iperson.xyz F
   - '+.tracker.ixuexi.click'   # E  合并 tracker.ixuexi.click D
   - '+.tracker.jdx3.org'       # E
   - '+.tracker.kagami.blog'    # E
@@ -369,6 +368,7 @@ payload:
   - '+.pt.xauat.edu.cn'        # C E
   - '+.skydrive.wns.windows.com'  # B
   - '+.tracker.cn.nyaa.net'    # E  合并 tracker.cn.nyaa.net D
+  - '+.tracker.swarm.vrma.dev'  # E
   - '021912.xyz'               # F
   - '60-fps.org'               # D
   - '6ahddutb1ucc3cp.ru'       # D F
@@ -477,6 +477,7 @@ payload:
   - 'tracker.gigatorrents.ws'  # D
   - 'tracker.halfchub.club'    # D
   - 'tracker.hismz.cn'         # D F
+  - 'tracker.iperson.xyz'      # F
   - 'tracker.ipfsscan.io'      # D
   - 'tracker.ipv6tracker.org'  # D
   - 'tracker.iro.moe'          # D

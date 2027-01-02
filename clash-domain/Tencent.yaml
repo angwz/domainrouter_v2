@@ -1,9 +1,9 @@
 # NAME: Tencent
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2026-12-31 10:06:47 (UTC+8)
+# UPDATED: 2027-01-02 10:23:50 (UTC+8)
 # TYPE: domain
-# TOTAL: 2599
+# TOTAL: 2600
 # SOURCE A: blackmatrix7 · WeChat/WeChat.list
 # SOURCE B: blackmatrix7 · TencentVideo/TencentVideo.list
 # SOURCE C: MetaCubeX · geosite/tencent-games.yaml
@@ -998,7 +998,7 @@ payload:
   - '+.qlivewebrtc2.cn'       # E
   - '+.qlivewebrtc2.com'      # E
   - '+.qlogo.cn'              # A D E
-  - '+.qmail.com'             # E
+  - '+.qmail.com'             # D E
   - '+.qmrms.com'             # E
   - '+.qmtjgame.com'          # E
   - '+.qpic.cn'               # A D E
@@ -1111,7 +1111,7 @@ payload:
   - '+.romzj.com'             # E
   - '+.rongshuxia.com'        # D
   - '+.rootjl.com'            # E
-  - '+.rtxapp.com'            # E
+  - '+.rtxapp.com'            # D E
   - '+.rtxonline.com'         # E
   - '+.rumt-sg.com'           # D
   - '+.rumt-us.com'           # D
@@ -1708,7 +1708,8 @@ payload:
   - '+.tencentmaas.com'       # D
   - '+.tencentmdb.cn'         # E
   - '+.tencentmdb.com'        # E
-  - '+.tencentmeeting.com'    # E
+  - '+.tencentmeeting.cn'     # D
+  - '+.tencentmeeting.com'    # D E
   - '+.tencentmfa.cn'         # E
   - '+.tencentmfa.com'        # E
   - '+.tencentmind.com'       # E
@@ -1743,7 +1744,7 @@ payload:
   - '+.tencentsmhuc.com'      # E
   - '+.tencentsource.com'     # E
   - '+.tencentstart.com'      # C D E
-  - '+.tencentsuite.com'      # E
+  - '+.tencentsuite.com'      # D E
   - '+.tencentsurvey.com'     # E
   - '+.tencentsurvey.net'     # E
   - '+.tencenttcr.cn'         # E
@@ -2271,7 +2272,7 @@ payload:
   - '+.wxscan.cn'             # E
   - '+.wxshops.co'            # E
   - '+.wxutil.com'            # E
-  - '+.wxworklive.com'        # E
+  - '+.wxworklive.com'        # D E
   - '+.wxxd.co'               # E
   - '+.wzrygcht.com'          # E
   - '+.xbec-tencentclb.cloud'  # E

@@ -1,9 +1,9 @@
 # NAME: Direct
 # GROUP: DIRECT
 # REPO: https://github.com/angwz/domainrouter_v2
-# UPDATED: 2027-01-01 10:23:33 (UTC+8)
+# UPDATED: 2027-01-02 10:23:50 (UTC+8)
 # TYPE: domain
-# TOTAL: 2180
+# TOTAL: 2192
 # SOURCE A: my.wei
 # SOURCE B: MetaCubeX · geosite/azure%40cn.yaml
 # SOURCE C: ruleset.skk.moe · non_ip/microsoft_cdn.txt
@@ -75,6 +75,7 @@ payload:
   - '+.aggresmart.com'             # B
   - '+.ai-indeed.com'              # V
   - '+.ai-yyds.com'                # A
+  - '+.aibank.com'                 # U
   - '+.aichaoxing.com'             # J
   - '+.airitilibrary.cn'           # J
   - '+.aispeech.com'               # V
@@ -266,6 +267,7 @@ payload:
   - '+.cignacmb-ipmi.com'          # U
   - '+.cignacmb.com'               # U
   - '+.cignacmbamc.com'            # U
+  - '+.citicaibank.cn'             # U
   - '+.citicbank.com'              # U
   - '+.citiccapital.com'           # U
   - '+.citiciam.com'               # U
@@ -461,6 +463,7 @@ payload:
   - '+.jinglingbiaozhu.com'        # K AB
   - '+.jinrishici.com'             # K AB
   - '+.joying.com'                 # U
+  - '+.jsbchina.cn'                # U
   - '+.juejin.cn'                  # K AB
   - '+.juejin.im'                  # K AB
   - '+.kaifayun.com'               # K AB
@@ -554,13 +557,17 @@ payload:
   - '+.nwcdcloud.cn'               # M N T
   - '+.nwcddns.cn'                 # M N T
   - '+.nwcdinfosec.cn'             # M N T
+  - '+.oafimg.cn'                  # K AB
   - '+.obriccloud.com'             # V
   - '+.obricclouddw.com'           # V
   - '+.oceancloudapi.com'          # V
   - '+.oend.net'                   # K AB
   - '+.oklink.com'                 # AA
   - '+.oojsq.com'                  # O
+  - '+.openatom.cn'                # K AB
+  - '+.openeuler.org'              # K AB
   - '+.openkylin.top'              # K AB
+  - '+.openloongarch.cn'           # K AB
   - '+.openmidas.com'              # K AB
   - '+.openvela.com'               # K AB
   - '+.oracle.com'                 # AG AH
@@ -651,6 +658,7 @@ payload:
   - '+.suningbank.com'             # U
   - '+.superlib.com'               # J
   - '+.superlib.net'               # J
+  - '+.suzhoubank.com'             # U
   - '+.swiftui.cn'                 # AC
   - '+.sxl.cn'                     # K AB
   - '+.sxlcdn.cn'                  # K AB
@@ -771,6 +779,7 @@ payload:
   - '+.127.in-addr.arpa'           # E
   - '+.95588.com.cn'               # U
   - '+.a2z.org.cn'                 # M N T
+  - '+.abchina.com.cn'             # U
   - '+.alexafund.com.cn'           # M N T
   - '+.amazonaws.com.cn'           # M N T
   - '+.amazonbusiness.com.cn'      # M N T
@@ -818,6 +827,7 @@ payload:
   - '+.cmbc.com.cn'                # U
   - '+.cnki.com.cn'                # J
   - '+.content.steampowered.com'   # D
+  - '+.crbank.com.cn'              # U
   - '+.crecc.com.cn'               # Z
   - '+.crscl.com.cn'               # Z
   - '+.csdl.ac.cn'                 # J
@@ -843,6 +853,7 @@ payload:
   - '+.gzrailway.com.cn'           # Z
   - '+.hikunpeng.com.cn'           # K AB
   - '+.hisilicon.com.cn'           # K AB
+  - '+.hsbank.com.cn'              # U
   - '+.hsbc.com.cn'                # U
   - '+.hsbcinsurance.com.cn'       # U
   - '+.hsbcqh.com.cn'              # U
@@ -864,6 +875,7 @@ payload:
   - '+.microsoftreactor.com.cn'    # AC
   - '+.mimo.mi.com'                # V
   - '+.mimo.xiaomi.com'            # V
+  - '+.nbcb.com.cn'                # U
   - '+.njcb.com.cn'                # U
   - '+.ntp.aliyun.com'             # R
   - '+.ntp.tencent.com'            # R
